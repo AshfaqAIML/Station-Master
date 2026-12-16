@@ -29,7 +29,7 @@ Prepare learners to understand examination instructions and read short English p
 | 001 | [Understanding English Sentences](lessons/001-understanding-english-sentences.md) | [PDF – 24 pages](lessons/001-understanding-english-sentences.pdf) | Drafted |
 | 002 | [Common Vocabulary](lessons/002-common-vocabulary.md) | [PDF – 27 pages](lessons/002-common-vocabulary.pdf) | Drafted |
 | 003 | [Understanding Questions](lessons/003-understanding-questions.md) | [PDF – 23 pages](lessons/003-understanding-questions.pdf) | Drafted |
-| 004 | [Reading Short Passages](lessons/004-reading-short-passages.md) | PDF build pending | Drafted |
+| 004 | [Reading Short Passages](lessons/004-reading-short-passages.md) | [PDF – 22 pages](lessons/004-reading-short-passages.pdf) | Drafted |
 | 005 | [Finding the Main Idea](lessons/005-finding-the-main-idea.md) | Not generated | Planned |
 | 006 | [Understanding Instructions](lessons/006-understanding-instructions.md) | Not generated | Planned |
 

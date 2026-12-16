@@ -93,5 +93,5 @@ Do not equate the number of files with the number of completed lessons.
 - [x] Foundation English Lesson 001 – Understanding English Sentences illustrated PDF generated and published (24 pages).
 - [x] Foundation English Lesson 002 – Common Vocabulary illustrated PDF generated and published (27 pages).
 - [x] Foundation English Lesson 003 – Understanding Questions illustrated PDF generated and published (23 pages).
-- [ ] Foundation English Lesson 004 – Reading Short Passages illustrated PDF build pending.
+- [x] Foundation English Lesson 004 – Reading Short Passages illustrated PDF generated and published (22 pages).
 - [ ] A combined Foundation English reader PDF will be generated after all six Foundation English lessons contain full content.

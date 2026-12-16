@@ -16,7 +16,7 @@ The course contains a course home, a subject index, numbered subject folders, le
 - **9 Foundation Science lessons drafted, each with an illustrated PDF; Lesson 009 – Basic Electricity is 26 pages**
 - **328-page combined Foundation Mathematics reader PDF published**
 - **244-page combined Foundation Science reader PDF published**
-- **Foundation English Lessons 001–004 drafted; Lessons 001–003 have published PDFs, and Lesson 004 PDF build is pending**
+- **Foundation English Lessons 001–004 drafted, with illustrated PDFs of 24, 27, 23 and 22 pages respectively**
 - **84 lesson pages remain planned across the course**
 - Illustrated Markdown chapters with locally stored diagrams and a matching PDF for each full chapter
 - Separate question-bank, mock-exam and revision areas

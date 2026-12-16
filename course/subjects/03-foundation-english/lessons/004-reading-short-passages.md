@@ -746,7 +746,7 @@ D. Say that the passage does not provide it
 
 - [Separate answer key with explanations](../answer-keys/004-reading-short-passages-answer-key.md)
 - [Foundation English diagrams and image guide](../images/README.md)
-- [Illustrated PDF for this chapter](004-reading-short-passages.pdf) – available after the PDF build completes.
+- [Illustrated PDF for this chapter – 22 pages](004-reading-short-passages.pdf).
 
 **Editorial status:** Drafted for teaching and answer-key review. A separate page-by-page visual review of the generated PDF is still required.
 
