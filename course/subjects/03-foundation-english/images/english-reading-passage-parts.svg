@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540" role="img" aria-labelledby="title desc">
+<title id="title">Parts of a short passage</title><desc id="desc">A title gives a clue; sentences and details build the message.</desc>
+<rect width="1000" height="540" rx="28" fill="#f7f9fc"/>
+<text x="55" y="68" font-family="Arial,sans-serif" font-size="32" font-weight="700" fill="#172b4d">Parts of a short passage</text>
+<text x="55" y="105" font-family="Arial,sans-serif" font-size="18" fill="#52627a">A title gives a clue; sentences and details build the message.</text>
+
+<rect x="65" y="145" width="870" height="78" rx="18" fill="#dce9ff" stroke="#4977bd" stroke-width="3"/>
+<text x="500" y="193" text-anchor="middle" font-family="Arial" font-size="28" font-weight="700" fill="#173f77">TITLE – A Visit to the Station</text>
+<path d="M500 225 V260" stroke="#61748c" stroke-width="5"/><path d="M488 250 L500 265 L512 250" fill="none" stroke="#61748c" stroke-width="5"/>
+<rect x="65" y="275" width="870" height="82" rx="16" fill="#e5f5ec" stroke="#438960" stroke-width="3"/>
+<text x="500" y="309" text-anchor="middle" font-family="Arial" font-size="23" font-weight="700" fill="#205b38">TOPIC – A visit to a railway station</text>
+<text x="500" y="338" text-anchor="middle" font-family="Arial" font-size="18" fill="#205b38">The main subject shared by the sentences</text>
+<path d="M500 359 V392" stroke="#61748c" stroke-width="5"/><path d="M488 382 L500 397 L512 382" fill="none" stroke="#61748c" stroke-width="5"/>
+<rect x="65" y="408" width="410" height="83" rx="16" fill="#fff0d8" stroke="#c28a35" stroke-width="3"/>
+<text x="270" y="444" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700" fill="#815411">SENTENCES</text>
+<text x="270" y="472" text-anchor="middle" font-family="Arial" font-size="18" fill="#815411">Connected ideas</text>
+<rect x="525" y="408" width="410" height="83" rx="16" fill="#f2e8ff" stroke="#8a65b4" stroke-width="3"/>
+<text x="730" y="444" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700" fill="#593784">DETAILS</text>
+<text x="730" y="472" text-anchor="middle" font-family="Arial" font-size="18" fill="#593784">Names, places, times and actions</text>
+</svg>

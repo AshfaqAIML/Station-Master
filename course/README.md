@@ -4,23 +4,7 @@
 
 ## How the course is organised
 
-```text
-course/
-├── README.md                 # Course home and learning route
-├── subjects/
-│   ├── README.md             # All subjects in learning order
-│   ├── 01-subject-name/
-│   │   ├── README.md         # Subject guide and lesson links
-│   │   ├── lessons/
-│   │   │   ├── 001-lesson.md
-│   │   │   ├── 002-lesson.md
-│   │   │   └── ...
-│   │   └── answer-keys/      # Added when assessments are published
-│   └── ...
-├── question-bank/
-├── mock-exams/
-└── revision/
-```
+The course contains a course home, a subject index, numbered subject folders, lessons, answer keys, a question bank, mock examinations and revision resources.
 
 **Navigation:** Course home → Subjects → Subject README → Lesson 001 → Lesson 002 → continue in order.
 
@@ -32,8 +16,8 @@ course/
 - **9 Foundation Science lessons drafted, each with an illustrated PDF; Lesson 009 – Basic Electricity is 26 pages**
 - **328-page combined Foundation Mathematics reader PDF published**
 - **244-page combined Foundation Science reader PDF published**
-- **Foundation English Lessons 001–003 drafted; their illustrated PDFs are 24, 27 and 23 pages respectively**
-- **85 lesson pages remain planned across the course**
+- **Foundation English Lessons 001–004 drafted; Lessons 001–003 have published PDFs, and Lesson 004 PDF build is pending**
+- **84 lesson pages remain planned across the course**
 - Illustrated Markdown chapters with locally stored diagrams and a matching PDF for each full chapter
 - Separate question-bank, mock-exam and revision areas
 

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540" role="img" aria-labelledby="title desc">
+<title id="title">Answer with evidence</title><desc id="desc">A good answer comes from the passage, not from imagination.</desc>
+<rect width="1000" height="540" rx="28" fill="#f7f9fc"/>
+<text x="55" y="68" font-family="Arial,sans-serif" font-size="32" font-weight="700" fill="#172b4d">Answer with evidence</text>
+<text x="55" y="105" font-family="Arial,sans-serif" font-size="18" fill="#52627a">A good answer comes from the passage, not from imagination.</text>
+
+<rect x="70" y="155" width="260" height="230" rx="18" fill="#e5f5ec" stroke="#438960" stroke-width="3"/>
+<text x="200" y="205" text-anchor="middle" font-family="Arial" font-size="23" font-weight="700" fill="#205b38">STATED</text>
+<text x="200" y="250" text-anchor="middle" font-family="Arial" font-size="19" fill="#205b38">The passage says</text>
+<text x="200" y="280" text-anchor="middle" font-family="Arial" font-size="19" fill="#205b38">it directly.</text>
+<text x="200" y="345" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#205b38">Use as an answer</text>
+<rect x="370" y="155" width="260" height="230" rx="18" fill="#dce9ff" stroke="#4977bd" stroke-width="3"/>
+<text x="500" y="205" text-anchor="middle" font-family="Arial" font-size="23" font-weight="700" fill="#173f77">SUPPORTED</text>
+<text x="500" y="250" text-anchor="middle" font-family="Arial" font-size="19" fill="#173f77">Clues make the</text>
+<text x="500" y="280" text-anchor="middle" font-family="Arial" font-size="19" fill="#173f77">conclusion sensible.</text>
+<text x="500" y="345" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#173f77">Use with care</text>
+<rect x="670" y="155" width="260" height="230" rx="18" fill="#fde8e8" stroke="#bf6868" stroke-width="3"/>
+<text x="800" y="205" text-anchor="middle" font-family="Arial" font-size="23" font-weight="700" fill="#8d3434">GUESSED</text>
+<text x="800" y="250" text-anchor="middle" font-family="Arial" font-size="19" fill="#8d3434">The passage gives</text>
+<text x="800" y="280" text-anchor="middle" font-family="Arial" font-size="19" fill="#8d3434">no supporting clue.</text>
+<text x="800" y="345" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#8d3434">Do not select</text>
+<text x="500" y="460" text-anchor="middle" font-family="Arial" font-size="20" font-weight="700" fill="#26364d">Before choosing, ask: “Which sentence supports my answer?”</text>
+</svg>

@@ -1,6 +1,6 @@
 # Foundation English – Lesson Illustrations
 
-These original SVG diagrams are stored with the English lessons. They explain grammar and vocabulary ideas visually and remain sharp when enlarged.
+These original SVG diagrams are stored with the English lessons. They explain grammar, vocabulary and reading ideas visually and remain sharp when enlarged.
 
 | Image | Used in | What it explains |
 |---|---|---|
@@ -19,5 +19,10 @@ These original SVG diagrams are stored with the English lessons. They explain gr
 | [Do, does and did](./english-questions-do-does-did.svg) | Lesson 003 | Shows which helping word is used in simple present and past questions. |
 | [Find the answer](./english-questions-find-answer.svg) | Lesson 003 | Demonstrates how to match a question word to a detail in a short passage. |
 | [Exam question checklist](./english-questions-exam-checklist.svg) | Lesson 003 | Gives a careful step-by-step routine for multiple-choice questions. |
+| [Parts of a passage](./english-reading-passage-parts.svg) | Lesson 004 | Shows how a title, topic, sentences and details work together. |
+| [Five-step reading method](./english-reading-five-step-method.svg) | Lesson 004 | Gives a repeatable method for reading a passage and answering questions. |
+| [Question-to-detail clues](./english-reading-detail-clues.svg) | Lesson 004 | Matches common question words with the kind of information to locate. |
+| [Sequence and reference words](./english-reading-sequence-and-reference.svg) | Lesson 004 | Shows order words and how a pronoun can refer to a previously named person or thing. |
+| [Evidence, not guessing](./english-reading-evidence-not-guessing.svg) | Lesson 004 | Separates directly stated information, supported conclusions and unsupported guesses. |
 
 The diagrams support the written explanations; they do not replace the lessons.
