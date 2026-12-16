@@ -627,6 +627,28 @@ Step 3: Multiply.
 
 **Answer: 10.**
 
+### Example 7 – Using a negative number
+
+Calculate:
+
+**−8 + 3 × 5**
+
+Step 1: Multiplication comes before addition.
+
+3 × 5 = 15.
+
+The calculation becomes:
+
+−8 + 15.
+
+Step 2: Add the positive and negative numbers.
+
+−8 + 15 = 7.
+
+**Answer: 7.**
+
+This example uses the integer rules from Chapter 12. First follow BODMAS, then calculate the addition with the signs.
+
 ### Exercise 6 – Mixed calculations
 
 1. 8 + 3 × 4
@@ -966,6 +988,7 @@ Try these questions without looking at the earlier solved examples. Write one st
 4. 96 ÷ [4 × (3 + 3)] + 8
 5. 50 − 18 ÷ 3 + 2 × 4
 6. (12 + 8) ÷ 4 × 3 + 2²
+7. −5 + 2 × 6
 
 ---
 
