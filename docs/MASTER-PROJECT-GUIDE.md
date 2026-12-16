@@ -992,6 +992,9 @@ The original 14-prompt workflow has been used as the project-generation plan:
 | Chapter 9 answer key | Written; percentage exercise and test answers checked | `course/subjects/01-foundation-mathematics/answer-keys/009-basic-percentages-answer-key.md` |
 | Chapter 10 answer key | Written; ratio exercise and test answers checked | `course/subjects/01-foundation-mathematics/answer-keys/010-basic-ratios-answer-key.md` |
 | Chapter 11 answer key | Written; mixed arithmetic, estimation, word problems and test answers checked | `course/subjects/01-foundation-mathematics/answer-keys/011-basic-calculations-answer-key.md` |
+| Chapter 12 answer key | Written; integer calculations, word problems and 15 test answers checked | `course/subjects/01-foundation-mathematics/answer-keys/012-positive-and-negative-numbers-answer-key.md` |
+| Chapter 12 illustrations | Seven local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
+| Chapter 12 illustrated PDF | Pending confirmation from the GitHub Actions publishing workflow | `course/subjects/01-foundation-mathematics/lessons/012-positive-and-negative-numbers.pdf` |
 | Chapter 11 illustrations | Six local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
 | Chapter 11 illustrated PDF | Generated and published by GitHub Actions; 28 pages | `course/subjects/01-foundation-mathematics/lessons/011-basic-calculations.pdf` |
 | Chapter 10 illustrations | Seven local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
