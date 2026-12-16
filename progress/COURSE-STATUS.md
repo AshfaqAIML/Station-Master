@@ -60,6 +60,7 @@
 - [x] Separate answer key for Foundation English Lesson 002
 - [x] Foundation English – Lesson 003: Understanding Questions (drafted)
 - [x] Separate answer key for Foundation English Lesson 003
+- [x] Foundation English Lesson 003 – Understanding Questions illustrated PDF generated and published (23 pages).
 - [x] Foundation English Lesson 002 – Common Vocabulary illustrated PDF generated and published (27 pages).
 
 ## Subject inventory
