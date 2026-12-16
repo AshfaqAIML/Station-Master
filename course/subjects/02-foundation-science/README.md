@@ -30,9 +30,9 @@ Build the everyday scientific understanding and measurement skills needed before
 | 002 | [Physical Quantities](lessons/002-physical-quantities.md) | [PDF – 29 pages](lessons/002-physical-quantities.pdf) | Drafted |
 | 003 | [Units and Measurements](lessons/003-units-and-measurements.md) | [PDF – 29 pages](lessons/003-units-and-measurements.pdf) | Drafted |
 | 004 | [Basic Motion](lessons/004-basic-motion.md) | [PDF – 29 pages](lessons/004-basic-motion.pdf) | Drafted |
-| 005 | [Force](lessons/005-force.md) | [PDF – 29 pages](lessons/005-force.pdf) | Drafted |
-| 006 | [Work and Energy](lessons/006-work-and-energy.md) | Not generated | Drafted |
-| 007 | [Heat](lessons/007-heat.md) | [PDF](lessons/007-heat.pdf) | Drafted |
+| 005 | [Force](lessons/005-force.md) | [PDF – 30 pages](lessons/005-force.pdf) | Drafted |
+| 006 | [Work and Energy](lessons/006-work-and-energy.md) | [PDF – 26 pages](lessons/006-work-and-energy.pdf) | Drafted |
+| 007 | [Heat](lessons/007-heat.md) | [PDF – 24 pages](lessons/007-heat.pdf) | Drafted |
 | 008 | [Temperature](lessons/008-temperature.md) | Not generated | Planned |
 | 009 | [Basic Electricity](lessons/009-basic-electricity.md) | Not generated | Planned |
 
