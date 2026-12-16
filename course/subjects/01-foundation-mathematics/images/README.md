@@ -50,5 +50,11 @@ These images are stored locally so the diagrams remain available with the course
 | [Equivalent ratios](./ratio-equivalent-2-3.svg) | Chapter 010 | 2:3, 4:6 and 6:9 describe the same comparison |
 | [Sharing in a ratio](./ratio-share-40-3-5.svg) | Chapter 010 | Divide 40 into the shares 15 and 25 in the ratio 3:5 |
 | [Ratio unit conversion](./ratio-unit-conversion-2m-50cm.svg) | Chapter 010 | Convert metres to centimetres before comparing 2 m and 50 cm |
+| [Choosing an arithmetic operation](./calculations-choose-operation.svg) | Chapter 011 | Addition, subtraction, multiplication and division in four situations |
+| [Splitting a number for addition](./calculations-split-addition-246-178.svg) | Chapter 011 | Add 246 and 178 by splitting 178 into hundreds, tens and ones |
+| [Rounding and estimation](./calculations-rounding-estimate.svg) | Chapter 011 | Round 347 to 350 to estimate calculations |
+| [Checking with opposite operations](./calculations-inverse-check.svg) | Chapter 011 | Addition/subtraction and multiplication/division check one another |
+| [Mental multiplication by splitting](./calculations-multiply-split-23x4.svg) | Chapter 011 | Find 23 × 4 by calculating 20 × 4 and 3 × 4 |
+| [Equal sharing in division](./calculations-division-sharing-24-6.svg) | Chapter 011 | Share 24 objects among six groups to get four in each group |
 
 The diagrams are teaching aids, not replacements for the written explanation. Read the text around each image and practise the examples yourself.
