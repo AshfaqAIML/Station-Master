@@ -31,19 +31,19 @@ The project is not a collection of short notes. Each topic must be taught proper
 
 The next content task is:
 
-> **Book 1 – Foundations for Complete Beginners, Part A – Basic Mathematics, Chapter 13 – BODMAS.**
+> **Book 1 – Foundations for Complete Beginners, Part B – Basic Science, Lesson 001 – Meaning of Science.**
 
 Create the full lesson at:
 
-`course/subjects/01-foundation-mathematics/lessons/013-bodmas.md`
+`course/subjects/02-foundation-science/lessons/001-meaning-of-science.md`
 
 Create its separate answer key at:
 
-`course/subjects/01-foundation-mathematics/answer-keys/013-bodmas-answer-key.md`
+`course/subjects/02-foundation-science/answer-keys/001-meaning-of-science-answer-key.md`
 
 Then update the Foundation Mathematics subject README, course status tracker, course home, and this master guide. Add useful diagrams where they improve understanding, and publish the matching illustrated PDF beside the Markdown chapter.
 
-The first twelve Mathematics lessons are **Understanding Numbers, Addition, Subtraction, Multiplication, Division, Multiplication Tables, Fractions, Decimals, Basic Percentages, Basic Ratios, Basic Calculations and Positive and Negative Numbers**. Do not repeat them; continue with BODMAS.
+All thirteen Foundation Mathematics lessons have now been drafted, from Understanding Numbers through BODMAS. The next subject is Foundation Science; do not repeat the completed Mathematics chapters.
 
 ### 0.3 Required restart procedure
 
@@ -981,6 +981,7 @@ The original 14-prompt workflow has been used as the project-generation plan:
 | Book 1, Mathematics, Chapter 10 – Basic Ratios | Drafted; ratio simplification, equivalent ratios, comparisons, unit conversion, sharing problems and answer key calculations checked; pedagogical audit pending | `course/subjects/01-foundation-mathematics/lessons/010-basic-ratios.md` |
 | Book 1, Mathematics, Chapter 11 – Basic Calculations | Drafted; operation selection, arithmetic, estimation, mental calculation, inverse-operation checks, decimal practice and word-problem answers checked; pedagogical audit pending | `course/subjects/01-foundation-mathematics/lessons/011-basic-calculations.md` |
 | Book 1, Mathematics, Chapter 12 – Positive and Negative Numbers | Drafted; number-line concepts, comparisons, opposites, absolute value, integer operations, everyday examples and test answers checked; pedagogical audit pending | `course/subjects/01-foundation-mathematics/lessons/012-positive-and-negative-numbers.md` |
+| Book 1, Mathematics, Chapter 13 – BODMAS | Drafted; brackets, powers, roots, equal-priority left-to-right rules, mixed operations, nested brackets, word problems and test answers checked; pedagogical audit pending | `course/subjects/01-foundation-mathematics/lessons/013-bodmas.md` |
 | Chapter 1 answer key | Written | `course/subjects/01-foundation-mathematics/answer-keys/001-understanding-numbers-answer-key.md` |
 | Chapter 2 answer key | Written | `course/subjects/01-foundation-mathematics/answer-keys/002-addition-answer-key.md` |
 | Chapter 3 answer key | Written; answers checked | `course/subjects/01-foundation-mathematics/answer-keys/003-subtraction-answer-key.md` |
@@ -993,6 +994,9 @@ The original 14-prompt workflow has been used as the project-generation plan:
 | Chapter 10 answer key | Written; ratio exercise and test answers checked | `course/subjects/01-foundation-mathematics/answer-keys/010-basic-ratios-answer-key.md` |
 | Chapter 11 answer key | Written; mixed arithmetic, estimation, word problems and test answers checked | `course/subjects/01-foundation-mathematics/answer-keys/011-basic-calculations-answer-key.md` |
 | Chapter 12 answer key | Written; integer calculations, word problems and 15 test answers checked | `course/subjects/01-foundation-mathematics/answer-keys/012-positive-and-negative-numbers-answer-key.md` |
+| Chapter 13 answer key | Written; BODMAS exercises, word problems and 15 test answers checked | `course/subjects/01-foundation-mathematics/answer-keys/013-bodmas-answer-key.md` |
+| Chapter 13 illustrations | Seven local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
+| Chapter 12–13 PDFs and combined subject PDF | Awaiting confirmation from the GitHub Actions publishing workflow | `course/subjects/01-foundation-mathematics/lessons/` and `course/subjects/01-foundation-mathematics/editions/` |
 | Chapter 12 illustrations | Seven local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
 | Chapter 12 illustrated PDF | Pending confirmation from the GitHub Actions publishing workflow | `course/subjects/01-foundation-mathematics/lessons/012-positive-and-negative-numbers.pdf` |
 | Chapter 11 illustrations | Six local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
@@ -1016,12 +1020,12 @@ The original 14-prompt workflow has been used as the project-generation plan:
 
 ### 12.3 Immediate next actions
 
-1. Confirm that Chapter 12's full lesson, seven local diagrams and separate answer key are present in the remote repository, and verify its matching illustrated PDF after the publishing workflow finishes.
-2. Keep Chapter 12 marked **Drafted** until its wider teaching and subject review is completed.
-3. Continue with **Book 1, Part A, Chapter 13 – BODMAS**.
-4. Explain the order of operations from the beginning, with brackets and worked calculations shown one step at a time.
-5. Keep the same illustrated Markdown/PDF structure, exercises, separate answer key and chapter-end test.
-6. Update all course indexes and progress records after Chapter 13 is written.
+1. Verify the Chapter 12 and Chapter 13 illustrated PDFs and the combined Foundation Mathematics PDF after the publishing workflow finishes.
+2. Keep Chapters 12 and 13 marked **Drafted** until their wider teaching and subject review is completed.
+3. Begin **Book 1, Part B – Foundation Science, Lesson 001: Meaning of Science**.
+4. Teach the meaning of science, observation, questions and fair testing from the beginning, using familiar examples.
+5. Preserve the same illustrated Markdown/PDF structure, exercises, separate answer key and chapter-end test.
+6. Update the subject indexes and progress records after the first Science lesson is written.
 
 ### 12.4 Later Book 1 sequence
 
