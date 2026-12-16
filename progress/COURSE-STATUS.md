@@ -17,6 +17,7 @@
 - [x] Lesson 005 – Division (drafted)
 - [x] Lesson 006 – Multiplication Tables (drafted)
 - [x] Lesson 007 – Fractions (drafted)
+- [x] Lesson 008 – Decimals (drafted)
 - [x] Separate answer key for Lesson 001
 - [x] Separate answer key for Lesson 002
 - [x] Separate answer key for Lesson 003
@@ -24,12 +25,13 @@
 - [x] Separate answer key for Lesson 005
 - [x] Separate answer key for Lesson 006
 - [x] Separate answer key for Lesson 007
+- [x] Separate answer key for Lesson 008
 
 ## Subject inventory
 
 ### 01-foundation-mathematics – Foundation Mathematics
 - Lesson pages: 13
-- Content status: 7 drafted; 6 planned
+- Content status: 8 drafted; 5 planned
 
 ### 02-foundation-science – Foundation Science
 - Lesson pages: 9
@@ -77,15 +79,15 @@
 
 ## Immediate next task
 
-Write **Subject 01 – Foundation Mathematics – Lesson 008: Decimals**:
+Write **Subject 01 – Foundation Mathematics – Lesson 009: Basic Percentages**:
 
-`course/subjects/01-foundation-mathematics/lessons/008-decimals.md`
+`course/subjects/01-foundation-mathematics/lessons/009-basic-percentages.md`
 
 Create its separate answer key:
 
-`course/subjects/01-foundation-mathematics/answer-keys/008-decimals-answer-key.md`
+`course/subjects/01-foundation-mathematics/answer-keys/009-basic-percentages-answer-key.md`
 
-Begin with the meaning of decimals and tenths, hundredths and thousandths using place-value charts and money or measurement examples. Explain decimal notation, reading and writing decimals, comparing and ordering decimals, equivalent decimals, converting simple fractions to decimals and decimals to fractions, rounding, and addition, subtraction, multiplication and division at a beginner level. Include worked examples, exercises, common mistakes, a summary and a chapter-end test. Add local diagrams and let the PDF workflow publish the matching illustrated PDF. Update all indexes and progress records before proceeding to Lesson 009 – Basic Percentages.
+Begin with the meaning of percent as "out of 100". Connect percentages with fractions and decimals. Teach converting between these forms, finding a percentage of a quantity, finding what percentage one quantity is of another, percentage increase and decrease, discounts, marks, simple price and measurement examples. Keep the language simple, show each calculation step, and include solved examples, exercises, common mistakes, a summary and a chapter-end test. Add useful local diagrams and let the PDF workflow publish the matching illustrated PDF. Update all indexes and progress records before proceeding to Lesson 010 – Basic Ratios.
 
 ## Completion labels
 
@@ -106,5 +108,6 @@ Do not equate the number of files with the number of completed lessons.
 - [x] Lesson 005 – Division illustrated PDF generated and published by GitHub Actions (26 pages).
 - [x] Lesson 006 – Multiplication Tables illustrated PDF generated and published by GitHub Actions (31 pages).
 - [x] Lesson 007 – Fractions illustrated PDF generated and published by GitHub Actions (31 pages).
+- [ ] Lesson 008 – Decimals illustrated PDF build and publication awaiting verification.
 - [ ] Future full lessons must have a same-name PDF beside the Markdown file.
 - [ ] A combined subject PDF will be generated automatically only after all 13 Foundation Mathematics lessons contain full content.

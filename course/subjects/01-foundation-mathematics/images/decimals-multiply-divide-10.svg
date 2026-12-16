@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+<title id="title">Multiplication and division by ten using decimal place value</title><desc id="desc">Multiplying 2.5 by 10 gives 25. Dividing 25 by 10 gives 2.5. The decimal point shifts according to the change in place value.</desc>
+<rect width="1200" height="500" rx="28" fill="#f4f7fb"/>
+<text x="600" y="60" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#18324b">Multiply or divide by 10</text>
+<rect x="105" y="130" width="430" height="250" rx="24" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<text x="320" y="205" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#1d4ed8">Multiply by 10</text>
+<text x="320" y="290" text-anchor="middle" font-family="Arial,sans-serif" font-size="54" font-weight="700" fill="#18324b">2.5 × 10 = 25</text>
+<rect x="665" y="130" width="430" height="250" rx="24" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+<text x="880" y="205" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#166534">Divide by 10</text>
+<text x="880" y="290" text-anchor="middle" font-family="Arial,sans-serif" font-size="54" font-weight="700" fill="#18324b">25 ÷ 10 = 2.5</text>
+<text x="600" y="445" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" fill="#526579">Multiplication makes each digit ten times greater; division makes it ten times smaller.</text>
+</svg>

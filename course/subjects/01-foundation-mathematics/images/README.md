@@ -30,5 +30,12 @@ These images are stored locally so the diagrams remain available with the course
 | [Equivalent fractions](./fractions-equivalent-one-half.svg) | Chapter 007 | One-half and two-fourths |
 | [Fraction of a quantity](./fractions-of-a-quantity.svg) | Chapter 007 | Three-fourths of twelve |
 | [Improper and mixed fractions](./fractions-improper-and-mixed.svg) | Chapter 007 | Five-fourths and one and one-quarter |
+| [Decimal place value](./decimals-place-value-3482.svg) | Chapter 008 | Ones, tenths, hundredths and thousandths |
+| [Equivalent decimal zeros](./decimals-equivalent-zeros.svg) | Chapter 008 | Why 0.5, 0.50 and 0.500 are equal |
+| [Comparing decimals](./decimals-compare-350-347.svg) | Chapter 008 | Aligning decimal places to compare values |
+| [Fraction and decimal conversions](./decimals-fraction-conversions.svg) | Chapter 008 | Simple fraction-to-decimal conversions |
+| [Rounding decimals](./decimals-rounding-guide.svg) | Chapter 008 | Choosing the next digit when rounding |
+| [Adding and subtracting decimals](./decimals-add-subtract-alignment.svg) | Chapter 008 | Lining up decimal points |
+| [Multiply and divide by 10](./decimals-multiply-divide-10.svg) | Chapter 008 | Place-value changes with 10 |
 
 The diagrams are teaching aids, not replacements for the written explanation. Read the text around each image and practise the examples yourself.
