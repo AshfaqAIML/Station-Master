@@ -1004,7 +1004,6 @@ The original 14-prompt workflow has been used as the project-generation plan:
 | Chapter 13 illustrated PDF | Generated and published by GitHub Actions; 26 pages | `course/subjects/01-foundation-mathematics/lessons/013-bodmas.pdf` |
 | Combined Foundation Mathematics reader PDF | Generated and published by GitHub Actions; 328 pages | `course/subjects/01-foundation-mathematics/editions/01-foundation-mathematics-COMPLETE-READER.pdf` |
 | Chapter 12 illustrations | Seven local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
-| Chapter 12 illustrated PDF | Pending confirmation from the GitHub Actions publishing workflow | `course/subjects/01-foundation-mathematics/lessons/012-positive-and-negative-numbers.pdf` |
 | Chapter 11 illustrations | Six local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
 | Chapter 11 illustrated PDF | Generated and published by GitHub Actions; 28 pages | `course/subjects/01-foundation-mathematics/lessons/011-basic-calculations.pdf` |
 | Chapter 10 illustrations | Seven local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
