@@ -21,7 +21,8 @@
 - [x] Five original local SVG diagrams added for Foundation English Lesson 005
 - [x] Foundation English – Lesson 006: Understanding Instructions drafted with separate answer key
 - [x] Five original local SVG diagrams added for Foundation English Lesson 006
-- [ ] Lesson 006 illustrated PDF and complete Foundation English reader PDF – build pending
+- [x] Lesson 006 illustrated PDF generated and published (23 pages)
+- [x] Complete Foundation English reader generated and published (142 pages)
 - [ ] Page-by-page visual review of the six Foundation English lesson PDFs and complete reader
 
 ## Subject inventory
@@ -77,7 +78,7 @@
 
 ## Immediate next task
 
-After the Lesson 006 PDF build and combined reader are verified, the next content task is **Subject 04 – Foundation Reasoning – Lesson 001**. Complete the PDF checks and visual review before moving on.
+**Subject 04 – Foundation Reasoning – Lesson 001** is next. The full Foundation English content sequence is drafted; complete the PDF visual review before marking that subject as fully reviewed.
 
 ## Completion labels
 
@@ -99,4 +100,6 @@ Do not equate the number of files with the number of completed lessons.
 - [x] Foundation English Lesson 003 – Understanding Questions illustrated PDF generated and published (23 pages).
 - [x] Foundation English Lesson 004 – Reading Short Passages illustrated PDF generated and published (22 pages).
 - [x] Foundation English Lesson 005 – Finding the Main Idea illustrated PDF generated and published (23 pages).
-- [ ] Foundation English Lesson 006 – Understanding Instructions PDF and six-chapter combined reader build pending.
+- [x] Foundation English Lesson 006 – Understanding Instructions illustrated PDF generated and published (23 pages).
+- [x] Complete Foundation English reader generated and published (142 pages).
+- [ ] Page-by-page visual review of the Foundation English PDFs and complete reader.
