@@ -732,7 +732,7 @@ D. Select an option that adds new information.
 
 - [Separate answer key with explanations](../answer-keys/005-finding-the-main-idea-answer-key.md)
 - [Foundation English diagrams and image guide](../images/README.md)
-- [Illustrated PDF for this chapter](005-finding-the-main-idea.pdf) – available after the PDF build completes.
+- [Illustrated PDF for this chapter – 23 pages](005-finding-the-main-idea.pdf).
 
 **Editorial status:** Drafted for teaching and answer-key review. A separate page-by-page visual review of the generated PDF is still required.
 
