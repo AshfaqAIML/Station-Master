@@ -1,6 +1,6 @@
 # Foundation Science – Chapter Illustrations
 
-These local SVG diagrams are stored with the Science lessons so they remain available in the Markdown reader and the generated PDFs.
+These local SVG diagrams are stored with the Science lessons so they remain available in the Markdown reader and generated PDFs.
 
 | Image | Used in | What it explains |
 |---|---|---|
@@ -28,5 +28,13 @@ These local SVG diagrams are stored with the Science lessons so they remain avai
 | [reading a scale](./science-reading-scale.svg) | Lesson 003 | Shows why the eye should be level with the reading mark. |
 | [measuring cylinder meniscus](./science-measuring-cylinder-meniscus.svg) | Lesson 003 | Shows where to read the bottom of the water meniscus. |
 | [area and volume](./science-area-volume.svg) | Lesson 003 | Compares a flat area with three-dimensional volume. |
+| [reference point](./science-motion-reference-point.svg) | Lesson 004 | Shows how a wall can be used to describe an object's position. |
+| [rest and motion](./science-motion-rest-vs-motion.svg) | Lesson 004 | Compares an object that keeps the same position with one whose position changes. |
+| [distance and displacement](./science-motion-distance-displacement.svg) | Lesson 004 | Shows a return journey: the total route is travelled but the final displacement is zero. |
+| [types of motion](./science-motion-types.svg) | Lesson 004 | Illustrates rectilinear, circular, rotational and oscillatory motion. |
+| [uniform and non-uniform motion](./science-motion-uniform-nonuniform.svg) | Lesson 004 | Compares equal and unequal distances in equal time intervals. |
+| [average speed](./science-motion-speed.svg) | Lesson 004 | Shows the average speed formula and a worked calculation. |
+| [distance-time table](./science-motion-distance-time-table.svg) | Lesson 004 | Shows how distance changes at equal time intervals. |
+| [relative motion on a train](./science-motion-relative-train.svg) | Lesson 004 | Shows why a passenger can be at rest relative to a seat and moving relative to outside objects. |
 
-The diagrams support the explanations; they do not replace the written lesson. Follow the safety instructions given by a teacher or supervisor for every practical activity.
+The diagrams support the explanations; they do not replace the written lesson. Observe motion only from safe locations and follow railway safety instructions.

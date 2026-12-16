@@ -29,9 +29,9 @@ course/
 - **12 subjects**
 - **110 numbered lesson/chapter pages** in the current course plan
 - **13 Foundation Mathematics lessons drafted, each with an illustrated PDF**
-- **3 Foundation Science lessons drafted, with illustrated PDFs of 24, 29 and 29 pages**
+- **4 Foundation Science lessons drafted; Lessons 001–003 have illustrated PDFs of 24, 29 and 29 pages, while Lesson 004 PDF build is being triggered**
 - **328-page combined Foundation Mathematics reader PDF published**
-- **94 lesson pages remain planned across the course**
+- **93 lesson pages remain planned across the course**
 - Illustrated Markdown chapters with locally stored diagrams and a matching PDF for each full chapter
 - Separate question-bank, mock-exam and revision areas
 

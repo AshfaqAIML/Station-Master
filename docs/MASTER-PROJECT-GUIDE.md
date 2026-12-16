@@ -31,17 +31,17 @@ The project is not a collection of short notes. Each topic must be taught proper
 
 The next content task is:
 
-> **Book 1 – Foundations for Complete Beginners, Part B – Basic Science, Lesson 004 – Basic Motion.**
+> **Book 1 – Foundations for Complete Beginners, Part B – Basic Science, Lesson 005 – Force.**
 
 Create the full lesson at:
 
-course/subjects/02-foundation-science/lessons/004-basic-motion.md
+course/subjects/02-foundation-science/lessons/005-force.md
 
 Create its separate answer key at:
 
-course/subjects/02-foundation-science/answer-keys/004-basic-motion-answer-key.md
+course/subjects/02-foundation-science/answer-keys/005-force-answer-key.md
 
-Lesson 003 – Units and Measurements is now drafted with its own answer key and eight local diagrams. Its 29-page illustrated PDF has been generated and published by GitHub Actions. The build confirmed the output and page count; a separate page-by-page visual layout review remains pending. Continue with Basic Motion; do not repeat completed lessons.
+Lesson 004 – Basic Motion is now drafted with its own answer key and eight local diagrams. Its illustrated PDF build has been triggered by the lesson and image updates; verify the generated file and page count before marking the PDF as published. Continue with Force; do not repeat completed lessons.
 
 ### 0.3 Required restart procedure
 
@@ -983,6 +983,7 @@ The original 14-prompt workflow has been used as the project-generation plan:
 | Book 1, Science, Chapter 14 – Meaning of Science | Drafted; scientific thinking, observation, inference, questions, investigation, fair tests, evidence, conclusions, communication and safety checked; pedagogical audit pending | `course/subjects/02-foundation-science/lessons/001-meaning-of-science.md` |
 | Book 1, Science, Chapter 15 – Physical Quantities | Drafted; physical quantities, numbers and units, length, mass versus weight, time, temperature, instruments, measurement and estimation explained; independent pedagogical audit pending | `course/subjects/02-foundation-science/lessons/002-physical-quantities.md` |
 | Book 1, Science, Chapter 16 – Units and Measurements | Drafted; SI base and derived units, prefixes, conversions, measuring tools, scale reading, area, volume, accuracy, precision and errors explained; independent pedagogical audit pending | `course/subjects/02-foundation-science/lessons/003-units-and-measurements.md` |
+| Book 1, Science, Chapter 17 – Basic Motion | Drafted; reference points, rest and motion, relative motion, distance, displacement, types of motion, uniform and non-uniform motion, speed and distance-time tables explained; independent pedagogical audit pending | `course/subjects/02-foundation-science/lessons/004-basic-motion.md` |
 | Chapter 1 answer key | Written | `course/subjects/01-foundation-mathematics/answer-keys/001-understanding-numbers-answer-key.md` |
 | Chapter 2 answer key | Written | `course/subjects/01-foundation-mathematics/answer-keys/002-addition-answer-key.md` |
 | Chapter 3 answer key | Written; answers checked | `course/subjects/01-foundation-mathematics/answer-keys/003-subtraction-answer-key.md` |
@@ -999,12 +1000,15 @@ The original 14-prompt workflow has been used as the project-generation plan:
 | Foundation Science Lesson 001 answer key | Written; exercise responses and 15 test answers checked | `course/subjects/02-foundation-science/answer-keys/001-meaning-of-science-answer-key.md` |
 | Foundation Science Lesson 002 answer key | Written; eight topic exercise sets, final mixed practice and 15 test answers checked against the lesson | `course/subjects/02-foundation-science/answer-keys/002-physical-quantities-answer-key.md` |
 | Foundation Science Lesson 003 answer key | Written; eight topic exercise sets, final mixed practice and 15 test answers checked against the lesson | `course/subjects/02-foundation-science/answer-keys/003-units-and-measurements-answer-key.md` |
+| Foundation Science Lesson 004 answer key | Written; eight topic exercise sets, final mixed practice and 15 test answers checked against the lesson | `course/subjects/02-foundation-science/answer-keys/004-basic-motion-answer-key.md` |
 | Foundation Science Lesson 001 illustrations | Eight local SVG diagrams embedded in the lesson | `course/subjects/02-foundation-science/images/` |
 | Foundation Science Lesson 002 illustrations | Eight local SVG diagrams embedded in the lesson | `course/subjects/02-foundation-science/images/` |
 | Foundation Science Lesson 003 illustrations | Eight local SVG diagrams embedded in the lesson | `course/subjects/02-foundation-science/images/` |
+| Foundation Science Lesson 004 illustrations | Eight local SVG diagrams embedded in the lesson | `course/subjects/02-foundation-science/images/` |
 | Foundation Science Lesson 001 illustrated PDF | Generated and published by GitHub Actions; 24 pages | `course/subjects/02-foundation-science/lessons/001-meaning-of-science.pdf` |
 | Foundation Science Lesson 002 illustrated PDF | Generated and published by GitHub Actions; 29 pages | `course/subjects/02-foundation-science/lessons/002-physical-quantities.pdf` |
 | Foundation Science Lesson 003 illustrated PDF | Generated and published by GitHub Actions; 29 pages | `course/subjects/02-foundation-science/lessons/003-units-and-measurements.pdf` |
+| Foundation Science Lesson 004 illustrated PDF | Build triggered by the complete lesson and local images; verify output and page count in GitHub Actions | `course/subjects/02-foundation-science/lessons/004-basic-motion.pdf` |
 | Chapter 13 illustrations | Seven local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
 | Chapter 12 illustrated PDF | Generated and published by GitHub Actions; 23 pages | `course/subjects/01-foundation-mathematics/lessons/012-positive-and-negative-numbers.pdf` |
 | Chapter 13 illustrated PDF | Generated and published by GitHub Actions; 26 pages | `course/subjects/01-foundation-mathematics/lessons/013-bodmas.pdf` |
@@ -1031,11 +1035,12 @@ The original 14-prompt workflow has been used as the project-generation plan:
 
 ### 12.3 Immediate next actions
 
-1. Lesson 003 – Units and Measurements has been drafted and published with its separate answer key and eight local SVG diagrams. Its 29-page illustrated PDF has been generated and published by GitHub Actions.
-2. Keep Lessons 001–003 marked **Drafted** until their wider teaching and subject review is completed. The PDF builder confirmed file generation and page count; page-by-page visual inspection remains a separate pending check.
-3. Continue with **Book 1, Part B – Foundation Science, Lesson 004: Basic Motion**.
-4. Teach rest, motion and position from everyday examples before introducing speed or formulas.
-5. Update the Foundation Science index and progress records after Lesson 004 is written.
+1. Lesson 004 – Basic Motion has been drafted and published with its separate answer key and eight local SVG diagrams.
+2. Confirm the GitHub Actions PDF build for Lesson 004, verify the generated PDF file and record its page count. Do not claim a page-by-page visual review unless the PDF pages have actually been rendered and inspected.
+3. Keep Lessons 001–004 marked **Drafted** until their wider teaching and subject review is completed.
+4. Continue with **Book 1, Part B – Foundation Science, Lesson 005: Force**.
+5. Begin with everyday pushes and pulls. Explain how force can change movement or shape before introducing any formulas.
+6. Update the Foundation Science index and progress records after Lesson 005 is written.
 
 ### 12.4 Later Book 1 sequence
 
