@@ -984,7 +984,7 @@ The original 14-prompt workflow has been used as the project-generation plan:
 | Chapter 6 answer key | Written; exercise and test calculations checked | `course/subjects/01-foundation-mathematics/answer-keys/006-multiplication-tables-answer-key.md` |
 | Chapter 7 answer key | Written; fraction calculations and test answers checked | `course/subjects/01-foundation-mathematics/answer-keys/007-fractions-answer-key.md` |
 | Chapter 7 illustrations | Seven local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
-| Chapter 7 illustrated PDF | Workflow triggered; build and publication awaiting verification | `course/subjects/01-foundation-mathematics/lessons/007-fractions.pdf` |
+| Chapter 7 illustrated PDF | Generated and published by GitHub Actions; 31 pages | `course/subjects/01-foundation-mathematics/lessons/007-fractions.pdf` |
 | Chapter 6 illustrations | Four local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
 | Chapter 6 illustrated PDF | Generated and published by GitHub Actions; 31 pages | `course/subjects/01-foundation-mathematics/lessons/006-multiplication-tables.pdf` |
 | Chapter 5 illustrations | Five local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |

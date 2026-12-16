@@ -33,7 +33,7 @@ Start from zero with numbers and the four basic operations, then build the arith
 | 004 | [Multiplication](lessons/004-multiplication.md) | [PDF](lessons/004-multiplication.pdf) | Drafted |
 | 005 | [Division](lessons/005-division.md) | [PDF](lessons/005-division.pdf) | Drafted |
 | 006 | [Multiplication Tables](lessons/006-multiplication-tables.md) | [PDF](lessons/006-multiplication-tables.pdf) | Drafted |
-| 007 | [Fractions](lessons/007-fractions.md) | Building | Drafted |
+| 007 | [Fractions](lessons/007-fractions.md) | [PDF](lessons/007-fractions.pdf) | Drafted |
 | 008 | [Decimals](lessons/008-decimals.md) | Not generated | Planned |
 | 009 | [Basic Percentages](lessons/009-basic-percentages.md) | Not generated | Planned |
 | 010 | [Basic Ratios](lessons/010-basic-ratios.md) | Not generated | Planned |
