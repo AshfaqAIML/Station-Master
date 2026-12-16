@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Foundation  
 **Lesson pages:** 9  
-**Current content status:** 5 drafted; 4 planned.
+**Current content status:** 6 drafted; 3 planned.
 
 ## About this subject
 
@@ -31,14 +31,14 @@ Build the everyday scientific understanding and measurement skills needed before
 | 003 | [Units and Measurements](lessons/003-units-and-measurements.md) | [PDF – 29 pages](lessons/003-units-and-measurements.pdf) | Drafted |
 | 004 | [Basic Motion](lessons/004-basic-motion.md) | [PDF – 29 pages](lessons/004-basic-motion.pdf) | Drafted |
 | 005 | [Force](lessons/005-force.md) | [PDF – 29 pages](lessons/005-force.pdf) | Drafted |
-| 006 | [Work and Energy](lessons/006-work-and-energy.md) | Not generated | Planned |
+| 006 | [Work and Energy](lessons/006-work-and-energy.md) | Not generated | Drafted |
 | 007 | [Heat](lessons/007-heat.md) | Not generated | Planned |
 | 008 | [Temperature](lessons/008-temperature.md) | Not generated | Planned |
 | 009 | [Basic Electricity](lessons/009-basic-electricity.md) | Not generated | Planned |
 
 ## Latest lesson
 
-Lesson 005 introduces force as a push or pull, its effects, force arrows, contact and non-contact forces, friction, air resistance, balanced and unbalanced forces, gravity, magnetism, electrostatic force, and measurement in newtons. Its separate answer key contains explained answers for all exercises and the chapter-end test.
+Lesson 005 introduces force as a push or pull, its effects, force arrows, contact and non-contact forces, friction, air resistance, balanced and unbalanced forces, gravity, magnetism, electrostatic force, and measurement in newtons. Its separate answer key contains explained answers for all exercises and the chapter-end test. Lesson 006 introduces scientific work, work calculations, forms of energy, kinetic and potential energy, energy transformation, conservation of energy and power, with a separate explained answer key.
 
 ## Completion rule
 
