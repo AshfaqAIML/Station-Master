@@ -19,7 +19,7 @@
 - [x] Subject 04 – Foundation Reasoning created
 - [x] Foundation Reasoning – Lesson 001: Understanding Patterns drafted with separate answer key
 - [x] Five original local SVG diagrams added for Foundation Reasoning Lesson 001
-- [ ] Foundation Reasoning Lesson 001 illustrated PDF – build pending
+- [x] Foundation Reasoning Lesson 001 illustrated PDF generated and published (21 pages)
 - [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs
 
 ## Subject inventory
@@ -75,7 +75,7 @@
 
 ## Immediate next task
 
-**Subject 04 – Foundation Reasoning – Lesson 002: Recognising Relationships** is next after the Lesson 001 PDF has been generated and its content reviewed.
+Complete the page-by-page visual review of the 21-page Lesson 001 PDF. Then continue with **Subject 04 – Foundation Reasoning – Lesson 002: Recognising Relationships**.
 
 ## Completion labels
 
@@ -94,5 +94,5 @@ Do not equate the number of files with the number of completed lessons.
 - [x] All nine Foundation Science chapter PDFs and the 244-page combined reader generated and published.
 - [x] Foundation English Lessons 001–006 illustrated PDFs generated and published (24, 27, 23, 22, 23 and 23 pages).
 - [x] Complete Foundation English reader generated and published (142 pages).
-- [ ] Foundation Reasoning Lesson 001 – Understanding Patterns PDF build pending.
+- [x] Foundation Reasoning Lesson 001 – Understanding Patterns illustrated PDF generated and published (21 pages).
 - [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs.

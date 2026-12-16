@@ -26,7 +26,7 @@ Develop elementary pattern recognition and logical thinking before the formal re
 
 | No. | Lesson / chapter | PDF | Status |
 |---:|---|---|---|
-| 001 | [Understanding Patterns](lessons/001-understanding-patterns.md) | PDF build pending | Drafted |
+| 001 | [Understanding Patterns](lessons/001-understanding-patterns.md) | [PDF – 21 pages](lessons/001-understanding-patterns.pdf) | Drafted |
 | 002 | [Recognising Relationships](lessons/002-recognising-relationships.md) | Not generated | Planned |
 | 003 | [Identifying Differences](lessons/003-identifying-differences.md) | Not generated | Planned |
 | 004 | [Basic Number Patterns](lessons/004-basic-number-patterns.md) | Not generated | Planned |
@@ -34,7 +34,7 @@ Develop elementary pattern recognition and logical thinking before the formal re
 
 ## Latest lesson
 
-Lesson 001 introduces patterns as arrangements that follow rules. It teaches repeating units, shape and colour patterns, changes in size and direction, simple growing arrangements, missing items and how to explain a pattern rule. A separate answer key is provided.
+Lesson 001 introduces patterns as arrangements that follow rules. Its illustrated PDF is 21 pages long. It teaches repeating units, shape and colour patterns, changes in size and direction, simple growing arrangements, missing items and how to explain a pattern rule. A separate answer key is provided.
 
 ## Completion rule
 
