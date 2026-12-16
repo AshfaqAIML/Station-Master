@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" role="img" aria-labelledby="title desc"><title id="title">FIND THE REPEATING UNIT</title><desc id="desc">The group circle, square, triangle repeats in the same order.</desc><rect width="1000" height="500" rx="24" fill="#f4f8fb"/><text x="500" y="56" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#173b56">FIND THE REPEATING UNIT</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<circle cx="190" cy="190" r="44" fill="#e5f0f6" stroke="#28738a" stroke-width="4"/><text x="190" y="204" font-size="30" fill="#173b56">●</text>
+<rect x="290" y="146" width="88" height="88" rx="8" fill="#e9edf9" stroke="#596ca8" stroke-width="4"/>
+<path d="M470 235 L515 145 L560 235 Z" fill="#f7eedf" stroke="#bb8740" stroke-width="4"/>
+<circle cx="640" cy="190" r="44" fill="#e5f0f6" stroke="#28738a" stroke-width="4"/><rect x="740" y="146" width="88" height="88" rx="8" fill="#e9edf9" stroke="#596ca8" stroke-width="4"/><path d="M870 235 L915 145 L960 235 Z" fill="#f7eedf" stroke="#bb8740" stroke-width="4"/>
+<path d="M150 285 V306 H600 V285" fill="none" stroke="#2d718c" stroke-width="4"/><text x="375" y="350" font-size="24" font-weight="700" fill="#15566c">ONE REPEATING UNIT</text><text x="375" y="385" font-size="21" fill="#355569">Circle → Square → Triangle</text>
+<text x="500" y="450" font-size="19" fill="#173b56">The same group appears again in the same order.</text>
+</g></svg>

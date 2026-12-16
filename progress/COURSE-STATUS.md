@@ -13,17 +13,14 @@
 - [x] Foundation Mathematics Lessons 001–013 drafted with separate answer keys
 - [x] Subject 02 – Foundation Science created
 - [x] Foundation Science Lessons 001–009 drafted with separate answer keys
-- [x] Foundation English – Lesson 001: Understanding English Sentences drafted with separate answer key
-- [x] Foundation English – Lesson 002: Common Vocabulary drafted with separate answer key
-- [x] Foundation English – Lesson 003: Understanding Questions drafted with separate answer key
-- [x] Foundation English – Lesson 004: Reading Short Passages drafted with separate answer key
-- [x] Foundation English – Lesson 005: Finding the Main Idea drafted with separate answer key
-- [x] Five original local SVG diagrams added for Foundation English Lesson 005
-- [x] Foundation English – Lesson 006: Understanding Instructions drafted with separate answer key
-- [x] Five original local SVG diagrams added for Foundation English Lesson 006
-- [x] Lesson 006 illustrated PDF generated and published (23 pages)
+- [x] Foundation English Lessons 001–006 drafted with separate answer keys
+- [x] Foundation English six illustrated lesson PDFs generated and published
 - [x] Complete Foundation English reader generated and published (142 pages)
-- [ ] Page-by-page visual review of the six Foundation English lesson PDFs and complete reader
+- [x] Subject 04 – Foundation Reasoning created
+- [x] Foundation Reasoning – Lesson 001: Understanding Patterns drafted with separate answer key
+- [x] Five original local SVG diagrams added for Foundation Reasoning Lesson 001
+- [ ] Foundation Reasoning Lesson 001 illustrated PDF – build pending
+- [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs
 
 ## Subject inventory
 
@@ -42,7 +39,7 @@
 
 ### 04-foundation-reasoning – Foundation Reasoning
 - Lesson pages: 5
-- Content status: 0 drafted; 5 planned
+- Content status: 1 drafted; 4 planned
 
 ### 05-mathematics-arithmetic – Mathematics – Arithmetic and Numerical Ability
 - Lesson pages: 8
@@ -78,7 +75,7 @@
 
 ## Immediate next task
 
-**Subject 04 – Foundation Reasoning – Lesson 001** is next. The full Foundation English content sequence is drafted; complete the PDF visual review before marking that subject as fully reviewed.
+**Subject 04 – Foundation Reasoning – Lesson 002: Recognising Relationships** is next after the Lesson 001 PDF has been generated and its content reviewed.
 
 ## Completion labels
 
@@ -95,11 +92,7 @@ Do not equate the number of files with the number of completed lessons.
 - [x] PDF generation workflow and build script added to the repository.
 - [x] All 13 full Foundation Mathematics chapter PDFs and the 328-page combined reader generated and published.
 - [x] All nine Foundation Science chapter PDFs and the 244-page combined reader generated and published.
-- [x] Foundation English Lesson 001 – Understanding English Sentences illustrated PDF generated and published (24 pages).
-- [x] Foundation English Lesson 002 – Common Vocabulary illustrated PDF generated and published (27 pages).
-- [x] Foundation English Lesson 003 – Understanding Questions illustrated PDF generated and published (23 pages).
-- [x] Foundation English Lesson 004 – Reading Short Passages illustrated PDF generated and published (22 pages).
-- [x] Foundation English Lesson 005 – Finding the Main Idea illustrated PDF generated and published (23 pages).
-- [x] Foundation English Lesson 006 – Understanding Instructions illustrated PDF generated and published (23 pages).
+- [x] Foundation English Lessons 001–006 illustrated PDFs generated and published (24, 27, 23, 22, 23 and 23 pages).
 - [x] Complete Foundation English reader generated and published (142 pages).
-- [ ] Page-by-page visual review of the Foundation English PDFs and complete reader.
+- [ ] Foundation Reasoning Lesson 001 – Understanding Patterns PDF build pending.
+- [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs.

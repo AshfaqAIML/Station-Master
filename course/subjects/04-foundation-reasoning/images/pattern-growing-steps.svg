@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" role="img" aria-labelledby="title desc"><title id="title">THREE GROWING RULES</title><desc id="desc">Examples of adding one item, two items or one pair at each step.</desc><rect width="1000" height="500" rx="24" fill="#f4f8fb"/><text x="500" y="56" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#173b56">THREE GROWING RULES</text>
+<g font-family="Arial,sans-serif" text-anchor="middle" fill="#173b56">
+<text x="165" y="112" font-size="22" font-weight="700">ADD ONE</text>
+<g fill="#28738a"><circle cx="100" cy="175" r="12"/><circle cx="100" cy="230" r="12"/><circle cx="145" cy="230" r="12"/><circle cx="100" cy="285" r="12"/><circle cx="145" cy="285" r="12"/><circle cx="190" cy="285" r="12"/></g>
+<text x="165" y="355" font-size="18">1 → 2 → 3 items</text>
+<text x="500" y="112" font-size="22" font-weight="700">ADD TWO</text>
+<g fill="#bb8740"><rect x="400" y="163" width="22" height="22"/><rect x="400" y="218" width="22" height="22"/><rect x="438" y="218" width="22" height="22"/><rect x="400" y="273" width="22" height="22"/><rect x="438" y="273" width="22" height="22"/><rect x="476" y="273" width="22" height="22"/></g>
+<text x="500" y="355" font-size="18">1 → 3 → 5 items</text>
+<text x="830" y="112" font-size="22" font-weight="700">ADD A PAIR</text>
+<g fill="#54865d"><circle cx="750" cy="177" r="12"/><circle cx="785" cy="177" r="12"/><circle cx="750" cy="232" r="12"/><circle cx="785" cy="232" r="12"/><circle cx="820" cy="232" r="12"/><circle cx="855" cy="232" r="12"/><circle cx="750" cy="287" r="12"/><circle cx="785" cy="287" r="12"/><circle cx="820" cy="287" r="12"/><circle cx="855" cy="287" r="12"/><circle cx="890" cy="287" r="12"/><circle cx="925" cy="287" r="12"/></g>
+<text x="830" y="355" font-size="18">2 → 4 → 6 items</text>
+<text x="500" y="445" font-size="20" font-weight="700">A growing pattern follows a steady change.</text>
+</g></svg>
