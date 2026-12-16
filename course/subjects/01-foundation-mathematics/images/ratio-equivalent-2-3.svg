@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="390" viewBox="0 0 850 390" role="img" aria-labelledby="t d">
+<title id="t">Equivalent ratios two to three, four to six and six to nine</title><desc id="d">Three ratio cards show the same comparison after multiplying both terms by one, two or three.</desc>
+<rect width="850" height="390" fill="#fff"/>
+<text x="425" y="45" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#0f172a">Multiply both terms by the same number</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<rect x="45" y="105" width="220" height="185" rx="16" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="155" y="155" font-size="22" font-weight="700" fill="#1d4ed8">Multiply by 1</text>
+<text x="155" y="215" font-size="38" font-weight="700" fill="#0f172a">2 : 3</text>
+<rect x="315" y="105" width="220" height="185" rx="16" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<text x="425" y="155" font-size="22" font-weight="700" fill="#047857">Multiply by 2</text>
+<text x="425" y="215" font-size="38" font-weight="700" fill="#0f172a">4 : 6</text>
+<rect x="585" y="105" width="220" height="185" rx="16" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+<text x="695" y="155" font-size="22" font-weight="700" fill="#92400e">Multiply by 3</text>
+<text x="695" y="215" font-size="38" font-weight="700" fill="#0f172a">6 : 9</text>
+</g>
+<text x="425" y="345" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#0f172a">2 : 3 = 4 : 6 = 6 : 9</text>
+</svg>
