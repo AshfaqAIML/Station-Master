@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340" role="img" aria-labelledby="t d">
+<title id="t">Simplifying the ratio twelve to eighteen</title><desc id="d">Divide both terms of twelve to eighteen by six to get two to three.</desc>
+<rect width="760" height="340" fill="#fff"/>
+<text x="380" y="48" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#0f172a">Simplify the ratio 12 : 18</text>
+<rect x="85" y="100" width="220" height="130" rx="18" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="195" y="157" text-anchor="middle" font-family="Arial,sans-serif" font-size="40" font-weight="700" fill="#1d4ed8">12 : 18</text>
+<text x="195" y="200" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#334155">Original ratio</text>
+<path d="M330 165 H425" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+<path d="M412 152 L428 165 L412 178" fill="none" stroke="#64748b" stroke-width="4"/>
+<text x="380" y="135" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#475569">Divide both by 6</text>
+<rect x="455" y="100" width="220" height="130" rx="18" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<text x="565" y="157" text-anchor="middle" font-family="Arial,sans-serif" font-size="40" font-weight="700" fill="#047857">2 : 3</text>
+<text x="565" y="200" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#334155">Simplest form</text>
+<text x="380" y="290" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#0f172a">12 ÷ 6 = 2     and     18 ÷ 6 = 3</text>
+</svg>
