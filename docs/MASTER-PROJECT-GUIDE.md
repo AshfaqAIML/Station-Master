@@ -6,7 +6,7 @@
 **Default branch:** `main`  
 **Primary audience:** A complete beginner preparing for the Indian Railways RRB Station Master recruitment examination  
 **Teaching language:** Simple, clear English  
-**Project format:** Textbook-style Markdown course with exercises, answer keys, assessments, mock tests, CBAT preparation, and revision material  
+**Project format:** Textbook-style Markdown course with illustrated chapter PDFs, exercises, answer keys, assessments, mock tests, CBAT preparation, and revision material  
 **Project status:** In progress; see [Current progress and exact next task](#15-current-progress-and-exact-next-task).
 
 ---
@@ -31,24 +31,19 @@ The project is not a collection of short notes. Each topic must be taught proper
 
 The next content task is:
 
-> **Book 1 – Foundations for Complete Beginners, Part A – Basic Mathematics, Chapter 4 – Multiplication.**
+> **Book 1 – Foundations for Complete Beginners, Part A – Basic Mathematics, Chapter 5 – Division.**
 
 Create the full lesson at:
 
-`course/subjects/01-foundation-mathematics/lessons/004-multiplication.md`
+`course/subjects/01-foundation-mathematics/lessons/005-division.md`
 
 Create its separate answer key at:
 
-`course/subjects/01-foundation-mathematics/answer-keys/004-multiplication-answer-key.md`
+`course/subjects/01-foundation-mathematics/answer-keys/005-division-answer-key.md`
 
-Then update:
+Then update the Foundation Mathematics subject README, course status tracker, course home, and this master guide. Add diagrams where they help understanding, and publish the matching illustrated PDF beside the Markdown chapter.
 
-- `course/subjects/01-foundation-mathematics/README.md`
-- `progress/COURSE-STATUS.md`
-- `course/README.md` if the overall lesson-status counts change.
-- This master guide if the next task or project status changes.
-
-The previous three Mathematics lessons are **Understanding Numbers, Addition, and Subtraction**. Do not repeat them or move to Division before Multiplication is complete.
+The previous four Mathematics lessons are **Understanding Numbers, Addition, Subtraction, and Multiplication**. Do not repeat them; continue with Division.
 
 ### 0.3 Required restart procedure
 
@@ -96,7 +91,7 @@ The learner wants the repository to feel like the complete chapters shown in the
 - GitHub renders Markdown and embedded images together. It cannot reproduce chat-only interactive controls as live widgets, so express quizzes as readable MCQs and provide the answer key separately.
 - At the end of a subject, after all its chapters are drafted and reviewed, create a combined reader edition under that subject's `editions/` folder. Preserve chapter order, all explanations, tests and local illustrations. The edition must not be published as complete while any chapter is only a placeholder.
 
-For the Foundation Mathematics subject, the illustrated publishing guide is [here](../course/subjects/01-foundation-mathematics/images/README.md), and the final reader-edition plan is [here](../course/subjects/01-foundation-mathematics/editions/README.md). The first three chapters now have embedded diagrams. Future chapters must follow the same standard.
+For the Foundation Mathematics subject, the illustrated publishing guide is [here](../course/subjects/01-foundation-mathematics/images/README.md), and the final reader-edition plan is [here](../course/subjects/01-foundation-mathematics/editions/README.md). The first four chapters now have embedded diagrams. Future chapters must follow the same standard.
 
 ## 1. Project objective and learner profile
 
@@ -977,29 +972,32 @@ The original 14-prompt workflow has been used as the project-generation plan:
 | Book 1, Mathematics, Chapter 1 – Understanding Numbers | Drafted | `course/subjects/01-foundation-mathematics/lessons/001-understanding-numbers.md` |
 | Book 1, Mathematics, Chapter 2 – Addition | Drafted | `course/subjects/01-foundation-mathematics/lessons/002-addition.md` |
 | Book 1, Mathematics, Chapter 3 – Subtraction | Drafted; arithmetic checked | `course/subjects/01-foundation-mathematics/lessons/003-subtraction.md` |
+| Book 1, Mathematics, Chapter 4 – Multiplication | Drafted; worked calculations checked; full pedagogical audit pending | `course/subjects/01-foundation-mathematics/lessons/004-multiplication.md` |
 | Chapter 1 answer key | Written | `course/subjects/01-foundation-mathematics/answer-keys/001-understanding-numbers-answer-key.md` |
 | Chapter 2 answer key | Written | `course/subjects/01-foundation-mathematics/answer-keys/002-addition-answer-key.md` |
 | Chapter 3 answer key | Written; answers checked | `course/subjects/01-foundation-mathematics/answer-keys/003-subtraction-answer-key.md` |
+| Chapter 4 answer key | Written; exercise and test calculations checked | `course/subjects/01-foundation-mathematics/answer-keys/004-multiplication-answer-key.md` |
+| Chapter 4 illustrated PDF | Generated and published; 26 pages | `course/subjects/01-foundation-mathematics/lessons/004-multiplication.pdf` |
 | Course status | Written | `progress/COURSE-STATUS.md` |
 
 “Drafted” means content exists. It does not mean every chapter has already passed a full independent educational and numerical audit. The subtraction worked examples, exercise calculations and answer key were checked when drafted; a wider subject-matter and pedagogical audit is still pending.
 
 ### 12.3 Immediate next actions
 
-1. Write **Book 1, Part A, Chapter 4 – Multiplication** from absolute basics.
-2. Begin with multiplication as repeated addition and equal groups.
-3. Teach arrays, multiplication facts, column multiplication, carrying, multiplying larger numbers, and multiplying by 10, 100, and 1,000.
-4. Include practical examples, step-by-step solved examples, exercises, common mistakes, a chapter summary, and a chapter-end assessment.
-5. Create `course/subjects/01-foundation-mathematics/answer-keys/004-multiplication-answer-key.md` with checked answers and explanations.
-6. Update the Foundation Mathematics subject README, course status tracker, and master guide.
-7. Check all calculations, links, question wording and answer keys before marking the lesson reviewed.
-8. Only then proceed to **Chapter 5 – Division**.
+1. Write **Book 1, Part A, Chapter 5 – Division** from absolute basics.
+2. Begin with equal sharing and grouping so the idea is easy to understand.
+3. Explain the division sign and terms, division as the reverse of multiplication, exact division, remainders, short division, long division, and division by 10, 100, and 1,000.
+4. Include everyday examples, detailed worked solutions, exercises, common mistakes, a chapter summary, and a chapter-end assessment.
+5. Create `course/subjects/01-foundation-mathematics/answer-keys/005-division-answer-key.md` with checked answers and explanations.
+6. Add useful local diagrams and ensure the matching illustrated PDF is generated beside the Markdown file by the PDF workflow.
+7. Update the Foundation Mathematics subject README, course index, course status tracker, and master guide.
+8. Check calculations, links, question wording and answer keys before marking the lesson reviewed.
+9. Only then proceed to **Chapter 6 – Multiplication Tables**.
 
 ### 12.4 Later Book 1 sequence
 
-After subtraction, continue in this order:
+After multiplication, continue in this order:
 
-- Chapter 4 – Multiplication
 - Chapter 5 – Division
 - Chapter 6 – Multiplication Tables
 - Chapter 7 – Fractions
