@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380">
+<rect width="960" height="380" fill="#fff"/><text x="480" y="36" text-anchor="middle" font-family="Arial" font-size="26" font-weight="bold" fill="#17324d">A simple way Science works</text>
+<g font-family="Arial" font-size="20" text-anchor="middle" fill="#17324d">
+<rect x="70" y="82" width="235" height="70" rx="12" fill="#e8f0fb" stroke="#496988" stroke-width="2"/><text x="187" y="124">Observe something</text>
+<rect x="365" y="82" width="235" height="70" rx="12" fill="#e8f0fb" stroke="#496988" stroke-width="2"/><text x="482" y="124">Ask a question</text>
+<rect x="660" y="82" width="235" height="70" rx="12" fill="#e8f0fb" stroke="#496988" stroke-width="2"/><text x="777" y="124">Plan a test</text>
+<path d="M305 117 H354 M600 117 H649" stroke="#315c7a" stroke-width="4"/><path d="M354 117 l-12 -8 v16 z M649 117 l-12 -8 v16 z" fill="#315c7a"/>
+<rect x="660" y="230" width="235" height="70" rx="12" fill="#e7f4ec" stroke="#347a50" stroke-width="2"/><text x="777" y="272">Collect evidence</text>
+<rect x="365" y="230" width="235" height="70" rx="12" fill="#e7f4ec" stroke="#347a50" stroke-width="2"/><text x="482" y="272">Study the results</text>
+<rect x="70" y="230" width="235" height="70" rx="12" fill="#fff1df" stroke="#b7791f" stroke-width="2"/><text x="187" y="272">Explain and share</text>
+<path d="M777 152 V220 M660 265 H609 M365 265 H314" stroke="#315c7a" stroke-width="4"/><path d="M777 220 l-8 -12 h16 z M609 265 l12 -8 v16 z M314 265 l12 -8 v16 z" fill="#315c7a"/>
+</g><text x="480" y="345" text-anchor="middle" font-family="Arial" font-size="18" fill="#526579">New evidence can lead to a new question or another investigation.</text>
+</svg>
