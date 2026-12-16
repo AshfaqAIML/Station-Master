@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300">
+<rect width="960" height="300" fill="#ffffff"/><text x="480" y="36" text-anchor="middle" font-family="Arial" font-size="25" font-weight="bold" fill="#172b4d">Multiplication sign rules</text>
+<rect x="175" y="70" width="610" height="170" rx="12" fill="#f7f9fc" stroke="#52667a" stroke-width="2"/>
+<path d="M480 70 V240 M175 155 H785" stroke="#52667a" stroke-width="2"/>
+<g font-family="Arial" font-size="23" text-anchor="middle" fill="#172b4d"><text x="325" y="105" font-weight="bold">Same signs</text><text x="635" y="105" font-weight="bold">Different signs</text><text x="325" y="142" font-size="21">+ × + = +</text><text x="325" y="205" font-size="21">− × − = +</text><text x="635" y="142" font-size="21">+ × − = −</text><text x="635" y="205" font-size="21">− × + = −</text></g>
+<text x="480" y="278" text-anchor="middle" font-family="Arial" font-size="20" fill="#172b4d">Multiply the sizes first, then apply the sign rule.</text>
+</svg>
