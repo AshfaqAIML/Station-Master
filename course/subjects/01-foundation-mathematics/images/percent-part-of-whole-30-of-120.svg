@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="340" viewBox="0 0 860 340" role="img" aria-labelledby="t d">
+<title id="t">30 is 25 percent of 120</title><desc id="d">A horizontal bar represents 120 total units, with 30 units shaded as one quarter of the bar.</desc>
+<rect width="860" height="340" fill="#ffffff"/>
+<text x="430" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#0f172a">What percentage is 30 of 120?</text>
+<rect x="90" y="115" width="680" height="70" rx="10" fill="#e2e8f0"/>
+<path d="M100 115 H260 V185 H100 Q90 185 90 175 V125 Q90 115 100 115" fill="#2563eb"/>
+<path d="M260 115 V185 M430 115 V185 M600 115 V185" stroke="#ffffff" stroke-width="4"/>
+<g font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle">
+<text x="175" y="158" fill="#ffffff">30</text><text x="345" y="158" fill="#334155">30</text><text x="515" y="158" fill="#334155">30</text><text x="685" y="158" fill="#334155">30</text>
+</g>
+<text x="175" y="225" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#1d4ed8">Part = 30</text>
+<text x="430" y="225" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#334155">Whole = 120</text>
+<text x="430" y="285" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#0f172a">30 ÷ 120 × 100 = 25%</text>
+</svg>
