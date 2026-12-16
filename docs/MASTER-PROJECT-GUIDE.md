@@ -35,11 +35,11 @@ The next content task is:
 
 Create the full lesson at:
 
-`course/subjects/01-foundation-mathematics/lessons/009-basic-percentages.md`
+`course/subjects/01-foundation-mathematics/lessons/012-positive-and-negative-numbers.md`
 
 Create its separate answer key at:
 
-`course/subjects/01-foundation-mathematics/answer-keys/009-basic-percentages-answer-key.md`
+`course/subjects/01-foundation-mathematics/answer-keys/012-positive-and-negative-numbers-answer-key.md`
 
 Then update the Foundation Mathematics subject README, course status tracker, course home, and this master guide. Add useful diagrams where they improve understanding, and publish the matching illustrated PDF beside the Markdown chapter.
 
