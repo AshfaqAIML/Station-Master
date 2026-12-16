@@ -36,6 +36,8 @@
 - [x] Separate answer key for Lesson 011
 - [x] Separate answer key for Lesson 012
 - [x] Separate answer key for Lesson 013
+- [x] Foundation Science – Lesson 001: Meaning of Science (drafted)
+- [x] Separate answer key for Foundation Science Lesson 001
 
 ## Subject inventory
 
@@ -45,7 +47,7 @@
 
 ### 02-foundation-science – Foundation Science
 - Lesson pages: 9
-- Content status: 0 drafted; 9 planned
+- Content status: 1 drafted; 8 planned
 
 ### 03-foundation-english – Foundation English
 - Lesson pages: 6
@@ -89,15 +91,15 @@
 
 ## Immediate next task
 
-**Subject 02 – Foundation Science – Lesson 001: Meaning of Science** is next:
+**Subject 02 – Foundation Science – Lesson 002: Physical Quantities** is next:
 
-`course/subjects/02-foundation-science/lessons/001-meaning-of-science.md`
+`course/subjects/02-foundation-science/lessons/002-physical-quantities.md`
 
-Chapter 013 – BODMAS has been drafted with seven local diagrams, a separate answer key, nine exercise sets, a final mixed-practice section and a 15-question chapter-end test. Worked calculations, left-to-right rules, nested brackets, word problems and test answers have been checked.
+Lesson 001 – Meaning of Science has been drafted with eight local diagrams, a separate answer key, nine exercise sections, a final mixed-practice section and a 15-question chapter-end test. The examples, observation/inference distinction, investigation steps, fair-test variables, safety guidance and answer key have been checked for consistency.
 
-All 13 Foundation Mathematics lessons now contain full draft content. GitHub Actions has generated and published all 13 illustrated chapter PDFs and the 328-page combined Foundation Mathematics reader. Chapter 012 is 23 pages and Chapter 013 is 26 pages. The builder confirmed these page counts; a separate page-by-page visual layout review is still pending.
+Next, explain what a physical quantity is, the difference between a quantity and its unit, and familiar examples such as length, mass, time and temperature. Start from everyday objects and avoid assuming previous Science knowledge.
 
-Next, begin Foundation Science with the meaning of science, using simple everyday examples and explaining observation, questions and fair testing from the beginning.
+The illustrated PDF for Lesson 001 is pending confirmation from GitHub Actions. The PDF should be linked in the subject index after publication.
 
 ## Completion labels
 
