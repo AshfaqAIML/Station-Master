@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="270" viewBox="0 0 960 270">
+<rect width="960" height="270" fill="#fff"/><text x="480" y="38" text-anchor="middle" font-family="Arial" font-size="25" font-weight="bold" fill="#172b4d">Brackets are solved first</text>
+<rect x="95" y="76" width="770" height="54" rx="10" fill="#e8eef8"/><text x="480" y="112" text-anchor="middle" font-family="Arial" font-size="26" fill="#172b4d">(6 + 2) × 3</text>
+<path d="M480 135 v30" stroke="#52667a" stroke-width="3"/><path d="M480 165 l-9 -11 h18 z" fill="#52667a"/>
+<rect x="210" y="178" width="540" height="45" rx="10" fill="#e7f4ec"/><text x="480" y="208" text-anchor="middle" font-family="Arial" font-size="24" fill="#176b45">8 × 3 = 24</text>
+<text x="480" y="253" text-anchor="middle" font-family="Arial" font-size="18" fill="#52667a">First calculate 6 + 2, then multiply the answer by 3.</text>
+</svg>
