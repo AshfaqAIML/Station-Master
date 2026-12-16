@@ -805,4 +805,4 @@ The next lesson is **Lesson 008 – Temperature**. It will explain temperature i
 
 **Editorial QA:** The definitions, heat-transfer methods, examples and all chapter-test answers were checked for scientific consistency and beginner-level clarity. This is an AI editorial check, not an external subject-expert certification.
 
-**PDF review:** The generated PDF must still pass rendered-page inspection before this lesson is marked fully reviewed.
+**PDF build and structural check:** Generated successfully as a 24-page PDF. The build tool confirmed that it is non-empty and readable by the PDF parser. Page-by-page visual review remains pending.

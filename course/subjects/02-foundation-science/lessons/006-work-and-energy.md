@@ -956,4 +956,4 @@ The next lesson is **Lesson 007 – Heat**. It will begin with familiar sources 
 
 **Editorial QA:** The work formula, SI units, kinetic and potential energy formulae, power calculations and all chapter-test answers were checked for calculation accuracy and answer-key alignment. This is an AI editorial check, not an external subject-expert certification.
 
-**PDF review:** The generated PDF must pass rendered-page inspection before this lesson is marked fully reviewed.
+**PDF build and structural check:** Regenerated successfully as a 26-page PDF. The build tool confirmed that it is non-empty and readable by the PDF parser. Page-by-page visual review remains pending.
