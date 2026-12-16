@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280">
+<rect width="960" height="280" fill="#ffffff"/><text x="480" y="35" text-anchor="middle" font-family="Arial" font-size="25" font-weight="bold" fill="#172b4d">Opposites are equal distances from zero</text>
+<line x1="110" y1="140" x2="850" y2="140" stroke="#253858" stroke-width="4"/><path d="M850 140 l-18 -10 v20 z" fill="#253858"/><path d="M110 140 l18 -10 v20 z" fill="#253858"/>
+<g stroke="#253858" stroke-width="3"><path d="M220 125 v30 M480 118 v44 M740 125 v30"/></g>
+<g font-family="Arial" font-size="22" text-anchor="middle" fill="#172b4d"><text x="220" y="183">−4</text><text x="480" y="183">0</text><text x="740" y="183">+4</text></g>
+<path d="M480 92 Q350 45 220 92" fill="none" stroke="#b45309" stroke-width="4"/><path d="M480 92 Q610 45 740 92" fill="none" stroke="#176b45" stroke-width="4"/>
+<text x="350" y="64" text-anchor="middle" font-family="Arial" font-size="19" fill="#b45309">Distance 4</text><text x="610" y="64" text-anchor="middle" font-family="Arial" font-size="19" fill="#176b45">Distance 4</text>
+<text x="480" y="235" text-anchor="middle" font-family="Arial" font-size="21" fill="#172b4d">Opposites: −4 and +4</text><text x="480" y="263" text-anchor="middle" font-family="Arial" font-size="19" fill="#172b4d">|−4| = 4 and |+4| = 4</text>
+</svg>
