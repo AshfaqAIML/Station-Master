@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Foundation  
 **Lesson pages:** 9  
-**Current content status:** 7 drafted; 2 planned.
+**Current content status:** 8 drafted; 1 planned.
 
 ## About this subject
 
@@ -33,12 +33,12 @@ Build the everyday scientific understanding and measurement skills needed before
 | 005 | [Force](lessons/005-force.md) | [PDF – 30 pages](lessons/005-force.pdf) | Drafted |
 | 006 | [Work and Energy](lessons/006-work-and-energy.md) | [PDF – 26 pages](lessons/006-work-and-energy.pdf) | Drafted |
 | 007 | [Heat](lessons/007-heat.md) | [PDF – 24 pages](lessons/007-heat.pdf) | Drafted |
-| 008 | [Temperature](lessons/008-temperature.md) | Not generated | Planned |
+| 008 | [Temperature](lessons/008-temperature.md) | [PDF](lessons/008-temperature.pdf) | Drafted |
 | 009 | [Basic Electricity](lessons/009-basic-electricity.md) | Not generated | Planned |
 
 ## Latest lesson
 
-Lesson 005 introduces force as a push or pull, its effects, force arrows, contact and non-contact forces, friction, air resistance, balanced and unbalanced forces, gravity, magnetism, electrostatic force, and measurement in newtons. Its separate answer key contains explained answers for all exercises and the chapter-end test. Lesson 006 introduces scientific work, work calculations, forms of energy, kinetic and potential energy, energy transformation, conservation of energy and power, with a separate explained answer key. Lesson 007 introduces heat, conduction, convection, radiation, thermal insulation, thermal expansion and changes of state, with a separate explained answer key.
+Lesson 005 introduces force as a push or pull, its effects, force arrows, contact and non-contact forces, friction, air resistance, balanced and unbalanced forces, gravity, magnetism, electrostatic force, and measurement in newtons. Its separate answer key contains explained answers for all exercises and the chapter-end test. Lesson 006 introduces scientific work, work calculations, forms of energy, kinetic and potential energy, energy transformation, conservation of energy and power, with a separate explained answer key. Lesson 007 introduces heat, conduction, convection, radiation, thermal insulation, thermal expansion and changes of state, with a separate explained answer key. Lesson 008 introduces temperature, thermometers, Celsius, Fahrenheit and Kelvin scales, temperature conversions, instrument reading and the difference between heat and temperature, with a separate explained answer key.
 
 ## Completion rule
 

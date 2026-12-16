@@ -59,3 +59,11 @@ The diagrams support the explanations; they do not replace the written lesson. O
 | [thermal radiation](./science-heat-radiation.svg) | Lesson 007 | Shows energy travelling from the Sun to Earth through space. |
 | [three heat-transfer methods](./science-heat-transfer-methods.svg) | Lesson 007 | Compares conduction, convection and radiation. |
 | [thermal expansion](./science-heat-expansion.svg) | Lesson 007 | Compares a metal rod before and after heating. |
+
+| [particle model and temperature](./science-temperature-particle-model.svg) | Lesson 008 | Shows a simple comparison of particle motion in cooler and warmer material. |
+| [parts of a thermometer](./science-thermometer-parts.svg) | Lesson 008 | Identifies the bulb, liquid column and narrow glass tube. |
+| [types of thermometer](./science-thermometer-types.svg) | Lesson 008 | Compares clinical, laboratory and electronic thermometers. |
+| [Celsius Fahrenheit Kelvin scales](./science-temperature-scales.svg) | Lesson 008 | Compares the freezing and boiling reference points of water on three scales. |
+| [temperature conversion guide](./science-temperature-conversion.svg) | Lesson 008 | Shows the direction and formulas for converting Celsius, Fahrenheit and Kelvin. |
+| [same temperature different amount](./science-heat-vs-temperature.svg) | Lesson 008 | Shows that different amounts of water can have the same temperature. |
+| [reading a thermometer](./science-temperature-reading.svg) | Lesson 008 | Shows why the eye should be level with the thermometer reading. |
