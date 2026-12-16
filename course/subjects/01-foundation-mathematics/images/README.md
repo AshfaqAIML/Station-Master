@@ -14,5 +14,10 @@ These images are stored locally so the diagrams remain available with the course
 | [Multiplication array](./multiplication-array-3x4.svg) | Chapter 004 | Three rows and four columns |
 | [Multiplication with carrying](./multiplication-carrying-236x4.svg) | Chapter 004 | Carrying in 236 × 4 |
 | [Multiplying by 10, 100 and 1,000](./multiplication-by-10-100-1000.svg) | Chapter 004 | Place-value changes for whole numbers |
+| [Equal sharing](./division-sharing-12-by-3.svg) | Chapter 005 | Sharing 12 objects equally among 3 people |
+| [Equal grouping](./division-grouping-12-by-3.svg) | Chapter 005 | Making groups of 3 from 12 objects |
+| [Multiplication and division facts](./division-multiplication-fact-family.svg) | Chapter 005 | How multiplication and division are related |
+| [Long division](./division-long-156-by-12.svg) | Chapter 005 | Dividing 156 by 12 step by step |
+| [Division by 10, 100 and 1,000](./division-by-10-100-1000.svg) | Chapter 005 | Whole-number division using place value |
 
 The diagrams are teaching aids, not replacements for the written explanation. Read the text around each image and practise the examples yourself.
