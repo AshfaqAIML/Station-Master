@@ -129,7 +129,9 @@ We use our senses:
 - Ears – to hear.
 - Nose – to smell.
 - Skin – to feel touch, pressure and temperature.
-- Tongue – to taste.
+- Tongue – to taste safe foods.
+
+**Safety:** Never taste chemicals, plants, powders or unknown substances during a Science activity. The sense of taste is not a safe way to identify an unknown material.
 
 However, in Science we do not need to use every sense in every activity. Sometimes we use tools because they give more accurate or safer information.
 
