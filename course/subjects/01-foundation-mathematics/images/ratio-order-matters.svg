@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400" role="img" aria-labelledby="t d">
+<title id="t">Ratio order matters</title><desc id="d">A group with two red balls and three blue balls is described as red to blue equals two to three, and blue to red equals three to two.</desc>
+<rect width="900" height="400" fill="#fff"/>
+<text x="450" y="42" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#0f172a">The same objects - two red and three blue</text>
+<g stroke="#7f1d1d" stroke-width="2" fill="#ef4444"><circle cx="350" cy="105" r="28"/><circle cx="420" cy="105" r="28"/></g>
+<g stroke="#1e40af" stroke-width="2" fill="#3b82f6"><circle cx="500" cy="105" r="28"/><circle cx="570" cy="105" r="28"/><circle cx="640" cy="105" r="28"/></g>
+<rect x="65" y="180" width="350" height="150" rx="16" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/>
+<text x="240" y="225" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#9f1239">Red : Blue</text>
+<text x="240" y="275" text-anchor="middle" font-family="Arial,sans-serif" font-size="36" font-weight="700" fill="#9f1239">2 : 3</text>
+<rect x="485" y="180" width="350" height="150" rx="16" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="660" y="225" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#1d4ed8">Blue : Red</text>
+<text x="660" y="275" text-anchor="middle" font-family="Arial,sans-serif" font-size="36" font-weight="700" fill="#1d4ed8">3 : 2</text>
+<text x="450" y="375" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#334155">Changing the order changes the comparison.</text>
+</svg>
