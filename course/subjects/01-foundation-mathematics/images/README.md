@@ -43,5 +43,12 @@ These images are stored locally so the diagrams remain available with the course
 | [Part as a percentage of a whole](./percent-part-of-whole-30-of-120.svg) | Chapter 009 | 30 is 25% of 120 |
 | [Percentage increase and decrease](./percent-increase-decrease-200.svg) | Chapter 009 | Increase 200 by 10%, or decrease it by 20% |
 | [Discount and selling price](./percent-discount-price-500.svg) | Chapter 009 | A 20% discount on ₹500 leaves a price of ₹400 |
+| [Two red and three blue groups](./ratio-groups-2-to-3.svg) | Chapter 010 | The ratio of two red objects to three blue objects |
+| [Ratio order matters](./ratio-order-matters.svg) | Chapter 010 | Red to blue is 2:3, while blue to red is 3:2 |
+| [Part-to-part and part-to-whole](./ratio-part-and-whole-12-8.svg) | Chapter 010 | Twelve boys and eight girls compared with each other and with the whole class |
+| [Simplifying a ratio](./ratio-simplify-12-18.svg) | Chapter 010 | Divide both terms of 12:18 by 6 to get 2:3 |
+| [Equivalent ratios](./ratio-equivalent-2-3.svg) | Chapter 010 | 2:3, 4:6 and 6:9 describe the same comparison |
+| [Sharing in a ratio](./ratio-share-40-3-5.svg) | Chapter 010 | Divide 40 into the shares 15 and 25 in the ratio 3:5 |
+| [Ratio unit conversion](./ratio-unit-conversion-2m-50cm.svg) | Chapter 010 | Convert metres to centimetres before comparing 2 m and 50 cm |
 
 The diagrams are teaching aids, not replacements for the written explanation. Read the text around each image and practise the examples yourself.
