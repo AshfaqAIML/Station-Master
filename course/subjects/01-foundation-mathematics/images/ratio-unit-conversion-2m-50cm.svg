@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="380" viewBox="0 0 900 380" role="img" aria-labelledby="t d">
+<title id="t">Convert units before comparing a ratio</title><desc id="d">Two metres equals two hundred centimetres. Comparing two hundred centimetres with fifty centimetres gives the ratio four to one.</desc>
+<rect width="900" height="380" fill="#fff"/>
+<text x="450" y="45" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#0f172a">Compare 2 metres with 50 centimetres</text>
+<rect x="70" y="85" width="300" height="100" rx="15" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="220" y="125" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#1d4ed8">First measurement</text>
+<text x="220" y="160" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#0f172a">2 m = 200 cm</text>
+<rect x="530" y="85" width="300" height="100" rx="15" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+<text x="680" y="125" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#92400e">Second measurement</text>
+<text x="680" y="160" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#0f172a">50 cm</text>
+<path d="M450 195 V245" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+<path d="M438 232 L450 248 L462 232" fill="none" stroke="#64748b" stroke-width="4"/>
+<text x="450" y="280" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#0f172a">200 : 50</text>
+<text x="450" y="325" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#047857">Divide both by 50 = 4 : 1</text>
+</svg>
