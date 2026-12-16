@@ -96,7 +96,7 @@ A **number line** is a straight line on which numbers are placed in order.
 - Moving right means the value becomes greater.
 - Moving left means the value becomes smaller.
 
-![A number line from negative five to positive five, with zero in the middle and positive and negative directions labelled.](../images/integers-number-line.svg)
+![A number line from negative three to positive three, with zero in the middle and positive and negative directions labelled.](../images/integers-number-line.svg)
 
 **Remember:** A number farther to the right is always greater than a number farther to the left.
 
