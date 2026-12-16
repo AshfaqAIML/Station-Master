@@ -31,19 +31,19 @@ The project is not a collection of short notes. Each topic must be taught proper
 
 The next content task is:
 
-> **Book 1 – Foundations for Complete Beginners, Part A – Basic Mathematics, Chapter 12 – Positive and Negative Numbers.**
+> **Book 1 – Foundations for Complete Beginners, Part A – Basic Mathematics, Chapter 13 – BODMAS.**
 
 Create the full lesson at:
 
-`course/subjects/01-foundation-mathematics/lessons/012-positive-and-negative-numbers.md`
+`course/subjects/01-foundation-mathematics/lessons/013-bodmas.md`
 
 Create its separate answer key at:
 
-`course/subjects/01-foundation-mathematics/answer-keys/012-positive-and-negative-numbers-answer-key.md`
+`course/subjects/01-foundation-mathematics/answer-keys/013-bodmas-answer-key.md`
 
 Then update the Foundation Mathematics subject README, course status tracker, course home, and this master guide. Add useful diagrams where they improve understanding, and publish the matching illustrated PDF beside the Markdown chapter.
 
-The first eleven Mathematics lessons are **Understanding Numbers, Addition, Subtraction, Multiplication, Division, Multiplication Tables, Fractions, Decimals, Basic Percentages, Basic Ratios and Basic Calculations**. Do not repeat them; continue with Positive and Negative Numbers.
+The first twelve Mathematics lessons are **Understanding Numbers, Addition, Subtraction, Multiplication, Division, Multiplication Tables, Fractions, Decimals, Basic Percentages, Basic Ratios, Basic Calculations and Positive and Negative Numbers**. Do not repeat them; continue with BODMAS.
 
 ### 0.3 Required restart procedure
 
@@ -980,6 +980,7 @@ The original 14-prompt workflow has been used as the project-generation plan:
 | Book 1, Mathematics, Chapter 9 – Basic Percentages | Drafted; conversions, percentage calculations, increases, decreases, discounts and marks examples checked; pedagogical audit pending | `course/subjects/01-foundation-mathematics/lessons/009-basic-percentages.md` |
 | Book 1, Mathematics, Chapter 10 – Basic Ratios | Drafted; ratio simplification, equivalent ratios, comparisons, unit conversion, sharing problems and answer key calculations checked; pedagogical audit pending | `course/subjects/01-foundation-mathematics/lessons/010-basic-ratios.md` |
 | Book 1, Mathematics, Chapter 11 – Basic Calculations | Drafted; operation selection, arithmetic, estimation, mental calculation, inverse-operation checks, decimal practice and word-problem answers checked; pedagogical audit pending | `course/subjects/01-foundation-mathematics/lessons/011-basic-calculations.md` |
+| Book 1, Mathematics, Chapter 12 – Positive and Negative Numbers | Drafted; number-line concepts, comparisons, opposites, absolute value, integer operations, everyday examples and test answers checked; pedagogical audit pending | `course/subjects/01-foundation-mathematics/lessons/012-positive-and-negative-numbers.md` |
 | Chapter 1 answer key | Written | `course/subjects/01-foundation-mathematics/answer-keys/001-understanding-numbers-answer-key.md` |
 | Chapter 2 answer key | Written | `course/subjects/01-foundation-mathematics/answer-keys/002-addition-answer-key.md` |
 | Chapter 3 answer key | Written; answers checked | `course/subjects/01-foundation-mathematics/answer-keys/003-subtraction-answer-key.md` |
@@ -1012,12 +1013,12 @@ The original 14-prompt workflow has been used as the project-generation plan:
 
 ### 12.3 Immediate next actions
 
-1. Confirm that the Chapter 11 lesson, six local diagrams, separate answer key and 28-page illustrated PDF are present in the remote repository.
-2. Keep Chapter 11 marked **Drafted** until its wider teaching and subject review is completed.
-3. Continue with **Book 1, Part A, Chapter 12 – Positive and Negative Numbers**.
-4. Teach positive and negative values from the idea of direction and position around zero, using number lines and familiar examples.
-5. Keep the same chapter structure, illustrated Markdown and PDF, exercises, separate answer key and chapter-end test.
-6. Update all course indexes and progress records after Chapter 12 is written.
+1. Confirm that Chapter 12's full lesson, seven local diagrams and separate answer key are present in the remote repository, and verify its matching illustrated PDF after the publishing workflow finishes.
+2. Keep Chapter 12 marked **Drafted** until its wider teaching and subject review is completed.
+3. Continue with **Book 1, Part A, Chapter 13 – BODMAS**.
+4. Explain the order of operations from the beginning, with brackets and worked calculations shown one step at a time.
+5. Keep the same illustrated Markdown/PDF structure, exercises, separate answer key and chapter-end test.
+6. Update all course indexes and progress records after Chapter 13 is written.
 
 ### 12.4 Later Book 1 sequence
 
