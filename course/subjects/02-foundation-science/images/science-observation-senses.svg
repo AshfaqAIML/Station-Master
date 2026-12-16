@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330">
+<rect width="960" height="330" fill="#fff"/><text x="480" y="36" text-anchor="middle" font-family="Arial" font-size="26" font-weight="bold" fill="#17324d">Ways to observe the world</text>
+<g font-family="Arial" text-anchor="middle" fill="#17324d">
+<g><circle cx="150" cy="130" r="48" fill="#e8f0fb" stroke="#496988" stroke-width="3"/><text x="150" y="139" font-size="34">Eye</text><text x="150" y="204" font-size="20">See</text></g>
+<g><circle cx="370" cy="130" r="48" fill="#e8f0fb" stroke="#496988" stroke-width="3"/><text x="370" y="139" font-size="29">Ear</text><text x="370" y="204" font-size="20">Hear</text></g>
+<g><circle cx="590" cy="130" r="48" fill="#e8f0fb" stroke="#496988" stroke-width="3"/><text x="590" y="139" font-size="28">Nose</text><text x="590" y="204" font-size="20">Smell</text></g>
+<g><circle cx="810" cy="130" r="48" fill="#e8f0fb" stroke="#496988" stroke-width="3"/><text x="810" y="139" font-size="26">Skin</text><text x="810" y="204" font-size="20">Feel touch</text></g>
+</g>
+<rect x="180" y="240" width="600" height="55" rx="10" fill="#e7f4ec" stroke="#347a50" stroke-width="2"/><text x="480" y="274" text-anchor="middle" font-family="Arial" font-size="21" fill="#176b45">Tools can make observations safer and more accurate.</text>
+</svg>
