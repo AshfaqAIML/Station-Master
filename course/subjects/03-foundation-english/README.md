@@ -24,8 +24,8 @@ Prepare learners to understand examination instructions and read short English p
 
 ## Lesson list
 
-| No. | Lesson / chapter | Status |
-|---:|---|---|
+| No. | Lesson / chapter | PDF | Status |
+|---:|---|---|---|
 | 001 | [Understanding English Sentences](lessons/001-understanding-english-sentences.md) | [PDF – 24 pages](lessons/001-understanding-english-sentences.pdf) | Drafted |
 | 002 | [Common Vocabulary](lessons/002-common-vocabulary.md) | Not generated | Planned |
 | 003 | [Understanding Questions](lessons/003-understanding-questions.md) | Not generated | Planned |
