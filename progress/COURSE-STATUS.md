@@ -101,7 +101,7 @@ course/subjects/02-foundation-science/lessons/004-basic-motion.md
 
 Lesson 003 – Units and Measurements has been drafted with eight local diagrams, a separate answer key, eight topic exercise sets, final mixed practice and a 15-question chapter-end test. It covers standard units, the seven SI base units, derived units, prefixes, metric conversions, mass and time conversions, area, volume, measuring instruments, scale reading, the water meniscus, accuracy, precision and measurement errors.
 
-The illustrated PDF build for Lesson 003 has been triggered by its lesson and local image updates. Confirm the generated file and page count in GitHub Actions before recording the PDF as published. The builder's page count does not replace a separate page-by-page visual review.
+The illustrated PDF for Lesson 003 has been generated and published by GitHub Actions (29 pages). The builder confirmed the output file and page count; a separate page-by-page visual layout review remains pending.
 
 Continue with basic motion from everyday examples, starting with rest, motion and position.
 
@@ -134,4 +134,5 @@ Do not equate the number of files with the number of completed lessons.
 - [x] Combined Foundation Mathematics reader PDF generated and published (328 pages).
 - [x] Foundation Science Lesson 001 – Meaning of Science illustrated PDF generated and published (24 pages).
 - [x] Foundation Science Lesson 002 – Physical Quantities illustrated PDF generated and published (29 pages).
+- [x] Foundation Science Lesson 003 – Units and Measurements illustrated PDF generated and published (29 pages).
 - [ ] A combined subject PDF will be generated automatically only after all 13 Foundation Mathematics lessons contain full content.
