@@ -32,6 +32,13 @@ jobs:
           python-version: "3.12"
       - name: Install PDF tools
         run: |
+          # This job does not use Microsoft packages. Disable that external
+          # feed for this runner because its 403 response can fail apt update.
+          mapfile -t MICROSOFT_SOURCES < <(grep -rl "packages.microsoft.com" /etc/apt/sources.list.d 2>/dev/null || true)
+          for source in "${MICROSOFT_SOURCES[@]}"; do
+            echo "Temporarily disabling unrelated APT source: $source"
+            sudo mv "$source" "$source.disabled"
+          done
           sudo apt-get update
           sudo apt-get install -y pandoc fonts-dejavu-core libcairo2 libpango-1.0-0 libpangocairo-1.0-0 libgdk-pixbuf-2.0-0 libffi-dev shared-mime-info
           python -m pip install --upgrade pip
