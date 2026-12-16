@@ -152,7 +152,7 @@ Do not equate the number of files with the number of completed lessons.
 - [x] Foundation Science Lesson 006 – Work and Energy illustrated PDF generated and published (26 pages).
 - [x] Foundation Science Lesson 007 – Heat illustrated PDF generated and published (24 pages).
 - [x] Foundation Science Lesson 008 – Temperature illustrated PDF generated and published (27 pages).
-- [x] Foundation Science Lesson 009 – Basic Electricity illustrated PDF generated and published (25 pages).
-- [x] All nine Foundation Science chapter PDFs and the 243-page combined Foundation Science reader have been generated and published.
+- [x] Foundation Science Lesson 009 – Basic Electricity illustrated PDF generated and published (26 pages).
+- [x] All nine Foundation Science chapter PDFs and the 244-page combined Foundation Science reader have been generated and published.
 - [ ] A combined Foundation English reader PDF will be generated only after all six Foundation English lessons contain full content.
 - [ ] A combined subject PDF will be generated automatically only after all 13 Foundation Mathematics lessons contain full content.
