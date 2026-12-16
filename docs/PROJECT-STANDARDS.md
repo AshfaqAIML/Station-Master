@@ -1,0 +1,118 @@
+# Project Standards – RRB Station Master Study Course
+
+## Project objective
+
+Create a complete course that takes a student from weak or zero prior knowledge to examination readiness for the RRB Station Master recruitment examination.
+
+The course must read like a professional textbook series, not disconnected short notes. Do not assume that the learner already understands Mathematics, Science, English comprehension, or Reasoning.
+
+## Teaching rules
+
+1. Use very simple, clear English.
+2. Explain every difficult word in ordinary language.
+3. Begin each topic with the basic idea.
+4. Do not skip prerequisite concepts.
+5. Explain why a formula works before asking the learner to use it.
+6. Show easy examples before difficult examples.
+7. Show every step in numerical solutions.
+8. Explain the reason for each step.
+9. Use tables and diagrams when they improve understanding.
+10. Connect abstract ideas to everyday examples.
+11. Increase difficulty gradually.
+12. Include practice after teaching each topic.
+13. Do not replace complete lessons with short definitions.
+14. Avoid unnecessarily advanced language.
+
+## Required course components
+
+- Beginner foundation lessons
+- Detailed subject-wise textbooks
+- Solved examples
+- Topic-wise exercises
+- Multiple-choice questions
+- Examination-style practice questions
+- Chapter-end tests
+- Subject-wise tests
+- Mixed practice tests
+- Full-length CBT mock examinations
+- Separate CBAT preparation
+- Revision notes and formula sheets
+- Final examination strategy
+- Independent quality and syllabus audit
+
+## Standard chapter structure
+
+Every chapter should include, as appropriate:
+
+1. Chapter introduction
+2. Learning objectives
+3. Prerequisite knowledge
+4. Simple explanation of the basic idea
+5. Important terms and meanings
+6. Detailed concept explanation
+7. Everyday examples
+8. Step-by-step solved examples
+9. Intermediate examples
+10. Examination-style examples
+11. Common mistakes
+12. Chapter summary
+13. Practice exercises
+14. Answer key in a separate section or file
+15. Chapter-end test
+
+## Subject-specific requirements
+
+### Mathematics
+
+- Explain mathematical symbols and terms.
+- Explain the reason behind formulas.
+- Align digits by place value in column methods.
+- Show every calculation step.
+- Teach the normal method before shortcuts.
+- Verify numerical answers independently.
+
+### Science
+
+- Explain concepts with familiar examples.
+- Define units and physical quantities.
+- Include labelled diagrams when useful.
+- Explain formulas and their applications.
+- Include conceptual and numerical questions where appropriate.
+
+### Reasoning
+
+- Explain the thinking process.
+- Show how to identify patterns and relationships.
+- Demonstrate complete solutions.
+- Include different question patterns and traps.
+
+### Reading comprehension
+
+- Start with short, simple passages.
+- Explain unfamiliar vocabulary.
+- Teach how to identify the main idea and supporting information.
+- Explain why an answer is supported by the passage.
+
+### CBAT
+
+- Use official RRB/RDSO material for test structure and qualification rules.
+- Clearly separate official test information from supplementary aptitude exercises.
+- Do not invent official test batteries or claim that ordinary MCQ mocks replace the actual aptitude test.
+
+## Syllabus accuracy policy
+
+Use the latest applicable official RRB Station Master recruitment notification as the primary source. Check amendments and corrigenda before publishing claims about the current examination pattern. Do not silently treat older NTPC patterns as the current Station Master pattern.
+
+When a topic is included only to build prerequisite knowledge or broaden practice, label it as **foundation** or **supplementary**, not as an explicitly named official syllabus topic.
+
+## Difficulty progression
+
+- Level 1: Very easy – understand the basic concept.
+- Level 2: Easy – apply the concept in direct questions.
+- Level 3: Moderate – solve questions requiring several steps.
+- Level 4: Difficult – handle complex or combined concepts.
+- Level 5: Examination level – solve under realistic time conditions.
+
+## Completion standard
+
+A chapter is not complete merely because its text has been drafted. It must include appropriate examples, practice, verified answers, and an assessment. A subject is complete only after a coverage and accuracy audit.
