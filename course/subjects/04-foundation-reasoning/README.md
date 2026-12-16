@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Foundation  
 **Lesson pages:** 5  
-**Current content status:** 1 drafted; 4 planned.
+**Current content status:** 2 drafted; 3 planned.
 
 ## About this subject
 
@@ -27,14 +27,14 @@ Develop elementary pattern recognition and logical thinking before the formal re
 | No. | Lesson / chapter | PDF | Status |
 |---:|---|---|---|
 | 001 | [Understanding Patterns](lessons/001-understanding-patterns.md) | [PDF – 21 pages](lessons/001-understanding-patterns.pdf) | Drafted |
-| 002 | [Recognising Relationships](lessons/002-recognising-relationships.md) | Not generated | Planned |
+| 002 | [Recognising Relationships](lessons/002-recognising-relationships.md) | PDF build pending | Drafted |
 | 003 | [Identifying Differences](lessons/003-identifying-differences.md) | Not generated | Planned |
 | 004 | [Basic Number Patterns](lessons/004-basic-number-patterns.md) | Not generated | Planned |
 | 005 | [Simple Logical Thinking](lessons/005-simple-logical-thinking.md) | Not generated | Planned |
 
 ## Latest lesson
 
-Lesson 001 introduces patterns as arrangements that follow rules. Its illustrated PDF is 21 pages long. It teaches repeating units, shape and colour patterns, changes in size and direction, simple growing arrangements, missing items and how to explain a pattern rule. A separate answer key is provided.
+Lesson 002 teaches how to find a connection between two things. It covers object and use, person and workplace, part and whole, member and group, similar and opposite meanings, cause and result, order, and basic analogy questions. A separate answer key is provided.
 
 ## Completion rule
 
