@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460" role="img" aria-labelledby="t d">
+<title id="t">How to choose an arithmetic operation</title><desc id="d">Four panels show joining quantities for addition, taking away for subtraction, equal groups for multiplication, and equal sharing for division.</desc>
+<rect width="900" height="460" fill="#fff"/>
+<text x="450" y="42" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#0f172a">What is happening in the question?</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<rect x="45" y="85" width="390" height="145" rx="16" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="240" y="122" font-size="23" font-weight="700" fill="#1d4ed8">Addition (+)</text>
+<text x="240" y="158" font-size="19" fill="#334155">Join two amounts to find a total</text>
+<text x="240" y="201" font-size="25" font-weight="700" fill="#0f172a">12 + 8 = 20</text>
+<rect x="465" y="85" width="390" height="145" rx="16" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+<text x="660" y="122" font-size="23" font-weight="700" fill="#c2410c">Subtraction (−)</text>
+<text x="660" y="158" font-size="19" fill="#334155">Take away or find the difference</text>
+<text x="660" y="201" font-size="25" font-weight="700" fill="#0f172a">20 − 8 = 12</text>
+<rect x="45" y="260" width="390" height="145" rx="16" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<text x="240" y="297" font-size="23" font-weight="700" fill="#047857">Multiplication (×)</text>
+<text x="240" y="333" font-size="19" fill="#334155">Find the total in equal groups</text>
+<text x="240" y="376" font-size="25" font-weight="700" fill="#0f172a">4 groups of 5 = 20</text>
+<rect x="465" y="260" width="390" height="145" rx="16" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<text x="660" y="297" font-size="23" font-weight="700" fill="#6d28d9">Division (÷)</text>
+<text x="660" y="333" font-size="19" fill="#334155">Share equally or make equal groups</text>
+<text x="660" y="376" font-size="25" font-weight="700" fill="#0f172a">20 shared by 4 = 5 each</text>
+</g>
+<text x="450" y="440" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#475569">Read the whole situation - do not choose only by one clue word.</text>
+</svg>
