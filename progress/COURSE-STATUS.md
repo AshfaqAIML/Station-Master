@@ -46,6 +46,16 @@
 - [x] Separate answer key for Foundation Science Lesson 004
 - [x] Foundation Science – Lesson 005: Force (drafted)
 - [x] Separate answer key for Foundation Science Lesson 005
+- [x] Foundation Science – Lesson 006: Work and Energy (drafted)
+- [x] Separate answer key for Foundation Science Lesson 006
+- [x] Foundation Science – Lesson 007: Heat (drafted)
+- [x] Separate answer key for Foundation Science Lesson 007
+- [x] Foundation Science – Lesson 008: Temperature (drafted)
+- [x] Separate answer key for Foundation Science Lesson 008
+- [x] Foundation Science – Lesson 009: Basic Electricity (drafted)
+- [x] Separate answer key for Foundation Science Lesson 009
+- [x] Foundation English – Lesson 001: Understanding English Sentences (drafted)
+- [x] Separate answer key for Foundation English Lesson 001
 
 ## Subject inventory
 
@@ -55,11 +65,11 @@
 
 ### 02-foundation-science – Foundation Science
 - Lesson pages: 9
-- Content status: 5 drafted; 4 planned
+- Content status: 9 drafted; 0 planned
 
 ### 03-foundation-english – Foundation English
 - Lesson pages: 6
-- Content status: 0 drafted; 6 planned
+- Content status: 1 drafted; 5 planned
 
 ### 04-foundation-reasoning – Foundation Reasoning
 - Lesson pages: 5
@@ -99,9 +109,9 @@
 
 ## Immediate next task
 
-**Subject 02 – Foundation Science – Lesson 006: Work and Energy** is next:
+**Subject 03 – Foundation English – Lesson 002: Common Vocabulary** is next:
 
-course/subjects/02-foundation-science/lessons/006-work-and-energy.md
+course/subjects/03-foundation-english/lessons/002-common-vocabulary.md
 
 Lesson 005 – Force has been drafted with eight local diagrams, a separate answer key, eight topic exercise sets, final mixed practice and a 15-question chapter-end test. It introduces pushes and pulls, effects of force, force arrows, contact and non-contact forces, friction, air resistance, balanced and unbalanced forces, simple resultant force, gravity, magnetic and electrostatic forces, and measurement of force.
 
@@ -138,6 +148,11 @@ Do not equate the number of files with the number of completed lessons.
 - [x] Foundation Science Lesson 002 – Physical Quantities illustrated PDF generated and published (29 pages).
 - [x] Foundation Science Lesson 003 – Units and Measurements illustrated PDF generated and published (29 pages).
 - [x] Foundation Science Lesson 004 – Basic Motion illustrated PDF generated and published (29 pages).
-- [x] Foundation Science Lesson 005 – Force illustrated PDF generated and published (29 pages).
-- [ ] A combined Foundation Science reader PDF will be generated only after all nine Foundation Science lessons contain full content.
+- [x] Foundation Science Lesson 005 – Force illustrated PDF generated and published (30 pages).
+- [x] Foundation Science Lesson 006 – Work and Energy illustrated PDF generated and published (26 pages).
+- [x] Foundation Science Lesson 007 – Heat illustrated PDF generated and published (24 pages).
+- [x] Foundation Science Lesson 008 – Temperature illustrated PDF generated and published (27 pages).
+- [x] Foundation Science Lesson 009 – Basic Electricity illustrated PDF generated and published (25 pages).
+- [x] All nine Foundation Science chapter PDFs and the 243-page combined Foundation Science reader have been generated and published.
+- [ ] A combined Foundation English reader PDF will be generated only after all six Foundation English lessons contain full content.
 - [ ] A combined subject PDF will be generated automatically only after all 13 Foundation Mathematics lessons contain full content.
