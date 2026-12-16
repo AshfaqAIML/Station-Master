@@ -31,7 +31,7 @@ The project is not a collection of short notes. Each topic must be taught proper
 
 The next content task is:
 
-> **Book 1 – Foundations for Complete Beginners, Part A – Basic Mathematics, Chapter 9 – Basic Percentages.**
+> **Book 1 – Foundations for Complete Beginners, Part A – Basic Mathematics, Chapter 10 – Basic Ratios.**
 
 Create the full lesson at:
 
@@ -43,7 +43,7 @@ Create its separate answer key at:
 
 Then update the Foundation Mathematics subject README, course status tracker, course home, and this master guide. Add useful diagrams where they improve understanding, and publish the matching illustrated PDF beside the Markdown chapter.
 
-The previous eight Mathematics lessons are **Understanding Numbers, Addition, Subtraction, Multiplication, Division, Multiplication Tables, Fractions, and Decimals**. Do not repeat them; continue with Basic Percentages.
+The first nine Mathematics lessons are **Understanding Numbers, Addition, Subtraction, Multiplication, Division, Multiplication Tables, Fractions, Decimals, and Basic Percentages**. Do not repeat them; continue with Basic Ratios.
 
 ### 0.3 Required restart procedure
 
@@ -977,6 +977,7 @@ The original 14-prompt workflow has been used as the project-generation plan:
 | Book 1, Mathematics, Chapter 6 – Multiplication Tables | Drafted; multiplication facts and 79 exercise calculations checked; pedagogical audit pending | `course/subjects/01-foundation-mathematics/lessons/006-multiplication-tables.md` |
 | Book 1, Mathematics, Chapter 7 – Fractions | Drafted; 94 exercise items and 15 test responses checked, with fraction calculations independently verified; pedagogical audit pending | `course/subjects/01-foundation-mathematics/lessons/007-fractions.md` |
 | Book 1, Mathematics, Chapter 8 – Decimals | Drafted; decimal place-value, conversion, rounding, arithmetic and word-problem calculations checked; pedagogical audit pending | `course/subjects/01-foundation-mathematics/lessons/008-decimals.md` |
+| Book 1, Mathematics, Chapter 9 – Basic Percentages | Drafted; conversions, percentage calculations, increases, decreases, discounts and marks examples checked; pedagogical audit pending | `course/subjects/01-foundation-mathematics/lessons/009-basic-percentages.md` |
 | Chapter 1 answer key | Written | `course/subjects/01-foundation-mathematics/answer-keys/001-understanding-numbers-answer-key.md` |
 | Chapter 2 answer key | Written | `course/subjects/01-foundation-mathematics/answer-keys/002-addition-answer-key.md` |
 | Chapter 3 answer key | Written; answers checked | `course/subjects/01-foundation-mathematics/answer-keys/003-subtraction-answer-key.md` |
@@ -985,6 +986,9 @@ The original 14-prompt workflow has been used as the project-generation plan:
 | Chapter 6 answer key | Written; exercise and test calculations checked | `course/subjects/01-foundation-mathematics/answer-keys/006-multiplication-tables-answer-key.md` |
 | Chapter 7 answer key | Written; fraction calculations and test answers checked | `course/subjects/01-foundation-mathematics/answer-keys/007-fractions-answer-key.md` |
 | Chapter 8 answer key | Written; decimal exercise and test answers checked | `course/subjects/01-foundation-mathematics/answer-keys/008-decimals-answer-key.md` |
+| Chapter 9 answer key | Written; percentage exercise and test answers checked | `course/subjects/01-foundation-mathematics/answer-keys/009-basic-percentages-answer-key.md` |
+| Chapter 9 illustrations | Six local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
+| Chapter 9 illustrated PDF | Build triggered; publication awaits workflow verification | `course/subjects/01-foundation-mathematics/lessons/009-basic-percentages.pdf` |
 | Chapter 8 illustrations | Seven local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
 | Chapter 8 illustrated PDF | Generated and published by GitHub Actions; 34 pages | `course/subjects/01-foundation-mathematics/lessons/008-decimals.pdf` |
 | Chapter 7 illustrations | Seven local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
@@ -1000,24 +1004,20 @@ The original 14-prompt workflow has been used as the project-generation plan:
 
 ### 12.3 Immediate next actions
 
-1. Write **Book 1, Part A, Chapter 9 – Basic Percentages** from absolute basics.
-2. Begin with the meaning of percent as "out of 100", using grids and familiar examples.
-3. Connect percentages with fractions and decimals.
-4. Teach conversions among percentages, fractions and decimals.
-5. Explain finding a percentage of a quantity and finding what percentage one quantity is of another.
-6. Teach percentage increase and decrease using simple prices, discounts, marks and measurement examples.
-7. Create `course/subjects/01-foundation-mathematics/answer-keys/009-basic-percentages-answer-key.md` with checked answers and explanations.
-8. Add useful local diagrams and ensure the matching illustrated PDF is generated beside the Markdown file by the PDF workflow.
-9. Update the Foundation Mathematics subject README, course index, course status tracker, and master guide.
-10. Check calculations, conversions, question wording, links and answer keys before marking the lesson reviewed.
-11. Only then proceed to **Chapter 10 – Basic Ratios**.
+1. Verify that the Chapter 9 illustrated PDF has been generated and published beside its Markdown file.
+2. Confirm that all six local Chapter 9 diagrams are included and record the generated PDF page count.
+3. Keep Chapter 9 marked **Drafted** until its wider teaching and subject review is completed.
+4. Continue with **Book 1, Part A, Chapter 10 – Basic Ratios**.
+5. Teach ratios from equal groups and simple comparisons, then move to equivalent ratios and everyday problems.
+6. Keep the same chapter structure, illustrated Markdown and PDF, exercises, separate answer key and chapter-end test.
+7. Update all course indexes and progress records after Chapter 10 is written.
 
 ### 12.4 Later Book 1 sequence
 
 After decimals, continue in this order:
 
-- Chapter 9 – Basic Percentages
 - Chapter 10 – Basic Ratios
+- Chapter 11 – Basic Calculations
 - Chapter 11 – Basic Calculations
 - Chapter 12 – Positive and Negative Numbers
 - Chapter 13 – BODMAS
@@ -1042,7 +1042,7 @@ Before any Git operation:
 5. Verify the resulting commit hash and changed files.
 6. If pushing, verify the remote branch reflects the commit.
 
-**Historical connection note:** A previous remote write attempt from the connected GitHub integration returned HTTP 403 (`Resource not accessible by integration`). Therefore, the files prepared in the local workspace must not be described as pushed to GitHub unless a later operation confirms the remote commit. Recheck the active GitHub connection and repository permissions when publishing. Do not request or place a personal access token in project files or memory.
+**Historical connection note:** A later connection check confirmed repository write access, and the course chapters and documentation have been published successfully through the connected GitHub account. Continue to verify every commit and generated workflow output before reporting publication. Do not request or place a personal access token in project files or memory.
 
 ---
 
@@ -1082,7 +1082,7 @@ Use these files alongside this README:
 
 ## Final instruction
 
-**Continue the course; do not restart the planning process.** The project setup, syllabus map, and 11-book architecture have already been drafted. The next content deliverable is **Book 1 – Foundations, Part A – Basic Mathematics, Chapter 9 – Basic Percentages**, followed by its separate answer key, illustrated PDF, and progress updates. Keep explanations very simple, start from zero, show every step, use enough solved examples and exercises, and verify the answers before moving on.
+**Continue the course; do not restart the planning process.** The project setup, syllabus map, and 11-book architecture have already been drafted. The next content deliverable is **Book 1 – Foundations, Part A – Basic Mathematics, Chapter 10 – Basic Ratios**, followed by its separate answer key, illustrated PDF, and progress updates. Keep explanations very simple, start from zero, show every step, use enough solved examples and exercises, and verify the answers before moving on.
 
 ## PDF publishing requirement
 
