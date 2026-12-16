@@ -58,6 +58,7 @@
 - [x] Separate answer key for Foundation English Lesson 001
 - [x] Foundation English – Lesson 002: Common Vocabulary (drafted)
 - [x] Separate answer key for Foundation English Lesson 002
+- [x] Foundation English Lesson 002 – Common Vocabulary illustrated PDF generated and published (27 pages).
 
 ## Subject inventory
 
