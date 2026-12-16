@@ -22,6 +22,7 @@
 - [x] Lesson 010 – Basic Ratios (drafted)
 - [x] Lesson 011 – Basic Calculations (drafted)
 - [x] Lesson 012 – Positive and Negative Numbers (drafted)
+- [x] Lesson 013 – BODMAS (drafted)
 - [x] Separate answer key for Lesson 001
 - [x] Separate answer key for Lesson 002
 - [x] Separate answer key for Lesson 003
@@ -34,12 +35,13 @@
 - [x] Separate answer key for Lesson 010
 - [x] Separate answer key for Lesson 011
 - [x] Separate answer key for Lesson 012
+- [x] Separate answer key for Lesson 013
 
 ## Subject inventory
 
 ### 01-foundation-mathematics – Foundation Mathematics
 - Lesson pages: 13
-- Content status: 12 drafted; 1 planned
+- Content status: 13 drafted; 0 planned
 
 ### 02-foundation-science – Foundation Science
 - Lesson pages: 9
@@ -87,13 +89,15 @@
 
 ## Immediate next task
 
-**Subject 01 – Foundation Mathematics – Lesson 013: BODMAS** is next:
+**Subject 02 – Foundation Science – Lesson 001: Meaning of Science** is next:
 
-`course/subjects/01-foundation-mathematics/lessons/013-bodmas.md`
+`course/subjects/02-foundation-science/lessons/001-meaning-of-science.md`
 
-Lesson 012 – Positive and Negative Numbers has been drafted with seven local diagrams and a separate answer key. Its worked examples, exercise answers and 15-question chapter test have been checked for arithmetic and sign rules. The matching illustrated PDF is pending confirmation from the GitHub Actions publishing workflow.
+Chapter 013 – BODMAS has been drafted with seven local diagrams, a separate answer key, ten exercise sections and a 15-question chapter-end test. Worked calculations, left-to-right rules, nested brackets, word problems and test answers have been checked.
 
-Next, teach BODMAS from the beginning: explain what brackets, orders, division, multiplication, addition and subtraction mean; why the order matters; and how to solve calculations one step at a time. Do not assume the learner already knows the rule.
+All 13 Foundation Mathematics lessons now contain full draft content. The automated publishing workflow should generate the missing Chapter 012 and 013 PDFs and the combined Foundation Mathematics PDF. Verify those files and their page counts before treating them as published.
+
+Next, begin Foundation Science with the meaning of science, using simple everyday examples and explaining observation, questions and fair testing from the beginning.
 
 ## Completion labels
 
@@ -120,4 +124,6 @@ Do not equate the number of files with the number of completed lessons.
 - [x] Lesson 011 – Basic Calculations illustrated PDF generated and published by GitHub Actions (28 pages).
 - [ ] Future full lessons must have a same-name PDF beside the Markdown file.
 - [ ] Lesson 012 – Positive and Negative Numbers illustrated PDF is awaiting workflow confirmation.
+- [ ] Lesson 013 – BODMAS illustrated PDF is awaiting workflow confirmation.
+- [ ] Combined Foundation Mathematics reader PDF is awaiting workflow confirmation.
 - [ ] A combined subject PDF will be generated automatically only after all 13 Foundation Mathematics lessons contain full content.
