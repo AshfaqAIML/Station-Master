@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+<title id="title">Synonyms and antonyms</title><desc id="desc">Synonyms and antonyms, a beginner English vocabulary diagram.</desc>
+<rect width="960" height="540" rx="24" fill="#f8fafc"/>
+<text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">Synonyms and antonyms</text>
+
+<rect x="75" y="135" width="365" height="245" rx="22" fill="#dcfce7" stroke="#16a34a" stroke-width="4"/>
+<text x="257" y="185" text-anchor="middle" font-family="Arial" font-size="27" font-weight="700" fill="#166534">Synonyms</text>
+<text x="257" y="255" text-anchor="middle" font-family="Arial" font-size="32" fill="#14532d">begin  ≈  start</text>
+<text x="257" y="315" text-anchor="middle" font-family="Arial" font-size="20" fill="#334155">Similar meanings</text>
+<rect x="520" y="135" width="365" height="245" rx="22" fill="#fee2e2" stroke="#dc2626" stroke-width="4"/>
+<text x="702" y="185" text-anchor="middle" font-family="Arial" font-size="27" font-weight="700" fill="#991b1b">Antonyms</text>
+<text x="702" y="255" text-anchor="middle" font-family="Arial" font-size="32" fill="#7f1d1d">early  ↔  late</text>
+<text x="702" y="315" text-anchor="middle" font-family="Arial" font-size="20" fill="#334155">Opposite meanings</text>
+<text x="480" y="465" text-anchor="middle" font-family="Arial" font-size="21" fill="#475569">A synonym is similar; an antonym is opposite.</text>
+</svg>

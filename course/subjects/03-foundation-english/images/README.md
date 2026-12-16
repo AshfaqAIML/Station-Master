@@ -1,6 +1,6 @@
 # Foundation English – Lesson Illustrations
 
-These original SVG diagrams are stored with the English lessons. They explain grammar ideas visually and remain sharp when enlarged.
+These original SVG diagrams are stored with the English lessons. They explain grammar and vocabulary ideas visually and remain sharp when enlarged.
 
 | Image | Used in | What it explains |
 |---|---|---|
@@ -9,5 +9,10 @@ These original SVG diagrams are stored with the English lessons. They explain gr
 | [Simple word order](./english-sentence-word-order.svg) | Lesson 001 | Shows the usual Subject + Verb + Object order in a simple English statement. |
 | [Sentence types](./english-sentence-types.svg) | Lesson 001 | Compares statements, questions, requests and exclamations with punctuation. |
 | [Build a sentence](./english-build-a-sentence.svg) | Lesson 001 | Shows how a sentence can be built gradually by adding a verb, object and extra information. |
+| [Four word groups](./english-vocabulary-word-groups.svg) | Lesson 002 | Compares nouns, verbs, adjectives and adverbs. |
+| [Instruction words](./english-vocabulary-instructions.svg) | Lesson 002 | Explains common task words used in examination questions. |
+| [Synonyms and antonyms](./english-vocabulary-synonyms-antonyms.svg) | Lesson 002 | Shows the difference between similar and opposite meanings. |
+| [Context clues](./english-vocabulary-context-clues.svg) | Lesson 002 | Shows how explanations, examples, contrasts and situations help reveal a word's meaning. |
+| [Word parts](./english-vocabulary-word-parts.svg) | Lesson 002 | Shows where prefixes and suffixes are added to words. |
 
-The diagrams support the written explanation; they do not replace the lesson.
+The diagrams support the written explanations; they do not replace the lessons.
