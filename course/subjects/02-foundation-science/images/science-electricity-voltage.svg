@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+<title id="title">Voltage and a simple circuit</title><desc id="desc">Voltage and a simple circuit – beginner science illustration.</desc>
+<rect width="960" height="540" rx="24" fill="#f7fafc"/>
+<text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">Voltage and a simple circuit</text>
+
+<rect x="80" y="160" width="130" height="180" rx="18" fill="#dbeafe" stroke="#2563eb" stroke-width="4"/>
+<text x="145" y="195" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700" fill="#1e3a8a">Cell</text>
+<line x1="135" y1="235" x2="135" y2="285" stroke="#172554" stroke-width="8"/>
+<line x1="165" y1="245" x2="165" y2="275" stroke="#172554" stroke-width="5"/>
+<text x="120" y="315" font-family="Arial" font-size="20" fill="#172554">+</text><text x="174" y="315" font-family="Arial" font-size="20" fill="#172554">−</text>
+<path d="M135 235 V115 H760 V235" fill="none" stroke="#0f766e" stroke-width="7"/>
+<path d="M135 285 V425 H760 V330" fill="none" stroke="#0f766e" stroke-width="7"/>
+<circle cx="760" cy="280" r="45" fill="#fef3c7" stroke="#d97706" stroke-width="5"/>
+<path d="M730 250 L790 310 M790 250 L730 310" stroke="#92400e" stroke-width="5"/>
+<text x="450" y="95" text-anchor="middle" font-family="Arial" font-size="24" fill="#0f766e">Potential difference across the circuit</text>
+<text x="450" y="485" text-anchor="middle" font-family="Arial" font-size="22" fill="#334155">Voltage is measured in volts (V).</text>
+</svg>

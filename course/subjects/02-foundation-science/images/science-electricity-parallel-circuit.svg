@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+<title id="title">Parallel circuit</title><desc id="desc">Parallel circuit – beginner science illustration.</desc>
+<rect width="960" height="540" rx="24" fill="#f7fafc"/>
+<text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">Parallel circuit</text>
+
+<path d="M160 190 H800 V390 H160 V190" fill="none" stroke="#0f766e" stroke-width="7"/>
+<path d="M450 190 V300 M450 390 V300" stroke="#0f766e" stroke-width="7"/>
+<circle cx="450" cy="260" r="43" fill="#fef3c7" stroke="#d97706" stroke-width="5"/><path d="M423 233 L477 287 M477 233 L423 287" stroke="#92400e" stroke-width="4"/>
+<circle cx="650" cy="290" r="43" fill="#fef3c7" stroke="#d97706" stroke-width="5"/><path d="M623 263 L677 317 M677 263 L623 317" stroke="#92400e" stroke-width="4"/>
+<path d="M650 190 V247 M650 333 V390" stroke="#0f766e" stroke-width="7"/>
+<rect x="95" y="245" width="110" height="70" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/><text x="150" y="287" text-anchor="middle" font-family="Arial" font-size="20" fill="#1e3a8a">Cell</text>
+<text x="480" y="470" text-anchor="middle" font-family="Arial" font-size="22" fill="#334155">Separate branches provide more than one path for current.</text>
+</svg>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+<title id="title">Wire thickness and resistance</title><desc id="desc">Wire thickness and resistance – beginner science illustration.</desc>
+<rect width="960" height="540" rx="24" fill="#f7fafc"/>
+<text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">Wire thickness and resistance</text>
+
+<text x="250" y="145" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#334155">Thin wire</text>
+<rect x="100" y="205" width="310" height="24" rx="12" fill="#f59e0b" stroke="#92400e" stroke-width="3"/>
+<path d="M110 270 H400" stroke="#64748b" stroke-width="3" stroke-dasharray="7 8"/>
+<text x="250" y="320" text-anchor="middle" font-family="Arial" font-size="22" fill="#334155">Higher resistance</text>
+<text x="700" y="145" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#334155">Thicker wire</text>
+<rect x="540" y="185" width="320" height="64" rx="30" fill="#f59e0b" stroke="#92400e" stroke-width="3"/>
+<path d="M550 280 H850" stroke="#64748b" stroke-width="3" stroke-dasharray="7 8"/>
+<text x="700" y="320" text-anchor="middle" font-family="Arial" font-size="22" fill="#334155">Lower resistance</text>
+<text x="480" y="430" text-anchor="middle" font-family="Arial" font-size="22" fill="#334155">For the same material, length and temperature, a thicker wire has lower resistance.</text>
+</svg>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+<title id="title">Ohm's law triangle</title><desc id="desc">Ohm's law triangle – beginner science illustration.</desc>
+<rect width="960" height="540" rx="24" fill="#f7fafc"/>
+<text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">Ohm's law triangle</text>
+
+<path d="M480 130 L300 405 L660 405 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="6"/>
+<path d="M390 270 H570" stroke="#2563eb" stroke-width="4"/>
+<text x="480" y="235" text-anchor="middle" font-family="Arial" font-size="58" font-weight="700" fill="#1e3a8a">V</text>
+<text x="390" y="355" text-anchor="middle" font-family="Arial" font-size="48" font-weight="700" fill="#065f46">I</text>
+<text x="570" y="355" text-anchor="middle" font-family="Arial" font-size="48" font-weight="700" fill="#92400e">R</text>
+<text x="480" y="475" text-anchor="middle" font-family="Arial" font-size="25" fill="#334155">V = I × R     I = V ÷ R     R = V ÷ I</text>
+</svg>

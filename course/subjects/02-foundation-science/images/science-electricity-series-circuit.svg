@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+<title id="title">Series circuit</title><desc id="desc">Series circuit – beginner science illustration.</desc>
+<rect width="960" height="540" rx="24" fill="#f7fafc"/>
+<text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">Series circuit</text>
+
+<path d="M150 190 H340 M460 190 H790 V360 H150 V190" fill="none" stroke="#0f766e" stroke-width="7"/>
+<circle cx="400" cy="190" r="48" fill="#fef3c7" stroke="#d97706" stroke-width="5"/><path d="M370 160 L430 220 M430 160 L370 220" stroke="#92400e" stroke-width="5"/>
+<circle cx="650" cy="360" r="48" fill="#fef3c7" stroke="#d97706" stroke-width="5"/><path d="M620 330 L680 390 M680 330 L620 390" stroke="#92400e" stroke-width="5"/>
+<rect x="95" y="240" width="110" height="55" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/><text x="150" y="275" text-anchor="middle" font-family="Arial" font-size="20" fill="#1e3a8a">Cell</text>
+<path d="M205 267 H250 V190" fill="none" stroke="#0f766e" stroke-width="6"/>
+<text x="480" y="470" text-anchor="middle" font-family="Arial" font-size="22" fill="#334155">One main path: the same current flows through each component.</text>
+</svg>

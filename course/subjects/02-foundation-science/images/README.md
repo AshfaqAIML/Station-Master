@@ -67,3 +67,14 @@ The diagrams support the explanations; they do not replace the written lesson. O
 | [temperature conversion guide](./science-temperature-conversion.svg) | Lesson 008 | Shows the direction and formulas for converting Celsius, Fahrenheit and Kelvin. |
 | [same temperature different amount](./science-heat-vs-temperature.svg) | Lesson 008 | Shows that different amounts of water can have the same temperature. |
 | [reading a thermometer](./science-temperature-reading.svg) | Lesson 008 | Shows why the eye should be level with the thermometer reading. |
+
+| [static electricity](./science-electricity-static-charge.svg) | Lesson 009 | Shows how rubbing can transfer charge and a charged comb can attract small paper pieces. |
+| [voltage and a circuit](./science-electricity-voltage.svg) | Lesson 009 | Introduces a cell, a complete circuit and potential difference. |
+| [wire resistance](./science-electricity-resistance.svg) | Lesson 009 | Compares thin and thick wires of the same material and length. |
+| [cell and battery](./science-electricity-cell-battery.svg) | Lesson 009 | Identifies the positive and negative terminals and compares a cell with a battery. |
+| [open and closed circuit](./science-electricity-open-closed.svg) | Lesson 009 | Compares a broken path with a complete path. |
+| [circuit symbols](./science-electricity-circuit-symbols.svg) | Lesson 009 | Shows simplified symbols for common circuit components. |
+| [series circuit](./science-electricity-series-circuit.svg) | Lesson 009 | Shows components connected along one main path. |
+| [parallel circuit](./science-electricity-parallel-circuit.svg) | Lesson 009 | Shows components connected on separate branches. |
+| [Ohm's law](./science-electricity-ohms-law.svg) | Lesson 009 | Summarises the relationship between voltage, current and resistance. |
+| [electrical safety](./science-electricity-safety.svg) | Lesson 009 | Reminds learners to avoid water, damaged wires, sockets and fallen electrical cables. |
