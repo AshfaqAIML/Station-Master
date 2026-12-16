@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+<title id="title">Contact and non-contact forces</title>
+<desc id="desc">A hand touching a box represents contact force; a magnet attracting an iron object across a gap represents non-contact force.</desc>
+<rect width="960" height="520" fill="#ffffff"/>
+<rect x="20" y="20" width="920" height="480" rx="22" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+
+<g font-family="Arial, sans-serif" fill="#172554">
+<rect x="55" y="105" width="390" height="300" rx="18" fill="#e0f2fe" stroke="#38bdf8" stroke-width="3"/>
+<text x="250" y="150" font-size="30" font-weight="700" text-anchor="middle">CONTACT FORCE</text>
+<rect x="250" y="245" width="125" height="85" rx="10" fill="#93c5fd" stroke="#1d4ed8" stroke-width="4"/>
+<path d="M90 265 Q135 220 190 248 L235 270" fill="none" stroke="#b45309" stroke-width="20" stroke-linecap="round"/>
+<path d="M185 275 H235 M215 255 L235 275 L215 295" fill="none" stroke="#dc2626" stroke-width="8"/>
+<text x="250" y="375" font-size="20" text-anchor="middle">Hand touches and pushes box</text>
+<rect x="515" y="105" width="390" height="300" rx="18" fill="#fef3c7" stroke="#fbbf24" stroke-width="3"/>
+<text x="710" y="150" font-size="30" font-weight="700" text-anchor="middle">NON-CONTACT FORCE</text>
+<path d="M585 245 V320 Q585 345 610 345 H640 Q665 345 665 320 V245" fill="none" stroke="#dc2626" stroke-width="24" stroke-linecap="round"/>
+<path d="M585 245 V320 Q585 345 610 345 H640 Q665 345 665 320 V245" fill="none" stroke="#2563eb" stroke-width="24" stroke-linecap="round" transform="translate(55 0)"/>
+<path d="M775 280 H835 M815 260 L835 280 L815 300" fill="none" stroke="#059669" stroke-width="9" stroke-linecap="round"/>
+<rect x="845" y="265" width="24" height="30" rx="5" fill="#94a3b8" stroke="#475569" stroke-width="3"/>
+<text x="710" y="375" font-size="20" text-anchor="middle">Magnet attracts iron pin across a gap</text>
+</g>
+</svg>

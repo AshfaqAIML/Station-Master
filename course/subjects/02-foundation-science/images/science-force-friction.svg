@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+<title id="title">Friction</title>
+<desc id="desc">A box slides to the right while friction acts to the left between the box and floor.</desc>
+<rect width="960" height="520" fill="#ffffff"/>
+<rect x="20" y="20" width="920" height="480" rx="22" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+
+<g font-family="Arial, sans-serif" fill="#172554">
+<path d="M100 370 H860" stroke="#64748b" stroke-width="12"/>
+<rect x="360" y="235" width="230" height="125" rx="14" fill="#fcd34d" stroke="#b45309" stroke-width="5"/>
+<text x="475" y="305" text-anchor="middle" font-size="28" font-weight="700">BOX</text>
+<path d="M475 215 V135 M445 165 L475 135 L505 165" fill="none" stroke="#2563eb" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="530" y="155" font-size="23">Push / movement</text>
+<path d="M475 390 H250 M290 360 L250 390 L290 420" fill="none" stroke="#dc2626" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="350" y="455" font-size="25" text-anchor="middle">Friction acts against sliding</text>
+<text x="475" y="95" font-size="22" text-anchor="middle" fill="#334155">The box and floor are touching.</text>
+</g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+<title id="title">Gravity and magnetic force</title>
+<desc id="desc">A ball falls towards Earth due to gravity, while a magnet attracts an iron pin without touching it.</desc>
+<rect width="960" height="520" fill="#ffffff"/>
+<rect x="20" y="20" width="920" height="480" rx="22" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+
+<g font-family="Arial, sans-serif" fill="#172554">
+<rect x="55" y="90" width="400" height="330" rx="18" fill="#e0f2fe" stroke="#38bdf8" stroke-width="3"/>
+<text x="255" y="135" text-anchor="middle" font-size="30" font-weight="700">GRAVITY</text>
+<circle cx="255" cy="215" r="35" fill="#f59e0b" stroke="#b45309" stroke-width="4"/>
+<path d="M255 265 V335 M225 305 L255 335 L285 305" fill="none" stroke="#dc2626" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M95 370 Q255 300 415 370 V405 H95 Z" fill="#86efac" stroke="#15803d" stroke-width="3"/>
+<text x="255" y="395" font-size="20" text-anchor="middle">Earth attracts the ball</text>
+<rect x="505" y="90" width="400" height="330" rx="18" fill="#fef3c7" stroke="#fbbf24" stroke-width="3"/>
+<text x="705" y="135" text-anchor="middle" font-size="30" font-weight="700">MAGNETIC FORCE</text>
+<path d="M585 205 V300 Q585 330 615 330 H645 Q675 330 675 300 V205" fill="none" stroke="#dc2626" stroke-width="24" stroke-linecap="round"/>
+<path d="M585 205 V300 Q585 330 615 330 H645 Q675 330 675 300 V205" fill="none" stroke="#2563eb" stroke-width="24" stroke-linecap="round" transform="translate(55 0)"/>
+<path d="M780 265 H840 M820 245 L840 265 L820 285" fill="none" stroke="#059669" stroke-width="9" stroke-linecap="round"/>
+<rect x="848" y="250" width="24" height="30" rx="5" fill="#94a3b8" stroke="#475569" stroke-width="3"/>
+<text x="705" y="395" font-size="20" text-anchor="middle">Magnet attracts an iron pin</text>
+</g>
+</svg>

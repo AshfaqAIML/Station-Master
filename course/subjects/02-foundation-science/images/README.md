@@ -37,4 +37,13 @@ These local SVG diagrams are stored with the Science lessons so they remain avai
 | [distance-time table](./science-motion-distance-time-table.svg) | Lesson 004 | Shows how distance changes at equal time intervals. |
 | [relative motion on a train](./science-motion-relative-train.svg) | Lesson 004 | Shows why a passenger can be at rest relative to a seat and moving relative to outside objects. |
 
+| [push and pull](./science-force-push-pull.svg) | Lesson 005 | Shows a push moving an object away and a pull bringing an object closer. |
+| [effects of force](./science-force-effects.svg) | Lesson 005 | Shows how force can start or stop movement, change speed or direction, and change shape. |
+| [force arrows](./science-force-arrow.svg) | Lesson 005 | Explains force direction and relative size using arrows. |
+| [contact and non-contact forces](./science-contact-noncontact.svg) | Lesson 005 | Compares a hand pushing a box with a magnet attracting an object without contact. |
+| [friction](./science-force-friction.svg) | Lesson 005 | Shows friction acting against sliding between touching surfaces. |
+| [balanced and unbalanced forces](./science-force-balanced-unbalanced.svg) | Lesson 005 | Compares equal opposite forces with unequal opposite forces. |
+| [spring balance](./science-force-spring-balance.svg) | Lesson 005 | Shows a spring balance measuring force in newtons. |
+| [gravity and magnetic force](./science-force-gravity-magnet.svg) | Lesson 005 | Shows a falling ball attracted by gravity and a magnet attracting an iron pin. |
+
 The diagrams support the explanations; they do not replace the written lesson. Observe motion only from safe locations and follow railway safety instructions.

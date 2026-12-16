@@ -41,7 +41,7 @@ Create its separate answer key at:
 
 course/subjects/02-foundation-science/answer-keys/005-force-answer-key.md
 
-Lesson 004 – Basic Motion is now drafted with its own answer key and eight local diagrams. Its 29-page illustrated PDF has been generated and published by GitHub Actions. The builder confirmed the output file and page count; a separate page-by-page visual layout review remains pending. Continue with Force; do not repeat completed lessons.
+Lesson 004 – Basic Motion is now drafted with its own answer key and eight local diagrams. Its 29-page illustrated PDF has been generated and published by GitHub Actions. The builder confirmed the output file and page count; a separate page-by-page visual layout review remains pending. Lesson 005 – Force is now drafted with a separate answer key and eight local diagrams. The PDF build is triggered by the lesson and image changes; record its final page count after the workflow publishes it. The exact next lesson is Lesson 006 – Work and Energy.
 
 ### 0.3 Required restart procedure
 
@@ -984,6 +984,7 @@ The original 14-prompt workflow has been used as the project-generation plan:
 | Book 1, Science, Chapter 15 – Physical Quantities | Drafted; physical quantities, numbers and units, length, mass versus weight, time, temperature, instruments, measurement and estimation explained; independent pedagogical audit pending | `course/subjects/02-foundation-science/lessons/002-physical-quantities.md` |
 | Book 1, Science, Chapter 16 – Units and Measurements | Drafted; SI base and derived units, prefixes, conversions, measuring tools, scale reading, area, volume, accuracy, precision and errors explained; independent pedagogical audit pending | `course/subjects/02-foundation-science/lessons/003-units-and-measurements.md` |
 | Book 1, Science, Chapter 17 – Basic Motion | Drafted; reference points, rest and motion, relative motion, distance, displacement, types of motion, uniform and non-uniform motion, speed and distance-time tables explained; independent pedagogical audit pending | `course/subjects/02-foundation-science/lessons/004-basic-motion.md` |
+| Book 1, Science, Chapter 18 – Force | Drafted; pushes and pulls, effects of force, force arrows, contact and non-contact forces, friction, air resistance, balanced and unbalanced forces, simple resultant force, gravity, magnetism, electrostatic force and force measurement explained; independent pedagogical audit pending | `course/subjects/02-foundation-science/lessons/005-force.md` |
 | Chapter 1 answer key | Written | `course/subjects/01-foundation-mathematics/answer-keys/001-understanding-numbers-answer-key.md` |
 | Chapter 2 answer key | Written | `course/subjects/01-foundation-mathematics/answer-keys/002-addition-answer-key.md` |
 | Chapter 3 answer key | Written; answers checked | `course/subjects/01-foundation-mathematics/answer-keys/003-subtraction-answer-key.md` |
@@ -1001,10 +1002,12 @@ The original 14-prompt workflow has been used as the project-generation plan:
 | Foundation Science Lesson 002 answer key | Written; eight topic exercise sets, final mixed practice and 15 test answers checked against the lesson | `course/subjects/02-foundation-science/answer-keys/002-physical-quantities-answer-key.md` |
 | Foundation Science Lesson 003 answer key | Written; eight topic exercise sets, final mixed practice and 15 test answers checked against the lesson | `course/subjects/02-foundation-science/answer-keys/003-units-and-measurements-answer-key.md` |
 | Foundation Science Lesson 004 answer key | Written; eight topic exercise sets, final mixed practice and 15 test answers checked against the lesson | `course/subjects/02-foundation-science/answer-keys/004-basic-motion-answer-key.md` |
+| Foundation Science Lesson 005 answer key | Written; eight topic exercise sets, final mixed practice and 15 test answers checked against the lesson | `course/subjects/02-foundation-science/answer-keys/005-force-answer-key.md` |
 | Foundation Science Lesson 001 illustrations | Eight local SVG diagrams embedded in the lesson | `course/subjects/02-foundation-science/images/` |
 | Foundation Science Lesson 002 illustrations | Eight local SVG diagrams embedded in the lesson | `course/subjects/02-foundation-science/images/` |
 | Foundation Science Lesson 003 illustrations | Eight local SVG diagrams embedded in the lesson | `course/subjects/02-foundation-science/images/` |
 | Foundation Science Lesson 004 illustrations | Eight local SVG diagrams embedded in the lesson | `course/subjects/02-foundation-science/images/` |
+| Foundation Science Lesson 005 illustrations | Eight local SVG diagrams embedded in the lesson | `course/subjects/02-foundation-science/images/` |
 | Foundation Science Lesson 001 illustrated PDF | Generated and published by GitHub Actions; 24 pages | `course/subjects/02-foundation-science/lessons/001-meaning-of-science.pdf` |
 | Foundation Science Lesson 002 illustrated PDF | Generated and published by GitHub Actions; 29 pages | `course/subjects/02-foundation-science/lessons/002-physical-quantities.pdf` |
 | Foundation Science Lesson 003 illustrated PDF | Generated and published by GitHub Actions; 29 pages | `course/subjects/02-foundation-science/lessons/003-units-and-measurements.pdf` |
@@ -1110,7 +1113,7 @@ Use these files alongside this README:
 
 ## Final instruction
 
-**Continue the course; do not restart the planning process.** The project setup, syllabus map, and 11-book architecture have already been drafted. The next content deliverable is **Book 1 – Foundations, Part B – Foundation Science, Lesson 002 – Physical Quantities**, followed by its separate answer key, illustrations, PDF and progress updates. Keep explanations very simple, start from zero, show every step, use enough solved examples and exercises, and verify the answers before moving on.
+**Continue the course; do not restart the planning process.** The project setup, syllabus map, and 11-book architecture have already been drafted. The next content deliverable is **Book 1 – Foundations, Part B – Foundation Science, Lesson 006 – Work and Energy**, followed by its separate answer key, illustrations, PDF and progress updates. Keep explanations very simple, start from zero, show every step, use enough solved examples and exercises, and verify the answers before moving on.
 
 ## PDF publishing requirement
 

@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Foundation  
 **Lesson pages:** 9  
-**Current content status:** 4 drafted; 5 planned.
+**Current content status:** 5 drafted; 4 planned.
 
 ## About this subject
 
@@ -30,11 +30,15 @@ Build the everyday scientific understanding and measurement skills needed before
 | 002 | [Physical Quantities](lessons/002-physical-quantities.md) | [PDF – 29 pages](lessons/002-physical-quantities.pdf) | Drafted |
 | 003 | [Units and Measurements](lessons/003-units-and-measurements.md) | [PDF – 29 pages](lessons/003-units-and-measurements.pdf) | Drafted |
 | 004 | [Basic Motion](lessons/004-basic-motion.md) | [PDF – 29 pages](lessons/004-basic-motion.pdf) | Drafted |
-| 005 | [Force](lessons/005-force.md) | Not generated | Planned |
+| 005 | [Force](lessons/005-force.md) | [Illustrated PDF](lessons/005-force.pdf) | Drafted |
 | 006 | [Work and Energy](lessons/006-work-and-energy.md) | Not generated | Planned |
 | 007 | [Heat](lessons/007-heat.md) | Not generated | Planned |
 | 008 | [Temperature](lessons/008-temperature.md) | Not generated | Planned |
 | 009 | [Basic Electricity](lessons/009-basic-electricity.md) | Not generated | Planned |
+
+## Latest lesson
+
+Lesson 005 introduces force as a push or pull, its effects, force arrows, contact and non-contact forces, friction, air resistance, balanced and unbalanced forces, gravity, magnetism, electrostatic force, and measurement in newtons. Its separate answer key contains explained answers for all exercises and the chapter-end test.
 
 ## Completion rule
 
