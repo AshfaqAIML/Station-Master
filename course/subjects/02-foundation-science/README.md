@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Foundation  
 **Lesson pages:** 9  
-**Current content status:** 1 drafted; 8 planned.
+**Current content status:** 2 drafted; 7 planned.
 
 ## About this subject
 
@@ -27,7 +27,7 @@ Build the everyday scientific understanding and measurement skills needed before
 | No. | Lesson / chapter | PDF | Status |
 |---:|---|---|---|
 | 001 | [Meaning of Science](lessons/001-meaning-of-science.md) | [PDF – 24 pages](lessons/001-meaning-of-science.pdf) | Drafted |
-| 002 | [Physical Quantities](lessons/002-physical-quantities.md) | Not generated | Planned |
+| 002 | [Physical Quantities](lessons/002-physical-quantities.md) | [PDF – build pending](lessons/002-physical-quantities.pdf) | Drafted |
 | 003 | [Units and Measurements](lessons/003-units-and-measurements.md) | Not generated | Planned |
 | 004 | [Basic Motion](lessons/004-basic-motion.md) | Not generated | Planned |
 | 005 | [Force](lessons/005-force.md) | Not generated | Planned |

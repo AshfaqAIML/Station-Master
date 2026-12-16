@@ -38,6 +38,8 @@
 - [x] Separate answer key for Lesson 013
 - [x] Foundation Science – Lesson 001: Meaning of Science (drafted)
 - [x] Separate answer key for Foundation Science Lesson 001
+- [x] Foundation Science – Lesson 002: Physical Quantities (drafted)
+- [x] Separate answer key for Foundation Science Lesson 002
 
 ## Subject inventory
 
@@ -47,7 +49,7 @@
 
 ### 02-foundation-science – Foundation Science
 - Lesson pages: 9
-- Content status: 1 drafted; 8 planned
+- Content status: 2 drafted; 7 planned
 
 ### 03-foundation-english – Foundation English
 - Lesson pages: 6
@@ -91,15 +93,15 @@
 
 ## Immediate next task
 
-**Subject 02 – Foundation Science – Lesson 002: Physical Quantities** is next:
+**Subject 02 – Foundation Science – Lesson 003: Units and Measurements** is next:
 
-`course/subjects/02-foundation-science/lessons/002-physical-quantities.md`
+`course/subjects/02-foundation-science/lessons/003-units-and-measurements.md`
 
-Lesson 001 – Meaning of Science has been drafted with eight local diagrams, a separate answer key, eight exercise sections, a final mixed-practice section and a 15-question chapter-end test. The examples, observation/inference distinction, investigation steps, fair-test variables, safety guidance and answer key have been checked for consistency.
+Lesson 002 – Physical Quantities has been drafted with eight local diagrams, a separate answer key, eight topic exercises, a final mixed-practice section and a 15-question chapter-end test. It introduces physical quantities, numbers and units, standard units, length, mass, the difference between mass and weight, time, temperature, suitable instruments, measurement and estimation.
 
-Next, explain what a physical quantity is, the difference between a quantity and its unit, and familiar examples such as length, mass, time and temperature. Start from everyday objects and avoid assuming previous Science knowledge.
+The illustrated PDF build for Lesson 002 has been triggered by the lesson and image updates. Confirm the generated file and page count in the latest GitHub Actions run before marking the PDF as published. The PDF builder confirms file generation and page count; a separate page-by-page visual layout review remains a distinct check.
 
-The illustrated PDF for Lesson 001 has been generated and published by GitHub Actions (24 pages), and the Foundation Science subject index links to it. The PDF builder confirmed the page count; a separate page-by-page visual layout review is still pending.
+Continue by teaching the unit systems and measurements from the beginning, including SI units, prefixes, instrument use and simple conversions.
 
 ## Completion labels
 

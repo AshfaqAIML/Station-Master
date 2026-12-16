@@ -31,19 +31,17 @@ The project is not a collection of short notes. Each topic must be taught proper
 
 The next content task is:
 
-> **Book 1 – Foundations for Complete Beginners, Part B – Basic Science, Lesson 002 – Physical Quantities.**
+> **Book 1 – Foundations for Complete Beginners, Part B – Basic Science, Lesson 003 – Units and Measurements.**
 
 Create the full lesson at:
 
-`course/subjects/02-foundation-science/lessons/002-physical-quantities.md`
+`course/subjects/02-foundation-science/lessons/003-units-and-measurements.md`
 
 Create its separate answer key at:
 
-`course/subjects/02-foundation-science/answer-keys/002-physical-quantities-answer-key.md`
+`course/subjects/02-foundation-science/answer-keys/003-units-and-measurements-answer-key.md`
 
-Then update the Foundation Science subject README, course status tracker, course home and this master guide. Add useful diagrams where they improve understanding, and publish the matching illustrated PDF beside the Markdown chapter.
-
-Foundation Science Lesson 001 – Meaning of Science has been drafted with its separate answer key and eight local diagrams. Its 24-page illustrated PDF has been generated and published by GitHub Actions. Continue with Physical Quantities; do not repeat the completed Science lesson or the thirteen Foundation Mathematics lessons.
+Lesson 002 – Physical Quantities is now drafted with its own answer key and eight local diagrams. Its illustrated PDF build has been triggered by the lesson and image updates; verify its workflow result and page count before marking the PDF published. Continue with Units and Measurements; do not repeat completed lessons.
 
 ### 0.3 Required restart procedure
 
@@ -983,6 +981,7 @@ The original 14-prompt workflow has been used as the project-generation plan:
 | Book 1, Mathematics, Chapter 12 – Positive and Negative Numbers | Drafted; number-line concepts, comparisons, opposites, absolute value, integer operations, everyday examples and test answers checked; pedagogical audit pending | `course/subjects/01-foundation-mathematics/lessons/012-positive-and-negative-numbers.md` |
 | Book 1, Mathematics, Chapter 13 – BODMAS | Drafted; brackets, powers, roots, equal-priority left-to-right rules, mixed operations, nested brackets, word problems and test answers checked; pedagogical audit pending | `course/subjects/01-foundation-mathematics/lessons/013-bodmas.md` |
 | Book 1, Science, Chapter 14 – Meaning of Science | Drafted; scientific thinking, observation, inference, questions, investigation, fair tests, evidence, conclusions, communication and safety checked; pedagogical audit pending | `course/subjects/02-foundation-science/lessons/001-meaning-of-science.md` |
+| Book 1, Science, Chapter 15 – Physical Quantities | Drafted; physical quantities, numbers and units, length, mass versus weight, time, temperature, instruments, measurement and estimation explained; independent pedagogical audit pending | `course/subjects/02-foundation-science/lessons/002-physical-quantities.md` |
 | Chapter 1 answer key | Written | `course/subjects/01-foundation-mathematics/answer-keys/001-understanding-numbers-answer-key.md` |
 | Chapter 2 answer key | Written | `course/subjects/01-foundation-mathematics/answer-keys/002-addition-answer-key.md` |
 | Chapter 3 answer key | Written; answers checked | `course/subjects/01-foundation-mathematics/answer-keys/003-subtraction-answer-key.md` |
@@ -997,8 +996,11 @@ The original 14-prompt workflow has been used as the project-generation plan:
 | Chapter 12 answer key | Written; integer calculations, word problems and 15 test answers checked | `course/subjects/01-foundation-mathematics/answer-keys/012-positive-and-negative-numbers-answer-key.md` |
 | Chapter 13 answer key | Written; BODMAS exercises, word problems and 15 test answers checked | `course/subjects/01-foundation-mathematics/answer-keys/013-bodmas-answer-key.md` |
 | Foundation Science Lesson 001 answer key | Written; exercise responses and 15 test answers checked | `course/subjects/02-foundation-science/answer-keys/001-meaning-of-science-answer-key.md` |
+| Foundation Science Lesson 002 answer key | Written; eight topic exercise sets, final mixed practice and 15 test answers checked against the lesson | `course/subjects/02-foundation-science/answer-keys/002-physical-quantities-answer-key.md` |
 | Foundation Science Lesson 001 illustrations | Eight local SVG diagrams embedded in the lesson | `course/subjects/02-foundation-science/images/` |
+| Foundation Science Lesson 002 illustrations | Eight local SVG diagrams embedded in the lesson | `course/subjects/02-foundation-science/images/` |
 | Foundation Science Lesson 001 illustrated PDF | Generated and published by GitHub Actions; 24 pages | `course/subjects/02-foundation-science/lessons/001-meaning-of-science.pdf` |
+| Foundation Science Lesson 002 illustrated PDF | Build triggered by the complete Markdown lesson and local images; verify its published file and page count in GitHub Actions | `course/subjects/02-foundation-science/lessons/002-physical-quantities.pdf` |
 | Chapter 13 illustrations | Seven local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
 | Chapter 12 illustrated PDF | Generated and published by GitHub Actions; 23 pages | `course/subjects/01-foundation-mathematics/lessons/012-positive-and-negative-numbers.pdf` |
 | Chapter 13 illustrated PDF | Generated and published by GitHub Actions; 26 pages | `course/subjects/01-foundation-mathematics/lessons/013-bodmas.pdf` |
@@ -1025,12 +1027,12 @@ The original 14-prompt workflow has been used as the project-generation plan:
 
 ### 12.3 Immediate next actions
 
-1. The 24-page illustrated PDF for Foundation Science Lesson 001 has been generated and published; its subject index link is in place.
-2. Keep Lesson 001 marked **Drafted** until its wider teaching and subject review is completed.
-3. Continue with **Book 1, Part B – Foundation Science, Lesson 002: Physical Quantities**.
-4. Explain physical quantities and units from everyday examples, beginning with length, mass, time and temperature.
-5. Preserve the same illustrated Markdown/PDF structure, exercises, separate answer key and chapter-end test.
-6. Update the Foundation Science index and progress records after Lesson 002 is written.
+1. Lesson 002 – Physical Quantities has been drafted and published with its separate answer key and eight local SVG diagrams.
+2. Confirm the GitHub Actions PDF build for Lesson 002, verify the generated PDF file and record its page count. Do not claim a page-by-page visual review unless the PDF pages have actually been rendered and inspected.
+3. Keep Lessons 001 and 002 marked **Drafted** until their wider teaching and subject review is completed.
+4. Continue with **Book 1, Part B – Foundation Science, Lesson 003: Units and Measurements**.
+5. Teach SI units, unit prefixes, common measuring instruments, simple conversions and careful measurement from the beginning.
+6. Update the Foundation Science index and progress records after Lesson 003 is written.
 
 ### 12.4 Later Book 1 sequence
 
