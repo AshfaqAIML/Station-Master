@@ -122,8 +122,8 @@ Do not equate the number of files with the number of completed lessons.
 - [x] Lesson 009 – Basic Percentages illustrated PDF generated and published by GitHub Actions (29 pages).
 - [x] Lesson 010 – Basic Ratios illustrated PDF generated and published by GitHub Actions (26 pages).
 - [x] Lesson 011 – Basic Calculations illustrated PDF generated and published by GitHub Actions (28 pages).
-- [ ] Future full lessons must have a same-name PDF beside the Markdown file.
-- [ ] Lesson 012 – Positive and Negative Numbers illustrated PDF is awaiting workflow confirmation.
-- [ ] Lesson 013 – BODMAS illustrated PDF is awaiting workflow confirmation.
-- [ ] Combined Foundation Mathematics reader PDF is awaiting workflow confirmation.
+- [x] All 13 full Foundation Mathematics lessons have a same-name illustrated PDF beside the Markdown file.
+- [x] Lesson 012 – Positive and Negative Numbers illustrated PDF generated and published (23 pages).
+- [x] Lesson 013 – BODMAS illustrated PDF generated and published (26 pages).
+- [x] Combined Foundation Mathematics reader PDF generated and published (328 pages).
 - [ ] A combined subject PDF will be generated automatically only after all 13 Foundation Mathematics lessons contain full content.
