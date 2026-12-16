@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Foundation  
 **Lesson pages:** 13  
-**Current content status:** 12 drafted; 1 planned.
+**Current content status:** 13 drafted; 0 planned.
 
 ## About this subject
 
@@ -39,11 +39,11 @@ Start from zero with numbers and the four basic operations, then build the arith
 | 010 | [Basic Ratios](lessons/010-basic-ratios.md) | [PDF](lessons/010-basic-ratios.pdf) | Drafted |
 | 011 | [Basic Calculations](lessons/011-basic-calculations.md) | [PDF](lessons/011-basic-calculations.pdf) | Drafted |
 | 012 | [Positive and Negative Numbers](lessons/012-positive-and-negative-numbers.md) | Pending publication | Drafted |
-| 013 | [BODMAS](lessons/013-bodmas.md) | Not generated | Planned |
+| 013 | [BODMAS](lessons/013-bodmas.md) | Pending publication | Drafted |
 
 ## PDF publishing
 
-Every full chapter has two reader files in the same folder: the Markdown source and an illustrated PDF. The PDF is generated automatically from the Markdown and local images whenever a lesson or its illustrations change. Once all 13 chapter pages contain full lessons, the publishing workflow also creates one combined PDF in `editions/`.
+Every full chapter has two reader files in the same folder: the Markdown source and an illustrated PDF. The PDF is generated automatically from the Markdown and local images whenever a lesson or its illustrations change. All 13 lesson pages now contain full draft content. The publishing workflow will generate the missing chapter PDFs and a combined subject PDF; a wider subject review is still required before calling the book fully reviewed.
 
 ## Completion rule
 
