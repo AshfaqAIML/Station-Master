@@ -47,5 +47,6 @@ jobs:
             echo "No PDF changes to publish."
           else
             git commit -m "chore(course): publish illustrated chapter PDFs"
+            git pull --rebase origin main
             git push origin HEAD:main
           fi

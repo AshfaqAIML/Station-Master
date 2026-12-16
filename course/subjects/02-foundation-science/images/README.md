@@ -47,3 +47,15 @@ These local SVG diagrams are stored with the Science lessons so they remain avai
 | [gravity and magnetic force](./science-force-gravity-magnet.svg) | Lesson 005 | Shows a falling ball attracted by gravity and a magnet attracting an iron pin. |
 
 The diagrams support the explanations; they do not replace the written lesson. Observe motion only from safe locations and follow railway safety instructions.
+
+
+| [work and distance](./science-work-force-distance.svg) | Lesson 006 | Shows how a force and movement in its direction produce work. |
+| [kinetic and potential energy](./science-kinetic-potential.svg) | Lesson 006 | Compares energy due to movement with potential energy due to position. |
+| [energy transformation](./science-energy-transformation.svg) | Lesson 006 | Shows electrical energy changing into useful outputs and other forms. |
+| [power comparison](./science-power-comparison.svg) | Lesson 006 | Compares equal work completed in different times. |
+| [heat from hot to cold](./science-heat-hot-to-cold.svg) | Lesson 007 | Shows heat moving from higher to lower temperature. |
+| [conduction](./science-heat-conduction.svg) | Lesson 007 | Shows heat passing along a solid metal rod. |
+| [convection current](./science-heat-convection.svg) | Lesson 007 | Shows warm water rising and cooler water sinking in a heated pot. |
+| [thermal radiation](./science-heat-radiation.svg) | Lesson 007 | Shows energy travelling from the Sun to Earth through space. |
+| [three heat-transfer methods](./science-heat-transfer-methods.svg) | Lesson 007 | Compares conduction, convection and radiation. |
+| [thermal expansion](./science-heat-expansion.svg) | Lesson 007 | Compares a metal rod before and after heating. |

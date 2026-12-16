@@ -124,6 +124,8 @@ If there is no movement at all, the work done by that force is zero.
 
 ---
 
+![A force produces work when it moves an object in the direction of the force.](../images/science-work-force-distance.svg)
+
 ## Lesson 2 – Formula and unit of work
 
 ### The formula
@@ -492,6 +494,8 @@ The SI unit is the joule (J).
 
 **Answer: 60 J.**
 
+![A moving train has kinetic energy, while raised water has gravitational potential energy.](../images/science-kinetic-potential.svg)
+
 ### Solved Example 12 – Compare raised objects
 
 **Question:** Two objects of equal mass are raised to different heights. Which one has greater gravitational potential energy?
@@ -572,6 +576,8 @@ Energy changes form; it does not disappear.
 
 **Answer:** Electrical energy is converted mainly into light and thermal energy.
 
+![An electrical appliance changes electrical energy into useful outputs and other forms.](../images/science-energy-transformation.svg)
+
 ### Solved Example 14 – A falling stone
 
 **Question:** What happens to the gravitational potential energy of a stone as it falls?
@@ -630,6 +636,8 @@ A larger unit is the kilowatt (kW).
 **1 kW = 1000 W**
 
 Do not confuse the symbol W for work in a formula with W as the unit symbol for watt. The meaning depends on the context.
+
+![Two machines can do equal work but have different power because they take different times.](../images/science-power-comparison.svg)
 
 ### Solved Example 15 – Calculate power
 
@@ -944,5 +952,8 @@ The next lesson is **Lesson 007 – Heat**. It will begin with familiar sources 
 
 - [Open the separate answer key](../answer-keys/006-work-and-energy-answer-key.md)
 - [Open the Foundation Science diagrams guide](../images/README.md)
+- [Open the illustrated PDF](006-work-and-energy.pdf)
 
-**Lesson status:** Full teaching draft. Independent teaching review and PDF layout review remain pending.
+**Editorial QA:** The work formula, SI units, kinetic and potential energy formulae, power calculations and all chapter-test answers were checked for calculation accuracy and answer-key alignment. This is an AI editorial check, not an external subject-expert certification.
+
+**PDF review:** The generated PDF must pass rendered-page inspection before this lesson is marked fully reviewed.

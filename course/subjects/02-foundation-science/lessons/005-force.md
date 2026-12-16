@@ -988,4 +988,6 @@ The next lesson is **Lesson 006 – Work and Energy**. It will begin with the ev
 - [Open the local Science diagrams guide](../images/README.md)
 - [Open the illustrated PDF](005-force.pdf)
 
-**Lesson status:** Drafted. Independent teaching review and page-by-page PDF layout review remain pending.
+**Editorial QA:** The force definitions, classifications, resultant-force calculations, mass-versus-weight distinction and all 15 chapter-test answers were checked for scientific consistency and answer-key alignment. This is an AI editorial check, not an external subject-expert certification.
+
+**PDF review:** The existing PDF will be rechecked after the next automated build.
