@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="315" viewBox="0 0 960 315">
+<rect width="960" height="315" fill="#fff"/><text x="480" y="35" text-anchor="middle" font-family="Arial" font-size="25" font-weight="bold" fill="#172b4d">A mixed calculation, one step at a time</text>
+<g font-family="Arial" font-size="24" text-anchor="middle" fill="#172b4d">
+<rect x="170" y="62" width="620" height="48" rx="8" fill="#e8eef8"/><text x="480" y="94">8 + 3 × 4</text>
+<text x="480" y="136" font-size="18" fill="#176b45">Multiply first</text>
+<rect x="170" y="150" width="620" height="48" rx="8" fill="#e7f4ec"/><text x="480" y="182">8 + 12</text>
+<text x="480" y="226" font-size="18" fill="#176b45">Then add</text>
+<rect x="320" y="238" width="320" height="48" rx="8" fill="#fff1df"/><text x="480" y="270" font-weight="bold">20</text>
+</g>
+</svg>
