@@ -37,7 +37,7 @@ Start from zero with numbers and the four basic operations, then build the arith
 | 008 | [Decimals](lessons/008-decimals.md) | [PDF](lessons/008-decimals.pdf) | Drafted |
 | 009 | [Basic Percentages](lessons/009-basic-percentages.md) | [PDF](lessons/009-basic-percentages.pdf) | Drafted |
 | 010 | [Basic Ratios](lessons/010-basic-ratios.md) | [PDF](lessons/010-basic-ratios.pdf) | Drafted |
-| 011 | [Basic Calculations](lessons/011-basic-calculations.md) | Building | Drafted |
+| 011 | [Basic Calculations](lessons/011-basic-calculations.md) | [PDF](lessons/011-basic-calculations.pdf) | Drafted |
 | 012 | [Positive and Negative Numbers](lessons/012-positive-and-negative-numbers.md) | Not generated | Planned |
 | 013 | [BODMAS](lessons/013-bodmas.md) | Not generated | Planned |
 
