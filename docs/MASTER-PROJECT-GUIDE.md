@@ -41,7 +41,7 @@ Create its separate answer key at:
 
 `course/subjects/02-foundation-science/answer-keys/001-meaning-of-science-answer-key.md`
 
-Then update the Foundation Mathematics subject README, course status tracker, course home, and this master guide. Add useful diagrams where they improve understanding, and publish the matching illustrated PDF beside the Markdown chapter.
+Then update the Foundation Science subject README, course status tracker, course home, and this master guide. Add useful diagrams where they improve understanding, and publish the matching illustrated PDF beside the Markdown chapter.
 
 All thirteen Foundation Mathematics lessons have now been drafted, from Understanding Numbers through BODMAS. The next subject is Foundation Science; do not repeat the completed Mathematics chapters.
 
