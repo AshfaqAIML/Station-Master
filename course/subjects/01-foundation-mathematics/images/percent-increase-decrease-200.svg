@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-labelledby="t d">
+<title id="t">Percentage increase and decrease from 200</title><desc id="d">One example increases 200 by 10 percent to 220. Another decreases 200 by 20 percent to 160.</desc>
+<rect width="900" height="420" fill="#ffffff"/>
+<text x="450" y="48" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#0f172a">Start with an original amount of 200</text>
+<rect x="65" y="110" width="335" height="235" rx="18" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="232" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#1d4ed8">Increase by 10%</text>
+<rect x="115" y="195" width="220" height="48" rx="8" fill="#2563eb"/>
+<text x="225" y="227" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">200 + 20</text>
+<path d="M225 252 V285" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+<path d="M214 275 L225 288 L236 275" fill="none" stroke="#2563eb" stroke-width="4"/>
+<text x="232" y="321" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#1d4ed8">220</text>
+<rect x="500" y="110" width="335" height="235" rx="18" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+<text x="667" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#c2410c">Decrease by 20%</text>
+<rect x="550" y="195" width="220" height="48" rx="8" fill="#ea580c"/>
+<text x="660" y="227" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">200 - 40</text>
+<path d="M660 252 V285" stroke="#ea580c" stroke-width="4" stroke-linecap="round"/>
+<path d="M649 275 L660 288 L671 275" fill="none" stroke="#ea580c" stroke-width="4"/>
+<text x="667" y="321" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#c2410c">160</text>
+<text x="450" y="390" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#334155">Calculate the percentage using the original amount (200).</text>
+</svg>
