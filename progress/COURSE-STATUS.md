@@ -12,14 +12,16 @@
 - [x] Subject 01 – Foundation Mathematics created
 - [x] Lesson 001 – Understanding Numbers (drafted)
 - [x] Lesson 002 – Addition (drafted)
+- [x] Lesson 003 – Subtraction (drafted)
 - [x] Separate answer key for Lesson 001
 - [x] Separate answer key for Lesson 002
+- [x] Separate answer key for Lesson 003
 
 ## Subject inventory
 
 ### 01-foundation-mathematics – Foundation Mathematics
 - Lesson pages: 13
-- Content status: 2 drafted; 11 planned
+- Content status: 3 drafted; 10 planned
 
 ### 02-foundation-science – Foundation Science
 - Lesson pages: 9
@@ -67,15 +69,15 @@
 
 ## Immediate next task
 
-Write **Subject 01 – Foundation Mathematics – Lesson 003: Subtraction**:
+Write **Subject 01 – Foundation Mathematics – Lesson 004: Multiplication**:
 
-`course/subjects/01-foundation-mathematics/lessons/003-subtraction.md`
+`course/subjects/01-foundation-mathematics/lessons/004-multiplication.md`
 
 Create its separate answer key:
 
-`course/subjects/01-foundation-mathematics/answer-keys/003-subtraction-answer-key.md`
+`course/subjects/01-foundation-mathematics/answer-keys/004-multiplication-answer-key.md`
 
-After checking the chapter and its answer key, update the subject README, course status and master project guide. Then continue to Lesson 004 – Multiplication.
+Teach multiplication from repeated addition and equal groups. Continue with arrays, multiplication tables, the column method, carrying, multiplication by 10/100/1,000, practical examples, exercises and a chapter-end test. Verify all calculations and answers, update the subject README and progress tracker, then proceed to Lesson 005 – Division.
 
 ## Completion labels
 

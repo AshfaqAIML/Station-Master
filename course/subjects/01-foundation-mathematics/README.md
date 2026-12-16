@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Foundation  
 **Lesson pages:** 13  
-**Current content status:** 2 drafted; 11 planned.
+**Current content status:** 3 drafted; 10 planned.
 
 ## About this subject
 
@@ -24,7 +24,7 @@ Start from zero with numbers and the four basic operations, then build the arith
 |---:|---|---|
 | 001 | [Understanding Numbers](lessons/001-understanding-numbers.md) | Drafted |
 | 002 | [Addition](lessons/002-addition.md) | Drafted |
-| 003 | [Subtraction](lessons/003-subtraction.md) | Planned |
+| 003 | [Subtraction](lessons/003-subtraction.md) | Drafted |
 | 004 | [Multiplication](lessons/004-multiplication.md) | Planned |
 | 005 | [Division](lessons/005-division.md) | Planned |
 | 006 | [Multiplication Tables](lessons/006-multiplication-tables.md) | Planned |

@@ -28,8 +28,8 @@ course/
 
 - **12 subjects**
 - **110 numbered lesson/chapter pages** in the current course plan
-- **2 full foundation Mathematics lessons drafted**
-- **108 lesson pages reserved with clear planned-content notices**
+- **3 full foundation Mathematics lessons drafted**
+- **107 lesson pages reserved with clear planned-content notices**
 - Separate question-bank, mock-exam and revision areas
 
 The lesson count follows the actual course plan. Subjects do not all need the same number of lessons; chapters are not added only to reach a round number.

@@ -31,23 +31,24 @@ The project is not a collection of short notes. Each topic must be taught proper
 
 The next content task is:
 
-> **Book 1 – Foundations for Complete Beginners, Part A – Basic Mathematics, Chapter 3 – Subtraction.**
+> **Book 1 – Foundations for Complete Beginners, Part A – Basic Mathematics, Chapter 4 – Multiplication.**
 
-Create the full chapter at:
+Create the full lesson at:
 
-`course/subjects/01-foundation-mathematics/lessons/003-subtraction.md`
+`course/subjects/01-foundation-mathematics/lessons/004-multiplication.md`
 
 Create its separate answer key at:
 
-`course/subjects/01-foundation-mathematics/answer-keys/003-subtraction-answer-key.md`
+`course/subjects/01-foundation-mathematics/answer-keys/004-multiplication-answer-key.md`
 
 Then update:
 
 - `course/subjects/01-foundation-mathematics/README.md`
 - `progress/COURSE-STATUS.md`
-- This top-level `README.md` if the status or next task changes.
+- `course/README.md` if the overall lesson-status counts change.
+- This master guide if the next task or project status changes.
 
-Do not skip to Chapter 4 or start a different book just because it is listed in the roadmap. Continue the learner's sequence. The previous two Mathematics chapters are **Understanding Numbers** and **Addition**.
+The previous three Mathematics lessons are **Understanding Numbers, Addition, and Subtraction**. Do not repeat them or move to Division before Multiplication is complete.
 
 ### 0.3 Required restart procedure
 
@@ -962,22 +963,24 @@ The original 14-prompt workflow has been used as the project-generation plan:
 | Book 1 outline | Written | `course/subjects/01-foundation-mathematics/README.md` |
 | Book 1, Mathematics, Chapter 1 – Understanding Numbers | Drafted | `course/subjects/01-foundation-mathematics/lessons/001-understanding-numbers.md` |
 | Book 1, Mathematics, Chapter 2 – Addition | Drafted | `course/subjects/01-foundation-mathematics/lessons/002-addition.md` |
+| Book 1, Mathematics, Chapter 3 – Subtraction | Drafted; arithmetic checked | `course/subjects/01-foundation-mathematics/lessons/003-subtraction.md` |
 | Chapter 1 answer key | Written | `course/subjects/01-foundation-mathematics/answer-keys/001-understanding-numbers-answer-key.md` |
 | Chapter 2 answer key | Written | `course/subjects/01-foundation-mathematics/answer-keys/002-addition-answer-key.md` |
+| Chapter 3 answer key | Written; answers checked | `course/subjects/01-foundation-mathematics/answer-keys/003-subtraction-answer-key.md` |
 | Course status | Written | `progress/COURSE-STATUS.md` |
 
-“Drafted” means content exists. It does not mean every chapter has already passed a full independent educational and numerical audit.
+“Drafted” means content exists. It does not mean every chapter has already passed a full independent educational and numerical audit. The subtraction worked examples, exercise calculations and answer key were checked when drafted; a wider subject-matter and pedagogical audit is still pending.
 
 ### 12.3 Immediate next actions
 
-1. Write **Book 1, Part A, Chapter 3 – Subtraction** from absolute basics.
-2. Include taking away, difference, number-line subtraction, subtraction without borrowing, subtraction with borrowing/regrouping, subtraction across zeros, column method, checking with addition, mental subtraction, and practical word problems.
-3. Include clear solved examples at increasing difficulty and sufficient practice after each lesson.
-4. Add a chapter summary, common mistakes, and a chapter-end assessment.
-5. Create `course/subjects/01-foundation-mathematics/answer-keys/003-subtraction-answer-key.md` with fully checked answers and explanations.
-6. Update the Book 1 README and `progress/COURSE-STATUS.md`.
-7. Check that all subtraction questions and answers agree before marking the chapter verified.
-8. Only then proceed to **Chapter 4 – Multiplication**.
+1. Write **Book 1, Part A, Chapter 4 – Multiplication** from absolute basics.
+2. Begin with multiplication as repeated addition and equal groups.
+3. Teach arrays, multiplication facts, column multiplication, carrying, multiplying larger numbers, and multiplying by 10, 100, and 1,000.
+4. Include practical examples, step-by-step solved examples, exercises, common mistakes, a chapter summary, and a chapter-end assessment.
+5. Create `course/subjects/01-foundation-mathematics/answer-keys/004-multiplication-answer-key.md` with checked answers and explanations.
+6. Update the Foundation Mathematics subject README, course status tracker, and master guide.
+7. Check all calculations, links, question wording and answer keys before marking the lesson reviewed.
+8. Only then proceed to **Chapter 5 – Division**.
 
 ### 12.4 Later Book 1 sequence
 
@@ -1054,4 +1057,4 @@ Use these files alongside this README:
 
 ## Final instruction
 
-**Continue the course; do not restart the planning process.** The project setup, syllabus map, and 11-book architecture have already been drafted. The next content deliverable is **Book 1 – Foundations, Part A – Basic Mathematics, Chapter 3 – Subtraction**, followed by its separate answer key and progress updates. Keep explanations very simple, start from zero, show every step, use enough solved examples and exercises, and verify the answers before moving on.
+**Continue the course; do not restart the planning process.** The project setup, syllabus map, and 11-book architecture have already been drafted. The next content deliverable is **Book 1 – Foundations, Part A – Basic Mathematics, Chapter 4 – Multiplication**, followed by its separate answer key and progress updates. Keep explanations very simple, start from zero, show every step, use enough solved examples and exercises, and verify the answers before moving on.
