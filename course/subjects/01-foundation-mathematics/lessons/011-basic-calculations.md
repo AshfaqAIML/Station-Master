@@ -414,6 +414,15 @@ Examples:
 
 ![A number line shows that 347 is closer to 350 than 340, so it rounds to 350 to the nearest ten.](../images/calculations-rounding-estimate.svg)
 
+### Rounding to the nearest thousand
+
+The same idea works when rounding to the nearest thousand. Look at the hundreds digit:
+
+- If it is 0, 1, 2, 3 or 4, round down to the previous thousand.
+- If it is 5, 6, 7, 8 or 9, round up to the next thousand.
+
+For example, 1,987 rounds to 2,000 and 1,002 rounds to 1,000.
+
 ### Why do we estimate?
 
 Suppose a person buys an item for ₹198 and another item for ₹403.
