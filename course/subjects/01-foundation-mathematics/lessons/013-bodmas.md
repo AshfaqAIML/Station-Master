@@ -1008,7 +1008,7 @@ Remember these points:
 - Division and multiplication have equal priority. Work from left to right.
 - Addition and subtraction have equal priority. Work from left to right.
 - Do not solve an operation just because its letter appears earlier in BODMAS when it has the same priority as the operation beside it.
-- Write each new step clearly. Do not try to do everything in your head.
+- Write each new step on a new line. Do not try to do everything in your head.
 
 ## Chapter-end test
 
