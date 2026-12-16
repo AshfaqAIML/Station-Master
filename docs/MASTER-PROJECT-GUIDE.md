@@ -982,7 +982,7 @@ The original 14-prompt workflow has been used as the project-generation plan:
 | Chapter 5 answer key | Written; exercise and test calculations checked | `course/subjects/01-foundation-mathematics/answer-keys/005-division-answer-key.md` |
 | Chapter 6 answer key | Written; exercise and test calculations checked | `course/subjects/01-foundation-mathematics/answer-keys/006-multiplication-tables-answer-key.md` |
 | Chapter 6 illustrations | Four local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
-| Chapter 6 illustrated PDF | Workflow triggered; build and publication awaiting verification | `course/subjects/01-foundation-mathematics/lessons/006-multiplication-tables.pdf` |
+| Chapter 6 illustrated PDF | Generated and published by GitHub Actions; 31 pages | `course/subjects/01-foundation-mathematics/lessons/006-multiplication-tables.pdf` |
 | Chapter 5 illustrations | Five local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
 | Chapter 5 illustrated PDF | Generated and published by GitHub Actions; 26 pages | `course/subjects/01-foundation-mathematics/lessons/005-division.pdf` |
 | Chapter 4 illustrated PDF | Generated and published; 26 pages | `course/subjects/01-foundation-mathematics/lessons/004-multiplication.pdf` |
