@@ -1,6 +1,6 @@
 # Foundation English – Lesson Illustrations
 
-These original SVG diagrams are stored with the English lessons. They explain grammar, vocabulary and reading ideas visually and remain sharp when enlarged.
+These original SVG diagrams are stored with the English lessons. They explain grammar, vocabulary, reading and instruction-following ideas visually and remain sharp when enlarged.
 
 | Image | Used in | What it explains |
 |---|---|---|
@@ -29,5 +29,10 @@ These original SVG diagrams are stored with the English lessons. They explain gr
 | [Topic sentence positions](./english-main-idea-topic-sentence-positions.svg) | Lesson 005 | Shows that the main idea can appear at the beginning, middle or end. |
 | [Find the common link](./english-main-idea-find-the-common-link.svg) | Lesson 005 | Demonstrates how separate details can point to one hidden main idea. |
 | [Eliminate weak options](./english-main-idea-eliminate-wrong-options.svg) | Lesson 005 | Compares too narrow, too broad, unrelated and unsupported options. |
+| [Common command words](./english-instructions-common-command-words.svg) | Lesson 006 | Groups common task words by the action they ask the learner to perform. |
+| [Follow the order](./english-instructions-follow-order.svg) | Lesson 006 | Shows a four-step sequence from reading a form to submitting it. |
+| [Signs and notices](./english-instructions-signs-and-notices.svg) | Lesson 006 | Gives examples of public signs and the actions they communicate. |
+| [Important instruction words](./english-instructions-important-words.svg) | Lesson 006 | Highlights NOT, EXCEPT, ONLY, UNLESS, MOST and LEAST. |
+| [Exam question routine](./english-instructions-exam-question-routine.svg) | Lesson 006 | Gives a five-step routine for understanding an examination question. |
 
 The diagrams support the written explanations; they do not replace the lessons.

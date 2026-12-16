@@ -19,6 +19,10 @@
 - [x] Foundation English – Lesson 004: Reading Short Passages drafted with separate answer key
 - [x] Foundation English – Lesson 005: Finding the Main Idea drafted with separate answer key
 - [x] Five original local SVG diagrams added for Foundation English Lesson 005
+- [x] Foundation English – Lesson 006: Understanding Instructions drafted with separate answer key
+- [x] Five original local SVG diagrams added for Foundation English Lesson 006
+- [ ] Lesson 006 illustrated PDF and complete Foundation English reader PDF – build pending
+- [ ] Page-by-page visual review of the six Foundation English lesson PDFs and complete reader
 
 ## Subject inventory
 
@@ -32,7 +36,8 @@
 
 ### 03-foundation-english – Foundation English
 - Lesson pages: 6
-- Content status: 5 drafted; 1 planned
+- Content status: 6 drafted; 0 planned
+- Content sequence: complete
 
 ### 04-foundation-reasoning – Foundation Reasoning
 - Lesson pages: 5
@@ -72,9 +77,7 @@
 
 ## Immediate next task
 
-**Subject 03 – Foundation English – Lesson 006: Understanding Instructions** is next:
-
-course/subjects/03-foundation-english/lessons/006-understanding-instructions.md
+After the Lesson 006 PDF build and combined reader are verified, the next content task is **Subject 04 – Foundation Reasoning – Lesson 001**. Complete the PDF checks and visual review before moving on.
 
 ## Completion labels
 
@@ -96,4 +99,4 @@ Do not equate the number of files with the number of completed lessons.
 - [x] Foundation English Lesson 003 – Understanding Questions illustrated PDF generated and published (23 pages).
 - [x] Foundation English Lesson 004 – Reading Short Passages illustrated PDF generated and published (22 pages).
 - [x] Foundation English Lesson 005 – Finding the Main Idea illustrated PDF generated and published (23 pages).
-- [ ] A combined Foundation English reader PDF will be generated after all six Foundation English lessons contain full content.
+- [ ] Foundation English Lesson 006 – Understanding Instructions PDF and six-chapter combined reader build pending.
