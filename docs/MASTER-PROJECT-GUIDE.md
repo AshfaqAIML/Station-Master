@@ -31,19 +31,19 @@ The project is not a collection of short notes. Each topic must be taught proper
 
 The next content task is:
 
-> **Book 1 – Foundations for Complete Beginners, Part B – Basic Science, Lesson 001 – Meaning of Science.**
+> **Book 1 – Foundations for Complete Beginners, Part B – Basic Science, Lesson 002 – Physical Quantities.**
 
 Create the full lesson at:
 
-`course/subjects/02-foundation-science/lessons/001-meaning-of-science.md`
+`course/subjects/02-foundation-science/lessons/002-physical-quantities.md`
 
 Create its separate answer key at:
 
-`course/subjects/02-foundation-science/answer-keys/001-meaning-of-science-answer-key.md`
+`course/subjects/02-foundation-science/answer-keys/002-physical-quantities-answer-key.md`
 
-Then update the Foundation Science subject README, course status tracker, course home, and this master guide. Add useful diagrams where they improve understanding, and publish the matching illustrated PDF beside the Markdown chapter.
+Then update the Foundation Science subject README, course status tracker, course home and this master guide. Add useful diagrams where they improve understanding, and publish the matching illustrated PDF beside the Markdown chapter.
 
-All thirteen Foundation Mathematics lessons have now been drafted, from Understanding Numbers through BODMAS. The next subject is Foundation Science; do not repeat the completed Mathematics chapters.
+Foundation Science Lesson 001 – Meaning of Science has been drafted with its separate answer key and eight local diagrams. Its PDF is being published. Continue with Physical Quantities; do not repeat the completed Science lesson or the thirteen Foundation Mathematics lessons.
 
 ### 0.3 Required restart procedure
 
