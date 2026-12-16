@@ -63,5 +63,12 @@ These images are stored locally so the diagrams remain available with the course
 | [Adding integers with different signs](./integers-add-different-sign.svg) | Chapter 012 | Move right from −5 by 3 places to reach −2 |
 | [Subtracting integers on a number line](./integers-subtraction-move.svg) | Chapter 012 | Start at +3 and move five places left to reach −2 |
 | [Multiplication sign rules](./integers-sign-rules-multiplication.svg) | Chapter 012 | Same signs give a positive product; different signs give a negative product |
+| [BODMAS order chart](./bodmas-order-chart.svg) | Chapter 013 | Brackets, orders, division/multiplication and addition/subtraction priorities |
+| [Brackets example](./bodmas-brackets-example.svg) | Chapter 013 | Solve (6 + 2) before multiplying by 3 |
+| [Powers and roots](./bodmas-powers-example.svg) | Chapter 013 | A square power and a square-root example |
+| [Division and multiplication from left to right](./bodmas-division-multiplication.svg) | Chapter 013 | 48 ÷ 6 × 2 is solved from left to right |
+| [Addition and subtraction from left to right](./bodmas-addition-subtraction.svg) | Chapter 013 | 20 − 5 + 3 is solved from left to right |
+| [Mixed calculation worked example](./bodmas-worked-example.svg) | Chapter 013 | Multiply before adding in 8 + 3 × 4 |
+| [Nested brackets](./bodmas-nested-brackets.svg) | Chapter 013 | Solve the innermost brackets first |
 
 The diagrams are teaching aids, not replacements for the written explanation. Read the text around each image and practise the examples yourself.
