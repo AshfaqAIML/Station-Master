@@ -25,7 +25,7 @@ The course is organised in this simple order:
 - Separate answer keys when published
 - Dedicated question-bank, mock-exam and revision areas
 
-The number of lessons differs by subject because it follows the actual course plan. Five foundation Mathematics lessons currently contain full drafted material, each with a matching illustrated PDF. Other lesson pages are marked **Planned** until their teaching content is written.
+The number of lessons differs by subject because it follows the actual course plan. Six foundation Mathematics lessons currently contain full drafted material. Five matching PDFs are published; the sixth PDF is being generated. Other lesson pages are marked **Planned** until their teaching content is written.
 
 ## Course resources
 

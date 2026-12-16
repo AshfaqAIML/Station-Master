@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+<title id="title">Array with three rows and four columns</title><desc id="desc">Twelve dots are arranged in three horizontal rows and four vertical columns. Three groups of four make twelve.</desc>
+<rect width="1200" height="500" rx="28" fill="#f4f7fb"/>
+<text x="600" y="60" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#18324b">3 rows × 4 columns</text>
+<rect x="250" y="110" width="700" height="285" rx="25" fill="#ffffff" stroke="#cbd5e1" stroke-width="3"/>
+<circle cx="370" cy="175" r="29" fill="#2563eb"/><circle cx="525" cy="175" r="29" fill="#2563eb"/><circle cx="680" cy="175" r="29" fill="#2563eb"/><circle cx="835" cy="175" r="29" fill="#2563eb"/><circle cx="370" cy="270" r="29" fill="#2563eb"/><circle cx="525" cy="270" r="29" fill="#2563eb"/><circle cx="680" cy="270" r="29" fill="#2563eb"/><circle cx="835" cy="270" r="29" fill="#2563eb"/><circle cx="370" cy="365" r="29" fill="#2563eb"/><circle cx="525" cy="365" r="29" fill="#2563eb"/><circle cx="680" cy="365" r="29" fill="#2563eb"/><circle cx="835" cy="365" r="29" fill="#2563eb"/>
+<text x="600" y="455" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#166534">3 × 4 = 12 dots</text>
+</svg>

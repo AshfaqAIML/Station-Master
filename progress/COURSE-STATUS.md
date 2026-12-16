@@ -15,17 +15,19 @@
 - [x] Lesson 003 – Subtraction (drafted)
 - [x] Lesson 004 – Multiplication (drafted)
 - [x] Lesson 005 – Division (drafted)
+- [x] Lesson 006 – Multiplication Tables (drafted)
 - [x] Separate answer key for Lesson 001
 - [x] Separate answer key for Lesson 002
 - [x] Separate answer key for Lesson 003
 - [x] Separate answer key for Lesson 004
 - [x] Separate answer key for Lesson 005
+- [x] Separate answer key for Lesson 006
 
 ## Subject inventory
 
 ### 01-foundation-mathematics – Foundation Mathematics
 - Lesson pages: 13
-- Content status: 5 drafted; 8 planned
+- Content status: 6 drafted; 7 planned
 
 ### 02-foundation-science – Foundation Science
 - Lesson pages: 9
@@ -73,15 +75,15 @@
 
 ## Immediate next task
 
-Write **Subject 01 – Foundation Mathematics – Lesson 006: Multiplication Tables**:
+Write **Subject 01 – Foundation Mathematics – Lesson 007: Fractions**:
 
-`course/subjects/01-foundation-mathematics/lessons/006-multiplication-tables.md`
+`course/subjects/01-foundation-mathematics/lessons/007-fractions.md`
 
 Create its separate answer key:
 
-`course/subjects/01-foundation-mathematics/answer-keys/006-multiplication-tables-answer-key.md`
+`course/subjects/01-foundation-mathematics/answer-keys/007-fractions-answer-key.md`
 
-Teach the times tables from the beginning, using repeated addition, patterns, number relationships and easy memory methods. Focus on understanding before speed. Include tables through 12 first, then extend practice to 20 as useful; explain commutative facts and how to use known facts to find unknown ones. Add practice sets, common mistakes, a summary, and a chapter-end test. Add useful local diagrams and allow the PDF workflow to publish the matching illustrated PDF. Update all indexes and progress records before proceeding to Lesson 007 – Fractions.
+Begin with the meaning of a fraction as an equal part of a whole or a group. Explain numerator and denominator, unit and non-unit fractions, proper and improper fractions, mixed numbers, equivalent fractions, simplest form, and comparing fractions. Then teach addition, subtraction, multiplication and division of fractions in a gradual order with clear visual examples. Include everyday examples, step-by-step solutions, exercises, common mistakes, a summary and a chapter-end test. Add useful local diagrams and let the PDF workflow generate the matching illustrated chapter PDF. Update all indexes and progress records before moving to Lesson 008 – Decimals.
 
 ## Completion labels
 
@@ -100,5 +102,6 @@ Do not equate the number of files with the number of completed lessons.
 - [x] Illustrated PDFs for Lessons 001–003 generated and published by GitHub Actions (11, 12 and 25 pages respectively; PDF page structure and output files checked).
 - [x] Lesson 004 – Multiplication illustrated PDF generated and published by GitHub Actions (26 pages).
 - [x] Lesson 005 – Division illustrated PDF generated and published by GitHub Actions (26 pages).
+- [ ] Lesson 006 – Multiplication Tables illustrated PDF build and publication awaiting verification.
 - [ ] Future full lessons must have a same-name PDF beside the Markdown file.
 - [ ] A combined subject PDF will be generated automatically only after all 13 Foundation Mathematics lessons contain full content.

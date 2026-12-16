@@ -19,5 +19,9 @@ These images are stored locally so the diagrams remain available with the course
 | [Multiplication and division facts](./division-multiplication-fact-family.svg) | Chapter 005 | How multiplication and division are related |
 | [Long division](./division-long-156-by-12.svg) | Chapter 005 | Dividing 156 by 12 step by step |
 | [Division by 10, 100 and 1,000](./division-by-10-100-1000.svg) | Chapter 005 | Whole-number division using place value |
+| [Four equal groups](./tables-equal-groups-4-by-3.svg) | Chapter 006 | Four groups of three make twelve |
+| [Multiplication array](./tables-array-3-by-4.svg) | Chapter 006 | Three rows of four objects |
+| [Commutative arrays](./tables-commutative-3-by-4.svg) | Chapter 006 | Three rows of four and four rows of three have the same product |
+| [Skip-counting patterns](./tables-skip-counting-patterns.svg) | Chapter 006 | Counting in twos, fives and tens |
 
 The diagrams are teaching aids, not replacements for the written explanation. Read the text around each image and practise the examples yourself.

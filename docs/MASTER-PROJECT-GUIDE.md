@@ -31,19 +31,19 @@ The project is not a collection of short notes. Each topic must be taught proper
 
 The next content task is:
 
-> **Book 1 – Foundations for Complete Beginners, Part A – Basic Mathematics, Chapter 6 – Multiplication Tables.**
+> **Book 1 – Foundations for Complete Beginners, Part A – Basic Mathematics, Chapter 7 – Fractions.**
 
 Create the full lesson at:
 
-`course/subjects/01-foundation-mathematics/lessons/006-multiplication-tables.md`
+`course/subjects/01-foundation-mathematics/lessons/007-fractions.md`
 
 Create its separate answer key at:
 
-`course/subjects/01-foundation-mathematics/answer-keys/006-multiplication-tables-answer-key.md`
+`course/subjects/01-foundation-mathematics/answer-keys/007-fractions-answer-key.md`
 
 Then update the Foundation Mathematics subject README, course status tracker, course home, and this master guide. Add useful diagrams where they improve understanding, and publish the matching illustrated PDF beside the Markdown chapter.
 
-The previous five Mathematics lessons are **Understanding Numbers, Addition, Subtraction, Multiplication, and Division**. Do not repeat them; continue with Multiplication Tables.
+The previous six Mathematics lessons are **Understanding Numbers, Addition, Subtraction, Multiplication, Division, and Multiplication Tables**. Do not repeat them; continue with Fractions.
 
 ### 0.3 Required restart procedure
 
@@ -974,11 +974,15 @@ The original 14-prompt workflow has been used as the project-generation plan:
 | Book 1, Mathematics, Chapter 3 – Subtraction | Drafted; arithmetic checked | `course/subjects/01-foundation-mathematics/lessons/003-subtraction.md` |
 | Book 1, Mathematics, Chapter 4 – Multiplication | Drafted; worked calculations checked; full pedagogical audit pending | `course/subjects/01-foundation-mathematics/lessons/004-multiplication.md` |
 | Book 1, Mathematics, Chapter 5 – Division | Drafted; 66 exercise and word-problem calculations checked; pedagogical audit pending | `course/subjects/01-foundation-mathematics/lessons/005-division.md` |
+| Book 1, Mathematics, Chapter 6 – Multiplication Tables | Drafted; multiplication facts and 79 exercise calculations checked; pedagogical audit pending | `course/subjects/01-foundation-mathematics/lessons/006-multiplication-tables.md` |
 | Chapter 1 answer key | Written | `course/subjects/01-foundation-mathematics/answer-keys/001-understanding-numbers-answer-key.md` |
 | Chapter 2 answer key | Written | `course/subjects/01-foundation-mathematics/answer-keys/002-addition-answer-key.md` |
 | Chapter 3 answer key | Written; answers checked | `course/subjects/01-foundation-mathematics/answer-keys/003-subtraction-answer-key.md` |
 | Chapter 4 answer key | Written; exercise and test calculations checked | `course/subjects/01-foundation-mathematics/answer-keys/004-multiplication-answer-key.md` |
 | Chapter 5 answer key | Written; exercise and test calculations checked | `course/subjects/01-foundation-mathematics/answer-keys/005-division-answer-key.md` |
+| Chapter 6 answer key | Written; exercise and test calculations checked | `course/subjects/01-foundation-mathematics/answer-keys/006-multiplication-tables-answer-key.md` |
+| Chapter 6 illustrations | Four local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
+| Chapter 6 illustrated PDF | Workflow triggered; build and publication awaiting verification | `course/subjects/01-foundation-mathematics/lessons/006-multiplication-tables.pdf` |
 | Chapter 5 illustrations | Five local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
 | Chapter 5 illustrated PDF | Generated and published by GitHub Actions; 26 pages | `course/subjects/01-foundation-mathematics/lessons/005-division.pdf` |
 | Chapter 4 illustrated PDF | Generated and published; 26 pages | `course/subjects/01-foundation-mathematics/lessons/004-multiplication.pdf` |
@@ -988,22 +992,21 @@ The original 14-prompt workflow has been used as the project-generation plan:
 
 ### 12.3 Immediate next actions
 
-1. Write **Book 1, Part A, Chapter 6 – Multiplication Tables** from the beginning.
-2. Explain how tables are built from repeated addition and equal groups.
-3. Teach patterns in the 2, 5 and 10 tables, then build understanding of the other tables.
-4. Explain number relationships, commutative facts, and how known facts help find unknown facts.
-5. Include tables through 12 first, then extend practice to 20 where useful. Focus on understanding before speed.
-6. Create `course/subjects/01-foundation-mathematics/answer-keys/006-multiplication-tables-answer-key.md` with checked answers and explanations.
+1. Write **Book 1, Part A, Chapter 7 – Fractions** from absolute basics.
+2. Begin with fractions as equal parts of a whole and equal parts of a group. Use clear labelled diagrams.
+3. Explain numerator and denominator, unit and non-unit fractions, proper and improper fractions, and mixed numbers.
+4. Teach equivalent fractions, simplest form, comparing fractions, and the four operations in a careful sequence.
+5. Include everyday examples, detailed worked solutions, exercises, common mistakes, a chapter summary, and a chapter-end assessment.
+6. Create `course/subjects/01-foundation-mathematics/answer-keys/007-fractions-answer-key.md` with checked answers and explanations.
 7. Add useful local diagrams and ensure the matching illustrated PDF is generated beside the Markdown file by the PDF workflow.
 8. Update the Foundation Mathematics subject README, course index, course status tracker, and master guide.
-9. Check examples, calculations, links, question wording and answer keys before marking the lesson reviewed.
-10. Only then proceed to **Chapter 7 – Fractions**.
+9. Check calculations, equivalent forms, question wording, links and answer keys before marking the lesson reviewed.
+10. Only then proceed to **Chapter 8 – Decimals**.
 
 ### 12.4 Later Book 1 sequence
 
-After division, continue in this order:
+After multiplication tables, continue in this order:
 
-- Chapter 6 – Multiplication Tables
 - Chapter 7 – Fractions
 - Chapter 8 – Decimals
 - Chapter 9 – Basic Percentages
@@ -1072,7 +1075,7 @@ Use these files alongside this README:
 
 ## Final instruction
 
-**Continue the course; do not restart the planning process.** The project setup, syllabus map, and 11-book architecture have already been drafted. The next content deliverable is **Book 1 – Foundations, Part A – Basic Mathematics, Chapter 6 – Multiplication Tables**, followed by its separate answer key, illustrated PDF, and progress updates. Keep explanations very simple, start from zero, show every step, use enough solved examples and exercises, and verify the answers before moving on.
+**Continue the course; do not restart the planning process.** The project setup, syllabus map, and 11-book architecture have already been drafted. The next content deliverable is **Book 1 – Foundations, Part A – Basic Mathematics, Chapter 7 – Fractions**, followed by its separate answer key, illustrated PDF, and progress updates. Keep explanations very simple, start from zero, show every step, use enough solved examples and exercises, and verify the answers before moving on.
 
 ## PDF publishing requirement
 
