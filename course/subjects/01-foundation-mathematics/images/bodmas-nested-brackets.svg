@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320">
+<rect width="960" height="320" fill="#fff"/><text x="480" y="36" text-anchor="middle" font-family="Arial" font-size="25" font-weight="bold" fill="#172b4d">Solve nested brackets from the inside</text>
+<rect x="80" y="64" width="800" height="54" rx="9" fill="#e8eef8"/><text x="480" y="100" text-anchor="middle" font-family="Arial" font-size="25" fill="#172b4d">30 − [4 × (3 + 2)]</text>
+<path d="M480 121 v18" stroke="#52667a" stroke-width="3"/><path d="M480 139 l-8 -9 h16 z" fill="#52667a"/>
+<rect x="145" y="150" width="670" height="44" rx="9" fill="#e7f4ec"/><text x="480" y="180" text-anchor="middle" font-family="Arial" font-size="22" fill="#176b45">30 − [4 × 5]</text>
+<path d="M480 197 v16" stroke="#52667a" stroke-width="3"/><path d="M480 213 l-8 -9 h16 z" fill="#52667a"/>
+<rect x="205" y="223" width="550" height="42" rx="9" fill="#fff1df"/><text x="480" y="251" text-anchor="middle" font-family="Arial" font-size="22" fill="#8a520c">30 − 20</text>
+<text x="480" y="300" text-anchor="middle" font-family="Arial" font-size="23" font-weight="bold" fill="#172b4d">Answer = 10</text>
+</svg>
