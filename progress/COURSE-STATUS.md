@@ -95,7 +95,7 @@
 
 `course/subjects/02-foundation-science/lessons/002-physical-quantities.md`
 
-Lesson 001 – Meaning of Science has been drafted with eight local diagrams, a separate answer key, nine exercise sections, a final mixed-practice section and a 15-question chapter-end test. The examples, observation/inference distinction, investigation steps, fair-test variables, safety guidance and answer key have been checked for consistency.
+Lesson 001 – Meaning of Science has been drafted with eight local diagrams, a separate answer key, eight exercise sections, a final mixed-practice section and a 15-question chapter-end test. The examples, observation/inference distinction, investigation steps, fair-test variables, safety guidance and answer key have been checked for consistency.
 
 Next, explain what a physical quantity is, the difference between a quantity and its unit, and familiar examples such as length, mass, time and temperature. Start from everyday objects and avoid assuming previous Science knowledge.
 
