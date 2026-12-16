@@ -4,11 +4,15 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Foundation  
 **Lesson pages:** 9  
-**Current content status:** 0 drafted; 9 planned.
+**Current content status:** 1 drafted; 8 planned.
 
 ## About this subject
 
-Build the everyday scientific understanding and measurement skills needed before the detailed Basic Science subject.
+Build the everyday scientific understanding and measurement skills needed before the detailed Basic Science subject. The lessons begin with the meaning of Science and then introduce quantities, measurement and simple physical ideas.
+
+## Illustrated lessons
+
+- [View the local Science diagrams and image guide](./images/README.md)
 
 ## How to study
 
@@ -20,17 +24,17 @@ Build the everyday scientific understanding and measurement skills needed before
 
 ## Lesson list
 
-| No. | Lesson / chapter | Status |
+| No. | Lesson / chapter | PDF | Status |
 |---:|---|---|
-| 001 | [Meaning of Science](lessons/001-meaning-of-science.md) | Planned |
-| 002 | [Physical Quantities](lessons/002-physical-quantities.md) | Planned |
-| 003 | [Units and Measurements](lessons/003-units-and-measurements.md) | Planned |
-| 004 | [Basic Motion](lessons/004-basic-motion.md) | Planned |
-| 005 | [Force](lessons/005-force.md) | Planned |
-| 006 | [Work and Energy](lessons/006-work-and-energy.md) | Planned |
-| 007 | [Heat](lessons/007-heat.md) | Planned |
-| 008 | [Temperature](lessons/008-temperature.md) | Planned |
-| 009 | [Basic Electricity](lessons/009-basic-electricity.md) | Planned |
+| 001 | [Meaning of Science](lessons/001-meaning-of-science.md) | Pending publication | Drafted |
+| 002 | [Physical Quantities](lessons/002-physical-quantities.md) | Not generated | Planned |
+| 003 | [Units and Measurements](lessons/003-units-and-measurements.md) | Not generated | Planned |
+| 004 | [Basic Motion](lessons/004-basic-motion.md) | Not generated | Planned |
+| 005 | [Force](lessons/005-force.md) | Not generated | Planned |
+| 006 | [Work and Energy](lessons/006-work-and-energy.md) | Not generated | Planned |
+| 007 | [Heat](lessons/007-heat.md) | Not generated | Planned |
+| 008 | [Temperature](lessons/008-temperature.md) | Not generated | Planned |
+| 009 | [Basic Electricity](lessons/009-basic-electricity.md) | Not generated | Planned |
 
 ## Completion rule
 
