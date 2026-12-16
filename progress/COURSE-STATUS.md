@@ -93,9 +93,9 @@
 
 `course/subjects/02-foundation-science/lessons/001-meaning-of-science.md`
 
-Chapter 013 – BODMAS has been drafted with seven local diagrams, a separate answer key, ten exercise sections and a 15-question chapter-end test. Worked calculations, left-to-right rules, nested brackets, word problems and test answers have been checked.
+Chapter 013 – BODMAS has been drafted with seven local diagrams, a separate answer key, nine exercise sets, a final mixed-practice section and a 15-question chapter-end test. Worked calculations, left-to-right rules, nested brackets, word problems and test answers have been checked.
 
-All 13 Foundation Mathematics lessons now contain full draft content. The automated publishing workflow should generate the missing Chapter 012 and 013 PDFs and the combined Foundation Mathematics PDF. Verify those files and their page counts before treating them as published.
+All 13 Foundation Mathematics lessons now contain full draft content. GitHub Actions has generated and published all 13 illustrated chapter PDFs and the 328-page combined Foundation Mathematics reader. Chapter 012 is 23 pages and Chapter 013 is 26 pages. The builder confirmed these page counts; a separate page-by-page visual layout review is still pending.
 
 Next, begin Foundation Science with the meaning of science, using simple everyday examples and explaining observation, questions and fair testing from the beginning.
 
