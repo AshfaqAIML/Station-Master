@@ -23,5 +23,12 @@ These images are stored locally so the diagrams remain available with the course
 | [Multiplication array](./tables-array-3-by-4.svg) | Chapter 006 | Three rows of four objects |
 | [Commutative arrays](./tables-commutative-3-by-4.svg) | Chapter 006 | Three rows of four and four rows of three have the same product |
 | [Skip-counting patterns](./tables-skip-counting-patterns.svg) | Chapter 006 | Counting in twos, fives and tens |
+| [Three-fourths](./fractions-three-fourths.svg) | Chapter 007 | Three of four equal parts |
+| [Numerator and denominator](./fractions-numerator-denominator.svg) | Chapter 007 | The two parts of fraction notation |
+| [Mixed number](./fractions-mixed-number-one-half.svg) | Chapter 007 | One whole and one-half |
+| [Fractions on a number line](./fractions-number-line-fourths.svg) | Chapter 007 | Fourths between zero and one |
+| [Equivalent fractions](./fractions-equivalent-one-half.svg) | Chapter 007 | One-half and two-fourths |
+| [Fraction of a quantity](./fractions-of-a-quantity.svg) | Chapter 007 | Three-fourths of twelve |
+| [Improper and mixed fractions](./fractions-improper-and-mixed.svg) | Chapter 007 | Five-fourths and one and one-quarter |
 
 The diagrams are teaching aids, not replacements for the written explanation. Read the text around each image and practise the examples yourself.

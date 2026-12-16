@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+<title id="title">Equivalent fractions one-half and two-fourths</title><desc id="desc">The top bar is divided into two equal parts with one shaded. The bottom bar is divided into four equal parts with two shaded. The shaded lengths are equal.</desc>
+<rect width="1200" height="500" rx="28" fill="#f4f7fb"/>
+<text x="600" y="58" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#18324b">Different fractions, same amount</text>
+<text x="145" y="200" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#1d4ed8">1/2</text>
+<rect x="300" y="135" width="700" height="100" rx="8" fill="#ffffff" stroke="#18324b" stroke-width="4"/>
+<rect x="300" y="135" width="350" height="100" fill="#60a5fa"/>
+<line x1="650" y1="135" x2="650" y2="235" stroke="#18324b" stroke-width="4"/>
+<text x="145" y="360" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#166534">2/4</text>
+<rect x="300" y="295" width="700" height="100" rx="8" fill="#ffffff" stroke="#18324b" stroke-width="4"/>
+<rect x="300" y="295" width="350" height="100" fill="#86efac"/>
+<line x1="475" y1="295" x2="475" y2="395" stroke="#18324b" stroke-width="4"/><line x1="650" y1="295" x2="650" y2="395" stroke="#18324b" stroke-width="4"/><line x1="825" y1="295" x2="825" y2="395" stroke="#18324b" stroke-width="4"/>
+<text x="600" y="455" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#18324b">1/2 = 2/4</text>
+</svg>

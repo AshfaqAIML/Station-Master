@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-labelledby="title desc">
+<title id="title">Numerator and denominator in the fraction three-fourths</title><desc id="desc">The number 3 is shown above a fraction line and labelled numerator, while 4 is below the line and labelled denominator.</desc>
+<rect width="1000" height="520" rx="28" fill="#f4f7fb"/>
+<text x="500" y="58" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#18324b">The two parts of a fraction</text>
+<text x="310" y="245" text-anchor="middle" font-family="Arial,sans-serif" font-size="110" font-weight="700" fill="#1d4ed8">3</text>
+<line x1="235" y1="275" x2="385" y2="275" stroke="#18324b" stroke-width="8" stroke-linecap="round"/>
+<text x="310" y="395" text-anchor="middle" font-family="Arial,sans-serif" font-size="110" font-weight="700" fill="#166534">4</text>
+<path d="M410 215 L530 160" stroke="#1d4ed8" stroke-width="4" fill="none"/><text x="560" y="155" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#1d4ed8">Numerator</text><text x="560" y="195" font-family="Arial,sans-serif" font-size="22" fill="#526579">How many parts we count</text>
+<path d="M410 345 L530 390" stroke="#166534" stroke-width="4" fill="none"/><text x="560" y="390" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#166534">Denominator</text><text x="560" y="430" font-family="Arial,sans-serif" font-size="22" fill="#526579">How many equal parts make the whole</text>
+</svg>

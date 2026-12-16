@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+<title id="title">One and one-quarter equals five-fourths</title><desc id="desc">One complete rectangle is shown divided into four quarters and a second rectangle has one quarter shaded. This is one whole and one-quarter, or five-fourths.</desc>
+<rect width="1200" height="500" rx="28" fill="#f4f7fb"/>
+<text x="600" y="58" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#18324b">One and one-quarter = five-fourths</text>
+<text x="300" y="120" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#334155">1 whole</text>
+<rect x="110" y="150" width="380" height="150" fill="#60a5fa" stroke="#1e3a8a" stroke-width="4"/>
+<line x1="205" y1="150" x2="205" y2="300" stroke="#1e3a8a" stroke-width="4"/><line x1="300" y1="150" x2="300" y2="300" stroke="#1e3a8a" stroke-width="4"/><line x1="395" y1="150" x2="395" y2="300" stroke="#1e3a8a" stroke-width="4"/>
+<text x="870" y="120" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#334155">1/4 more</text>
+<rect x="680" y="150" width="380" height="150" fill="#ffffff" stroke="#1e3a8a" stroke-width="4"/>
+<rect x="680" y="150" width="95" height="150" fill="#60a5fa"/>
+<line x1="775" y1="150" x2="775" y2="300" stroke="#1e3a8a" stroke-width="4"/><line x1="870" y1="150" x2="870" y2="300" stroke="#1e3a8a" stroke-width="4"/><line x1="965" y1="150" x2="965" y2="300" stroke="#1e3a8a" stroke-width="4"/>
+<rect x="320" y="370" width="560" height="65" rx="18" fill="#18324b"/><text x="600" y="414" text-anchor="middle" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#ffffff">4/4 + 1/4 = 5/4 = 1 1/4</text>
+</svg>
