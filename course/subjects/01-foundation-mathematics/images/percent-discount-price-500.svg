@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="390" viewBox="0 0 860 390" role="img" aria-labelledby="t d">
+<title id="t">20 percent discount on 500 rupees</title><desc id="d">A marked price of 500 rupees has a 20 percent discount of 100 rupees, leaving a selling price of 400 rupees.</desc>
+<rect width="860" height="390" fill="#ffffff"/>
+<text x="430" y="48" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#0f172a">A 20% discount on ₹500</text>
+<g font-family="Arial, sans-serif" text-anchor="middle">
+<rect x="65" y="105" width="210" height="190" rx="18" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<text x="170" y="155" font-size="18" fill="#334155">Marked price</text><text x="170" y="220" font-size="42" font-weight="700" fill="#0f172a">₹500</text>
+<text x="305" y="210" font-size="36" fill="#64748b">−</text>
+<rect x="345" y="105" width="210" height="190" rx="18" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+<text x="450" y="155" font-size="18" fill="#9a3412">Discount (20%)</text><text x="450" y="220" font-size="42" font-weight="700" fill="#c2410c">₹100</text>
+<text x="585" y="210" font-size="36" fill="#64748b">=</text>
+<rect x="625" y="105" width="210" height="190" rx="18" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<text x="730" y="155" font-size="18" fill="#065f46">Selling price</text><text x="730" y="220" font-size="42" font-weight="700" fill="#047857">₹400</text>
+</g>
+<text x="430" y="345" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#0f172a">₹500 − ₹100 = ₹400</text>
+</svg>
