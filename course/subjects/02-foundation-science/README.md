@@ -25,7 +25,7 @@ Build the everyday scientific understanding and measurement skills needed before
 ## Lesson list
 
 | No. | Lesson / chapter | PDF | Status |
-|---:|---|---|
+|---:|---|---|---|
 | 001 | [Meaning of Science](lessons/001-meaning-of-science.md) | Pending publication | Drafted |
 | 002 | [Physical Quantities](lessons/002-physical-quantities.md) | Not generated | Planned |
 | 003 | [Units and Measurements](lessons/003-units-and-measurements.md) | Not generated | Planned |
