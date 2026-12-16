@@ -29,9 +29,11 @@ course/
 - **12 subjects**
 - **110 numbered lesson/chapter pages** in the current course plan
 - **13 Foundation Mathematics lessons drafted, each with an illustrated PDF**
-- **5 Foundation Science lessons drafted, each with an illustrated PDF; Lessons 001–005 have PDFs of 24, 29, 29, 29 and 29 pages**
+- **9 Foundation Science lessons drafted, each with an illustrated PDF; Lesson 009 – Basic Electricity is 25 pages**
 - **328-page combined Foundation Mathematics reader PDF published**
-- **92 lesson pages remain planned across the course**
+- **243-page combined Foundation Science reader PDF published**
+- **Foundation English Lesson 001 – Understanding English Sentences drafted; PDF build initiated**
+- **87 lesson pages remain planned across the course**
 - Illustrated Markdown chapters with locally stored diagrams and a matching PDF for each full chapter
 - Separate question-bank, mock-exam and revision areas
 
