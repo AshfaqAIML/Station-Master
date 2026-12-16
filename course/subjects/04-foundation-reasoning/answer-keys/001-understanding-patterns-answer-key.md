@@ -38,7 +38,7 @@ Attempt the exercises and chapter-end test before checking this file. For open q
 5. Circle. Two circles and one triangle repeat.
 6. Blue. Green and blue alternate.
 7. Large square. Large and small alternate.
-8. Down. The direction turns clockwise: left, down, right, up, then left. The next one is down.
+8. Down. The directions follow the order left, down, right, up, then left and down.
 
 ## Exercise 3 – Explain the change
 
@@ -67,7 +67,7 @@ Attempt the exercises and chapter-end test before checking this file. For open q
 1. Square. Circle and square alternate.
 2. Green. Red, green and blue repeat.
 3. Square. The repeating group is triangle, triangle, square.
-4. Left. The directions turn clockwise: up, right, down, left.
+4. Left. The directions follow up, right, down, left.
 5. Large star. Small and large alternate.
 6. Triangle. Circle, square and triangle repeat.
 
