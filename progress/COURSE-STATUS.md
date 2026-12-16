@@ -103,7 +103,7 @@ course/subjects/02-foundation-science/lessons/005-force.md
 
 Lesson 004 – Basic Motion has been drafted with eight local diagrams, a separate answer key, eight topic exercise sets, final mixed practice and a 15-question chapter-end test. It covers position, reference points, rest and motion, relative motion, distance, displacement, types of motion, uniform and non-uniform motion, average speed and distance-time tables.
 
-The illustrated PDF build for Lesson 004 has been triggered by its lesson and local image updates. Confirm the generated PDF file and page count in GitHub Actions before recording the PDF as published. The builder's page count does not replace a separate page-by-page visual review.
+The illustrated PDF for Lesson 004 has been generated and published by GitHub Actions (29 pages). The builder confirmed the output file and page count; a separate page-by-page visual layout review remains pending.
 
 Continue with force from everyday pushes and pulls, and explain how force can change movement or shape.
 
@@ -137,4 +137,5 @@ Do not equate the number of files with the number of completed lessons.
 - [x] Foundation Science Lesson 001 – Meaning of Science illustrated PDF generated and published (24 pages).
 - [x] Foundation Science Lesson 002 – Physical Quantities illustrated PDF generated and published (29 pages).
 - [x] Foundation Science Lesson 003 – Units and Measurements illustrated PDF generated and published (29 pages).
+- [x] Foundation Science Lesson 004 – Basic Motion illustrated PDF generated and published (29 pages).
 - [ ] A combined subject PDF will be generated automatically only after all 13 Foundation Mathematics lessons contain full content.

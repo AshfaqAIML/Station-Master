@@ -41,7 +41,7 @@ Create its separate answer key at:
 
 course/subjects/02-foundation-science/answer-keys/005-force-answer-key.md
 
-Lesson 004 – Basic Motion is now drafted with its own answer key and eight local diagrams. Its illustrated PDF build has been triggered by the lesson and image updates; verify the generated file and page count before marking the PDF as published. Continue with Force; do not repeat completed lessons.
+Lesson 004 – Basic Motion is now drafted with its own answer key and eight local diagrams. Its 29-page illustrated PDF has been generated and published by GitHub Actions. The builder confirmed the output file and page count; a separate page-by-page visual layout review remains pending. Continue with Force; do not repeat completed lessons.
 
 ### 0.3 Required restart procedure
 
@@ -1008,7 +1008,7 @@ The original 14-prompt workflow has been used as the project-generation plan:
 | Foundation Science Lesson 001 illustrated PDF | Generated and published by GitHub Actions; 24 pages | `course/subjects/02-foundation-science/lessons/001-meaning-of-science.pdf` |
 | Foundation Science Lesson 002 illustrated PDF | Generated and published by GitHub Actions; 29 pages | `course/subjects/02-foundation-science/lessons/002-physical-quantities.pdf` |
 | Foundation Science Lesson 003 illustrated PDF | Generated and published by GitHub Actions; 29 pages | `course/subjects/02-foundation-science/lessons/003-units-and-measurements.pdf` |
-| Foundation Science Lesson 004 illustrated PDF | Build triggered by the complete lesson and local images; verify output and page count in GitHub Actions | `course/subjects/02-foundation-science/lessons/004-basic-motion.pdf` |
+| Foundation Science Lesson 004 illustrated PDF | Generated and published by GitHub Actions; 29 pages | `course/subjects/02-foundation-science/lessons/004-basic-motion.pdf` |
 | Chapter 13 illustrations | Seven local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
 | Chapter 12 illustrated PDF | Generated and published by GitHub Actions; 23 pages | `course/subjects/01-foundation-mathematics/lessons/012-positive-and-negative-numbers.pdf` |
 | Chapter 13 illustrated PDF | Generated and published by GitHub Actions; 26 pages | `course/subjects/01-foundation-mathematics/lessons/013-bodmas.pdf` |
@@ -1035,12 +1035,11 @@ The original 14-prompt workflow has been used as the project-generation plan:
 
 ### 12.3 Immediate next actions
 
-1. Lesson 004 – Basic Motion has been drafted and published with its separate answer key and eight local SVG diagrams.
-2. Confirm the GitHub Actions PDF build for Lesson 004, verify the generated PDF file and record its page count. Do not claim a page-by-page visual review unless the PDF pages have actually been rendered and inspected.
-3. Keep Lessons 001–004 marked **Drafted** until their wider teaching and subject review is completed.
-4. Continue with **Book 1, Part B – Foundation Science, Lesson 005: Force**.
-5. Begin with everyday pushes and pulls. Explain how force can change movement or shape before introducing any formulas.
-6. Update the Foundation Science index and progress records after Lesson 005 is written.
+1. Lesson 004 – Basic Motion has been drafted and published with its separate answer key and eight local SVG diagrams. Its 29-page illustrated PDF has been generated and published by GitHub Actions.
+2. Keep Lessons 001–004 marked **Drafted** until their wider teaching and subject review is completed. The PDF builder confirmed file generation and page count; page-by-page visual inspection remains a separate pending check.
+3. Continue with **Book 1, Part B – Foundation Science, Lesson 005: Force**.
+4. Begin with everyday pushes and pulls. Explain how force can change movement or shape before introducing any formulas.
+5. Update the Foundation Science index and progress records after Lesson 005 is written.
 
 ### 12.4 Later Book 1 sequence
 
