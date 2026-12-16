@@ -37,5 +37,11 @@ These images are stored locally so the diagrams remain available with the course
 | [Rounding decimals](./decimals-rounding-guide.svg) | Chapter 008 | Choosing the next digit when rounding |
 | [Adding and subtracting decimals](./decimals-add-subtract-alignment.svg) | Chapter 008 | Lining up decimal points |
 | [Multiply and divide by 10](./decimals-multiply-divide-10.svg) | Chapter 008 | Place-value changes with 10 |
+| [100-square percentage grid](./percent-grid-25-of-100.svg) | Chapter 009 | Twenty-five shaded squares out of one hundred show 25% |
+| [Percentage, fraction and decimal equivalence](./percent-fraction-decimal-equivalence.svg) | Chapter 009 | 50% = 50/100 = 1/2 = 0.5 |
+| [Percentage of a quantity](./percent-of-quantity-20-of-150.svg) | Chapter 009 | 20% of 150 is 30 |
+| [Part as a percentage of a whole](./percent-part-of-whole-30-of-120.svg) | Chapter 009 | 30 is 25% of 120 |
+| [Percentage increase and decrease](./percent-increase-decrease-200.svg) | Chapter 009 | Increase 200 by 10%, or decrease it by 20% |
+| [Discount and selling price](./percent-discount-price-500.svg) | Chapter 009 | A 20% discount on ₹500 leaves a price of ₹400 |
 
 The diagrams are teaching aids, not replacements for the written explanation. Read the text around each image and practise the examples yourself.
