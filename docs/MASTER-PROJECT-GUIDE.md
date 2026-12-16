@@ -996,7 +996,9 @@ The original 14-prompt workflow has been used as the project-generation plan:
 | Chapter 12 answer key | Written; integer calculations, word problems and 15 test answers checked | `course/subjects/01-foundation-mathematics/answer-keys/012-positive-and-negative-numbers-answer-key.md` |
 | Chapter 13 answer key | Written; BODMAS exercises, word problems and 15 test answers checked | `course/subjects/01-foundation-mathematics/answer-keys/013-bodmas-answer-key.md` |
 | Chapter 13 illustrations | Seven local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
-| Chapter 12–13 PDFs and combined subject PDF | Awaiting confirmation from the GitHub Actions publishing workflow | `course/subjects/01-foundation-mathematics/lessons/` and `course/subjects/01-foundation-mathematics/editions/` |
+| Chapter 12 illustrated PDF | Generated and published by GitHub Actions; 23 pages | `course/subjects/01-foundation-mathematics/lessons/012-positive-and-negative-numbers.pdf` |
+| Chapter 13 illustrated PDF | Generated and published by GitHub Actions; 26 pages | `course/subjects/01-foundation-mathematics/lessons/013-bodmas.pdf` |
+| Combined Foundation Mathematics reader PDF | Generated and published by GitHub Actions; 328 pages | `course/subjects/01-foundation-mathematics/editions/01-foundation-mathematics-COMPLETE-READER.pdf` |
 | Chapter 12 illustrations | Seven local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
 | Chapter 12 illustrated PDF | Pending confirmation from the GitHub Actions publishing workflow | `course/subjects/01-foundation-mathematics/lessons/012-positive-and-negative-numbers.pdf` |
 | Chapter 11 illustrations | Six local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
@@ -1020,7 +1022,7 @@ The original 14-prompt workflow has been used as the project-generation plan:
 
 ### 12.3 Immediate next actions
 
-1. Verify the Chapter 12 and Chapter 13 illustrated PDFs and the combined Foundation Mathematics PDF after the publishing workflow finishes.
+1. The Chapter 12 and Chapter 13 illustrated PDFs and the 328-page combined Foundation Mathematics reader have been generated and published; retain their page counts in the subject index.
 2. Keep Chapters 12 and 13 marked **Drafted** until their wider teaching and subject review is completed.
 3. Begin **Book 1, Part B – Foundation Science, Lesson 001: Meaning of Science**.
 4. Teach the meaning of science, observation, questions and fair testing from the beginning, using familiar examples.
