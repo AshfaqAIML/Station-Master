@@ -99,7 +99,7 @@ Lesson 001 – Meaning of Science has been drafted with eight local diagrams, a 
 
 Next, explain what a physical quantity is, the difference between a quantity and its unit, and familiar examples such as length, mass, time and temperature. Start from everyday objects and avoid assuming previous Science knowledge.
 
-The illustrated PDF for Lesson 001 is pending confirmation from GitHub Actions. The PDF should be linked in the subject index after publication.
+The illustrated PDF for Lesson 001 has been generated and published by GitHub Actions (24 pages), and the Foundation Science subject index links to it. The PDF builder confirmed the page count; a separate page-by-page visual layout review is still pending.
 
 ## Completion labels
 
@@ -128,4 +128,5 @@ Do not equate the number of files with the number of completed lessons.
 - [x] Lesson 012 – Positive and Negative Numbers illustrated PDF generated and published (23 pages).
 - [x] Lesson 013 – BODMAS illustrated PDF generated and published (26 pages).
 - [x] Combined Foundation Mathematics reader PDF generated and published (328 pages).
+- [x] Foundation Science Lesson 001 – Meaning of Science illustrated PDF generated and published (24 pages).
 - [ ] A combined subject PDF will be generated automatically only after all 13 Foundation Mathematics lessons contain full content.
