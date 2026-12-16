@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Foundation  
 **Lesson pages:** 13  
-**Current content status:** 8 drafted; 5 planned.
+**Current content status:** 9 drafted; 4 planned.
 
 ## About this subject
 
@@ -35,7 +35,7 @@ Start from zero with numbers and the four basic operations, then build the arith
 | 006 | [Multiplication Tables](lessons/006-multiplication-tables.md) | [PDF](lessons/006-multiplication-tables.pdf) | Drafted |
 | 007 | [Fractions](lessons/007-fractions.md) | [PDF](lessons/007-fractions.pdf) | Drafted |
 | 008 | [Decimals](lessons/008-decimals.md) | [PDF](lessons/008-decimals.pdf) | Drafted |
-| 009 | [Basic Percentages](lessons/009-basic-percentages.md) | Not generated | Planned |
+| 009 | [Basic Percentages](lessons/009-basic-percentages.md) | [PDF](lessons/009-basic-percentages.pdf) | Drafted |
 | 010 | [Basic Ratios](lessons/010-basic-ratios.md) | Not generated | Planned |
 | 011 | [Basic Calculations](lessons/011-basic-calculations.md) | Not generated | Planned |
 | 012 | [Positive and Negative Numbers](lessons/012-positive-and-negative-numbers.md) | Not generated | Planned |
