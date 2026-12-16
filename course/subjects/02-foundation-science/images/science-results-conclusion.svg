@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330">
+<rect width="960" height="330" fill="#fff"/><text x="480" y="36" text-anchor="middle" font-family="Arial" font-size="26" font-weight="bold" fill="#17324d">Use results to write a conclusion</text>
+<rect x="70" y="70" width="390" height="190" rx="12" fill="#e8f0fb" stroke="#496988" stroke-width="2"/><rect x="500" y="70" width="390" height="190" rx="12" fill="#e7f4ec" stroke="#347a50" stroke-width="2"/>
+<g font-family="Arial" text-anchor="middle"><text x="265" y="109" font-size="23" font-weight="bold" fill="#17324d">Results table</text><text x="265" y="157" font-size="20" fill="#17324d">Smooth: 120, 115, 125 cm</text><text x="265" y="194" font-size="20" fill="#17324d">Rough: 75, 80, 70 cm</text><text x="265" y="232" font-size="17" fill="#496988">Measurements from three tests</text><text x="695" y="109" font-size="23" font-weight="bold" fill="#17324d">Conclusion</text><text x="695" y="162" font-size="20" fill="#176b45">The car travelled farther</text><text x="695" y="192" font-size="20" fill="#176b45">on the smooth surface</text><text x="695" y="222" font-size="20" fill="#176b45">in these tests.</text></g>
+<path d="M462 165 H493" stroke="#526579" stroke-width="4"/><path d="M493 165 l-12 -8 v16 z" fill="#526579"/>
+<text x="480" y="300" text-anchor="middle" font-family="Arial" font-size="18" fill="#526579">A conclusion must not claim more than the results show.</text>
+</svg>
