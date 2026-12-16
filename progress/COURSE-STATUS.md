@@ -5,7 +5,7 @@
 **Navigation model:** Course → Subjects → Lessons/Chapters  
 **Subjects:** 12  
 **Planned lesson pages:** 110  
-**Last updated:** 2026-12-16
+**Last updated:** 2026-12-17
 
 ## Current published lesson content
 
@@ -17,7 +17,8 @@
 - [x] Foundation English – Lesson 002: Common Vocabulary drafted with separate answer key
 - [x] Foundation English – Lesson 003: Understanding Questions drafted with separate answer key
 - [x] Foundation English – Lesson 004: Reading Short Passages drafted with separate answer key
-- [x] Five original local SVG diagrams added for Foundation English Lesson 004
+- [x] Foundation English – Lesson 005: Finding the Main Idea drafted with separate answer key
+- [x] Five original local SVG diagrams added for Foundation English Lesson 005
 
 ## Subject inventory
 
@@ -31,7 +32,7 @@
 
 ### 03-foundation-english – Foundation English
 - Lesson pages: 6
-- Content status: 4 drafted; 2 planned
+- Content status: 5 drafted; 1 planned
 
 ### 04-foundation-reasoning – Foundation Reasoning
 - Lesson pages: 5
@@ -71,9 +72,9 @@
 
 ## Immediate next task
 
-**Subject 03 – Foundation English – Lesson 005: Finding the Main Idea** is next:
+**Subject 03 – Foundation English – Lesson 006: Understanding Instructions** is next:
 
-course/subjects/03-foundation-english/lessons/005-finding-the-main-idea.md
+course/subjects/03-foundation-english/lessons/006-understanding-instructions.md
 
 ## Completion labels
 
@@ -94,4 +95,5 @@ Do not equate the number of files with the number of completed lessons.
 - [x] Foundation English Lesson 002 – Common Vocabulary illustrated PDF generated and published (27 pages).
 - [x] Foundation English Lesson 003 – Understanding Questions illustrated PDF generated and published (23 pages).
 - [x] Foundation English Lesson 004 – Reading Short Passages illustrated PDF generated and published (22 pages).
+- [ ] Foundation English Lesson 005 – Finding the Main Idea illustrated PDF build pending.
 - [ ] A combined Foundation English reader PDF will be generated after all six Foundation English lessons contain full content.

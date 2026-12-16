@@ -24,5 +24,10 @@ These original SVG diagrams are stored with the English lessons. They explain gr
 | [Question-to-detail clues](./english-reading-detail-clues.svg) | Lesson 004 | Matches common question words with the kind of information to locate. |
 | [Sequence and reference words](./english-reading-sequence-and-reference.svg) | Lesson 004 | Shows order words and how a pronoun can refer to a previously named person or thing. |
 | [Evidence, not guessing](./english-reading-evidence-not-guessing.svg) | Lesson 004 | Separates directly stated information, supported conclusions and unsupported guesses. |
+| [Topic and main idea](./english-main-idea-topic-vs-main-idea.svg) | Lesson 005 | Compares a topic name with a complete central message. |
+| [Main idea and supporting details](./english-main-idea-supporting-details.svg) | Lesson 005 | Shows how details explain or support the central message. |
+| [Topic sentence positions](./english-main-idea-topic-sentence-positions.svg) | Lesson 005 | Shows that the main idea can appear at the beginning, middle or end. |
+| [Find the common link](./english-main-idea-find-the-common-link.svg) | Lesson 005 | Demonstrates how separate details can point to one hidden main idea. |
+| [Eliminate weak options](./english-main-idea-eliminate-wrong-options.svg) | Lesson 005 | Compares too narrow, too broad, unrelated and unsupported options. |
 
 The diagrams support the written explanations; they do not replace the lessons.
