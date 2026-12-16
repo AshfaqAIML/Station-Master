@@ -99,6 +99,6 @@ Do not equate the number of files with the number of completed lessons.
 - [x] PDF generation workflow and build script added to the repository.
 - [x] Illustrated PDFs for Lessons 001–003 generated and published by GitHub Actions (11, 12 and 25 pages respectively; PDF page structure and output files checked).
 - [x] Lesson 004 – Multiplication illustrated PDF generated and published by GitHub Actions (26 pages).
-- [ ] Lesson 005 – Division illustrated PDF build and publication awaiting verification.
+- [x] Lesson 005 – Division illustrated PDF generated and published by GitHub Actions (26 pages).
 - [ ] Future full lessons must have a same-name PDF beside the Markdown file.
 - [ ] A combined subject PDF will be generated automatically only after all 13 Foundation Mathematics lessons contain full content.
