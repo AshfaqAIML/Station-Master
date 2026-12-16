@@ -40,6 +40,8 @@
 - [x] Separate answer key for Foundation Science Lesson 001
 - [x] Foundation Science – Lesson 002: Physical Quantities (drafted)
 - [x] Separate answer key for Foundation Science Lesson 002
+- [x] Foundation Science – Lesson 003: Units and Measurements (drafted)
+- [x] Separate answer key for Foundation Science Lesson 003
 
 ## Subject inventory
 
@@ -49,7 +51,7 @@
 
 ### 02-foundation-science – Foundation Science
 - Lesson pages: 9
-- Content status: 2 drafted; 7 planned
+- Content status: 3 drafted; 6 planned
 
 ### 03-foundation-english – Foundation English
 - Lesson pages: 6
@@ -93,15 +95,15 @@
 
 ## Immediate next task
 
-**Subject 02 – Foundation Science – Lesson 003: Units and Measurements** is next:
+**Subject 02 – Foundation Science – Lesson 004: Basic Motion** is next:
 
-`course/subjects/02-foundation-science/lessons/003-units-and-measurements.md`
+course/subjects/02-foundation-science/lessons/004-basic-motion.md
 
-Lesson 002 – Physical Quantities has been drafted with eight local diagrams, a separate answer key, eight topic exercises, a final mixed-practice section and a 15-question chapter-end test. It introduces physical quantities, numbers and units, standard units, length, mass, the difference between mass and weight, time, temperature, suitable instruments, measurement and estimation.
+Lesson 003 – Units and Measurements has been drafted with eight local diagrams, a separate answer key, eight topic exercise sets, final mixed practice and a 15-question chapter-end test. It covers standard units, the seven SI base units, derived units, prefixes, metric conversions, mass and time conversions, area, volume, measuring instruments, scale reading, the water meniscus, accuracy, precision and measurement errors.
 
-The illustrated PDF for Lesson 002 has been generated and published by GitHub Actions (29 pages). The PDF builder confirmed the output file and page count; a separate page-by-page visual layout review remains pending.
+The illustrated PDF build for Lesson 003 has been triggered by its lesson and local image updates. Confirm the generated file and page count in GitHub Actions before recording the PDF as published. The builder's page count does not replace a separate page-by-page visual review.
 
-Continue by teaching the unit systems and measurements from the beginning, including SI units, prefixes, instrument use and simple conversions.
+Continue with basic motion from everyday examples, starting with rest, motion and position.
 
 ## Completion labels
 

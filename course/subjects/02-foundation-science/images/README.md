@@ -20,5 +20,13 @@ These local SVG diagrams are stored with the Science lessons so they remain avai
 | [mass versus weight](./science-mass-vs-weight.svg) | Lesson 002 | Explains that mass stays the same while weight can change with gravity. |
 | [choose measurement tool](./science-choose-measurement.svg) | Lesson 002 | Matches length, mass, time duration and temperature with suitable instruments. |
 | [measurement and estimate](./science-measurement-vs-estimate.svg) | Lesson 002 | Compares a measured value with an informed approximation. |
+| [seven SI base units](./science-si-base-units.svg) | Lesson 003 | Lists the seven SI base quantities, units and symbols. |
+| [derived units](./science-derived-units.svg) | Lesson 003 | Shows how area, volume, speed and density are formed from simpler quantities. |
+| [metric prefix ladder](./science-metric-prefix-ladder.svg) | Lesson 003 | Compares kilometre, metre, centimetre and millimetre. |
+| [conversion direction](./science-conversion-direction.svg) | Lesson 003 | Shows the multiply/divide direction for common metric conversions. |
+| [measuring instruments](./science-measuring-instruments.svg) | Lesson 003 | Matches common tools with the quantities they measure. |
+| [reading a scale](./science-reading-scale.svg) | Lesson 003 | Shows why the eye should be level with the reading mark. |
+| [measuring cylinder meniscus](./science-measuring-cylinder-meniscus.svg) | Lesson 003 | Shows where to read the bottom of the water meniscus. |
+| [area and volume](./science-area-volume.svg) | Lesson 003 | Compares a flat area with three-dimensional volume. |
 
 The diagrams support the explanations; they do not replace the written lesson. Follow the safety instructions given by a teacher or supervisor for every practical activity.
