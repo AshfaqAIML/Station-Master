@@ -33,7 +33,7 @@ Build the everyday scientific understanding and measurement skills needed before
 | 005 | [Force](lessons/005-force.md) | [PDF – 30 pages](lessons/005-force.pdf) | Drafted |
 | 006 | [Work and Energy](lessons/006-work-and-energy.md) | [PDF – 26 pages](lessons/006-work-and-energy.pdf) | Drafted |
 | 007 | [Heat](lessons/007-heat.md) | [PDF – 24 pages](lessons/007-heat.pdf) | Drafted |
-| 008 | [Temperature](lessons/008-temperature.md) | [PDF](lessons/008-temperature.pdf) | Drafted |
+| 008 | [Temperature](lessons/008-temperature.md) | [PDF – 27 pages](lessons/008-temperature.pdf) | Drafted |
 | 009 | [Basic Electricity](lessons/009-basic-electricity.md) | Not generated | Planned |
 
 ## Latest lesson
