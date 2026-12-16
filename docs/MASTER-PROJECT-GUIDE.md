@@ -988,7 +988,7 @@ The original 14-prompt workflow has been used as the project-generation plan:
 | Chapter 8 answer key | Written; decimal exercise and test answers checked | `course/subjects/01-foundation-mathematics/answer-keys/008-decimals-answer-key.md` |
 | Chapter 9 answer key | Written; percentage exercise and test answers checked | `course/subjects/01-foundation-mathematics/answer-keys/009-basic-percentages-answer-key.md` |
 | Chapter 9 illustrations | Six local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
-| Chapter 9 illustrated PDF | Build triggered; publication awaits workflow verification | `course/subjects/01-foundation-mathematics/lessons/009-basic-percentages.pdf` |
+| Chapter 9 illustrated PDF | Generated and published by GitHub Actions; 28 pages | `course/subjects/01-foundation-mathematics/lessons/009-basic-percentages.pdf` |
 | Chapter 8 illustrations | Seven local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
 | Chapter 8 illustrated PDF | Generated and published by GitHub Actions; 34 pages | `course/subjects/01-foundation-mathematics/lessons/008-decimals.pdf` |
 | Chapter 7 illustrations | Seven local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
