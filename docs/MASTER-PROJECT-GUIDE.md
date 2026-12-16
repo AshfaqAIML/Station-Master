@@ -1070,7 +1070,7 @@ Use these files alongside this README:
 
 ## Final instruction
 
-**Continue the course; do not restart the planning process.** The project setup, syllabus map, and 11-book architecture have already been drafted. The next content deliverable is **Book 1 – Foundations, Part A – Basic Mathematics, Chapter 4 – Multiplication**, followed by its separate answer key and progress updates. Keep explanations very simple, start from zero, show every step, use enough solved examples and exercises, and verify the answers before moving on.
+**Continue the course; do not restart the planning process.** The project setup, syllabus map, and 11-book architecture have already been drafted. The next content deliverable is **Book 1 – Foundations, Part A – Basic Mathematics, Chapter 5 – Division**, followed by its separate answer key, illustrated PDF, and progress updates. Keep explanations very simple, start from zero, show every step, use enough solved examples and exercises, and verify the answers before moving on.
 
 ## PDF publishing requirement
 

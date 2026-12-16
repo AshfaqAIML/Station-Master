@@ -21,11 +21,11 @@ The course is organised in this simple order:
 
 - **12 subject folders**
 - **110 numbered lesson/chapter pages** in the current course plan
-- Separate Markdown file for each lesson
+- Separate Markdown file and illustrated PDF for each full lesson
 - Separate answer keys when published
 - Dedicated question-bank, mock-exam and revision areas
 
-The number of lessons differs by subject because it follows the actual course plan. Three foundation Mathematics lessons currently contain full drafted material. Other lesson pages are marked **Planned** until their teaching content is written.
+The number of lessons differs by subject because it follows the actual course plan. Four foundation Mathematics lessons currently contain full drafted material, each with a matching illustrated PDF. Other lesson pages are marked **Planned** until their teaching content is written.
 
 ## Course resources
 

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
+<title id="title">Array with three rows and four columns</title><desc id="desc">Twelve dots arranged in three rows and four columns. Counting by rows gives three groups of four. Counting by columns gives four groups of three.</desc>
+<rect width="1200" height="480" rx="26" fill="#f4f7fb"/>
+<text x="600" y="55" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#18324b">An array: rows and columns</text>
+<circle cx="430" cy="210" r="22" fill="#2563eb"/><circle cx="530" cy="210" r="22" fill="#2563eb"/><circle cx="630" cy="210" r="22" fill="#2563eb"/><circle cx="730" cy="210" r="22" fill="#2563eb"/><circle cx="430" cy="300" r="22" fill="#2563eb"/><circle cx="530" cy="300" r="22" fill="#2563eb"/><circle cx="630" cy="300" r="22" fill="#2563eb"/><circle cx="730" cy="300" r="22" fill="#2563eb"/><circle cx="430" cy="390" r="22" fill="#2563eb"/><circle cx="530" cy="390" r="22" fill="#2563eb"/><circle cx="630" cy="390" r="22" fill="#2563eb"/><circle cx="730" cy="390" r="22" fill="#2563eb"/>
+<path d="M360 180 L360 405" stroke="#0f766e" stroke-width="4" stroke-dasharray="8 8"/>
+<path d="M800 150 L800 405" stroke="#0f766e" stroke-width="4" stroke-dasharray="8 8"/>
+<text x="200" y="220" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#0f766e">3 rows</text>
+<text x="430" y="430" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#2563eb">4 columns</text>
+<rect x="850" y="145" width="290" height="235" rx="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="995" y="195" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#18324b">Count by rows</text>
+<text x="995" y="240" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" fill="#334155">4 + 4 + 4</text>
+<text x="995" y="278" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#0f766e">3 × 4 = 12</text>
+<line x1="890" y1="300" x2="1100" y2="300" stroke="#cbd5e1" stroke-width="2"/>
+<text x="995" y="340" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#18324b">Count by columns</text>
+<text x="995" y="372" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" fill="#2563eb">4 × 3 = 12</text>
+</svg>

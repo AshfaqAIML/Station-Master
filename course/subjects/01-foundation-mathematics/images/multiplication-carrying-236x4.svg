@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+<title id="title">Column multiplication with carrying: 236 times 4</title><desc id="desc">Multiply from right to left. Six times four is 24: write 4 and carry 2 tens. Three times four is 12, plus 2 is 14: write 4 and carry 1 hundred. Two times four is 8, plus 1 is 9. The answer is 944.</desc>
+<rect width="1200" height="560" rx="26" fill="#f4f7fb"/>
+<text x="600" y="55" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#18324b">Column multiplication with carrying: 236 × 4</text>
+<rect x="55" y="105" width="335" height="340" rx="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="222" y="150" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#334155">Ones column</text>
+<text x="222" y="225" text-anchor="middle" font-family="Arial,sans-serif" font-size="44" font-weight="700" fill="#18324b">6 × 4 = 24</text>
+<text x="222" y="285" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" fill="#334155">Write 4 ones.</text>
+<rect x="115" y="330" width="215" height="65" rx="15" fill="#dbeafe"/><text x="222" y="370" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#1d4ed8">Carry 2 tens</text>
+<rect x="430" y="105" width="335" height="340" rx="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="597" y="150" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#334155">Tens column</text>
+<text x="597" y="225" text-anchor="middle" font-family="Arial,sans-serif" font-size="41" font-weight="700" fill="#18324b">3 × 4 = 12</text>
+<text x="597" y="275" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" fill="#334155">12 + 2 = 14</text>
+<text x="597" y="310" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#526579">Include the 2 carried tens.</text>
+<rect x="495" y="345" width="205" height="55" rx="15" fill="#dcfce7"/><text x="597" y="382" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#166534">Write 4; carry 1</text>
+<rect x="805" y="105" width="340" height="340" rx="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="975" y="150" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#334155">Hundreds column</text>
+<text x="975" y="225" text-anchor="middle" font-family="Arial,sans-serif" font-size="41" font-weight="700" fill="#18324b">2 × 4 = 8</text>
+<text x="975" y="275" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" fill="#334155">8 + 1 = 9</text>
+<text x="975" y="310" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#526579">Include the 1 carried hundred.</text>
+<rect x="870" y="345" width="210" height="55" rx="15" fill="#dcfce7"/><text x="975" y="382" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#166534">Write 9</text>
+<rect x="285" y="475" width="630" height="60" rx="18" fill="#18324b"/><text x="600" y="515" text-anchor="middle" font-family="Arial,sans-serif" font-size="31" font-weight="700" fill="#ffffff">236 × 4 = 944</text>
+</svg>

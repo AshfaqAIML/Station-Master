@@ -1,6 +1,6 @@
 # Foundation Mathematics – Chapter Illustrations
 
-These images are stored locally so that the diagrams remain available with the course and render inside the Markdown lessons on GitHub.
+These images are stored locally so the diagrams remain available with the course and render inside the Markdown lessons and their PDFs.
 
 | Image | Used in | What it explains |
 |---|---|---|
@@ -10,5 +10,9 @@ These images are stored locally so that the diagrams remain available with the c
 | [Subtraction number line](./subtraction-number-line.svg) | Chapter 003 | Four backward steps from 9 to 5 |
 | [Regrouping 52](./subtraction-regrouping-52.svg) | Chapter 003 | Exchanging one ten for ten ones |
 | [Subtraction across zeros](./subtraction-across-zeros-500-minus-268.svg) | Chapter 003 | Regrouping 500 before subtracting 268 |
+| [Three equal groups](./multiplication-groups-3x4.svg) | Chapter 004 | Three groups of four make twelve |
+| [Multiplication array](./multiplication-array-3x4.svg) | Chapter 004 | Three rows and four columns |
+| [Multiplication with carrying](./multiplication-carrying-236x4.svg) | Chapter 004 | Carrying in 236 × 4 |
+| [Multiplying by 10, 100 and 1,000](./multiplication-by-10-100-1000.svg) | Chapter 004 | Place-value changes for whole numbers |
 
-The diagrams are teaching aids, not replacements for the written explanation. Read the text around each image and practise the worked examples yourself.
+The diagrams are teaching aids, not replacements for the written explanation. Read the text around each image and practise the examples yourself.
