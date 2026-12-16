@@ -99,7 +99,7 @@
 
 Lesson 002 – Physical Quantities has been drafted with eight local diagrams, a separate answer key, eight topic exercises, a final mixed-practice section and a 15-question chapter-end test. It introduces physical quantities, numbers and units, standard units, length, mass, the difference between mass and weight, time, temperature, suitable instruments, measurement and estimation.
 
-The illustrated PDF build for Lesson 002 has been triggered by the lesson and image updates. Confirm the generated file and page count in the latest GitHub Actions run before marking the PDF as published. The PDF builder confirms file generation and page count; a separate page-by-page visual layout review remains a distinct check.
+The illustrated PDF for Lesson 002 has been generated and published by GitHub Actions (29 pages). The PDF builder confirmed the output file and page count; a separate page-by-page visual layout review remains pending.
 
 Continue by teaching the unit systems and measurements from the beginning, including SI units, prefixes, instrument use and simple conversions.
 
@@ -131,4 +131,5 @@ Do not equate the number of files with the number of completed lessons.
 - [x] Lesson 013 – BODMAS illustrated PDF generated and published (26 pages).
 - [x] Combined Foundation Mathematics reader PDF generated and published (328 pages).
 - [x] Foundation Science Lesson 001 – Meaning of Science illustrated PDF generated and published (24 pages).
+- [x] Foundation Science Lesson 002 – Physical Quantities illustrated PDF generated and published (29 pages).
 - [ ] A combined subject PDF will be generated automatically only after all 13 Foundation Mathematics lessons contain full content.
