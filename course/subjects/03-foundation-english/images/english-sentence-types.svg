@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+<title id="title">Four common sentence types</title><desc id="desc">Four common sentence types, a beginner English learning diagram.</desc>
+<rect width="960" height="540" rx="24" fill="#f8fafc"/>
+<text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">Four common sentence types</text>
+
+<g transform="translate(60,115)"><rect width="390" height="140" rx="18" fill="#fff" stroke="#2563eb" stroke-width="4"/><text x="22" y="38" font-family="Arial" font-size="22" font-weight="700" fill="#172554">Statement</text><text x="22" y="85" font-family="Arial" font-size="23" fill="#334155">The train is here.</text><text x="350" y="100" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#172554">.</text></g>
+<g transform="translate(510,115)"><rect width="390" height="140" rx="18" fill="#fff" stroke="#0891b2" stroke-width="4"/><text x="22" y="38" font-family="Arial" font-size="22" font-weight="700" fill="#172554">Question</text><text x="22" y="85" font-family="Arial" font-size="23" fill="#334155">Where is the train?</text><text x="350" y="100" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#172554">?</text></g>
+<g transform="translate(60,295)"><rect width="390" height="140" rx="18" fill="#fff" stroke="#16a34a" stroke-width="4"/><text x="22" y="38" font-family="Arial" font-size="22" font-weight="700" fill="#172554">Command / request</text><text x="22" y="85" font-family="Arial" font-size="23" fill="#334155">Please wait here.</text><text x="350" y="100" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#172554">.</text></g>
+<g transform="translate(510,295)"><rect width="390" height="140" rx="18" fill="#fff" stroke="#d97706" stroke-width="4"/><text x="22" y="38" font-family="Arial" font-size="22" font-weight="700" fill="#172554">Exclamation</text><text x="22" y="85" font-family="Arial" font-size="23" fill="#334155">What a nice train!</text><text x="350" y="100" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#172554">!</text></g>
+<text x="480" y="500" text-anchor="middle" font-family="Arial" font-size="19" fill="#475569">Meaning and punctuation help us recognise the purpose.</text>
+</svg>

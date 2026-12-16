@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+<title id="title">Simple English word order</title><desc id="desc">Simple English word order, a beginner English learning diagram.</desc>
+<rect width="960" height="540" rx="24" fill="#f8fafc"/>
+<text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">Simple English word order</text>
+
+<g transform="translate(65,155)"><rect width="245" height="210" rx="20" fill="#dbeafe" stroke="#2563eb" stroke-width="4"/><text x="122" y="62" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#172554">Subject</text><text x="122" y="135" text-anchor="middle" font-family="Arial" font-size="30" fill="#334155">Ayesha</text></g>
+<g transform="translate(365,155)"><rect width="245" height="210" rx="20" fill="#dcfce7" stroke="#16a34a" stroke-width="4"/><text x="122" y="62" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#172554">Verb</text><text x="122" y="135" text-anchor="middle" font-family="Arial" font-size="30" fill="#334155">reads</text></g>
+<g transform="translate(665,155)"><rect width="245" height="210" rx="20" fill="#fef3c7" stroke="#d97706" stroke-width="4"/><text x="122" y="62" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#172554">Object</text><text x="122" y="135" text-anchor="middle" font-family="Arial" font-size="30" fill="#334155">a book</text></g>
+<text x="480" y="435" text-anchor="middle" font-family="Arial" font-size="27" font-weight="700" fill="#172554">Subject + Verb + Object</text>
+<text x="480" y="485" text-anchor="middle" font-family="Arial" font-size="20" fill="#475569">Ayesha reads a book.</text>
+</svg>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+<title id="title">Build a sentence step by step</title><desc id="desc">Build a sentence step by step, a beginner English learning diagram.</desc>
+<rect width="960" height="540" rx="24" fill="#f8fafc"/>
+<text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">Build a sentence step by step</text>
+
+<g transform="translate(90,105)"><rect width="780" height="76" rx="15" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/><text x="24" y="31" font-family="Arial" font-size="19" font-weight="700" fill="#334155">1. Subject</text><text x="400" y="50" text-anchor="middle" font-family="Arial" font-size="25" fill="#172554">The girl</text></g>
+<g transform="translate(90,205)"><rect width="780" height="76" rx="15" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/><text x="24" y="31" font-family="Arial" font-size="19" font-weight="700" fill="#334155">2. Add a verb</text><text x="400" y="50" text-anchor="middle" font-family="Arial" font-size="25" fill="#172554">The girl sings</text></g>
+<g transform="translate(90,305)"><rect width="780" height="76" rx="15" fill="#fef3c7" stroke="#d97706" stroke-width="3"/><text x="24" y="31" font-family="Arial" font-size="19" font-weight="700" fill="#334155">3. Add an object</text><text x="400" y="50" text-anchor="middle" font-family="Arial" font-size="25" fill="#172554">The girl sings a song</text></g>
+<g transform="translate(90,405)"><rect width="780" height="76" rx="15" fill="#f3e8ff" stroke="#9333ea" stroke-width="3"/><text x="24" y="31" font-family="Arial" font-size="19" font-weight="700" fill="#334155">4. Add information</text><text x="400" y="50" text-anchor="middle" font-family="Arial" font-size="24" fill="#172554">The girl sings a song in class.</text></g>
+</svg>

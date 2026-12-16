@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+<title id="title">Phrase and sentence</title><desc id="desc">Phrase and sentence, a beginner English learning diagram.</desc>
+<rect width="960" height="540" rx="24" fill="#f8fafc"/>
+<text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">Phrase and sentence</text>
+
+<rect x="70" y="125" width="350" height="250" rx="20" fill="#fff7ed" stroke="#ea580c" stroke-width="4"/>
+<text x="245" y="170" text-anchor="middle" font-family="Arial" font-size="26" font-weight="700" fill="#9a3412">Phrase</text>
+<text x="245" y="245" text-anchor="middle" font-family="Arial" font-size="27" fill="#334155">in the garden</text>
+<text x="245" y="310" text-anchor="middle" font-family="Arial" font-size="19" fill="#9a3412">Incomplete idea</text>
+<rect x="540" y="125" width="350" height="250" rx="20" fill="#ecfdf5" stroke="#059669" stroke-width="4"/>
+<text x="715" y="170" text-anchor="middle" font-family="Arial" font-size="26" font-weight="700" fill="#065f46">Sentence</text>
+<text x="715" y="245" text-anchor="middle" font-family="Arial" font-size="26" fill="#334155">The children play</text>
+<text x="715" y="285" text-anchor="middle" font-family="Arial" font-size="26" fill="#334155">in the garden.</text>
+<text x="715" y="340" text-anchor="middle" font-family="Arial" font-size="19" fill="#065f46">Complete message</text>
+<text x="480" y="455" text-anchor="middle" font-family="Arial" font-size="22" fill="#475569">A sentence gives a complete thought.</text>
+</svg>
