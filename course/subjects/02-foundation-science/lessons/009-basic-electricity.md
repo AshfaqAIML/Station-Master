@@ -816,3 +816,16 @@ Before moving to the next subject, make sure you can:
 Do not move forward simply because you have read the chapters. Move forward when you can solve the questions and explain the main ideas.
 
 **End of Foundation Science – Book 1, Part B.**
+
+
+---
+
+## Lesson files
+
+- [Open the separate answer key](../answer-keys/009-basic-electricity-answer-key.md)
+- [Open the Foundation Science diagrams guide](../images/README.md)
+- [Open the illustrated PDF](009-basic-electricity.pdf)
+
+**Editorial QA:** The current, voltage, resistance, Ohm's law and power formulas were checked against the worked examples and answer key. Circuit descriptions and safety guidance were checked for consistency at a beginner level. This is an AI editorial check, not an external subject-expert certification.
+
+**PDF review:** The automated build checks PDF creation and document structure. Page-by-page visual inspection remains a separate check.
