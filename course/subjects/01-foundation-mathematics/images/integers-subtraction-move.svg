@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="285" viewBox="0 0 960 285">
+<rect width="960" height="285" fill="#ffffff"/><text x="480" y="34" text-anchor="middle" font-family="Arial" font-size="25" font-weight="bold" fill="#172b4d">Subtracting on a number line: 3 − 5</text>
+<line x1="110" y1="135" x2="850" y2="135" stroke="#253858" stroke-width="4"/><path d="M850 135 l-17 -10 v20 z" fill="#253858"/><path d="M110 135 l17 -10 v20 z" fill="#253858"/>
+<g stroke="#253858" stroke-width="3"><path d="M150 122 v26 M260 122 v26 M370 114 v42 M480 122 v26 M590 122 v26 M700 122 v26 M810 122 v26"/></g>
+<g font-family="Arial" font-size="20" text-anchor="middle" fill="#172b4d"><text x="150" y="174">−3</text><text x="260" y="174">−2</text><text x="370" y="174">−1</text><text x="480" y="174">0</text><text x="590" y="174">+1</text><text x="700" y="174">+2</text><text x="810" y="174">+3</text></g>
+<path d="M810 94 H260" stroke="#b45309" stroke-width="7" stroke-linecap="round"/><path d="M260 94 l18 -12 v24 z" fill="#b45309"/><text x="535" y="76" text-anchor="middle" font-family="Arial" font-size="19" fill="#b45309">Move 5 steps left</text>
+<text x="480" y="225" text-anchor="middle" font-family="Arial" font-size="22" font-weight="bold" fill="#172b4d">Start at +3 and finish at −2</text><text x="480" y="255" text-anchor="middle" font-family="Arial" font-size="19" fill="#172b4d">3 − 5 = −2</text>
+</svg>
