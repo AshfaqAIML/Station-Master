@@ -43,7 +43,7 @@ Create its separate answer key at:
 
 Then update the Foundation Science subject README, course status tracker, course home and this master guide. Add useful diagrams where they improve understanding, and publish the matching illustrated PDF beside the Markdown chapter.
 
-Foundation Science Lesson 001 – Meaning of Science has been drafted with its separate answer key and eight local diagrams. Its PDF is being published. Continue with Physical Quantities; do not repeat the completed Science lesson or the thirteen Foundation Mathematics lessons.
+Foundation Science Lesson 001 – Meaning of Science has been drafted with its separate answer key and eight local diagrams. Its 24-page illustrated PDF has been generated and published by GitHub Actions. Continue with Physical Quantities; do not repeat the completed Science lesson or the thirteen Foundation Mathematics lessons.
 
 ### 0.3 Required restart procedure
 
@@ -998,7 +998,7 @@ The original 14-prompt workflow has been used as the project-generation plan:
 | Chapter 13 answer key | Written; BODMAS exercises, word problems and 15 test answers checked | `course/subjects/01-foundation-mathematics/answer-keys/013-bodmas-answer-key.md` |
 | Foundation Science Lesson 001 answer key | Written; exercise responses and 15 test answers checked | `course/subjects/02-foundation-science/answer-keys/001-meaning-of-science-answer-key.md` |
 | Foundation Science Lesson 001 illustrations | Eight local SVG diagrams embedded in the lesson | `course/subjects/02-foundation-science/images/` |
-| Foundation Science Lesson 001 illustrated PDF | Awaiting confirmation from GitHub Actions | `course/subjects/02-foundation-science/lessons/001-meaning-of-science.pdf` |
+| Foundation Science Lesson 001 illustrated PDF | Generated and published by GitHub Actions; 24 pages | `course/subjects/02-foundation-science/lessons/001-meaning-of-science.pdf` |
 | Chapter 13 illustrations | Seven local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
 | Chapter 12 illustrated PDF | Generated and published by GitHub Actions; 23 pages | `course/subjects/01-foundation-mathematics/lessons/012-positive-and-negative-numbers.pdf` |
 | Chapter 13 illustrated PDF | Generated and published by GitHub Actions; 26 pages | `course/subjects/01-foundation-mathematics/lessons/013-bodmas.pdf` |
@@ -1026,7 +1026,7 @@ The original 14-prompt workflow has been used as the project-generation plan:
 
 ### 12.3 Immediate next actions
 
-1. Confirm publication of the illustrated PDF for Foundation Science Lesson 001 and link it in the subject index.
+1. The 24-page illustrated PDF for Foundation Science Lesson 001 has been generated and published; its subject index link is in place.
 2. Keep Lesson 001 marked **Drafted** until its wider teaching and subject review is completed.
 3. Continue with **Book 1, Part B – Foundation Science, Lesson 002: Physical Quantities**.
 4. Explain physical quantities and units from everyday examples, beginning with length, mass, time and temperature.
