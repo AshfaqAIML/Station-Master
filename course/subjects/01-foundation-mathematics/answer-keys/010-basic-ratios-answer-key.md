@@ -64,7 +64,7 @@ There are 6 apples and 4 bananas.
 2. 3 : 5 is **less than** 4 : 5. The second terms are equal and 3 is less than 4.
 3. 1 : 2 and 2 : 4 are **equal to** each other. Dividing 2 : 4 by 2 gives 1 : 2.
 4. 2 : 3 is **less than** 3 : 4. As fractions, 2/3 = 8/12 and 3/4 = 9/12.
-5. 3 : 4 is **greater than** 3 : 5. With the same first term, four parts per comparison are fewer than five in the second term, so 3/4 > 3/5.
+5. 3 : 4 is **greater than** 3 : 5. As fractions, 3/4 = 15/20 and 3/5 = 12/20. Since 15/20 is greater than 12/20, 3 : 4 is greater.
 6. 4 : 8 and 1 : 2 are **equal to** each other. Dividing 4 : 8 by 4 gives 1 : 2.
 
 ## Exercise 7 – Divide quantities in a ratio
