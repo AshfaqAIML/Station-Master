@@ -38,12 +38,12 @@ Start from zero with numbers and the four basic operations, then build the arith
 | 009 | [Basic Percentages](lessons/009-basic-percentages.md) | [PDF](lessons/009-basic-percentages.pdf) | Drafted |
 | 010 | [Basic Ratios](lessons/010-basic-ratios.md) | [PDF](lessons/010-basic-ratios.pdf) | Drafted |
 | 011 | [Basic Calculations](lessons/011-basic-calculations.md) | [PDF](lessons/011-basic-calculations.pdf) | Drafted |
-| 012 | [Positive and Negative Numbers](lessons/012-positive-and-negative-numbers.md) | Pending publication | Drafted |
-| 013 | [BODMAS](lessons/013-bodmas.md) | Pending publication | Drafted |
+| 012 | [Positive and Negative Numbers](lessons/012-positive-and-negative-numbers.md) | [PDF – 23 pages](lessons/012-positive-and-negative-numbers.pdf) | Drafted |
+| 013 | [BODMAS](lessons/013-bodmas.md) | [PDF – 26 pages](lessons/013-bodmas.pdf) | Drafted |
 
 ## PDF publishing
 
-Every full chapter has two reader files in the same folder: the Markdown source and an illustrated PDF. The PDF is generated automatically from the Markdown and local images whenever a lesson or its illustrations change. All 13 lesson pages now contain full draft content. The publishing workflow will generate the missing chapter PDFs and a combined subject PDF; a wider subject review is still required before calling the book fully reviewed.
+Every full chapter has two reader files in the same folder: the Markdown source and an illustrated PDF. The PDF is generated automatically from the Markdown and local images whenever a lesson or its illustrations change. All 13 lesson pages now contain full draft content, and each has a matching illustrated PDF. The [combined Foundation Mathematics reader PDF](./editions/01-foundation-mathematics-COMPLETE-READER.pdf) is also published (328 pages). A wider subject review is still required before calling the book fully reviewed.
 
 ## Completion rule
 
