@@ -126,6 +126,7 @@ Pens for each student:
 | Difference | How much one amount is greater or smaller |
 | Remain | What is left |
 | Product | Answer after multiplication |
+| Quotient | Answer after division |
 | Each | Every one; may indicate equal groups |
 | In all | Complete number |
 | Share equally | Divide into equal parts |
@@ -624,7 +625,7 @@ Therefore:
 | Subtract 100 | Decrease the hundreds by 1 |
 | Multiply by 10 | Add one zero to a whole number |
 | Multiply by 100 | Add two zeros to a whole number |
-| Divide by 10 | Move digits one place to the right in place value |
+| Divide by 10 | Move the decimal point one place to the left; for example, 45 ÷ 10 = 4.5 |
 | Double a number | Multiply it by 2 |
 | Find half | Divide by 2 |
 
