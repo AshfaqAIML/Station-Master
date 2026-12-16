@@ -31,7 +31,7 @@ The project is not a collection of short notes. Each topic must be taught proper
 
 The next content task is:
 
-> **Book 1 – Foundations for Complete Beginners, Part A – Basic Mathematics, Chapter 11 – Basic Calculations.**
+> **Book 1 – Foundations for Complete Beginners, Part A – Basic Mathematics, Chapter 12 – Positive and Negative Numbers.**
 
 Create the full lesson at:
 
@@ -43,7 +43,7 @@ Create its separate answer key at:
 
 Then update the Foundation Mathematics subject README, course status tracker, course home, and this master guide. Add useful diagrams where they improve understanding, and publish the matching illustrated PDF beside the Markdown chapter.
 
-The first ten Mathematics lessons are **Understanding Numbers, Addition, Subtraction, Multiplication, Division, Multiplication Tables, Fractions, Decimals, Basic Percentages and Basic Ratios**. Do not repeat them; continue with Basic Calculations.
+The first eleven Mathematics lessons are **Understanding Numbers, Addition, Subtraction, Multiplication, Division, Multiplication Tables, Fractions, Decimals, Basic Percentages, Basic Ratios and Basic Calculations**. Do not repeat them; continue with Positive and Negative Numbers.
 
 ### 0.3 Required restart procedure
 
@@ -979,6 +979,7 @@ The original 14-prompt workflow has been used as the project-generation plan:
 | Book 1, Mathematics, Chapter 8 – Decimals | Drafted; decimal place-value, conversion, rounding, arithmetic and word-problem calculations checked; pedagogical audit pending | `course/subjects/01-foundation-mathematics/lessons/008-decimals.md` |
 | Book 1, Mathematics, Chapter 9 – Basic Percentages | Drafted; conversions, percentage calculations, increases, decreases, discounts and marks examples checked; pedagogical audit pending | `course/subjects/01-foundation-mathematics/lessons/009-basic-percentages.md` |
 | Book 1, Mathematics, Chapter 10 – Basic Ratios | Drafted; ratio simplification, equivalent ratios, comparisons, unit conversion, sharing problems and answer key calculations checked; pedagogical audit pending | `course/subjects/01-foundation-mathematics/lessons/010-basic-ratios.md` |
+| Book 1, Mathematics, Chapter 11 – Basic Calculations | Drafted; operation selection, arithmetic, estimation, mental calculation, inverse-operation checks, decimal practice and word-problem answers checked; pedagogical audit pending | `course/subjects/01-foundation-mathematics/lessons/011-basic-calculations.md` |
 | Chapter 1 answer key | Written | `course/subjects/01-foundation-mathematics/answer-keys/001-understanding-numbers-answer-key.md` |
 | Chapter 2 answer key | Written | `course/subjects/01-foundation-mathematics/answer-keys/002-addition-answer-key.md` |
 | Chapter 3 answer key | Written; answers checked | `course/subjects/01-foundation-mathematics/answer-keys/003-subtraction-answer-key.md` |
@@ -989,8 +990,11 @@ The original 14-prompt workflow has been used as the project-generation plan:
 | Chapter 8 answer key | Written; decimal exercise and test answers checked | `course/subjects/01-foundation-mathematics/answer-keys/008-decimals-answer-key.md` |
 | Chapter 9 answer key | Written; percentage exercise and test answers checked | `course/subjects/01-foundation-mathematics/answer-keys/009-basic-percentages-answer-key.md` |
 | Chapter 10 answer key | Written; ratio exercise and test answers checked | `course/subjects/01-foundation-mathematics/answer-keys/010-basic-ratios-answer-key.md` |
+| Chapter 11 answer key | Written; mixed arithmetic, estimation, word problems and test answers checked | `course/subjects/01-foundation-mathematics/answer-keys/011-basic-calculations-answer-key.md` |
+| Chapter 11 illustrations | Six local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
+| Chapter 11 illustrated PDF | Build triggered; publication awaits workflow verification | `course/subjects/01-foundation-mathematics/lessons/011-basic-calculations.pdf` |
 | Chapter 10 illustrations | Seven local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
-| Chapter 10 illustrated PDF | Build triggered; publication awaits workflow verification | `course/subjects/01-foundation-mathematics/lessons/010-basic-ratios.pdf` |
+| Chapter 10 illustrated PDF | Generated and published by GitHub Actions; 26 pages | `course/subjects/01-foundation-mathematics/lessons/010-basic-ratios.pdf` |
 | Chapter 9 illustrations | Six local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
 | Chapter 9 illustrated PDF | Generated and published by GitHub Actions; 29 pages | `course/subjects/01-foundation-mathematics/lessons/009-basic-percentages.pdf` |
 | Chapter 8 illustrations | Seven local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
@@ -1008,13 +1012,13 @@ The original 14-prompt workflow has been used as the project-generation plan:
 
 ### 12.3 Immediate next actions
 
-1. Verify that the Chapter 10 illustrated PDF has been generated and published beside its Markdown file.
-2. Confirm that all seven local Chapter 10 diagrams are included and record the generated PDF page count.
-3. Keep Chapter 10 marked **Drafted** until its wider teaching and subject review is completed.
-4. Continue with **Book 1, Part A, Chapter 11 – Basic Calculations**.
-5. Build the next lesson from simple operations and practical numerical situations, showing each step clearly.
+1. Verify that the Chapter 11 illustrated PDF has been generated and published beside its Markdown file.
+2. Confirm that all six local Chapter 11 diagrams are included and record the generated PDF page count.
+3. Keep Chapter 11 marked **Drafted** until its wider teaching and subject review is completed.
+4. Continue with **Book 1, Part A, Chapter 12 – Positive and Negative Numbers**.
+5. Teach positive and negative values from the idea of direction and position around zero, using number lines and familiar examples.
 6. Keep the same chapter structure, illustrated Markdown and PDF, exercises, separate answer key and chapter-end test.
-7. Update all course indexes and progress records after Chapter 11 is written.
+7. Update all course indexes and progress records after Chapter 12 is written.
 
 ### 12.4 Later Book 1 sequence
 
