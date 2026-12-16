@@ -805,6 +805,10 @@ Adding decimals is similar to adding whole numbers. The most important rule is:
 
 This makes sure that tenths are added to tenths and hundredths to hundredths.
 
+![Two worked columns showing addition and subtraction with decimal points in the same vertical line.](../images/decimals-add-subtract-alignment.svg)
+
+*Visual guide: align decimal points so that ones, tenths and hundredths stay in their correct columns.*
+
 ### Solved example 1 – 2.3 + 1.4
 
 Write the decimal points below each other:
