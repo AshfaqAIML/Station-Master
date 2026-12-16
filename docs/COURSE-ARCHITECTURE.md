@@ -1,5 +1,7 @@
 # Complete Course Architecture – RRB Station Master
 
+> **Reader-facing publication structure:** The learner-facing course is published under `course/subjects/`. The eleven-book model below is a curriculum-planning view; it is not the directory a reader should use to navigate lessons. Readers should start at `course/README.md`, then choose a numbered subject and follow its numbered lesson files.
+
 ## Programme objective
 
 Build a textbook-style learning programme that takes a complete beginner to Station Master examination readiness. The course moves from basic knowledge to subject learning, intermediate and examination-level practice, aptitude preparation, testing, and revision.

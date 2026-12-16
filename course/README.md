@@ -1,0 +1,91 @@
+# RRB Station Master – Complete Study Course
+
+> **Start here.** This folder is the main learner-facing course. Follow the numbered subjects and open each subject's lesson list. Begin at Subject 01, Lesson 001.
+
+## How the course is organised
+
+```text
+course/
+├── README.md                 # Course home and learning route
+├── subjects/
+│   ├── README.md             # All subjects in learning order
+│   ├── 01-subject-name/
+│   │   ├── README.md         # Subject guide and lesson links
+│   │   ├── lessons/
+│   │   │   ├── 001-lesson.md
+│   │   │   ├── 002-lesson.md
+│   │   │   └── ...
+│   │   └── answer-keys/      # Added when assessments are published
+│   └── ...
+├── question-bank/
+├── mock-exams/
+└── revision/
+```
+
+**Navigation:** Course home → Subjects → Subject README → Lesson 001 → Lesson 002 → continue in order.
+
+## Course at a glance
+
+- **12 subjects**
+- **110 numbered lesson/chapter pages** in the current course plan
+- **2 full foundation Mathematics lessons drafted**
+- **108 lesson pages reserved with clear planned-content notices**
+- Separate question-bank, mock-exam and revision areas
+
+The lesson count follows the actual course plan. Subjects do not all need the same number of lessons; chapters are not added only to reach a round number.
+
+## Subjects and learning order
+
+| No. | Subject | Lessons | Type |
+|---:|---|---:|---|
+| 01 | [Foundation Mathematics](./subjects/01-foundation-mathematics/README.md) | 13 | Foundation |
+| 02 | [Foundation Science](./subjects/02-foundation-science/README.md) | 9 | Foundation |
+| 03 | [Foundation English](./subjects/03-foundation-english/README.md) | 6 | Foundation |
+| 04 | [Foundation Reasoning](./subjects/04-foundation-reasoning/README.md) | 5 | Foundation |
+| 05 | [Mathematics – Arithmetic and Numerical Ability](./subjects/05-mathematics-arithmetic/README.md) | 8 | Core CBT Subject |
+| 06 | [Advanced Mathematics and Applications](./subjects/06-advanced-mathematics/README.md) | 10 | Core CBT Subject |
+| 07 | [Basic Science](./subjects/07-basic-science/README.md) | 12 | Core CBT Subject |
+| 08 | [Data Analysis and Interpretation](./subjects/08-data-analysis-interpretation/README.md) | 13 | Core CBT Subject |
+| 09 | [Logical Reasoning](./subjects/09-logical-reasoning/README.md) | 9 | Core CBT Subject |
+| 10 | [English Reading Comprehension](./subjects/10-reading-comprehension/README.md) | 8 | Core CBT Subject |
+| 11 | [Mental Reasoning](./subjects/11-mental-reasoning/README.md) | 5 | Core CBT Subject |
+| 12 | [Computer Based Aptitude Test (CBAT) Preparation](./subjects/12-cbat-preparation/README.md) | 12 | Separate Aptitude Stage |
+
+Open the [complete subject index](./subjects/README.md) to browse every subject.
+
+## Recommended study route
+
+1. Complete the four foundation subjects (Mathematics, Science, English and Reasoning).
+2. Study Mathematics and Advanced Mathematics.
+3. Study Basic Science.
+4. Study Data Analysis and Interpretation.
+5. Study Logical Reasoning, Reading Comprehension and Mental Reasoning.
+6. Prepare for CBAT alongside later CBT preparation, using official RRB/RDSO instructions.
+7. Practise with the question bank and mock examinations.
+8. Use revision resources for final preparation.
+
+## Lesson-status labels
+
+- **Drafted:** A lesson has meaningful instructional content but may still need review.
+- **Planned:** The file is a structured outline; full teaching content has not yet been written.
+- **Reviewed / Verified:** Use these labels only after relevant educational, calculation, answer-key and source checks are complete.
+
+Do not confuse the existence of a lesson file with completion of its teaching content.
+
+## Practice and revision
+
+- [Question bank](./question-bank/README.md)
+- [Mock examinations and tests](./mock-exams/README.md)
+- [Revision resources](./revision/README.md)
+
+## Project documentation
+
+- [Master project guide and continuation instructions](../docs/MASTER-PROJECT-GUIDE.md)
+- [Teaching and writing standards](../docs/PROJECT-STANDARDS.md)
+- [Official syllabus analysis](../docs/OFFICIAL-SYLLABUS-ANALYSIS.md)
+- [Course architecture](../docs/COURSE-ARCHITECTURE.md)
+- [Live course progress](../progress/COURSE-STATUS.md)
+
+## For readers
+
+Start with Subject 01 and follow its lesson list. The teaching language is simple English, with definitions, everyday examples, worked solutions and practice.

@@ -1,102 +1,88 @@
 # Course Status
 
 **Repository:** [`AshfaqAIML/Station-Master`](https://github.com/AshfaqAIML/Station-Master)  
-**Default branch:** `main`  
+**Reader entry point:** [`course/README.md`](../course/README.md)  
+**Navigation model:** Course → Subjects → Lessons/Chapters  
+**Subjects:** 12  
+**Planned lesson pages:** 110  
 **Last updated:** 2026-12-16
 
-## Published project foundation
+## Current published lesson content
 
-- [x] Master project README and continuation instructions
-- [x] Project standards
-- [x] Official syllabus analysis and verification caveats
-- [x] Complete 11-book course architecture
-- [x] Book 1 foundation outline
+- [x] Subject 01 – Foundation Mathematics created
+- [x] Lesson 001 – Understanding Numbers (drafted)
+- [x] Lesson 002 – Addition (drafted)
+- [x] Separate answer key for Lesson 001
+- [x] Separate answer key for Lesson 002
 
-## Book 1 – Foundations for Complete Beginners
+## Subject inventory
 
-### Part A – Basic Mathematics
+### 01-foundation-mathematics – Foundation Mathematics
+- Lesson pages: 13
+- Content status: 2 drafted; 11 planned
 
-- [x] Chapter 1 – Understanding Numbers (draft published)
-- [x] Chapter 2 – Addition (draft published)
-- [ ] Chapter 3 – Subtraction
-- [ ] Chapter 4 – Multiplication
-- [ ] Chapter 5 – Division
-- [ ] Chapter 6 – Multiplication Tables
-- [ ] Chapter 7 – Fractions
-- [ ] Chapter 8 – Decimals
-- [ ] Chapter 9 – Basic Percentages
-- [ ] Chapter 10 – Basic Ratios
-- [ ] Chapter 11 – Basic Calculations
-- [ ] Chapter 12 – Positive and Negative Numbers
-- [ ] Chapter 13 – BODMAS
+### 02-foundation-science – Foundation Science
+- Lesson pages: 9
+- Content status: 0 drafted; 9 planned
 
-### Other parts of Book 1
+### 03-foundation-english – Foundation English
+- Lesson pages: 6
+- Content status: 0 drafted; 6 planned
 
-- [ ] Part B – Basic Science
-- [ ] Part C – Basic English
-- [ ] Part D – Basic Reasoning
+### 04-foundation-reasoning – Foundation Reasoning
+- Lesson pages: 5
+- Content status: 0 drafted; 5 planned
 
-## Assessments published
+### 05-mathematics-arithmetic – Mathematics – Arithmetic and Numerical Ability
+- Lesson pages: 8
+- Content status: 0 drafted; 8 planned
 
-- [x] Chapter 1 separate answer key
-- [x] Chapter 2 separate answer key
-- [ ] Chapter 3 onwards – separate answer keys to be created with each chapter
-- [ ] Foundation book test
+### 06-advanced-mathematics – Advanced Mathematics and Applications
+- Lesson pages: 10
+- Content status: 0 drafted; 10 planned
 
-## Books 2–11
+### 07-basic-science – Basic Science
+- Lesson pages: 12
+- Content status: 0 drafted; 12 planned
 
-- [ ] Book 2 – Mathematics: Arithmetic and Numerical Ability
-- [ ] Book 3 – Advanced Mathematics and Mathematical Applications
-- [ ] Book 4 – Complete Basic Science
-- [ ] Book 5 – Data Analysis and Interpretation
-- [ ] Book 6 – Logical Reasoning and Reading Comprehension
-- [ ] Book 7 – Mental Reasoning
-- [ ] Book 8 – CBAT Preparation
-- [ ] Book 9 – Topic-Wise Question Bank
-- [ ] Book 10 – Tests and Mock Examinations
-- [ ] Book 11 – Final Revision and Examination Handbook
+### 08-data-analysis-interpretation – Data Analysis and Interpretation
+- Lesson pages: 13
+- Content status: 0 drafted; 13 planned
 
-## Quality and syllabus verification still required
+### 09-logical-reasoning – Logical Reasoning
+- Lesson pages: 9
+- Content status: 0 drafted; 9 planned
 
-- [ ] Recheck the current official RRB notification and all applicable corrigenda.
-- [ ] Verify the examination structure, marking scheme, selection stages and syllabus from primary official sources before final publication.
-- [ ] Recheck CBAT requirements against current RDSO material.
-- [ ] Independently audit all explanations, calculations, question wording and answer keys.
-- [ ] Complete chapter-by-chapter, book-by-book and final syllabus audits.
+### 10-reading-comprehension – English Reading Comprehension
+- Lesson pages: 8
+- Content status: 0 drafted; 8 planned
+
+### 11-mental-reasoning – Mental Reasoning
+- Lesson pages: 5
+- Content status: 0 drafted; 5 planned
+
+### 12-cbat-preparation – Computer Based Aptitude Test (CBAT) Preparation
+- Lesson pages: 12
+- Content status: 0 drafted; 12 planned
 
 ## Immediate next task
 
-Write **Book 1 – Part A – Basic Mathematics – Chapter 3: Subtraction** at:
+Write **Subject 01 – Foundation Mathematics – Lesson 003: Subtraction**:
 
-`books/book-01-foundations/mathematics/chapter-03-subtraction.md`
+`course/subjects/01-foundation-mathematics/lessons/003-subtraction.md`
 
-Create the separate answer key at:
+Create its separate answer key:
 
-`tests/book-01/chapter-03-answer-key.md`
+`course/subjects/01-foundation-mathematics/answer-keys/003-subtraction-answer-key.md`
 
-The chapter must start from absolute basics and cover:
+After checking the chapter and its answer key, update the subject README, course status and master project guide. Then continue to Lesson 004 – Multiplication.
 
-1. Meaning of subtraction and the minus sign.
-2. Taking away and finding the difference.
-3. Counting backwards and number-line subtraction.
-4. Subtraction without borrowing.
-5. Subtraction with borrowing/regrouping.
-6. Subtraction across zeros.
-7. Column method with correct place-value alignment.
-8. Checking subtraction using addition.
-9. Mental subtraction methods.
-10. Practical word problems.
+## Completion labels
 
-Include learning objectives, prerequisites, simple explanations, defined terms, step-by-step solved examples, practice exercises, common mistakes, chapter summary and a chapter-end test. Verify every answer before updating this tracker.
-
-After Chapter 3 is reviewed and checked, continue to **Chapter 4 – Multiplication**.
-
-## Status rules
-
-- **Planned:** Not yet written.
-- **Drafted:** Main content exists but has not passed all quality checks.
-- **Reviewed:** Explanations and structure have been checked.
+- **Planned:** The page exists as a lesson outline; full teaching content is not written.
+- **Drafted:** Full lesson content exists but needs review.
+- **Reviewed:** Teaching explanations and structure have been checked.
 - **Verified:** Calculations, answer keys and sources have been checked as applicable.
-- **Published:** The work is confirmed on the remote GitHub branch.
+- **Published:** The content is confirmed in the remote GitHub branch.
 
-Do not mark a chapter complete or verified merely because a draft has been generated.
+Do not equate the number of files with the number of completed lessons.
