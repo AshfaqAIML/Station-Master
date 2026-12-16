@@ -4,7 +4,7 @@ This directory contains the learner-facing subject folders. Open a subject, then
 
 | Subject | Lesson pages | Content status | Type |
 |---|---:|---|---|
-| [Foundation Mathematics](./01-foundation-mathematics/README.md) | 13 | 11 drafted; 2 planned | Foundation |
+| [Foundation Mathematics](./01-foundation-mathematics/README.md) | 13 | 12 drafted; 1 planned | Foundation |
 | [Foundation Science](./02-foundation-science/README.md) | 9 | 0 drafted; 9 planned | Foundation |
 | [Foundation English](./03-foundation-english/README.md) | 6 | 0 drafted; 6 planned | Foundation |
 | [Foundation Reasoning](./04-foundation-reasoning/README.md) | 5 | 0 drafted; 5 planned | Foundation |
