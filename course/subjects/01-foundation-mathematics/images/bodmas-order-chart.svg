@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="390" viewBox="0 0 960 390">
+<rect width="960" height="390" fill="#fff"/><text x="480" y="35" text-anchor="middle" font-family="Arial" font-size="26" font-weight="bold" fill="#172b4d">The order of operations</text>
+<g font-family="Arial" text-anchor="middle">
+<rect x="190" y="58" width="580" height="48" rx="10" fill="#e8eef8" stroke="#4a6385" stroke-width="2"/><text x="480" y="90" font-size="23" font-weight="bold" fill="#172b4d">B – Brackets</text>
+<path d="M480 108 v15" stroke="#52667a" stroke-width="3"/><path d="M480 123 l-8 -9 h16 z" fill="#52667a"/>
+<rect x="190" y="132" width="580" height="48" rx="10" fill="#e8eef8" stroke="#4a6385" stroke-width="2"/><text x="480" y="164" font-size="23" font-weight="bold" fill="#172b4d">O – Orders (powers and roots)</text>
+<path d="M480 182 v15" stroke="#52667a" stroke-width="3"/><path d="M480 197 l-8 -9 h16 z" fill="#52667a"/>
+<rect x="190" y="206" width="580" height="56" rx="10" fill="#e7f4ec" stroke="#347a50" stroke-width="2"/><text x="480" y="241" font-size="22" font-weight="bold" fill="#176b45">D and M – Same priority; left to right</text>
+<path d="M480 264 v15" stroke="#52667a" stroke-width="3"/><path d="M480 279 l-8 -9 h16 z" fill="#52667a"/>
+<rect x="190" y="288" width="580" height="56" rx="10" fill="#fff1df" stroke="#b7791f" stroke-width="2"/><text x="480" y="323" font-size="22" font-weight="bold" fill="#8a520c">A and S – Same priority; left to right</text>
+</g>
+<text x="480" y="372" text-anchor="middle" font-family="Arial" font-size="18" fill="#52667a">Do not give D priority over M, or A priority over S.</text>
+</svg>
