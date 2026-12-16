@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="275" viewBox="0 0 960 275">
 <rect width="960" height="275" fill="#ffffff"/><text x="480" y="34" text-anchor="middle" font-family="Arial" font-size="25" font-weight="bold" fill="#172b4d">Adding numbers with different signs</text>
 <line x1="110" y1="133" x2="850" y2="133" stroke="#253858" stroke-width="4"/><path d="M850 133 l-17 -10 v20 z" fill="#253858"/><path d="M110 133 l17 -10 v20 z" fill="#253858"/>
-<g stroke="#253858" stroke-width="3"><path d="M220 120 v26 M330 120 v26 M440 112 v42 M550 120 v26 M660 120 v26 M770 120 v26"/></g>
-<g font-family="Arial" font-size="20" text-anchor="middle" fill="#172b4d"><text x="220" y="170">−3</text><text x="330" y="170">−2</text><text x="440" y="170">−1</text><text x="550" y="170">0</text><text x="660" y="170">+1</text><text x="770" y="170">+2</text></g>
-<path d="M220 94 H550" stroke="#176b45" stroke-width="7" stroke-linecap="round"/><path d="M550 94 l-18 -11 v22 z" fill="#176b45"/>
-<text x="385" y="77" text-anchor="middle" font-family="Arial" font-size="18" fill="#176b45">Move 3 steps right from −5</text>
+<g stroke="#253858" stroke-width="3"><path d="M110 120 v26 M233 120 v26 M356 120 v26 M479 112 v42 M602 120 v26 M725 120 v26 M848 120 v26"/></g>
+<g font-family="Arial" font-size="20" text-anchor="middle" fill="#172b4d"><text x="110" y="170">−5</text><text x="233" y="170">−4</text><text x="356" y="170">−3</text><text x="479" y="170">−2</text><text x="602" y="170">−1</text><text x="725" y="170">0</text><text x="848" y="170">+1</text></g>
+<path d="M110 94 H479" stroke="#176b45" stroke-width="7" stroke-linecap="round"/><path d="M479 94 l-18 -11 v22 z" fill="#176b45"/>
+<text x="295" y="77" text-anchor="middle" font-family="Arial" font-size="18" fill="#176b45">Move 3 steps right from −5</text>
 <text x="480" y="222" text-anchor="middle" font-family="Arial" font-size="22" font-weight="bold" fill="#172b4d">−5 + 3 = −2</text><text x="480" y="252" text-anchor="middle" font-family="Arial" font-size="18" fill="#172b4d">The negative distance is greater, so the final answer is negative.</text>
 </svg>
