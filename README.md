@@ -25,7 +25,7 @@ The course is organised in this simple order:
 - Separate answer keys when published
 - Dedicated question-bank, mock-exam and revision areas
 
-The number of lessons differs by subject because it follows the actual course plan. All 13 Foundation Mathematics lessons now contain full drafted material, each with an illustrated PDF. The 328-page combined Foundation Mathematics reader is published. All nine Foundation Science lessons have been drafted, with individual illustrated PDFs and a 243-page combined reader. Foundation English Lesson 001 – Understanding English Sentences has now been drafted. The remaining 87 lesson pages are **Planned** until their teaching content is written.
+The number of lessons differs by subject because it follows the actual course plan. All 13 Foundation Mathematics lessons now contain full drafted material, each with an illustrated PDF. The 328-page combined Foundation Mathematics reader is published. All nine Foundation Science lessons have been drafted, with individual illustrated PDFs and a 244-page combined reader. Foundation English Lesson 001 – Understanding English Sentences has now been drafted. The remaining 87 lesson pages are **Planned** until their teaching content is written.
 
 ## Course resources
 
