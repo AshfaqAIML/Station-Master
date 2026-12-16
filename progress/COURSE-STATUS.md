@@ -109,6 +109,6 @@ Do not equate the number of files with the number of completed lessons.
 - [x] Lesson 006 – Multiplication Tables illustrated PDF generated and published by GitHub Actions (31 pages).
 - [x] Lesson 007 – Fractions illustrated PDF generated and published by GitHub Actions (31 pages).
 - [x] Lesson 008 – Decimals illustrated PDF generated and published by GitHub Actions (34 pages).
-- [x] Lesson 009 – Basic Percentages illustrated PDF generated and published by GitHub Actions (28 pages).
+- [x] Lesson 009 – Basic Percentages illustrated PDF generated and published by GitHub Actions (29 pages).
 - [ ] Future full lessons must have a same-name PDF beside the Markdown file.
 - [ ] A combined subject PDF will be generated automatically only after all 13 Foundation Mathematics lessons contain full content.
