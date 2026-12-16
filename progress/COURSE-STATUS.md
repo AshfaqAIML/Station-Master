@@ -115,7 +115,7 @@ course/subjects/03-foundation-english/lessons/002-common-vocabulary.md
 
 Lesson 005 – Force has been drafted with eight local diagrams, a separate answer key, eight topic exercise sets, final mixed practice and a 15-question chapter-end test. It introduces pushes and pulls, effects of force, force arrows, contact and non-contact forces, friction, air resistance, balanced and unbalanced forces, simple resultant force, gravity, magnetic and electrostatic forces, and measurement of force.
 
-The illustrated PDF for Lesson 005 has been generated and published by GitHub Actions (29 pages). The workflow confirmed the output file and page count, and the PDF signature was verified. A separate page-by-page visual layout review remains pending.
+The illustrated PDF for Lesson 005 has been generated and published by GitHub Actions (30 pages). The workflow confirmed the output file and page count, and the PDF signature was verified. A separate page-by-page visual layout review remains pending.
 
 ## Completion labels
 
@@ -154,5 +154,6 @@ Do not equate the number of files with the number of completed lessons.
 - [x] Foundation Science Lesson 008 – Temperature illustrated PDF generated and published (27 pages).
 - [x] Foundation Science Lesson 009 – Basic Electricity illustrated PDF generated and published (26 pages).
 - [x] All nine Foundation Science chapter PDFs and the 244-page combined Foundation Science reader have been generated and published.
+- [x] Foundation English Lesson 001 – Understanding English Sentences illustrated PDF generated and published (24 pages).
 - [ ] A combined Foundation English reader PDF will be generated only after all six Foundation English lessons contain full content.
 - [ ] A combined subject PDF will be generated automatically only after all 13 Foundation Mathematics lessons contain full content.
