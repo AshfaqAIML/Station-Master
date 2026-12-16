@@ -992,7 +992,7 @@ The original 14-prompt workflow has been used as the project-generation plan:
 | Chapter 10 answer key | Written; ratio exercise and test answers checked | `course/subjects/01-foundation-mathematics/answer-keys/010-basic-ratios-answer-key.md` |
 | Chapter 11 answer key | Written; mixed arithmetic, estimation, word problems and test answers checked | `course/subjects/01-foundation-mathematics/answer-keys/011-basic-calculations-answer-key.md` |
 | Chapter 11 illustrations | Six local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
-| Chapter 11 illustrated PDF | Build triggered; publication awaits workflow verification | `course/subjects/01-foundation-mathematics/lessons/011-basic-calculations.pdf` |
+| Chapter 11 illustrated PDF | Generated and published by GitHub Actions; 28 pages | `course/subjects/01-foundation-mathematics/lessons/011-basic-calculations.pdf` |
 | Chapter 10 illustrations | Seven local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
 | Chapter 10 illustrated PDF | Generated and published by GitHub Actions; 26 pages | `course/subjects/01-foundation-mathematics/lessons/010-basic-ratios.pdf` |
 | Chapter 9 illustrations | Six local SVG diagrams embedded in the chapter | `course/subjects/01-foundation-mathematics/images/` |
@@ -1012,13 +1012,12 @@ The original 14-prompt workflow has been used as the project-generation plan:
 
 ### 12.3 Immediate next actions
 
-1. Verify that the Chapter 11 illustrated PDF has been generated and published beside its Markdown file.
-2. Confirm that all six local Chapter 11 diagrams are included and record the generated PDF page count.
-3. Keep Chapter 11 marked **Drafted** until its wider teaching and subject review is completed.
-4. Continue with **Book 1, Part A, Chapter 12 – Positive and Negative Numbers**.
-5. Teach positive and negative values from the idea of direction and position around zero, using number lines and familiar examples.
-6. Keep the same chapter structure, illustrated Markdown and PDF, exercises, separate answer key and chapter-end test.
-7. Update all course indexes and progress records after Chapter 12 is written.
+1. Confirm that the Chapter 11 lesson, six local diagrams, separate answer key and 28-page illustrated PDF are present in the remote repository.
+2. Keep Chapter 11 marked **Drafted** until its wider teaching and subject review is completed.
+3. Continue with **Book 1, Part A, Chapter 12 – Positive and Negative Numbers**.
+4. Teach positive and negative values from the idea of direction and position around zero, using number lines and familiar examples.
+5. Keep the same chapter structure, illustrated Markdown and PDF, exercises, separate answer key and chapter-end test.
+6. Update all course indexes and progress records after Chapter 12 is written.
 
 ### 12.4 Later Book 1 sequence
 
