@@ -56,5 +56,12 @@ These images are stored locally so the diagrams remain available with the course
 | [Checking with opposite operations](./calculations-inverse-check.svg) | Chapter 011 | Addition/subtraction and multiplication/division check one another |
 | [Mental multiplication by splitting](./calculations-multiply-split-23x4.svg) | Chapter 011 | Find 23 × 4 by calculating 20 × 4 and 3 × 4 |
 | [Equal sharing in division](./calculations-division-sharing-24-6.svg) | Chapter 011 | Share 24 objects among six groups to get four in each group |
+| [Integer number line](./integers-number-line.svg) | Chapter 012 | Negative integers are left of zero and positive integers are right of zero |
+| [Temperature above and below zero](./integers-temperature-example.svg) | Chapter 012 | Positive and negative temperatures around zero |
+| [Opposite numbers and absolute value](./integers-opposites-absolute-value.svg) | Chapter 012 | Opposites have equal distance from zero; absolute value is distance |
+| [Adding integers with the same sign](./integers-add-same-sign.svg) | Chapter 012 | Number-line movement for adding two positive or two negative integers |
+| [Adding integers with different signs](./integers-add-different-sign.svg) | Chapter 012 | Move right from −5 by 3 places to reach −2 |
+| [Subtracting integers on a number line](./integers-subtraction-move.svg) | Chapter 012 | Start at +3 and move five places left to reach −2 |
+| [Multiplication sign rules](./integers-sign-rules-multiplication.svg) | Chapter 012 | Same signs give a positive product; different signs give a negative product |
 
 The diagrams are teaching aids, not replacements for the written explanation. Read the text around each image and practise the examples yourself.
