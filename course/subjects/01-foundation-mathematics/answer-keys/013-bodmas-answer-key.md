@@ -122,6 +122,8 @@ Remember: addition and subtraction have equal priority. Work from left to right.
    = 15 + 4  
    = **19**.
 
+7. −5 + 2 × 6 = −5 + 12 = **7**. Multiply first, then add the positive and negative integers.
+
 ## Chapter-end test – Correct answers and explanations
 
 | Question | Correct option | Answer | Explanation |
