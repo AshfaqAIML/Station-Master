@@ -58,6 +58,8 @@
 - [x] Separate answer key for Foundation English Lesson 001
 - [x] Foundation English – Lesson 002: Common Vocabulary (drafted)
 - [x] Separate answer key for Foundation English Lesson 002
+- [x] Foundation English – Lesson 003: Understanding Questions (drafted)
+- [x] Separate answer key for Foundation English Lesson 003
 - [x] Foundation English Lesson 002 – Common Vocabulary illustrated PDF generated and published (27 pages).
 
 ## Subject inventory
@@ -72,7 +74,7 @@
 
 ### 03-foundation-english – Foundation English
 - Lesson pages: 6
-- Content status: 2 drafted; 4 planned
+- Content status: 3 drafted; 3 planned
 
 ### 04-foundation-reasoning – Foundation Reasoning
 - Lesson pages: 5
@@ -112,9 +114,9 @@
 
 ## Immediate next task
 
-**Subject 03 – Foundation English – Lesson 003: Understanding Questions** is next:
+**Subject 03 – Foundation English – Lesson 004: Reading Short Passages** is next:
 
-course/subjects/03-foundation-english/lessons/003-understanding-questions.md
+course/subjects/03-foundation-english/lessons/004-reading-short-passages.md
 
 Lesson 005 – Force has been drafted with eight local diagrams, a separate answer key, eight topic exercise sets, final mixed practice and a 15-question chapter-end test. It introduces pushes and pulls, effects of force, force arrows, contact and non-contact forces, friction, air resistance, balanced and unbalanced forces, simple resultant force, gravity, magnetic and electrostatic forces, and measurement of force.
 

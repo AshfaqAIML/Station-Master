@@ -6,7 +6,7 @@ This directory contains the learner-facing subject folders. Open a subject, then
 |---|---:|---|---|
 | [Foundation Mathematics](./01-foundation-mathematics/README.md) | 13 | 13 drafted; 0 planned | Foundation |
 | [Foundation Science](./02-foundation-science/README.md) | 9 | 9 drafted; 0 planned | Foundation |
-| [Foundation English](./03-foundation-english/README.md) | 6 | 2 drafted; 4 planned | Foundation |
+| [Foundation English](./03-foundation-english/README.md) | 6 | 3 drafted; 3 planned | Foundation |
 | [Foundation Reasoning](./04-foundation-reasoning/README.md) | 5 | 0 drafted; 5 planned | Foundation |
 | [Mathematics – Arithmetic and Numerical Ability](./05-mathematics-arithmetic/README.md) | 8 | 0 drafted; 8 planned | Core CBT Subject |
 | [Advanced Mathematics and Applications](./06-advanced-mathematics/README.md) | 10 | 0 drafted; 10 planned | Core CBT Subject |
