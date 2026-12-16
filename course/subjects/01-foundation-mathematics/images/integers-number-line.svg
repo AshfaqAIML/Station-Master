@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="260" viewBox="0 0 960 260">
+<rect width="960" height="260" fill="#ffffff"/><text x="480" y="34" text-anchor="middle" font-family="Arial" font-size="25" font-weight="bold" fill="#172b4d">The integer number line</text>
+<line x1="90" y1="130" x2="870" y2="130" stroke="#253858" stroke-width="4"/><path d="M870 130 l-18 -10 v20 z" fill="#253858"/><path d="M90 130 l18 -10 v20 z" fill="#253858"/>
+<g font-family="Arial" font-size="22" text-anchor="middle" fill="#172b4d">
+<g stroke="#253858" stroke-width="3"><path d="M150 116 v28 M270 116 v28 M390 116 v28 M510 108 v44 M630 116 v28 M750 116 v28 M870 116 v28"/></g>
+<text x="150" y="177">−3</text><text x="270" y="177">−2</text><text x="390" y="177">−1</text><text x="510" y="177" font-weight="bold">0</text><text x="630" y="177">+1</text><text x="750" y="177">+2</text><text x="870" y="177">+3</text>
+</g>
+<text x="270" y="222" text-anchor="middle" font-family="Arial" font-size="20" fill="#8b1e1e">Negative numbers: left of zero</text><text x="750" y="222" text-anchor="middle" font-family="Arial" font-size="20" fill="#176b45">Positive numbers: right of zero</text>
+</svg>
