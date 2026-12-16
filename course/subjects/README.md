@@ -17,4 +17,4 @@ This directory contains the learner-facing subject folders. Open a subject, then
 | [Mental Reasoning](./11-mental-reasoning/README.md) | 5 | 0 drafted; 5 planned | Core CBT Subject |
 | [Computer Based Aptitude Test (CBAT) Preparation](./12-cbat-preparation/README.md) | 12 | 0 drafted; 12 planned | Separate Aptitude Stage |
 
-**Navigation:** Open a subject README for its lesson list. Each lesson is stored as a separate Markdown file inside that subject's `lessons/` folder. Published answer keys are stored inside the matching subject's `answer-keys/` folder.
+**Reading experience:** Lesson pages are Markdown chapters with embedded local diagrams where they improve understanding. Open a subject README for its lesson list. Each lesson is stored as a separate Markdown file inside that subject's `lessons/` folder. Published answer keys are stored inside the matching subject's `answer-keys/` folder.

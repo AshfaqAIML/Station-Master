@@ -85,6 +85,19 @@ The learner commonly advances the course by saying **“next”** or **“nxt.�
 
 ---
 
+## 0.6 Illustrated Markdown chapters and the final subject reader
+
+The learner wants the repository to feel like the complete chapters shown in the chat, not like bare text files. Follow this publishing approach for every new lesson:
+
+- The individual Markdown lesson file is the canonical reader page and must contain the full chapter, not a short outline or a summary of the chat lesson.
+- Embed useful diagrams and images directly in that Markdown using relative paths to locally stored assets in the subject's `images/` folder.
+- Use meaningful image alternative text and a short caption where needed. Prefer accurate SVG diagrams for mathematical methods; do not depend on external image URLs.
+- Keep chapter tests in the lesson file and keep detailed answers in the matching separate answer-key file.
+- GitHub renders Markdown and embedded images together. It cannot reproduce chat-only interactive controls as live widgets, so express quizzes as readable MCQs and provide the answer key separately.
+- At the end of a subject, after all its chapters are drafted and reviewed, create a combined reader edition under that subject's `editions/` folder. Preserve chapter order, all explanations, tests and local illustrations. The edition must not be published as complete while any chapter is only a placeholder.
+
+For the Foundation Mathematics subject, the illustrated publishing guide is [here](../course/subjects/01-foundation-mathematics/images/README.md), and the final reader-edition plan is [here](../course/subjects/01-foundation-mathematics/editions/README.md). The first three chapters now have embedded diagrams. Future chapters must follow the same standard.
+
 ## 1. Project objective and learner profile
 
 ### 1.1 Main objective

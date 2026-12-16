@@ -39,13 +39,14 @@ The number of lessons differs by subject because it follows the actual course pl
 
 - [Master project guide and future-session continuation instructions](docs/MASTER-PROJECT-GUIDE.md)
 - [Teaching standards](docs/PROJECT-STANDARDS.md)
+- [Illustrated chapter publishing standard](docs/ILLUSTRATED-LESSON-PUBLISHING.md)
 - [Syllabus analysis and official-source caveats](docs/OFFICIAL-SYLLABUS-ANALYSIS.md)
 - [Course architecture](docs/COURSE-ARCHITECTURE.md)
 - [Course progress tracker](progress/COURSE-STATUS.md)
 
 ## Teaching approach
 
-The lessons use simple English and start from basic concepts. Each completed lesson should include clear explanations, defined terms, everyday examples, step-by-step solved examples, practice questions, a summary, a test and checked answers.
+The lessons use simple English and start from basic concepts. Completed chapters include diagrams stored in the repository, so the visuals render with the lesson text on GitHub. Each completed lesson should include clear explanations, defined terms, everyday examples, step-by-step solved examples, practice questions, a summary, a test and checked answers.
 
 **Important:** A lesson page marked Planned is an outline only. It must not be treated as complete study material.
 

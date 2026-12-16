@@ -8,7 +8,12 @@
 
 ## About this subject
 
-Start from zero with numbers and the four basic operations, then build the arithmetic skills needed for the main Mathematics course.
+Start from zero with numbers and the four basic operations, then build the arithmetic skills needed for the main Mathematics course. Completed chapter pages include diagrams embedded directly in the Markdown, so the explanations and visuals appear together when read on GitHub.
+
+## Illustrated chapters
+
+- [View the subject's diagrams and image guide](./images/README.md)
+- [Read how the finished subject will be assembled into one complete reader](./editions/README.md)
 
 ## How to study
 

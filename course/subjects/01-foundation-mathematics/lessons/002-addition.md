@@ -68,6 +68,10 @@ For `5 + 4 = 9`, 5 and 4 are addends; 9 is the sum.
 
 Counting forward helps us add. To solve `4 + 3`, start at 4 and count three steps: 5, 6, 7. Therefore, `4 + 3 = 7`.
 
+![Number-line diagram showing three forward jumps from 4 to reach 7.](../images/addition-number-line.svg)
+
+*Visual guide: adding 3 means moving three steps forward from 4.*
+
 ### Solved examples
 
 1. 3 + 4: count four steps after 3 → 7.
@@ -146,6 +150,10 @@ Step 1 – Ones: 7 + 5 = 12. Write 2 in the ones column and carry 1 ten to the t
 Step 2 – Tens: 2 + 1 + 1 carried = 4. Write 4 in the tens column.
 
 Answer: 42.
+
+![Column-method diagram for 27 plus 15, showing 7 plus 5 makes 12, carrying 1 ten, and the answer 42.](../images/addition-carrying-27-plus-15.svg)
+
+*Visual guide: 12 ones are regrouped as 1 ten and 2 ones.*
 
 ### More solved examples
 

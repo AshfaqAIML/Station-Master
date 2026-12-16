@@ -166,6 +166,10 @@ You reach 5.
 
 Therefore, **9 − 4 = 5**.
 
+![Number-line diagram showing four backward jumps from 9 to reach 5.](../images/subtraction-number-line.svg)
+
+*Visual guide: subtracting 4 means moving four steps backwards from 9.*
+
 ### Solved examples
 
 1. 7 − 2 = 5
@@ -305,6 +309,10 @@ We then have:
 The total value has not changed:
 
 50 + 2 = 40 + 12 = 52.
+
+![Regrouping diagram showing 52 changed into 4 tens and 12 ones without changing its value.](../images/subtraction-regrouping-52.svg)
+
+*Visual guide: one ten is exchanged for ten ones, so 52 stays equal to 52.*
 
 ### Solved example 1: 52 − 27
 
@@ -487,6 +495,10 @@ The value remains the same:
        232
 
 Answer: **232**
+
+![Regrouping diagram showing 500 changed into 4 hundreds, 9 tens and 10 ones before subtracting 268 to get 232.](../images/subtraction-across-zeros-500-minus-268.svg)
+
+*Visual guide: regroup through the zero tens column before subtracting.*
 
 ### Solved example 2: 1,000 − 457
 

@@ -116,3 +116,30 @@ When a topic is included only to build prerequisite knowledge or broaden practic
 ## Completion standard
 
 A chapter is not complete merely because its text has been drafted. It must include appropriate examples, practice, verified answers, and an assessment. A subject is complete only after a coverage and accuracy audit.
+
+
+## Illustrated Markdown chapters and reader editions
+
+### Chapter files are the main reading version
+
+- Store every full chapter as a Markdown file in its subject's `lessons/` folder.
+- The Markdown file must contain the complete teaching content shown to the learner in the chat: explanations, worked examples, exercises, chapter-end test, navigation and status.
+- Do not leave important explanations only in the chat. Publish them in the lesson Markdown file.
+- Keep each chapter's answer key in the subject's separate `answer-keys/` folder.
+
+### Use images when they teach something
+
+- Add a visual when it makes a concept easier to understand, such as number lines, labelled diagrams, worked-method illustrations, charts or scientific drawings.
+- Store images inside the same subject's local `images/` folder. Prefer editable, crisp SVG diagrams for mathematical and technical illustrations; use PNG or JPEG for genuine photographs where appropriate.
+- Embed images directly in the Markdown with a relative path and meaningful alternative text, for example: `![A labelled number line showing the movement from 4 to 7.](../images/addition-number-line.svg)`.
+- Add a short caption when it helps the learner understand what the image demonstrates.
+- Do not rely on externally hosted image URLs. The lesson and its images should remain available together in the repository.
+- Keep diagrams accurate, readable on a mobile screen, uncluttered and consistent in style. Never use a decorative image that distracts from the lesson.
+
+### What GitHub should display
+
+GitHub should render the chapter title, headings, tables, lists, worked code-style calculations and embedded local images as one continuous reading page. Chat-only interactive controls cannot be copied as working controls into ordinary Markdown; convert their content into clear written questions and keep answers in the separate answer key.
+
+### Subject completion edition
+
+When every chapter in a subject has been written and reviewed, create one combined reader edition in the subject's `editions/` folder. It must place the complete chapter contents in the correct order and preserve the embedded images, chapter tests, and chapter navigation. Generate or refresh this combined edition only after the relevant chapters are stable, and clearly label any chapter that still needs review. Do not claim that a subject is complete merely because the combined file exists.

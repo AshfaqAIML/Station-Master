@@ -158,6 +158,10 @@ Therefore:
 
 This is the **expanded form** of the number.
 
+![Place-value diagram showing 4,352 as 4 thousands, 3 hundreds, 5 tens and 2 ones.](../images/place-value-4352.svg)
+
+*Visual guide: each digit gets its value from its position.*
+
 | Position from right | Place | Value of 1 |
 |---:|---|---:|
 | 1st | Ones | 1 |
