@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="285" viewBox="0 0 960 285">
+<rect width="960" height="285" fill="#fff"/><text x="480" y="36" text-anchor="middle" font-family="Arial" font-size="25" font-weight="bold" fill="#172b4d">Orders: powers and roots</text>
+<rect x="105" y="68" width="350" height="150" rx="12" fill="#e8eef8" stroke="#4a6385" stroke-width="2"/><text x="280" y="108" text-anchor="middle" font-family="Arial" font-size="24" fill="#172b4d">3²</text><text x="280" y="148" text-anchor="middle" font-family="Arial" font-size="20" fill="#172b4d">3 × 3</text><text x="280" y="190" text-anchor="middle" font-family="Arial" font-size="26" font-weight="bold" fill="#176b45">9</text>
+<rect x="505" y="68" width="350" height="150" rx="12" fill="#fff1df" stroke="#b7791f" stroke-width="2"/><text x="680" y="108" text-anchor="middle" font-family="Arial" font-size="24" fill="#172b4d">√25</text><text x="680" y="148" text-anchor="middle" font-family="Arial" font-size="20" fill="#172b4d">5 × 5 = 25</text><text x="680" y="190" text-anchor="middle" font-family="Arial" font-size="26" font-weight="bold" fill="#8a520c">5</text>
+<text x="480" y="258" text-anchor="middle" font-family="Arial" font-size="18" fill="#52667a">A power repeats multiplication; a square root works in reverse.</text>
+</svg>
