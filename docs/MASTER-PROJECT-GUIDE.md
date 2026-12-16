@@ -1071,3 +1071,7 @@ Use these files alongside this README:
 ## Final instruction
 
 **Continue the course; do not restart the planning process.** The project setup, syllabus map, and 11-book architecture have already been drafted. The next content deliverable is **Book 1 – Foundations, Part A – Basic Mathematics, Chapter 4 – Multiplication**, followed by its separate answer key and progress updates. Keep explanations very simple, start from zero, show every step, use enough solved examples and exercises, and verify the answers before moving on.
+
+## PDF publishing requirement
+
+Every full lesson must have an illustrated PDF beside its Markdown source in the same `lessons/` folder. The PDF must be generated directly from the Markdown and its local images, not re-authored separately. The chapter Markdown footer and subject index should link to the PDF. A GitHub Actions workflow rebuilds PDFs on relevant Markdown or image changes. Once every lesson in a subject is a full chapter, the workflow also merges the individual chapter PDFs in numerical order into one combined PDF under that subject's `editions/` folder. Placeholder lessons must never be included in a completed subject PDF.

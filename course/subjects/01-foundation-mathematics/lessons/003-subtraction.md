@@ -1030,3 +1030,6 @@ C + B = A.
 - [Course home](../../../README.md)
 
 **Status:** Drafted. The lesson and its answer key must be checked before the lesson is marked verified.
+
+
+**Illustrated PDF:** [Open this chapter as a PDF](./003-subtraction.pdf)

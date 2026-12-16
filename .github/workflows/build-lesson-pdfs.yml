@@ -1,0 +1,51 @@
+name: Build illustrated chapter PDFs
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "course/subjects/**/lessons/*.md"
+      - "course/subjects/**/images/**"
+      - "tools/build_lesson_pdfs.py"
+      - "tools/requirements-pdf.txt"
+      - ".github/workflows/build-lesson-pdfs.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: illustrated-chapter-pdfs
+  cancel-in-progress: true
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the course
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install PDF tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc fonts-dejavu-core libcairo2 libpango-1.0-0 libpangocairo-1.0-0 libgdk-pixbuf-2.0-0 libffi-dev shared-mime-info
+          python -m pip install --upgrade pip
+          python -m pip install -r tools/requirements-pdf.txt
+      - name: Build chapter PDFs and complete subject editions
+        run: python tools/build_lesson_pdfs.py
+      - name: Publish generated PDFs beside the Markdown chapters
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          find course/subjects -type f -name "*.pdf" -print0 | xargs -0 -r git add --
+          if git diff --cached --quiet; then
+            echo "No PDF changes to publish."
+          else
+            git commit -m "chore(course): publish illustrated chapter PDFs"
+            git push origin HEAD:main
+          fi

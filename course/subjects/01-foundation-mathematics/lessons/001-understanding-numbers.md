@@ -375,3 +375,6 @@ Choose one answer for each question. Attempt the test before checking the answer
 **Answer key:** [Open separate answer key](../answer-keys/001-understanding-numbers-answer-key.md)
 
 **Lesson status:** Drafted; review and verification are still required.
+
+
+**Illustrated PDF:** [Open this chapter as a PDF](./001-understanding-numbers.pdf)

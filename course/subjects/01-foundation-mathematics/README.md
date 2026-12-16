@@ -8,7 +8,7 @@
 
 ## About this subject
 
-Start from zero with numbers and the four basic operations, then build the arithmetic skills needed for the main Mathematics course. Completed chapter pages include diagrams embedded directly in the Markdown, so the explanations and visuals appear together when read on GitHub.
+Start from zero with numbers and the four basic operations, then build the arithmetic skills needed for the main Mathematics course. Completed chapter pages include diagrams embedded directly in the Markdown, and each full chapter is also published as a matching illustrated PDF beside its Markdown file.
 
 ## Illustrated chapters
 
@@ -25,21 +25,25 @@ Start from zero with numbers and the four basic operations, then build the arith
 
 ## Lesson list
 
-| No. | Lesson / chapter | Status |
+| No. | Lesson / chapter | PDF | Status |
 |---:|---|---|
-| 001 | [Understanding Numbers](lessons/001-understanding-numbers.md) | Drafted |
-| 002 | [Addition](lessons/002-addition.md) | Drafted |
-| 003 | [Subtraction](lessons/003-subtraction.md) | Drafted |
-| 004 | [Multiplication](lessons/004-multiplication.md) | Planned |
-| 005 | [Division](lessons/005-division.md) | Planned |
-| 006 | [Multiplication Tables](lessons/006-multiplication-tables.md) | Planned |
-| 007 | [Fractions](lessons/007-fractions.md) | Planned |
-| 008 | [Decimals](lessons/008-decimals.md) | Planned |
-| 009 | [Basic Percentages](lessons/009-basic-percentages.md) | Planned |
-| 010 | [Basic Ratios](lessons/010-basic-ratios.md) | Planned |
-| 011 | [Basic Calculations](lessons/011-basic-calculations.md) | Planned |
-| 012 | [Positive and Negative Numbers](lessons/012-positive-and-negative-numbers.md) | Planned |
-| 013 | [BODMAS](lessons/013-bodmas.md) | Planned |
+| 001 | [Understanding Numbers](lessons/001-understanding-numbers.md) | [PDF](lessons/001-understanding-numbers.pdf) | Drafted |
+| 002 | [Addition](lessons/002-addition.md) | [PDF](lessons/002-addition.pdf) | Drafted |
+| 003 | [Subtraction](lessons/003-subtraction.md) | [PDF](lessons/003-subtraction.pdf) | Drafted |
+| 004 | [Multiplication](lessons/004-multiplication.md) | Not generated | Planned |
+| 005 | [Division](lessons/005-division.md) | Not generated | Planned |
+| 006 | [Multiplication Tables](lessons/006-multiplication-tables.md) | Not generated | Planned |
+| 007 | [Fractions](lessons/007-fractions.md) | Not generated | Planned |
+| 008 | [Decimals](lessons/008-decimals.md) | Not generated | Planned |
+| 009 | [Basic Percentages](lessons/009-basic-percentages.md) | Not generated | Planned |
+| 010 | [Basic Ratios](lessons/010-basic-ratios.md) | Not generated | Planned |
+| 011 | [Basic Calculations](lessons/011-basic-calculations.md) | Not generated | Planned |
+| 012 | [Positive and Negative Numbers](lessons/012-positive-and-negative-numbers.md) | Not generated | Planned |
+| 013 | [BODMAS](lessons/013-bodmas.md) | Not generated | Planned |
+
+## PDF publishing
+
+Every full chapter has two reader files in the same folder: the Markdown source and an illustrated PDF. The PDF is generated automatically from the Markdown and local images whenever a lesson or its illustrations change. Once all 13 chapter pages contain full lessons, the publishing workflow also creates one combined PDF in `editions/`.
 
 ## Completion rule
 

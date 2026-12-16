@@ -143,3 +143,14 @@ GitHub should render the chapter title, headings, tables, lists, worked code-sty
 ### Subject completion edition
 
 When every chapter in a subject has been written and reviewed, create one combined reader edition in the subject's `editions/` folder. It must place the complete chapter contents in the correct order and preserve the embedded images, chapter tests, and chapter navigation. Generate or refresh this combined edition only after the relevant chapters are stable, and clearly label any chapter that still needs review. Do not claim that a subject is complete merely because the combined file exists.
+
+
+## Chapter PDF publishing
+
+- Every full chapter must be published in two matching formats in the same `lessons/` folder: `.md` and `.pdf`.
+- The Markdown file is the canonical editable source. Generate the PDF from that exact Markdown file and its local images; do not manually rewrite or shorten the chapter for PDF.
+- Place the PDF beside its Markdown file using the same filename, for example `004-multiplication.md` and `004-multiplication.pdf`.
+- Include a visible PDF link in the Markdown chapter and a PDF link in the subject lesson index once the PDF is generated.
+- Rebuild the PDF whenever its Markdown lesson or a local image used by that lesson changes.
+- When all lessons in a subject are full chapters, automatically merge the chapter PDFs in lesson order into one illustrated subject PDF in `editions/`.
+- A subject-level PDF must not be built from placeholder lesson pages. The subject completion audit still applies independently of PDF generation.

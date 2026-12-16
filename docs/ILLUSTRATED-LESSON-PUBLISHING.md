@@ -27,3 +27,13 @@ After all chapters in a subject are drafted and reviewed, create one combined re
 ## Current Foundation Mathematics implementation
 
 The first three Foundation Mathematics chapters now include six local SVG diagrams. See the [illustration index](../course/subjects/01-foundation-mathematics/images/README.md) and the [planned complete reader edition](../course/subjects/01-foundation-mathematics/editions/README.md).
+
+
+## One PDF beside every chapter
+
+Each full lesson must have a paired PDF in the same folder:
+
+- `004-multiplication.md` – editable Markdown source.
+- `004-multiplication.pdf` – illustrated reading/printing version generated from that source.
+
+The PDF must include the chapter text, tables, code-style calculations and all local images. Add its link to the chapter footer and subject lesson index. A GitHub Actions workflow rebuilds PDFs whenever a full lesson or its illustrations change. After all chapters in a subject are full lessons, the workflow merges the individual PDFs in chapter order into one PDF in the subject's `editions/` folder.

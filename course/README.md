@@ -28,9 +28,9 @@ course/
 
 - **12 subjects**
 - **110 numbered lesson/chapter pages** in the current course plan
-- **3 full foundation Mathematics lessons drafted**
+- **3 full foundation Mathematics lessons drafted, each with a matching illustrated PDF**
 - **107 lesson pages reserved with clear planned-content notices**
-- Illustrated Markdown chapters with locally stored diagrams
+- Illustrated Markdown chapters with locally stored diagrams and a matching PDF for each full chapter
 - Separate question-bank, mock-exam and revision areas
 
 The lesson count follows the actual course plan. Chapter Markdown files are the main reader version; diagrams are embedded using local image files so they display with the lesson text on GitHub. Subjects do not all need the same number of lessons; chapters are not added only to reach a round number.
