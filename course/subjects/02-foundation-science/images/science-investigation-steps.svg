@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360">
+<rect width="960" height="360" fill="#fff"/><text x="480" y="36" text-anchor="middle" font-family="Arial" font-size="26" font-weight="bold" fill="#17324d">A simple investigation</text>
+<g font-family="Arial" text-anchor="middle" font-size="19" fill="#17324d">
+<g><rect x="55" y="76" width="190" height="65" rx="10" fill="#e8f0fb" stroke="#496988" stroke-width="2"/><text x="150" y="116">Ask a question</text></g>
+<g><rect x="300" y="76" width="190" height="65" rx="10" fill="#e8f0fb" stroke="#496988" stroke-width="2"/><text x="395" y="116">Make a prediction</text></g>
+<g><rect x="545" y="76" width="190" height="65" rx="10" fill="#e8f0fb" stroke="#496988" stroke-width="2"/><text x="640" y="116">Plan a safe test</text></g>
+<g><rect x="545" y="218" width="190" height="65" rx="10" fill="#e7f4ec" stroke="#347a50" stroke-width="2"/><text x="640" y="258">Record results</text></g>
+<g><rect x="300" y="218" width="190" height="65" rx="10" fill="#e7f4ec" stroke="#347a50" stroke-width="2"/><text x="395" y="258">Study the evidence</text></g>
+<g><rect x="55" y="218" width="190" height="65" rx="10" fill="#fff1df" stroke="#b7791f" stroke-width="2"/><text x="150" y="258">Write a conclusion</text></g>
+</g>
+<g stroke="#315c7a" stroke-width="4" fill="none"><path d="M245 108 H290 M490 108 H535 M640 141 V208 M545 251 H500 M300 251 H255"/></g><g fill="#315c7a"><path d="M290 108 l-12 -8 v16 z"/><path d="M535 108 l-12 -8 v16 z"/><path d="M640 208 l-8 -12 h16 z"/><path d="M500 251 l12 -8 v16 z"/><path d="M255 251 l12 -8 v16 z"/></g>
+<text x="480" y="326" text-anchor="middle" font-family="Arial" font-size="18" fill="#526579">Record honestly. Repeat when it helps check the result.</text>
+</svg>
