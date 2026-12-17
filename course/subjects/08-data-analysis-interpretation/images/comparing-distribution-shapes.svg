@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="title desc">
+<title id="title">Compare distribution shapes</title><desc id="desc">Original instructional diagram for Chapter 71 – Statistical Curves and Distributions.</desc>
+<rect width="960" height="560" fill="#ffffff"/><rect x="24" y="24" width="912" height="512" rx="24" fill="#fbfdff" stroke="#cbd5e1" stroke-width="3"/>
+<text x="58" y="82" font-family="Arial,sans-serif" font-size="31" font-weight="700" fill="#172554">Compare distribution shapes</text>
+<g font-family="Arial" font-size="20" font-weight="700" fill="#172554" text-anchor="middle"><text x="205" y="150">Symmetric</text><text x="480" y="150">Right-skewed</text><text x="755" y="150">Uniform</text></g>
+<g fill="none" stroke-width="5"><path d="M80 425 C125 425 140 300 205 220 C270 300 285 425 330 425" stroke="#2563eb"/><path d="M355 425 C375 245 420 205 455 260 C490 330 520 395 605 425" stroke="#b45309"/><path d="M650 300 H860" stroke="#0f766e"/></g>
+<g stroke="#172554" stroke-width="3"><path d="M70 425 H335 M345 425 H615 M640 425 H875"/></g></svg>

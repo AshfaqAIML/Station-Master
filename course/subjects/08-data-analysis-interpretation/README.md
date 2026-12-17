@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Core CBT Subject  
 **Lesson pages:** 13  
-**Current content status:** 7 drafted; 6 planned.
+**Current content status:** 8 drafted; 5 planned.
 
 ## About this subject
 
@@ -30,8 +30,8 @@ The official notification describes Data Analysis and Interpretation as part of 
 | 004 | [Bar Graphs](lessons/004-bar-graphs.md) | [Open PDF](lessons/004-bar-graphs.pdf) | Drafted |
 | 005 | [Line Graphs](lessons/005-line-graphs.md) | [Open PDF](lessons/005-line-graphs.pdf) | Drafted |
 | 006 | [Pie Charts](lessons/006-pie-charts.md) | [Open PDF](lessons/006-pie-charts.pdf) | Drafted |
-| 007 | [Scatter Plots](lessons/007-scatter-plots.md) | Build triggered | Drafted |
-| 008 | [Statistical Curves and Distributions](lessons/008-statistical-curves-and-distributions.md) | Not generated | Planned |
+| 007 | [Scatter Plots](lessons/007-scatter-plots.md) | [Open PDF](lessons/007-scatter-plots.pdf) | Drafted |
+| 008 | [Statistical Curves and Distributions](lessons/008-statistical-curves-and-distributions.md) | Build triggered | Drafted |
 | 009 | [Venn Diagrams](lessons/009-venn-diagrams.md) | Not generated | Planned |
 | 010 | [Data Sufficiency](lessons/010-data-sufficiency.md) | Not generated | Planned |
 | 011 | [Data Arrangement](lessons/011-data-arrangement.md) | Not generated | Planned |
@@ -44,7 +44,9 @@ The official notification describes Data Analysis and Interpretation as part of 
 
 ## Latest lesson
 
-Lesson 007 – Scatter Plots teaches paired observations, ordered pairs, coordinate axes, positive and negative associations, weak and strong patterns, outliers, clusters, interpolation, extrapolation, range and the distinction between association and causation. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and thirteen original SVG diagrams. Its illustrated PDF build has been triggered.
+Lesson 008 – Statistical Curves and Distributions teaches frequency tables, class intervals, class width and midpoint, relative and cumulative frequency, histograms, frequency polygons and curves, symmetric, skewed, uniform and bimodal distributions, and cautious comparison of spread and concentration. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and fifteen original SVG diagrams. Its illustrated PDF build has been triggered.
+
+Lesson 007 – Scatter Plots teaches paired observations, ordered pairs, coordinate axes, positive and negative associations, weak and strong patterns, outliers, clusters, interpolation, extrapolation, range and the distinction between association and causation. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and thirteen original SVG diagrams. Its 26-page illustrated PDF is published.
 
 Lesson 006 – Pie Charts teaches sectors, central angles, the 360-degree circle, fractions, percentages, angle-to-value and value-to-angle conversions, missing sectors, proportional comparisons, rounding and chart suitability. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and twelve original SVG diagrams. Its 25-page illustrated PDF is published.
 

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="title desc">
+<title id="title">Class interval, width and midpoint</title><desc id="desc">Original instructional diagram for Chapter 71 – Statistical Curves and Distributions.</desc>
+<rect width="960" height="560" fill="#ffffff"/><rect x="24" y="24" width="912" height="512" rx="24" fill="#fbfdff" stroke="#cbd5e1" stroke-width="3"/>
+<text x="58" y="82" font-family="Arial,sans-serif" font-size="31" font-weight="700" fill="#172554">Class interval, width and midpoint</text>
+<rect x="175" y="230" width="610" height="80" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<path d="M175 205 V340 M785 205 V340 M480 210 V330" stroke="#172554" stroke-width="3"/>
+<g font-family="Arial" font-size="24" fill="#172554"><text x="175" y="185" text-anchor="middle">20</text><text x="785" y="185" text-anchor="middle">30</text><text x="480" y="375" text-anchor="middle" font-weight="700">Midpoint = 25</text><text x="480" y="420" text-anchor="middle">Width = 30 − 20 = 10</text></g>
+<path d="M175 215 H785 M175 205 L175 225 M785 205 L785 225" stroke="#be123c" stroke-width="3"/></svg>

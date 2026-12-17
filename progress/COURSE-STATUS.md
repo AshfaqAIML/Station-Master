@@ -74,7 +74,7 @@
 | Mathematics – Arithmetic and Numerical Ability | 8 | 8 | 0 |
 | Advanced Mathematics and Applications | 10 | 10 | 0 |
 | Basic Science | 12 | 12 | 0 |
-| Data Analysis and Interpretation | 13 | 7 | 6 |
+| Data Analysis and Interpretation | 13 | 8 | 5 |
 | Logical Reasoning | 9 | 0 | 9 |
 | English Reading Comprehension | 8 | 0 | 8 |
 | Mental Reasoning | 5 | 0 | 5 |
@@ -82,12 +82,12 @@
 
 ## Course totals
 
-- Drafted lesson pages: **70 of 110**
-- Planned lesson pages: **40 of 110**
+- Drafted lesson pages: **71 of 110**
+- Planned lesson pages: **39 of 110**
 
 ## Immediate next task
 
-Basic Science Lessons 001–012 are drafted, structurally audited and all 12 PDFs are regenerated and published. Data Analysis and Interpretation – Lessons 001–002 are drafted with separate answer keys and original diagrams. Lesson 002 – Reading Text-Based Data PDF is published (32 pages). Lesson 003 – Understanding Tables PDF is published (26 pages). Lesson 004 – Bar Graphs PDF is published (24 pages). Lesson 005 – Line Graphs has been drafted with a separate answer key and twelve original SVG diagrams; its illustrated PDF is published (23 pages). Lesson 006 – Pie Charts has been drafted with a separate answer key and twelve original SVG diagrams; its illustrated PDF is published (25 pages). Lesson 007 – Scatter Plots has now been drafted with a separate answer key and thirteen original SVG diagrams; its PDF build has been triggered. Confirm that PDF before starting Lesson 008 – Statistical Curves and Distributions.  Manual page-by-page visual inspection of the 12 Basic Science PDFs remains pending. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
+Basic Science Lessons 001–012 are drafted, structurally audited and all 12 PDFs are regenerated and published. Data Analysis and Interpretation – Lessons 001–002 are drafted with separate answer keys and original diagrams. Lesson 002 – Reading Text-Based Data PDF is published (32 pages). Lesson 003 – Understanding Tables PDF is published (26 pages). Lesson 004 – Bar Graphs PDF is published (24 pages). Lesson 005 – Line Graphs has been drafted with a separate answer key and twelve original SVG diagrams; its illustrated PDF is published (23 pages). Lesson 006 – Pie Charts has been drafted with a separate answer key and twelve original SVG diagrams; its illustrated PDF is published (25 pages). Lesson 007 – Scatter Plots has been drafted with a separate answer key and thirteen original SVG diagrams; its illustrated PDF is published (26 pages). Lesson 008 – Statistical Curves and Distributions has now been drafted with a separate answer key and fifteen original SVG diagrams; its PDF build has been triggered. Confirm that PDF before starting Lesson 009 – Venn Diagrams.  Manual page-by-page visual inspection of the 12 Basic Science PDFs remains pending. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
 
 ## Completion labels
 
@@ -132,7 +132,9 @@ Do not equate the number of files with the number of completed lessons or with s
 - [x] Basic Science – all 12 chapter PDFs regenerated and published after the diagram and lesson-navigation repairs.
 - [x] Data Analysis and Interpretation – Chapter 68 – Line Graphs illustrated PDF generated and published (23 pages).
 - [x] Data Analysis and Interpretation – Chapter 69 – Pie Charts illustrated PDF generated and published (25 pages).
+- [x] Data Analysis and Interpretation – Chapter 70 – Scatter Plots illustrated PDF generated and published (26 pages).
 - [x] Data Analysis and Interpretation – Lesson 006 – Pie Charts drafted with a separate answer key and twelve original SVG diagrams; illustrated PDF generated and published (25 pages).
-- [x] Data Analysis and Interpretation – Lesson 007 – Scatter Plots drafted with a separate answer key and thirteen original SVG diagrams.
+- [x] Data Analysis and Interpretation – Lesson 007 – Scatter Plots drafted with a separate answer key and thirteen original SVG diagrams; illustrated PDF generated and published (26 pages).
+- [x] Data Analysis and Interpretation – Lesson 008 – Statistical Curves and Distributions drafted with a separate answer key and fifteen original SVG diagrams.
 - [ ] Page-by-page visual review of all 12 Basic Science PDFs; automated generation, page counts and publication are verified, but manual page-by-page visual inspection remains pending.
 - [ ] Page-by-page visual review of Mathematics, Foundation English and Foundation Reasoning PDFs.
