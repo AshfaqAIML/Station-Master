@@ -388,7 +388,7 @@ Use the shape descriptions to answer.
 
 1. Which one has no straight sides: triangle, square, rectangle, circle?
 2. Which one has three corners: square, triangle, rectangle, circle?
-3. Which group contains only shapes with four straight sides: square, rectangle, triangle, circle?
+3. Which shape has four straight sides: triangle, circle, square?
 4. Which item is not a closed shape: a closed square, a closed circle, a closed triangle, an open curved line?
 5. Three symbols are arrows pointing upward and one arrow points downward. Which is different?
 6. Three shapes are large circles and one is a small circle. Which feature is different?

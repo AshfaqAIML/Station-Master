@@ -49,7 +49,7 @@ Attempt the exercises and chapter-end test before checking this file. For open q
 
 1. Circle. A circle has no straight sides.
 2. Triangle. A triangle has three corners.
-3. Square and rectangle. These are the two shapes listed with four straight sides. The question asks for a group, so both are correct.
+3. Square. A square has four straight sides; a triangle has three and a circle has no straight sides.
 4. The open curved line. The other three shapes are closed.
 5. The downward-pointing arrow. The other three point upward.
 6. The small circle. It differs in size.
