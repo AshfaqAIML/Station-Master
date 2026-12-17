@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Core CBT Subject  
 **Lesson pages:** 8  
-**Current content status:** 1 drafted; 7 planned.
+**Current content status:** 2 drafted; 6 planned.
 
 ## About this subject
 
@@ -27,7 +27,7 @@ Build the arithmetic and numerical methods needed for the Mathematics portion of
 | No. | Lesson / chapter | PDF | Status |
 |---:|---|---|---|
 | 001 | [Number System](lessons/001-number-system.md) | [PDF – 26 pages](lessons/001-number-system.pdf) | Drafted |
-| 002 | [LCM and HCF](lessons/002-lcm-and-hcf.md) | Not generated | Planned |
+| 002 | [LCM and HCF](lessons/002-lcm-and-hcf.md) | Build pending | Drafted |
 | 003 | [Ratio and Proportion](lessons/003-ratio-and-proportion.md) | Not generated | Planned |
 | 004 | [Average](lessons/004-average.md) | Not generated | Planned |
 | 005 | [Percentage](lessons/005-percentage.md) | Not generated | Planned |
@@ -36,6 +36,9 @@ Build the arithmetic and numerical methods needed for the Mathematics portion of
 | 008 | [Power and Work](lessons/008-power-and-work.md) | Not generated | Planned |
 
 ## Latest lesson
+
+Lesson 002 – LCM and HCF introduces factors, multiples, HCF and LCM by listing, prime factorisation and division methods. It includes worked examples, nine exercises, word problems, mixed practice, a 15-question MCQ test and a separate explained answer key. The chapter is drafted; PDF generation and quality review remain pending.
+
 
 Lesson 001 introduces natural numbers, whole numbers, integers, rational and irrational numbers, even and odd numbers, prime and composite numbers, factors, multiples, divisibility rules and remainders. It includes 22 step-by-step solved examples, six exercises, a 15-question test, a separate worked answer key and seven original SVG diagrams.
 
