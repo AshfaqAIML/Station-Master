@@ -27,6 +27,9 @@
 - [x] Subject 05 – Mathematics: Arithmetic and Numerical Ability started
 - [x] Mathematics – Lesson 001: Number System drafted with separate answer key and seven original SVG diagrams
 - [x] Mathematics – Lesson 001 illustrated PDF generated and published (26 pages)
+- [x] Mathematics – Lesson 002: LCM and HCF drafted with separate worked answer key
+- [ ] Mathematics – Lesson 002 illustrated PDF build and publication pending
+- [ ] Mathematics – Lesson 002 answer-key calculations and chapter content quality review pending
 - [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs
 
 ## Subject inventory
@@ -112,4 +115,5 @@ Do not equate the number of files with the number of completed lessons.
 - [x] Foundation Reasoning Lesson 004 – Basic Number Patterns PDF generated and published (21 pages).
 - [x] Foundation Reasoning Lesson 005 – Simple Logical Thinking PDF generated and published (23 pages).
 - [x] Mathematics – Arithmetic and Numerical Ability Lesson 001 – Number System PDF generated and published (26 pages).
+- [ ] Mathematics – Arithmetic and Numerical Ability Lesson 002 – LCM and HCF PDF build and publication pending.
 - [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs.
