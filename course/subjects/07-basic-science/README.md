@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Core CBT Subject  
 **Lesson pages:** 12  
-**Current content status:** 2 drafted; 10 planned.
+**Current content status:** 3 drafted; 9 planned.
 
 ## About this subject
 
@@ -24,7 +24,7 @@ Study the scientific concepts in the course plan through definitions, examples, 
 |---:|---|---|---|
 | 001 | [Units and Measurements](lessons/001-units-and-measurements.md) | [Open PDF](lessons/001-units-and-measurements.pdf) | Drafted |
 | 002 | [Mass, Weight and Density](lessons/002-mass-weight-and-density.md) | [Open PDF](lessons/002-mass-weight-and-density.pdf) | Drafted |
-| 003 | [Motion](lessons/003-motion.md) | Not generated | Planned |
+| 003 | [Motion](lessons/003-motion.md) | PDF build pending | Drafted |
 | 004 | [Speed and Velocity](lessons/004-speed-and-velocity.md) | Not generated | Planned |
 | 005 | [Relative Velocity](lessons/005-relative-velocity.md) | Not generated | Planned |
 | 006 | [Friction](lessons/006-friction.md) | Not generated | Planned |
@@ -41,7 +41,7 @@ Study the scientific concepts in the course plan through definitions, examples, 
 
 ## Latest lesson
 
-Lesson 002 – Mass, Weight and Density explains mass, gravitational weight, the relation W = mg, density, volume, density-unit conversion, relative density, water displacement, floating, sinking and upthrust. It includes 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and twelve original SVG diagrams.
+Lesson 003 – Motion introduces rest and motion relative to a reference point, distance and displacement, scalar and vector quantities, common types of motion, uniform and non-uniform motion, acceleration and simple motion graphs. It includes 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and seven original SVG diagrams.
 
 ## Completion rule
 

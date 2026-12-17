@@ -17,9 +17,6 @@ This folder contains original SVG diagrams used in the Basic Science lessons. SV
 - [Accuracy and precision](./accuracy-and-precision.svg)
 - [Zero error in an instrument](./zero-error.svg)
 
-These diagrams support the written explanations; they do not replace them.
-
-
 ## Mass, Weight and Density – Lesson 002
 
 - [Mass, gravity and weight](./mass-weight-gravity.svg)
@@ -34,5 +31,15 @@ These diagrams support the written explanations; they do not replace them.
 - [Relative density compared with water](./relative-density-scale.svg)
 - [Floating and sinking](./floating-sinking-density.svg)
 - [Upthrust and Archimedes' principle](./upthrust-archimedes-principle.svg)
+
+## Motion – Lesson 003
+
+- [Motion and reference point](./motion-reference-point.svg)
+- [Distance and displacement](./distance-and-displacement.svg)
+- [Types of motion](./types-of-motion.svg)
+- [Uniform and non-uniform motion](./uniform-nonuniform-motion.svg)
+- [Velocity and acceleration](./velocity-and-acceleration.svg)
+- [Distance–time graph](./distance-time-graph.svg)
+- [Velocity–time graph](./velocity-time-graph.svg)
 
 These diagrams support the written explanations; they do not replace them.

@@ -38,90 +38,38 @@
 - [x] Basic Science – Lesson 001 illustrated PDF generated and confirmed on the main branch (32 pages)
 - [x] Basic Science – Lesson 002: Mass, Weight and Density drafted with separate answer key and twelve original SVG diagrams
 - [x] Basic Science – Lesson 002 illustrated PDF generated and confirmed on the main branch (29 pages)
-- [x] Advanced Mathematics – Lesson 001: Introduction to Algebra drafted with separate answer key and four original SVG diagrams
-- [x] Advanced Mathematics – Lesson 001 illustrated PDF generated and confirmed on the main branch
-- [x] Advanced Mathematics – Lesson 002: Algebraic Operations drafted with separate answer key and five original SVG diagrams
-- [x] Advanced Mathematics – Lesson 002 illustrated PDF generated and confirmed on the main branch
-- [x] Advanced Mathematics – Lesson 003: Linear Equations drafted with separate answer key and five original SVG diagrams
-- [x] Advanced Mathematics – Lesson 003 illustrated PDF generated and confirmed on the main branch
-- [x] Advanced Mathematics – Lesson 004: Arithmetic Progression drafted with separate answer key and five original SVG diagrams
-- [x] Advanced Mathematics – Lesson 004 illustrated PDF generated and confirmed on the main branch
-- [x] Advanced Mathematics – Lesson 005: Basic Geometry drafted with separate answer key and eight original SVG diagrams
-- [x] Advanced Mathematics – Lesson 005 illustrated PDF generated and confirmed on the main branch
-- [x] Advanced Mathematics – Lesson 006: Triangles and Circles drafted with separate answer key and eleven original SVG diagrams
-- [x] Advanced Mathematics – Lesson 006 illustrated PDF generated and confirmed on the main branch after the chapter-test heading fix
-- [x] Advanced Mathematics – Lesson 007: Trigonometry drafted with separate answer key and five original SVG diagrams
-- [x] Advanced Mathematics – Lesson 007 illustrated PDF generated and confirmed on the main branch after the chapter-test heading fix
-- [x] Advanced Mathematics – Lesson 008: Mensuration drafted with separate answer key and nine original SVG diagrams
-- [x] Advanced Mathematics – Lesson 008 illustrated PDF generated and confirmed on the main branch
-- [x] Advanced Mathematics – Lesson 009: Probability drafted with separate answer key and eight original SVG diagrams
-- [x] Advanced Mathematics – Lesson 009 illustrated PDF generated and confirmed on the main branch
-- [x] Advanced Mathematics – Lesson 010: Statistics drafted with separate answer key and eleven original SVG diagrams
-- [x] Advanced Mathematics – Lesson 010 illustrated PDF generated and confirmed on the main branch
+- [x] Basic Science – Lesson 003: Motion drafted with separate answer key and seven original SVG diagrams
+- [ ] Basic Science – Lesson 003 illustrated PDF build and publication
+- [x] Advanced Mathematics – Lessons 001–010 drafted with separate answer keys and individual illustrated PDFs
+- [x] Complete Advanced Mathematics and Applications reader generated and published (230 pages)
 - [ ] Full coverage and quality review of Advanced Mathematics Lessons 001–010
-- [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs
+- [ ] Page-by-page visual review of Mathematics, Foundation English and Foundation Reasoning PDFs
 
 ## Subject inventory
 
-### 01-foundation-mathematics – Foundation Mathematics
-- Lesson pages: 13
-- Content status: 13 drafted; 0 planned
-
-### 02-foundation-science – Foundation Science
-- Lesson pages: 9
-- Content status: 9 drafted; 0 planned
-
-### 03-foundation-english – Foundation English
-- Lesson pages: 6
-- Content status: 6 drafted; 0 planned
-
-### 04-foundation-reasoning – Foundation Reasoning
-- Lesson pages: 5
-- Content status: 5 drafted; 0 planned
-- Content sequence: drafted; educational and page-by-page visual review remains pending
-
-### 05-mathematics-arithmetic – Mathematics – Arithmetic and Numerical Ability
-- Lesson pages: 8
-- Content status: 8 drafted; 0 planned
-- Initial answer-key arithmetic review: no numerical discrepancy identified
-- Page-by-page PDF visual review and full explanatory review remain pending
-
-### 06-advanced-mathematics – Advanced Mathematics and Applications
-- Lesson pages: 10
-- Content status: 10 drafted; 0 planned
-
-### 07-basic-science – Basic Science
-- Lesson pages: 12
-- Content status: 2 drafted; 10 planned
-
-### 08-data-analysis-interpretation – Data Analysis and Interpretation
-- Lesson pages: 13
-- Content status: 0 drafted; 13 planned
-
-### 09-logical-reasoning – Logical Reasoning
-- Lesson pages: 9
-- Content status: 0 drafted; 9 planned
-
-### 10-reading-comprehension – English Reading Comprehension
-- Lesson pages: 8
-- Content status: 0 drafted; 8 planned
-
-### 11-mental-reasoning – Mental Reasoning
-- Lesson pages: 5
-- Content status: 0 drafted; 5 planned
-
-### 12-cbat-preparation – Computer Based Aptitude Test (CBAT) Preparation
-- Lesson pages: 12
-- Content status: 0 drafted; 12 planned
+| Subject | Lesson pages | Drafted | Planned |
+|---|---:|---:|---:|
+| Foundation Mathematics | 13 | 13 | 0 |
+| Foundation Science | 9 | 9 | 0 |
+| Foundation English | 6 | 6 | 0 |
+| Foundation Reasoning | 5 | 5 | 0 |
+| Mathematics – Arithmetic and Numerical Ability | 8 | 8 | 0 |
+| Advanced Mathematics and Applications | 10 | 10 | 0 |
+| Basic Science | 12 | 3 | 9 |
+| Data Analysis and Interpretation | 13 | 0 | 13 |
+| Logical Reasoning | 9 | 0 | 9 |
+| English Reading Comprehension | 8 | 0 | 8 |
+| Mental Reasoning | 5 | 0 | 5 |
+| CBAT Preparation | 12 | 0 | 12 |
 
 ## Course totals
 
-- Drafted lesson pages: **53 of 110**
-- Planned lesson pages: **57 of 110**
+- Drafted lesson pages: **54 of 110**
+- Planned lesson pages: **56 of 110**
 
 ## Immediate next task
 
-Continue with **Subject 07 – Basic Science – Lesson 003: Motion**. Subject 06 has all ten lesson pages and PDFs published; its full coverage review, calculation review and page-by-page PDF inspection remain on the quality checklist. Also retain the pending visual reviews for Mathematics, Foundation English and Foundation Reasoning PDFs.
+Continue with **Subject 07 – Basic Science – Lesson 004: Speed and Velocity** after Lesson 003's illustrated PDF is generated and verified. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
 
 ## Completion labels
 
@@ -138,25 +86,11 @@ Do not equate the number of files with the number of completed lessons or with s
 - [x] PDF generation workflow and build script added to the repository.
 - [x] All 13 full Foundation Mathematics chapter PDFs and the 328-page combined reader generated and published.
 - [x] All nine Foundation Science chapter PDFs and the 244-page combined reader generated and published.
-- [x] Foundation English Lessons 001–006 illustrated PDFs generated and published (24, 27, 23, 22, 23 and 23 pages).
-- [x] Complete Foundation English reader generated and published (142 pages).
-- [x] Foundation Reasoning Lesson 001 – Understanding Patterns illustrated PDF generated and published (21 pages).
-- [x] Foundation Reasoning Lesson 002 – Recognising Relationships PDF generated and published (23 pages).
-- [x] Foundation Reasoning Lesson 003 – Identifying Differences PDF generated and published (21 pages).
-- [x] Foundation Reasoning Lesson 004 – Basic Number Patterns PDF generated and published (21 pages).
-- [x] Foundation Reasoning Lesson 005 – Simple Logical Thinking PDF generated and published.
+- [x] Foundation English Lessons 001–006 illustrated PDFs generated and published; complete reader generated (142 pages).
+- [x] Foundation Reasoning Lessons 001–005 illustrated PDFs generated and published.
 - [x] Mathematics – Arithmetic and Numerical Ability Chapters 34–41 illustrated PDFs generated and published.
-- [x] Advanced Mathematics and Applications – Chapter 42 – Introduction to Algebra PDF generated and published.
-- [x] Advanced Mathematics and Applications – Chapter 43 – Algebraic Operations PDF generated and published.
-- [x] Advanced Mathematics and Applications – Chapter 44 – Linear Equations PDF generated and published.
-- [x] Advanced Mathematics and Applications – Chapter 45 – Arithmetic Progression PDF generated and published.
-- [x] Advanced Mathematics and Applications – Chapter 46 – Basic Geometry PDF generated and published.
-- [x] Advanced Mathematics and Applications – Chapter 47 – Triangles and Circles PDF generated and published.
-- [x] Advanced Mathematics and Applications – Chapter 48 – Trigonometry PDF generated and published.
-- [x] Advanced Mathematics and Applications – Chapter 49 – Mensuration PDF generated and published.
-- [x] Advanced Mathematics and Applications – Chapter 50 – Probability PDF generated and published.
-- [x] Advanced Mathematics and Applications – Chapter 51 – Statistics PDF generated and published.
-- [x] Complete Advanced Mathematics and Applications reader generated and published (230 pages).
+- [x] Advanced Mathematics and Applications Chapters 42–51 illustrated PDFs generated and published; complete reader (230 pages).
 - [x] Basic Science – Chapter 52 – Units and Measurements PDF generated and published (32 pages).
 - [x] Basic Science – Chapter 53 – Mass, Weight and Density PDF generated and published (29 pages).
+- [ ] Basic Science – Chapter 54 – Motion PDF build and publication.
 - [ ] Page-by-page visual review of Mathematics, Foundation English and Foundation Reasoning PDFs.
