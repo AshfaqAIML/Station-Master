@@ -29,7 +29,7 @@
 - [x] Mathematics – Lesson 001 illustrated PDF generated and published (26 pages)
 - [x] Mathematics – Lesson 002: LCM and HCF drafted with separate worked answer key
 - [x] Mathematics – Lesson 003: Ratio and Proportion drafted with separate worked answer key
-- [x] Mathematics – Lesson 002 illustrated PDF generated and published after correcting the PDF-builder test-heading requirement
+- [ ] Mathematics – Lesson 002 illustrated PDF publication pending final successful build
 - [ ] Mathematics – Lesson 003 illustrated PDF build and publication pending
 - [ ] Mathematics – Lessons 002–003 answer-key calculations and chapter content quality review pending
 - [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs
@@ -117,6 +117,6 @@ Do not equate the number of files with the number of completed lessons.
 - [x] Foundation Reasoning Lesson 004 – Basic Number Patterns PDF generated and published (21 pages).
 - [x] Foundation Reasoning Lesson 005 – Simple Logical Thinking PDF generated and published (23 pages).
 - [x] Mathematics – Arithmetic and Numerical Ability Lesson 001 – Number System PDF generated and published (26 pages).
-- [x] Mathematics – Arithmetic and Numerical Ability Lesson 002 – LCM and HCF PDF generated and published.
+- [ ] Mathematics – Arithmetic and Numerical Ability Lesson 002 – LCM and HCF PDF build and publication pending.
 - [ ] Mathematics – Arithmetic and Numerical Ability Lesson 003 – Ratio and Proportion PDF build and publication pending.
 - [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs.
