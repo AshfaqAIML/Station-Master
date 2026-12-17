@@ -37,7 +37,7 @@
 - [x] Basic Science – Lesson 001: Units and Measurements drafted with separate answer key and twelve original SVG diagrams
 - [x] Basic Science – Lesson 001 illustrated PDF generated and confirmed on the main branch (32 pages)
 - [x] Basic Science – Lesson 002: Mass, Weight and Density drafted with separate answer key and twelve original SVG diagrams
-- [ ] Basic Science – Lesson 002 illustrated PDF build and publication pending
+- [x] Basic Science – Lesson 002 illustrated PDF generated and confirmed on the main branch (29 pages)
 - [x] Advanced Mathematics – Lesson 001: Introduction to Algebra drafted with separate answer key and four original SVG diagrams
 - [x] Advanced Mathematics – Lesson 001 illustrated PDF generated and confirmed on the main branch
 - [x] Advanced Mathematics – Lesson 002: Algebraic Operations drafted with separate answer key and five original SVG diagrams
@@ -158,5 +158,5 @@ Do not equate the number of files with the number of completed lessons or with s
 - [x] Advanced Mathematics and Applications – Chapter 51 – Statistics PDF generated and published.
 - [x] Complete Advanced Mathematics and Applications reader generated and published (230 pages).
 - [x] Basic Science – Chapter 52 – Units and Measurements PDF generated and published (32 pages).
-- [ ] Basic Science – Chapter 53 – Mass, Weight and Density PDF build and publication pending.
+- [x] Basic Science – Chapter 53 – Mass, Weight and Density PDF generated and published (29 pages).
 - [ ] Page-by-page visual review of Mathematics, Foundation English and Foundation Reasoning PDFs.

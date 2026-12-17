@@ -23,7 +23,7 @@ Study the scientific concepts in the course plan through definitions, examples, 
 | No. | Lesson / chapter | PDF | Status |
 |---:|---|---|---|
 | 001 | [Units and Measurements](lessons/001-units-and-measurements.md) | [Open PDF](lessons/001-units-and-measurements.pdf) | Drafted |
-| 002 | [Mass, Weight and Density](lessons/002-mass-weight-and-density.md) | Build pending | Drafted |
+| 002 | [Mass, Weight and Density](lessons/002-mass-weight-and-density.md) | [Open PDF](lessons/002-mass-weight-and-density.pdf) | Drafted |
 | 003 | [Motion](lessons/003-motion.md) | Not generated | Planned |
 | 004 | [Speed and Velocity](lessons/004-speed-and-velocity.md) | Not generated | Planned |
 | 005 | [Relative Velocity](lessons/005-relative-velocity.md) | Not generated | Planned |
