@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="t d">
+<title id="t">An increasing line</title><desc id="d">Original learning diagram for Chapter 68: An increasing line.</desc>
+<rect width="960" height="520" rx="24" fill="#f7fafc"/><rect x="24" y="24" width="912" height="472" rx="18" fill="#fff" stroke="#d9e2ec" stroke-width="2"/>
+<text x="480" y="72" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#16324f">An increasing line</text><path d="M140 145V390H840" stroke="#16324f" stroke-width="4" fill="none"/><polyline points="220,345 380,290 540,235 700,180" fill="none" stroke="#159a8c" stroke-width="7" stroke-linecap="round"/><g fill="#f2994a"><circle cx="220" cy="345" r="8"/><circle cx="380" cy="290" r="8"/><circle cx="540" cy="235" r="8"/><circle cx="700" cy="180" r="8"/></g><text x="480" y="435" text-anchor="middle" font-family="Arial" font-size="24" fill="#159a8c" font-weight="700">Values rise from left to right</text>
+<text x="480" y="472" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#627d98">RRB Station Master • Data Analysis and Interpretation • Chapter 68</text></svg>

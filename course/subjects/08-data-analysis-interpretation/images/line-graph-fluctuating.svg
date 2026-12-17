@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="t d">
+<title id="t">A fluctuating line</title><desc id="d">Original learning diagram for Chapter 68: A fluctuating line.</desc>
+<rect width="960" height="520" rx="24" fill="#f7fafc"/><rect x="24" y="24" width="912" height="472" rx="18" fill="#fff" stroke="#d9e2ec" stroke-width="2"/>
+<text x="480" y="72" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#16324f">A fluctuating line</text><path d="M140 145V390H840" stroke="#16324f" stroke-width="4" fill="none"/><polyline points="210,320 340,220 470,280 600,175 730,245" stroke="#2f80ed" stroke-width="7" fill="none" stroke-linejoin="round"/><g fill="#f2994a"><circle cx="210" cy="320" r="8"/><circle cx="340" cy="220" r="8"/><circle cx="470" cy="280" r="8"/><circle cx="600" cy="175" r="8"/><circle cx="730" cy="245" r="8"/></g><text x="480" y="435" text-anchor="middle" font-family="Arial" font-size="23" fill="#16324f">The values move up and down</text>
+<text x="480" y="472" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#627d98">RRB Station Master • Data Analysis and Interpretation • Chapter 68</text></svg>

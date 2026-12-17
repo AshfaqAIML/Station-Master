@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Core CBT Subject  
 **Lesson pages:** 13  
-**Current content status:** 4 drafted; 9 planned.
+**Current content status:** 5 drafted; 8 planned.
 
 ## About this subject
 
@@ -27,8 +27,8 @@ The official notification describes Data Analysis and Interpretation as part of 
 | 001 | [Introduction to Data](lessons/001-introduction-to-data.md) | [Open PDF](lessons/001-introduction-to-data.pdf) | Drafted |
 | 002 | [Reading Text-Based Data](lessons/002-reading-text-based-data.md) | [Open PDF](lessons/002-reading-text-based-data.pdf) | Drafted |
 | 003 | [Understanding Tables](lessons/003-understanding-tables.md) | [Open PDF](lessons/003-understanding-tables.pdf) | Drafted |
-| 004 | [Bar Graphs](lessons/004-bar-graphs.md) | Build triggered | Drafted |
-| 005 | [Line Graphs](lessons/005-line-graphs.md) | Not generated | Planned |
+| 004 | [Bar Graphs](lessons/004-bar-graphs.md) | [Open PDF](lessons/004-bar-graphs.pdf) | Drafted |
+| 005 | [Line Graphs](lessons/005-line-graphs.md) | Build triggered | Drafted |
 | 006 | [Pie Charts](lessons/006-pie-charts.md) | Not generated | Planned |
 | 007 | [Scatter Plots](lessons/007-scatter-plots.md) | Not generated | Planned |
 | 008 | [Statistical Curves and Distributions](lessons/008-statistical-curves-and-distributions.md) | Not generated | Planned |
@@ -43,6 +43,8 @@ The official notification describes Data Analysis and Interpretation as part of 
 - [View the subject's original diagrams](./images/README.md)
 
 ## Latest lesson
+
+Lesson 005 – Line Graphs teaches graph axes, plotted points, scales, increases, decreases, constant and fluctuating values, highest and lowest points, range, averages, slope, rate of change, multiple lines, intersections, interpolation, extrapolation and missing observations. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and twelve original SVG diagrams.
 
 Lesson 004 – Bar Graphs teaches graph titles, axes, categories, scales, intervals, vertical and horizontal bars, single, grouped and stacked graphs, comparisons, totals, averages, percentages, percentage change, zero baselines, legends and misleading graph design. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and twelve original SVG diagrams.
 

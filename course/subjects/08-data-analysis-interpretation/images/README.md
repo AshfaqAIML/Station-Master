@@ -50,3 +50,17 @@
 - [Legend and grouped data](./bar-graph-legend.svg)
 - [Common graph presentation errors](./bar-graph-common-errors.svg)
 - [Bar graph solving method](./bar-graph-solving-method.svg)
+
+## Line Graphs – Lesson 005
+- [A basic line graph](./line-graph-basic.svg)
+- [Main parts of a line graph](./line-graph-anatomy.svg)
+- [Reading plotted points](./line-graph-reading-points.svg)
+- [Increasing line](./line-graph-increasing.svg)
+- [Decreasing line](./line-graph-decreasing.svg)
+- [Constant or flat line](./line-graph-constant.svg)
+- [Fluctuating line](./line-graph-fluctuating.svg)
+- [Highest point, lowest point and range](./line-graph-high-low-range.svg)
+- [Rate of change](./line-graph-rate-of-change.svg)
+- [Comparing multiple lines](./line-graph-multiple-lines.svg)
+- [Interpolation between observations](./line-graph-interpolation.svg)
+- [Line graph solving method](./line-graph-solving-method.svg)
