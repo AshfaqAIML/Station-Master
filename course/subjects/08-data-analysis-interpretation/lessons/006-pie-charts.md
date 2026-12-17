@@ -579,7 +579,7 @@ If category values are given:
 \text{Missing value}=\text{total}-\text{sum of known values}
 \]
 
-![Three ways to check the missing part of a pie chart](../images/pie-missing-sector.svg)
+![Checking angles, percentages and values in a complete pie chart](../images/pie-distribution-check.svg)
 
 Check all three totals: angles should sum to 360°, percentages to 100%, and values to the stated dataset total. These are different units, so do not add an angle to a percentage or a count.
 
