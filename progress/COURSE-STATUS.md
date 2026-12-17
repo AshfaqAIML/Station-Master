@@ -42,6 +42,7 @@
 - [x] Basic Science – Lesson 003 illustrated PDF generated and confirmed on the main branch (16 pages)
 - [x] Basic Science – Lesson 004: Speed and Velocity drafted with separate answer key and original SVG diagrams
 - [x] Basic Science – Lesson 005: Relative Velocity drafted with separate answer key and nine original SVG diagrams
+- [x] Basic Science – Lesson 005 illustrated PDF generated and confirmed on the main branch (20 pages)
 - [x] Basic Science – Lesson 004 illustrated PDF generated and confirmed on the main branch (14 pages)
 - [x] Advanced Mathematics – Lessons 001–010 drafted with separate answer keys and individual illustrated PDFs
 - [x] Complete Advanced Mathematics and Applications reader generated and published (230 pages)
@@ -97,5 +98,5 @@ Do not equate the number of files with the number of completed lessons or with s
 - [x] Basic Science – Chapter 53 – Mass, Weight and Density PDF generated and published (29 pages).
 - [x] Basic Science – Chapter 54 – Motion PDF generated and published (16 pages).
 - [x] Basic Science – Chapter 55 – Speed and Velocity PDF generated and published (14 pages).
-- [ ] Basic Science – Chapter 56 – Relative Velocity illustrated PDF awaiting generation and verification.
+- [x] Basic Science – Chapter 56 – Relative Velocity PDF generated and published (20 pages).
 - [ ] Page-by-page visual review of Mathematics, Foundation English and Foundation Reasoning PDFs.
