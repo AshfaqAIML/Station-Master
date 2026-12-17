@@ -596,7 +596,7 @@ Motor B has greater power because it completes the same work in less time.
 ## 18. Practice set B – Apply the formulas
 
 1. A force of 40 N moves an object 3 m in its direction. Find work.
-2. A force of 50 N acts at 60° to a displacement of 4 m. Use (cos60°=0.5). Find work.
+2. A force of 50 N acts at 60° to a displacement of 4 m. Use \(cos60°=0.5\). Find work.
 3. A 6 kg load is lifted through 5 m. Take (g=10\text{ m/s}^2). Find work against gravity.
 4. A motor does 2,400 J of work in 12 seconds. Find power.
 5. A machine has power 500 W and does work for 8 seconds. Find the work done.
