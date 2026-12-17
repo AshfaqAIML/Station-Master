@@ -44,7 +44,7 @@ The official notification describes Data Analysis and Interpretation as part of 
 
 ## Latest lesson
 
-Lesson 008 – Statistical Curves and Distributions teaches frequency tables, class intervals, class width and midpoint, relative and cumulative frequency, histograms, frequency polygons and curves, symmetric, skewed, uniform and bimodal distributions, and cautious comparison of spread and concentration. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and fifteen original SVG diagrams. Its illustrated PDF build has been triggered.
+Lesson 008 – Statistical Curves and Distributions teaches frequency tables, class intervals, class width and midpoint, relative and cumulative frequency, histograms, frequency polygons and curves, symmetric, skewed, uniform and bimodal distributions, and cautious comparison of spread and concentration. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and sixteen original SVG diagrams. Its illustrated PDF build has been triggered.
 
 Lesson 007 – Scatter Plots teaches paired observations, ordered pairs, coordinate axes, positive and negative associations, weak and strong patterns, outliers, clusters, interpolation, extrapolation, range and the distinction between association and causation. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and thirteen original SVG diagrams. Its 26-page illustrated PDF is published.
 

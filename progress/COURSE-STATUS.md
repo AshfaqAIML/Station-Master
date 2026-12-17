@@ -47,7 +47,7 @@
 - [x] Basic Science – Lesson 006 illustrated PDF generated and confirmed on the main branch (22 pages)
 - [x] Basic Science – Lesson 007: Work and Power drafted with separate answer key and eleven original SVG diagrams
 - [x] Basic Science – Lesson 007 illustrated PDF generated and confirmed on the main branch (20 pages)
-- [x] Basic Science – Lesson 008: Energy drafted with separate answer key and fifteen original SVG diagrams
+- [x] Basic Science – Lesson 008: Energy drafted with separate answer key and sixteen original SVG diagrams
 - [x] Basic Science – Lesson 008 illustrated PDF generated and confirmed on the main branch (24 pages)
 - [x] Basic Science – Lesson 009: Kinetic Energy drafted with separate answer key and fifteen original SVG diagrams
 - [x] Basic Science – Lesson 010: Heat and Temperature drafted with separate answer key and fifteen original SVG diagrams
