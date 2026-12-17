@@ -4,13 +4,13 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Core CBT Subject  
 **Lesson pages:** 13  
-**Current content status:** 8 drafted; 5 planned.
+**Current content status:** 9 drafted; 4 planned.
 
 ## About this subject
 
 Learn to read numerical, written, tabular and graphical information, combine sources, and draw valid conclusions. The course begins with essential data vocabulary and gradually develops the skills required for the CEN 08/2026 Data Analysis and Interpretation section.
 
-The official notification describes Data Analysis and Interpretation as part of the Basic Science, Mathematical and Analytical Capability section. It names multi-source analysis from text, tables and graphical data, including charts, graphs, scatter plots, pie charts, statistical distributions, Venn diagrams, data sufficiency and data arrangement. Its list is illustrative and not necessarily exhaustive. The first lesson is a foundation for these skills rather than a separately named official subheading.
+The official notification describes Data Analysis and Interpretation as part of the Basic Science, Mathematical and Analytical Capability section. It names multi-source analysis from text, tables and graphical data, including charts, graphs, scatter plots, pie charts, statistical distributions, Venn diagrams, data sufficiency and data arrangement. Its list is illustrative and not necessarily exhaustive. The early lessons provide foundations for these skills rather than claiming that every lesson title is a separately named official subheading.
 
 ## How to study
 
@@ -31,8 +31,8 @@ The official notification describes Data Analysis and Interpretation as part of 
 | 005 | [Line Graphs](lessons/005-line-graphs.md) | [Open PDF](lessons/005-line-graphs.pdf) | Drafted |
 | 006 | [Pie Charts](lessons/006-pie-charts.md) | [Open PDF](lessons/006-pie-charts.pdf) | Drafted |
 | 007 | [Scatter Plots](lessons/007-scatter-plots.md) | [Open PDF](lessons/007-scatter-plots.pdf) | Drafted |
-| 008 | [Statistical Curves and Distributions](lessons/008-statistical-curves-and-distributions.md) | Build triggered | Drafted |
-| 009 | [Venn Diagrams](lessons/009-venn-diagrams.md) | Not generated | Planned |
+| 008 | [Statistical Curves and Distributions](lessons/008-statistical-curves-and-distributions.md) | [Open PDF](lessons/008-statistical-curves-and-distributions.pdf) | Drafted |
+| 009 | [Venn Diagrams](lessons/009-venn-diagrams.md) | Build triggered | Drafted |
 | 010 | [Data Sufficiency](lessons/010-data-sufficiency.md) | Not generated | Planned |
 | 011 | [Data Arrangement](lessons/011-data-arrangement.md) | Not generated | Planned |
 | 012 | [Multi-Source Data Analysis](lessons/012-multi-source-data-analysis.md) | Not generated | Planned |
@@ -44,7 +44,9 @@ The official notification describes Data Analysis and Interpretation as part of 
 
 ## Latest lesson
 
-Lesson 008 – Statistical Curves and Distributions teaches frequency tables, class intervals, class width and midpoint, relative and cumulative frequency, histograms, frequency polygons and curves, symmetric, skewed, uniform and bimodal distributions, and cautious comparison of spread and concentration. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and sixteen original SVG diagrams. Its illustrated PDF build has been triggered.
+Lesson 009 – Venn Diagrams introduces sets, universal sets, membership, union, intersection, complement, disjoint sets, two-set and three-set Venn diagrams, inclusion–exclusion and survey interpretation. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and twelve original SVG diagrams. Its illustrated PDF build has been triggered.
+
+Lesson 008 – Statistical Curves and Distributions teaches frequency tables, class intervals, class width and midpoint, relative and cumulative frequency, histograms, frequency polygons and curves, symmetric, skewed, uniform and bimodal distributions, and cautious comparison of spread and concentration. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and sixteen original SVG diagrams. Its 28-page illustrated PDF is published.
 
 Lesson 007 – Scatter Plots teaches paired observations, ordered pairs, coordinate axes, positive and negative associations, weak and strong patterns, outliers, clusters, interpolation, extrapolation, range and the distinction between association and causation. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and thirteen original SVG diagrams. Its 26-page illustrated PDF is published.
 

@@ -13,16 +13,16 @@ The course contains a course home, a subject index, numbered subject folders, le
 - **12 subjects**
 - **110 numbered lesson/chapter pages** in the current course plan
 - **13 Foundation Mathematics lessons drafted, each with an illustrated PDF**
-- **9 Foundation Science lessons drafted, each with an illustrated PDF; Lesson 009 – Basic Electricity is 26 pages**
+- **9 Foundation Science lessons drafted, each with an illustrated PDF**
 - **328-page combined Foundation Mathematics reader PDF published**
 - **244-page combined Foundation Science reader PDF published**
-- **Foundation English Lessons 001–006 drafted, each with a separate answer key and an illustrated PDF**
 - **142-page combined Foundation English reader PDF published**
-- **Foundation Reasoning Lessons 001–005 drafted, each with a separate answer key and illustrated PDFs (21, 23, 21, 21 and 23 pages respectively)**
-- **Mathematics – Arithmetic and Numerical Ability Lesson 001 drafted with a separate answer key; its 26-page illustrated PDF is published**
-- **39 lesson pages remain planned across the course**
+- **Foundation Reasoning Lessons 001–005 drafted, each with separate answer keys and illustrated PDFs**
+- **Mathematics – Arithmetic and Numerical Ability Lessons 001–008 drafted with separate answer keys and illustrated PDFs**
+- **Advanced Mathematics and Applications Lessons 001–010 drafted with illustrated PDFs; complete reader is 230 pages**
 - **Basic Science Lessons 001–012 drafted with separate answer keys and individual illustrated PDFs**
-- **Data Analysis and Interpretation Lessons 001–008 drafted with separate answer keys and original diagrams**
+- **Data Analysis and Interpretation Lessons 001–009 drafted with separate answer keys and original diagrams; Lessons 001–008 have published illustrated PDFs**
+- **38 lesson pages remain planned across the course**
 - Illustrated Markdown chapters with locally stored diagrams and a matching PDF for each full chapter
 - Separate question-bank, mock-exam and revision areas
 

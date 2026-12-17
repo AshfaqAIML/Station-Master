@@ -111,3 +111,17 @@
 - [A bimodal distribution with two peaks](./bimodal-distribution.svg)
 - [Comparing common distribution shapes](./comparing-distribution-shapes.svg)
 - [A practical method for interpreting distributions](./distribution-interpretation-method.svg)
+
+## Venn Diagrams – Lesson 009
+- [Universal set and membership](./universal-set-and-membership.svg)
+- [The four regions in a two-set diagram](./two-set-venn-regions.svg)
+- [Union of two sets](./union-of-two-sets.svg)
+- [Intersection of two sets](./intersection-of-two-sets.svg)
+- [Complement of a set](./complement-of-a-set.svg)
+- [Disjoint sets](./disjoint-sets.svg)
+- [Two-set counting from the overlap outward](./two-set-counting-inside-out.svg)
+- [Three-set Venn regions](./three-set-venn-regions.svg)
+- [Three-set counting from the centre outward](./three-set-counting-inside-out.svg)
+- [Three-set inclusion–exclusion](./three-set-inclusion-exclusion.svg)
+- [Tea and coffee survey example](./survey-example-venn.svg)
+- [Venn-diagram solving method](./venn-solving-method.svg)

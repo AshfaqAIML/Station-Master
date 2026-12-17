@@ -59,9 +59,22 @@
 - [x] Complete Advanced Mathematics and Applications reader generated and published (230 pages)
 - [ ] Full coverage and quality review of Advanced Mathematics Lessons 001–010
 - [ ] Page-by-page visual review of Mathematics, Foundation English and Foundation Reasoning PDFs
-
 - [x] Basic Science structural audit: all 12 lesson pages, 12 matching answer keys, 12 published chapter PDFs, 15 MCQs per lesson, direct answer-key links and embedded image references checked; missing Lesson 001 illustration and answer-key navigation repaired.
 - [x] Final PDF refresh after the Lesson 001 diagram and Lesson 003–009 answer-key link repairs completed successfully; all 12 PDFs are present on main.
+- [x] Data Analysis and Interpretation – Lessons 001–008 drafted with separate answer keys and original diagrams.
+- [x] Data Analysis and Interpretation – Chapter 64 – Introduction to Data PDF generated and published (27 pages).
+- [x] Data Analysis and Interpretation – Chapter 65 – Reading Text-Based Data PDF generated and published (32 pages).
+- [x] Data Analysis and Interpretation – Chapter 66 – Understanding Tables PDF generated and published (26 pages).
+- [x] Data Analysis and Interpretation – Chapter 67 – Bar Graphs PDF generated and published (24 pages).
+- [x] Data Analysis and Interpretation – Chapter 68 – Line Graphs PDF generated and published (23 pages).
+- [x] Data Analysis and Interpretation – Chapter 69 – Pie Charts PDF generated and published (25 pages).
+- [x] Data Analysis and Interpretation – Chapter 70 – Scatter Plots PDF generated and published (26 pages).
+- [x] Data Analysis and Interpretation – Chapter 71 – Statistical Curves and Distributions PDF generated and published (28 pages).
+- [x] Chapter 71 lesson and separate answer key include sixteen original SVG diagrams; build log and remote PDF presence checked.
+- [x] Data Analysis and Interpretation – Chapter 72 – Venn Diagrams drafted with a separate explained answer key and twelve original SVG diagrams.
+- [ ] Chapter 72 – Venn Diagrams illustrated PDF build and remote publication check pending.
+- [ ] Page-by-page visual review of all 12 Basic Science PDFs; automated generation, page counts and publication are verified, but manual page-by-page visual inspection remains pending.
+- [ ] Page-by-page visual review of Mathematics, Foundation English and Foundation Reasoning PDFs.
 
 ## Subject inventory
 
@@ -74,7 +87,7 @@
 | Mathematics – Arithmetic and Numerical Ability | 8 | 8 | 0 |
 | Advanced Mathematics and Applications | 10 | 10 | 0 |
 | Basic Science | 12 | 12 | 0 |
-| Data Analysis and Interpretation | 13 | 8 | 5 |
+| Data Analysis and Interpretation | 13 | 9 | 4 |
 | Logical Reasoning | 9 | 0 | 9 |
 | English Reading Comprehension | 8 | 0 | 8 |
 | Mental Reasoning | 5 | 0 | 5 |
@@ -82,12 +95,12 @@
 
 ## Course totals
 
-- Drafted lesson pages: **71 of 110**
-- Planned lesson pages: **39 of 110**
+- Drafted lesson pages: **72 of 110**
+- Planned lesson pages: **38 of 110**
 
 ## Immediate next task
 
-Basic Science Lessons 001–012 are drafted, structurally audited and all 12 PDFs are regenerated and published. Data Analysis and Interpretation – Lessons 001–002 are drafted with separate answer keys and original diagrams. Lesson 002 – Reading Text-Based Data PDF is published (32 pages). Lesson 003 – Understanding Tables PDF is published (26 pages). Lesson 004 – Bar Graphs PDF is published (24 pages). Lesson 005 – Line Graphs has been drafted with a separate answer key and twelve original SVG diagrams; its illustrated PDF is published (23 pages). Lesson 006 – Pie Charts has been drafted with a separate answer key and twelve original SVG diagrams; its illustrated PDF is published (25 pages). Lesson 007 – Scatter Plots has been drafted with a separate answer key and thirteen original SVG diagrams; its illustrated PDF is published (26 pages). Lesson 008 – Statistical Curves and Distributions has now been drafted with a separate answer key and fifteen original SVG diagrams; its PDF build has been triggered. Confirm that PDF before starting Lesson 009 – Venn Diagrams.  Manual page-by-page visual inspection of the 12 Basic Science PDFs remains pending. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
+Data Analysis and Interpretation – Lesson 008 (Chapter 71), Statistical Curves and Distributions, has a separate answer key, sixteen original SVG diagrams and a confirmed 28-page PDF on the main branch. Lesson 009 (Chapter 72), Venn Diagrams, has now been drafted with a separate answer key and twelve original SVG diagrams; its illustrated PDF build has been triggered. Confirm the Chapter 72 PDF is generated and visible on main before starting Lesson 010 – Data Sufficiency. Manual page-by-page visual inspection of the 12 Basic Science PDFs remains pending. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
 
 ## Completion labels
 
@@ -98,43 +111,3 @@ Basic Science Lessons 001–012 are drafted, structurally audited and all 12 PDF
 - **Published:** The content is confirmed in the remote GitHub branch.
 
 Do not equate the number of files with the number of completed lessons or with syllabus verification.
-
-- [x] Data Analysis and Interpretation – Lesson 001: Introduction to Data drafted with a separate answer key and ten original SVG diagrams; illustrated PDF generated and published (27 pages).
-- [x] Data Analysis and Interpretation – Lesson 002: Reading Text-Based Data drafted with a separate answer key and eleven original SVG diagrams; illustrated PDF generated and published (32 pages).
-
-- [x] Data Analysis and Interpretation – Lesson 003: Understanding Tables drafted with a separate answer key and ten original SVG diagrams; illustrated PDF generated and published (26 pages).
-
-- [x] Data Analysis and Interpretation – Lesson 004: Bar Graphs drafted with a separate answer key and twelve original SVG diagrams; illustrated PDF generated and published (24 pages).
-
-- [x] Data Analysis and Interpretation – Lesson 005: Line Graphs drafted with a separate answer key and twelve original SVG diagrams; illustrated PDF generated and published (23 pages).
-
-## Illustrated PDF publishing
-
-- [x] PDF generation workflow and build script added to the repository.
-- [x] All 13 full Foundation Mathematics chapter PDFs and the 328-page combined reader generated and published.
-- [x] All nine Foundation Science chapter PDFs and the 244-page combined reader generated and published.
-- [x] Foundation English Lessons 001–006 illustrated PDFs generated and published; complete reader generated (142 pages).
-- [x] Foundation Reasoning Lessons 001–005 illustrated PDFs generated and published.
-- [x] Mathematics – Arithmetic and Numerical Ability Chapters 34–41 illustrated PDFs generated and published.
-- [x] Advanced Mathematics and Applications Chapters 42–51 illustrated PDFs generated and published; complete reader (230 pages).
-- [x] Basic Science – Chapter 52 – Units and Measurements PDF generated and published (32 pages).
-- [x] Basic Science – Chapter 53 – Mass, Weight and Density PDF generated and published (29 pages).
-- [x] Basic Science – Chapter 54 – Motion PDF generated and published (16 pages).
-- [x] Basic Science – Chapter 55 – Speed and Velocity PDF generated and published (14 pages).
-- [x] Basic Science – Chapter 56 – Relative Velocity PDF generated and published (20 pages).
-- [x] Basic Science – Chapter 57 – Friction PDF generated and published (22 pages).
-- [x] Basic Science – Chapter 58 – Work and Power PDF generated and published (20 pages).
-- [x] Basic Science – Chapter 59 – Energy PDF generated and published (24 pages).
-- [x] Basic Science – Chapter 60 – Kinetic Energy PDF generated and published (26 pages).
-- [x] Basic Science – Chapter 61 – Heat and Temperature PDF generated and published (27 pages).
-- [x] Basic Science – Chapter 62 – Basic Electricity PDF generated and published (25 pages).
-- [x] Basic Science – Chapter 63 – Levers and Simple Machines PDF generated and published (27 pages).
-- [x] Basic Science – all 12 chapter PDFs regenerated and published after the diagram and lesson-navigation repairs.
-- [x] Data Analysis and Interpretation – Chapter 68 – Line Graphs illustrated PDF generated and published (23 pages).
-- [x] Data Analysis and Interpretation – Chapter 69 – Pie Charts illustrated PDF generated and published (25 pages).
-- [x] Data Analysis and Interpretation – Chapter 70 – Scatter Plots illustrated PDF generated and published (26 pages).
-- [x] Data Analysis and Interpretation – Lesson 006 – Pie Charts drafted with a separate answer key and twelve original SVG diagrams; illustrated PDF generated and published (25 pages).
-- [x] Data Analysis and Interpretation – Lesson 007 – Scatter Plots drafted with a separate answer key and thirteen original SVG diagrams; illustrated PDF generated and published (26 pages).
-- [x] Data Analysis and Interpretation – Lesson 008 – Statistical Curves and Distributions drafted with a separate answer key and fifteen original SVG diagrams.
-- [ ] Page-by-page visual review of all 12 Basic Science PDFs; automated generation, page counts and publication are verified, but manual page-by-page visual inspection remains pending.
-- [ ] Page-by-page visual review of Mathematics, Foundation English and Foundation Reasoning PDFs.
