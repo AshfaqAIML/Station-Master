@@ -515,7 +515,7 @@ Try these questions without looking at the answer key.
 9. Three buses leave a station at intervals of 20, 30 and 45 minutes. If they leave together now, after how many minutes will they leave together again?
 10. A school has 84 notebooks and 126 pencils. It wants to make the maximum number of identical stationery sets using all items. Find the number of sets and the contents of each set.
 
-## 13. Multiple-choice test
+## Chapter-end test – Multiple-choice test
 
 Choose one correct answer for each question.
 

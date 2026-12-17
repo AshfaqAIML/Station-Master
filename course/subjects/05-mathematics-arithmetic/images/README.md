@@ -13,3 +13,17 @@ These original SVG diagrams support Lesson 001. They are stored locally so they 
 | [Rational and irrational numbers](./number-system-rational-irrational.svg) | Lesson 001 | Compares fractions and terminating/repeating decimals with irrational numbers. |
 
 The diagrams support the written explanations; they do not replace them.
+
+
+## Ratio and Proportion – Lesson 003 illustrations
+
+These original SVG diagrams support Chapter 36. They are stored locally so they remain available with the lesson and stay sharp when enlarged.
+
+| Image | Used in | What it explains |
+|---|---|---|
+| [Ratio bar 2 to 3](./ratio-bar-2-3.svg) | Chapter 36 | Shows a ratio as two red parts compared with three blue parts. |
+| [Equivalent ratios](./ratio-equivalent-ratios.svg) | Chapter 36 | Shows how multiplying both terms by the same number keeps a ratio equivalent. |
+| [Direct proportion](./direct-proportion-table.svg) | Chapter 36 | Shows how cost changes with the number of items at a fixed unit price. |
+| [Inverse proportion](./inverse-proportion-workers-days.svg) | Chapter 36 | Shows workers and days for the same fixed amount of work. |
+
+The diagrams support the written explanations; they do not replace them.

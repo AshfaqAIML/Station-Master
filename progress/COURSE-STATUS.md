@@ -28,8 +28,10 @@
 - [x] Mathematics – Lesson 001: Number System drafted with separate answer key and seven original SVG diagrams
 - [x] Mathematics – Lesson 001 illustrated PDF generated and published (26 pages)
 - [x] Mathematics – Lesson 002: LCM and HCF drafted with separate worked answer key
-- [ ] Mathematics – Lesson 002 illustrated PDF build and publication pending
-- [ ] Mathematics – Lesson 002 answer-key calculations and chapter content quality review pending
+- [x] Mathematics – Lesson 003: Ratio and Proportion drafted with separate worked answer key
+- [x] Mathematics – Lesson 002 illustrated PDF generated and published after correcting the PDF-builder test-heading requirement
+- [ ] Mathematics – Lesson 003 illustrated PDF build and publication pending
+- [ ] Mathematics – Lessons 002–003 answer-key calculations and chapter content quality review pending
 - [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs
 
 ## Subject inventory
@@ -53,7 +55,7 @@
 
 ### 05-mathematics-arithmetic – Mathematics – Arithmetic and Numerical Ability
 - Lesson pages: 8
-- Content status: 1 drafted; 7 planned
+- Content status: 3 drafted; 5 planned
 
 ### 06-advanced-mathematics – Advanced Mathematics and Applications
 - Lesson pages: 10
@@ -90,7 +92,7 @@
 
 ## Immediate next task
 
-Continue with **Subject 05 – Mathematics: Arithmetic and Numerical Ability – Lesson 002: LCM and HCF**, after reviewing the Number System lesson and answer key. The page-by-page visual review of Foundation English and Foundation Reasoning PDFs remains an open quality task.
+Continue with **Subject 05 – Mathematics: Arithmetic and Numerical Ability – Lesson 004: Average**, after reviewing and verifying Lessons 002–003 and their answer keys. The page-by-page visual review of Foundation English and Foundation Reasoning PDFs remains an open quality task.
 
 ## Completion labels
 
@@ -115,5 +117,6 @@ Do not equate the number of files with the number of completed lessons.
 - [x] Foundation Reasoning Lesson 004 – Basic Number Patterns PDF generated and published (21 pages).
 - [x] Foundation Reasoning Lesson 005 – Simple Logical Thinking PDF generated and published (23 pages).
 - [x] Mathematics – Arithmetic and Numerical Ability Lesson 001 – Number System PDF generated and published (26 pages).
-- [ ] Mathematics – Arithmetic and Numerical Ability Lesson 002 – LCM and HCF PDF build and publication pending.
+- [x] Mathematics – Arithmetic and Numerical Ability Lesson 002 – LCM and HCF PDF generated and published.
+- [ ] Mathematics – Arithmetic and Numerical Ability Lesson 003 – Ratio and Proportion PDF build and publication pending.
 - [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs.
