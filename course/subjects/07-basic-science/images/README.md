@@ -146,4 +146,26 @@ This folder contains original SVG diagrams used in the Basic Science lessons. SV
 - [Thermal conductors and insulators](./thermal-conductors-insulators.svg)
 - [Railway track thermal expansion](./railway-thermal-expansion.svg)
 
+## Basic Electricity – Lesson 011
+
+- [Positive and negative electric charges](./electric-charge-particles.svg)
+- [Electric current as charge flow](./electric-current-flow.svg)
+- [Conventional current and electron flow](./conventional-current-electron-flow.svg)
+- [A cell and potential difference](./cells-battery-voltage.svg)
+- [Electrical resistance](./electric-resistance.svg)
+- [Electrical conductors and insulators](./electrical-conductors-insulators.svg)
+- [A simple closed circuit](./simple-electric-circuit.svg)
+- [Common circuit symbols](./basic-circuit-symbols.svg)
+- [Ammeter and voltmeter connections](./ammeter-voltmeter-connection.svg)
+- [Ohm's law formula triangle](./ohms-law-formula.svg)
+- [Voltage-current graph](./ohms-law-graph.svg)
+- [Resistors in series](./resistors-series.svg)
+- [Resistors in parallel](./resistors-parallel.svg)
+- [Series and parallel circuits compared](./series-parallel-comparison.svg)
+- [Electrical power](./electrical-power.svg)
+- [Electrical energy and the kilowatt-hour](./electrical-energy-kwh.svg)
+- [A fuse as a safety device](./electric-fuse-safety.svg)
+- [Direct and alternating current](./ac-dc-waveforms.svg)
+- [A simple electromagnet](./electromagnet-coil.svg)
+
 These diagrams support the written explanations; they do not replace them.
