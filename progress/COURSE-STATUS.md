@@ -89,8 +89,8 @@
 
 ## Course totals
 
-- Drafted lesson pages: **34 of 110**
-- Planned lesson pages: **76 of 110**
+- Drafted lesson pages: **37 of 110**
+- Planned lesson pages: **73 of 110**
 
 ## Immediate next task
 
