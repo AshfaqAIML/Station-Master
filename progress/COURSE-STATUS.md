@@ -34,7 +34,7 @@
 - [ ] Broader CEN syllabus coverage through Subjects 06–08
 - [x] Subject 06 – Advanced Mathematics and Applications created
 - [x] Subject 07 – Basic Science created
-- [x] Basic Science – Lesson 001: Units and Measurements drafted with separate answer key and twelve original SVG diagrams
+- [x] Basic Science – Lesson 001: Units and Measurements drafted with separate answer key and thirteen original SVG diagrams
 - [x] Basic Science – Lesson 001 illustrated PDF generated and confirmed on the main branch (32 pages)
 - [x] Basic Science – Lesson 002: Mass, Weight and Density drafted with separate answer key and twelve original SVG diagrams
 - [x] Basic Science – Lesson 002 illustrated PDF generated and confirmed on the main branch (29 pages)
@@ -84,7 +84,7 @@
 
 ## Immediate next task
 
-Basic Science Lessons 001–012 are now drafted. Verify Chapter 63's PDF and complete a subject-level content and diagram audit before moving to the next planned subject. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
+Basic Science Lessons 001–012 are drafted. The structural audit is repairing the missing Lesson 001 instrument diagram and adding direct answer-key navigation for Lessons 003–009; the PDF workflow will refresh the affected files. After verifying that refresh, begin Subject 08 – Data Analysis and Interpretation. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
 
 ## Completion labels
 
@@ -116,5 +116,6 @@ Do not equate the number of files with the number of completed lessons or with s
 - [x] Basic Science – Chapter 60 – Kinetic Energy PDF generated and published (26 pages).
 - [x] Basic Science – Chapter 61 – Heat and Temperature PDF generated and published (27 pages).
 - [x] Basic Science – Chapter 62 – Basic Electricity PDF generated and published (25 pages).
-- [ ] Basic Science – Chapter 63 – Levers and Simple Machines PDF build triggered; awaiting generated file and publication.
+- [x] Basic Science – Chapter 63 – Levers and Simple Machines PDF generated and published (27 pages).
+- [ ] Page-by-page visual review of all 12 Basic Science PDFs; automated generation, page counts and publication are verified, but manual page-by-page visual inspection remains pending.
 - [ ] Page-by-page visual review of Mathematics, Foundation English and Foundation Reasoning PDFs.

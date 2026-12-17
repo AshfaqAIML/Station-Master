@@ -446,3 +446,10 @@ Write your answers as 1-A, 2-B and so on. Check the separate answer key only aft
 ## What comes next?
 
 In **Chapter 56 – Relative Velocity**, we will learn how to compare the motion of two objects, such as two trains moving in the same or opposite directions.
+
+
+## Separate answer key
+
+After attempting both practice sets and the chapter-end test, check your work using the separate, explained answer key.
+
+[Open Lesson 004 – Speed and Velocity Answer Key](../answer-keys/004-speed-and-velocity-answer-key.md)

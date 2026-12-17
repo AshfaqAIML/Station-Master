@@ -33,7 +33,7 @@ Study the scientific concepts in the course plan through definitions, examples, 
 | 009 | [Kinetic Energy](lessons/009-kinetic-energy.md) | [Open PDF](lessons/009-kinetic-energy.pdf) | Drafted |
 | 010 | [Heat and Temperature](lessons/010-heat-and-temperature.md) | [Open PDF](lessons/010-heat-and-temperature.pdf) | Drafted |
 | 011 | [Basic Electricity](lessons/011-basic-electricity.md) | [Open PDF](lessons/011-basic-electricity.pdf) | Drafted |
-| 012 | [Levers and Simple Machines](lessons/012-levers-and-simple-machines.md) | Build triggered | Drafted |
+| 012 | [Levers and Simple Machines](lessons/012-levers-and-simple-machines.md) | [Open PDF](lessons/012-levers-and-simple-machines.pdf) | Drafted |
 
 ## Original diagrams
 

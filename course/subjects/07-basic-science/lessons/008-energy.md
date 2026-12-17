@@ -751,3 +751,9 @@ Choose the correct answer.
 ---
 
 **End of Chapter 59 – Energy.**
+
+## Separate answer key
+
+After attempting both practice sets and the chapter-end test, check your work using the separate, explained answer key.
+
+[Open Lesson 008 – Energy Answer Key](../answer-keys/008-energy-answer-key.md)

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+<title id="title">Vernier callipers and micrometer screw gauge</title>
+<desc id="desc">Two labelled measurement instruments. The upper section shows a vernier calliper with fixed jaw, movable jaw, main scale, vernier scale and depth rod. The lower section shows a micrometer screw gauge with frame, anvil, spindle, sleeve, thimble and ratchet.</desc>
+<rect width="1200" height="680" fill="#ffffff"/>
+<text x="50" y="55" font-family="Arial,sans-serif" font-size="32" font-weight="700" fill="#17324d">Precision measuring instruments</text>
+<rect x="35" y="85" width="1130" height="265" rx="18" fill="#eff6ff" stroke="#93c5fd" stroke-width="3"/>
+<text x="65" y="125" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#1e3a8a">Vernier callipers</text>
+<!-- Calliper main beam and scale -->
+<rect x="170" y="205" width="790" height="26" rx="5" fill="#cbd5e1" stroke="#475569" stroke-width="3"/>
+<path d="M190 205 V219 M225 205 V215 M260 205 V219 M295 205 V215 M330 205 V219 M365 205 V215 M400 205 V219 M435 205 V215 M470 205 V219 M505 205 V215 M540 205 V219 M575 205 V215 M610 205 V219 M645 205 V215 M680 205 V219 M715 205 V215 M750 205 V219 M785 205 V215 M820 205 V219 M855 205 V215 M890 205 V219 M925 205 V215" stroke="#334155" stroke-width="2"/>
+<!-- Fixed jaw -->
+<path d="M170 205 V155 H205 V205" fill="#94a3b8" stroke="#334155" stroke-width="4"/>
+<path d="M170 231 V292 H205 V231" fill="#94a3b8" stroke="#334155" stroke-width="4"/>
+<!-- Sliding body and movable jaw -->
+<rect x="530" y="185" width="115" height="86" rx="5" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="4"/>
+<path d="M610 185 V145 H645 V185" fill="#93c5fd" stroke="#1d4ed8" stroke-width="4"/>
+<path d="M610 271 V312 H645 V271" fill="#93c5fd" stroke="#1d4ed8" stroke-width="4"/>
+<!-- Vernier ticks -->
+<path d="M545 245 V260 M560 245 V255 M575 245 V260 M590 245 V255 M605 245 V260 M620 245 V255" stroke="#1d4ed8" stroke-width="2"/>
+<!-- Depth rod -->
+<path d="M960 218 H1065" stroke="#475569" stroke-width="8"/>
+<!-- labels and pointers -->
+<g font-family="Arial,sans-serif" font-size="20" fill="#17324d" stroke="#64748b" stroke-width="2">
+<path d="M185 150 L145 150 L120 170" fill="none"/><text x="65" y="166" stroke="none">Fixed jaw</text>
+<path d="M625 137 L690 137 L710 155" fill="none"/><text x="715" y="163" stroke="none">Movable jaw</text>
+<path d="M355 230 L355 275 L285 295" fill="none"/><text x="210" y="319" stroke="none">Main scale</text>
+<path d="M580 264 L580 300 L665 315" fill="none"/><text x="675" y="322" stroke="none">Vernier scale</text>
+<path d="M1015 220 L1015 270 L1090 290" fill="none"/><text x="995" y="318" stroke="none">Depth rod</text>
+</g>
+<text x="65" y="335" font-family="Arial,sans-serif" font-size="18" fill="#475569">Used for external, internal and depth measurements.</text>
+<rect x="35" y="375" width="1130" height="270" rx="18" fill="#f0fdf4" stroke="#86efac" stroke-width="3"/>
+<text x="65" y="415" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#166534">Micrometer screw gauge</text>
+<!-- Micrometer frame -->
+<path d="M360 475 C285 455 220 500 220 555 C220 615 290 635 365 610 L390 585 C330 600 275 585 275 555 C275 520 325 500 365 525 Z" fill="#bbf7d0" stroke="#166534" stroke-width="5"/>
+<!-- anvil and spindle -->
+<rect x="355" y="530" width="28" height="48" rx="3" fill="#64748b" stroke="#334155" stroke-width="3"/>
+<rect x="382" y="540" width="170" height="28" rx="4" fill="#cbd5e1" stroke="#475569" stroke-width="3"/>
+<rect x="550" y="520" width="90" height="68" rx="8" fill="#d1d5db" stroke="#475569" stroke-width="4"/>
+<!-- thimble ticks -->
+<path d="M565 527 V540 M580 527 V535 M595 527 V540 M610 527 V535 M625 527 V540 M565 568 V580 M580 573 V580 M595 568 V580 M610 573 V580 M625 568 V580" stroke="#334155" stroke-width="2"/>
+<rect x="640" y="535" width="65" height="38" rx="10" fill="#94a3b8" stroke="#334155" stroke-width="4"/>
+<!-- labels -->
+<g font-family="Arial,sans-serif" font-size="19" fill="#17324d" stroke="#64748b" stroke-width="2">
+<path d="M370 530 L370 470 L315 450" fill="none"/><text x="225" y="455" stroke="none">Anvil</text>
+<path d="M480 540 L480 485 L500 465" fill="none"/><text x="480" y="458" stroke="none">Spindle</text>
+<path d="M505 570 L505 605 L485 620" fill="none"/><text x="410" y="635" stroke="none">Sleeve / main scale</text>
+<path d="M595 520 L595 470 L660 450" fill="none"/><text x="665" y="455" stroke="none">Thimble</text>
+<path d="M675 573 L730 600" fill="none"/><text x="735" y="610" stroke="none">Ratchet</text>
+<path d="M285 555 L150 555 L130 585" fill="none"/><text x="70" y="610" stroke="none">Frame</text>
+</g>
+<text x="780" y="520" font-family="Arial,sans-serif" font-size="19" fill="#475569">Measures very small thicknesses</text>
+<text x="780" y="550" font-family="Arial,sans-serif" font-size="19" fill="#475569">and diameters accurately.</text>
+<text x="780" y="600" font-family="Arial,sans-serif" font-size="17" fill="#475569">Always check zero error and least count.</text>
+</svg>

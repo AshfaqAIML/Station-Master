@@ -12,6 +12,7 @@ This folder contains original SVG diagrams used in the Basic Science lessons. SV
 - [Common SI prefixes](./si-prefixes.svg)
 - [Scientific notation](./scientific-notation.svg)
 - [Common measuring instruments](./measuring-instruments.svg)
+- [Vernier callipers and micrometer screw gauge](./vernier-and-micrometer.svg)
 - [Reading a ruler](./reading-a-ruler.svg)
 - [Reading a measuring cylinder](./measuring-cylinder-meniscus.svg)
 - [Accuracy and precision](./accuracy-and-precision.svg)

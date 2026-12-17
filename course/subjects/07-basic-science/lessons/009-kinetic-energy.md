@@ -1011,3 +1011,10 @@ Choose the correct answer. Each question has one correct option.
 ## Further study
 
 This chapter develops the energy-of-motion idea introduced in Lesson 008. The next chapter, **Lesson 010 – Heat and Temperature**, will introduce the difference between heat and temperature, common temperature scales and ways heat is transferred.
+
+
+## Separate answer key
+
+After attempting both practice sets and the chapter-end test, check your work using the separate, explained answer key.
+
+[Open Lesson 009 – Kinetic Energy Answer Key](../answer-keys/009-kinetic-energy-answer-key.md)

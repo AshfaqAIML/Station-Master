@@ -675,3 +675,9 @@ Choose the correct answer.
 ---
 
 **End of Chapter 56 – Relative Velocity.**
+
+## Separate answer key
+
+After attempting both practice sets and the chapter-end test, check your work using the separate, explained answer key.
+
+[Open Lesson 005 – Relative Velocity Answer Key](../answer-keys/005-relative-velocity-answer-key.md)

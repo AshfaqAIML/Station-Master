@@ -703,3 +703,9 @@ Choose the correct answer.
 ---
 
 **End of Chapter 58 – Work and Power.**
+
+## Separate answer key
+
+After attempting both practice sets and the chapter-end test, check your work using the separate, explained answer key.
+
+[Open Lesson 007 – Work and Power Answer Key](../answer-keys/007-work-and-power-answer-key.md)

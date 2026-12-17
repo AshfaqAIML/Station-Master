@@ -451,3 +451,10 @@ Write your answers as 1-B, 2-C and so on. Check each answer in the separate answ
 ## What comes next?
 
 In **Chapter 55 – Speed and Velocity**, we will study these two measurements in detail, learn their formulas and units, and solve more numerical questions.
+
+
+## Separate answer key
+
+After attempting both practice sets and the chapter-end test, check your work using the separate, explained answer key.
+
+[Open Lesson 003 – Motion Answer Key](../answer-keys/003-motion-answer-key.md)
