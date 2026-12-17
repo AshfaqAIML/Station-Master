@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Pie chart example</title>
+  <desc id="desc">Three sectors show 25 percent, 50 percent and 25 percent of a total.</desc>
+  <rect width="960" height="520" rx="24" fill="#f8fafc"/>
+  <text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">Pie chart example</text>
+  <text x="48" y="92" font-family="Arial, sans-serif" font-size="17" fill="#475569">Each sector represents a part of the total 360-degree circle.</text>
+  <path d="M480 300 L480 165 A135 135 0 0 1 615 300 Z" fill="#fbbf24" stroke="#fff" stroke-width="4"/>
+  <path d="M480 300 L615 300 A135 135 0 0 1 345 300 Z" fill="#86efac" stroke="#fff" stroke-width="4"/>
+  <path d="M480 300 L345 300 A135 135 0 0 1 480 165 Z" fill="#93c5fd" stroke="#fff" stroke-width="4"/>
+  <circle cx="480" cy="300" r="135" fill="none" stroke="#475569" stroke-width="2"/>
+  <text x="570" y="225" font-family="Arial" font-size="22" font-weight="700" fill="#78350f">25%</text>
+  <text x="480" y="365" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#166534">50%</text>
+  <text x="390" y="225" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700" fill="#1e3a8a">25%</text>
+  <text x="480" y="485" text-anchor="middle" font-family="Arial" font-size="18" fill="#475569">25% = 90°   |   50% = 180°   |   25% = 90°   |   Total = 360°</text>
+</svg>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Finding the median</title>
+  <desc id="desc">The median is the middle value after arranging observations.</desc>
+  <rect width="960" height="520" rx="24" fill="#f8fafc"/>
+  <text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">Finding the median</text>
+  <text x="48" y="92" font-family="Arial, sans-serif" font-size="17" fill="#475569">The median is the middle value after arranging observations.</text>
+  
+    <rect x="140" y="220" width="115" height="100" rx="16" fill="#fff" stroke="#94a3b8" stroke-width="4"/><text x="197" y="285" text-anchor="middle" font-family="Arial" font-size="42" font-weight="700" fill="#172554">3</text><rect x="285" y="220" width="115" height="100" rx="16" fill="#fff" stroke="#94a3b8" stroke-width="4"/><text x="342" y="285" text-anchor="middle" font-family="Arial" font-size="42" font-weight="700" fill="#172554">5</text><rect x="430" y="220" width="115" height="100" rx="16" fill="#bfdbfe" stroke="#2563eb" stroke-width="4"/><text x="487" y="285" text-anchor="middle" font-family="Arial" font-size="42" font-weight="700" fill="#172554">7</text><rect x="575" y="220" width="115" height="100" rx="16" fill="#fff" stroke="#94a3b8" stroke-width="4"/><text x="632" y="285" text-anchor="middle" font-family="Arial" font-size="42" font-weight="700" fill="#172554">8</text><rect x="720" y="220" width="115" height="100" rx="16" fill="#fff" stroke="#94a3b8" stroke-width="4"/><text x="777" y="285" text-anchor="middle" font-family="Arial" font-size="42" font-weight="700" fill="#172554">9</text>
+    <path d="M430 345 L530 345 L480 395 Z" fill="#2563eb"/>
+    <text x="480" y="450" text-anchor="middle" font-family="Arial" font-size="23" font-weight="700" fill="#1e40af">Middle value = Median = 7</text>
+  
+</svg>

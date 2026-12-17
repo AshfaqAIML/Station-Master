@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Histogram example</title>
+  <desc id="desc">Touching bars represent continuous numerical class intervals.</desc>
+  <rect width="960" height="520" rx="24" fill="#f8fafc"/>
+  <text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">Histogram example</text>
+  <text x="48" y="92" font-family="Arial, sans-serif" font-size="17" fill="#475569">Touching bars represent continuous numerical class intervals.</text>
+  
+    <line x1="135" y1="420" x2="850" y2="420" stroke="#475569" stroke-width="3"/>
+    <line x1="135" y1="150" x2="135" y2="420" stroke="#475569" stroke-width="3"/>
+    <rect x="155" y="345" width="135" height="75" fill="#fde68a" stroke="#b45309" stroke-width="3"/><text x="222" y="335" text-anchor="middle" font-family="Arial" font-size="19" fill="#78350f">3</text><text x="222" y="455" text-anchor="middle" font-family="Arial" font-size="18" fill="#172554">0–10</text><rect x="290" y="270" width="135" height="150" fill="#fde68a" stroke="#b45309" stroke-width="3"/><text x="357" y="260" text-anchor="middle" font-family="Arial" font-size="19" fill="#78350f">6</text><text x="357" y="455" text-anchor="middle" font-family="Arial" font-size="18" fill="#172554">10–20</text><rect x="425" y="195" width="135" height="225" fill="#fde68a" stroke="#b45309" stroke-width="3"/><text x="492" y="185" text-anchor="middle" font-family="Arial" font-size="19" fill="#78350f">9</text><text x="492" y="455" text-anchor="middle" font-family="Arial" font-size="18" fill="#172554">20–30</text><rect x="560" y="295" width="135" height="125" fill="#fde68a" stroke="#b45309" stroke-width="3"/><text x="627" y="285" text-anchor="middle" font-family="Arial" font-size="19" fill="#78350f">5</text><text x="627" y="455" text-anchor="middle" font-family="Arial" font-size="18" fill="#172554">30–40</text><rect x="695" y="370" width="135" height="50" fill="#fde68a" stroke="#b45309" stroke-width="3"/><text x="762" y="360" text-anchor="middle" font-family="Arial" font-size="19" fill="#78350f">2</text><text x="762" y="455" text-anchor="middle" font-family="Arial" font-size="18" fill="#172554">40–50</text>
+    <text x="480" y="495" text-anchor="middle" font-family="Arial" font-size="18" fill="#475569">Class interval</text>
+    <text x="75" y="280" text-anchor="middle" transform="rotate(-90 75 280)" font-family="Arial" font-size="18" fill="#475569">Frequency</text>
+  
+</svg>

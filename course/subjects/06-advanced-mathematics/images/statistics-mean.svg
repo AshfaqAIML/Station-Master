@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Mean: the arithmetic average</title>
+  <desc id="desc">Add all values, then divide by the number of observations.</desc>
+  <rect width="960" height="520" rx="24" fill="#f8fafc"/>
+  <text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">Mean: the arithmetic average</text>
+  <text x="48" y="92" font-family="Arial, sans-serif" font-size="17" fill="#475569">Add all values, then divide by the number of observations.</text>
+  
+    <line x1="180" y1="350" x2="780" y2="350" stroke="#475569" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="220" cy="350" r="30" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/><text x="220" y="358" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700" fill="#1e3a8a">4</text><circle cx="350" cy="330" r="30" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/><text x="350" y="338" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700" fill="#1e3a8a">6</text><circle cx="480" cy="310" r="30" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/><text x="480" y="318" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700" fill="#1e3a8a">8</text><circle cx="610" cy="290" r="30" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/><text x="610" y="298" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700" fill="#1e3a8a">10</text><circle cx="740" cy="270" r="30" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/><text x="740" y="278" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700" fill="#1e3a8a">12</text>
+    <line x1="480" y1="205" x2="480" y2="390" stroke="#d97706" stroke-width="4" stroke-dasharray="8 7"/>
+    <text x="480" y="170" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#92400e">Mean = 8</text>
+    <text x="480" y="445" text-anchor="middle" font-family="Arial" font-size="20" fill="#334155">(4 + 6 + 8 + 10 + 12) ÷ 5 = 8</text>
+  
+</svg>

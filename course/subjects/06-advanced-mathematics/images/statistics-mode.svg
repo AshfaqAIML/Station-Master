@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Finding the mode</title>
+  <desc id="desc">The mode is the value with the highest frequency.</desc>
+  <rect width="960" height="520" rx="24" fill="#f8fafc"/>
+  <text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">Finding the mode</text>
+  <text x="48" y="92" font-family="Arial, sans-serif" font-size="17" fill="#475569">The mode is the value with the highest frequency.</text>
+  
+    <line x1="160" y1="395" x2="830" y2="395" stroke="#475569" stroke-width="3"/>
+    <rect x="185" y="299" width="70" height="96" rx="8" fill="#cbd5e1" stroke="#64748b" stroke-width="3"/><text x="220" y="420" text-anchor="middle" font-family="Arial" font-size="21" fill="#172554">1</text><text x="220" y="287" text-anchor="middle" font-family="Arial" font-size="19" fill="#334155">2</text><rect x="310" y="155" width="70" height="240" rx="8" fill="#93c5fd" stroke="#2563eb" stroke-width="3"/><text x="345" y="420" text-anchor="middle" font-family="Arial" font-size="21" fill="#172554">2</text><text x="345" y="143" text-anchor="middle" font-family="Arial" font-size="19" fill="#334155">5</text><rect x="435" y="251" width="70" height="144" rx="8" fill="#cbd5e1" stroke="#64748b" stroke-width="3"/><text x="470" y="420" text-anchor="middle" font-family="Arial" font-size="21" fill="#172554">3</text><text x="470" y="239" text-anchor="middle" font-family="Arial" font-size="19" fill="#334155">3</text><rect x="560" y="347" width="70" height="48" rx="8" fill="#cbd5e1" stroke="#64748b" stroke-width="3"/><text x="595" y="420" text-anchor="middle" font-family="Arial" font-size="21" fill="#172554">4</text><text x="595" y="335" text-anchor="middle" font-family="Arial" font-size="19" fill="#334155">1</text><rect x="685" y="299" width="70" height="96" rx="8" fill="#cbd5e1" stroke="#64748b" stroke-width="3"/><text x="720" y="420" text-anchor="middle" font-family="Arial" font-size="21" fill="#172554">5</text><text x="720" y="287" text-anchor="middle" font-family="Arial" font-size="19" fill="#334155">2</text>
+    <text x="480" y="155" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#1e40af">Value 2 has the highest frequency (5)</text>
+    <text x="480" y="470" text-anchor="middle" font-family="Arial" font-size="18" fill="#475569">Horizontal axis: value   |   Vertical axis: frequency</text>
+  
+</svg>

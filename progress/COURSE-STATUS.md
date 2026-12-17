@@ -51,6 +51,8 @@
 - [x] Advanced Mathematics – Lesson 008 illustrated PDF generated and confirmed on the main branch
 - [x] Advanced Mathematics – Lesson 009: Probability drafted with separate answer key and eight original SVG diagrams
 - [x] Advanced Mathematics – Lesson 009 illustrated PDF generated and confirmed on the main branch
+- [x] Advanced Mathematics – Lesson 010: Statistics drafted with separate answer key and eleven original SVG diagrams
+- [ ] Advanced Mathematics – Lesson 010 illustrated PDF build and publication pending
 - [ ] Full coverage and quality review of Advanced Mathematics Lessons 001–010
 - [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs
 
@@ -81,7 +83,7 @@
 
 ### 06-advanced-mathematics – Advanced Mathematics and Applications
 - Lesson pages: 10
-- Content status: 9 drafted; 1 planned
+- Content status: 10 drafted; 0 planned
 
 ### 07-basic-science – Basic Science
 - Lesson pages: 12
@@ -109,12 +111,12 @@
 
 ## Course totals
 
-- Drafted lesson pages: **50 of 110**
-- Planned lesson pages: **60 of 110**
+- Drafted lesson pages: **51 of 110**
+- Planned lesson pages: **59 of 110**
 
 ## Immediate next task
 
-Continue with **Subject 06 – Advanced Mathematics and Applications – Lesson 010: Statistics**. Keep the visual inspection of all eight Mathematics PDFs and the Foundation English/Foundation Reasoning PDFs on the quality checklist. Confirm the PDF build and publication for Lesson 009 after its lesson commit.
+Begin **Subject 07 – Basic Science – Lesson 001: Units and Measurements**. Subject 06 now has all ten lesson pages drafted; its full coverage review, calculation review and page-by-page PDF inspection remain on the quality checklist. Also retain the pending visual reviews for Mathematics, Foundation English and Foundation Reasoning PDFs.
 
 ## Completion labels
 
@@ -148,4 +150,5 @@ Do not equate the number of files with the number of completed lessons or with s
 - [x] Advanced Mathematics and Applications – Chapter 48 – Trigonometry PDF generated and published.
 - [x] Advanced Mathematics and Applications – Chapter 49 – Mensuration PDF generated and published.
 - [x] Advanced Mathematics and Applications – Chapter 50 – Probability PDF generated and published.
+- [ ] Advanced Mathematics and Applications – Chapter 51 – Statistics PDF build and publication pending.
 - [ ] Page-by-page visual review of Mathematics, Foundation English and Foundation Reasoning PDFs.

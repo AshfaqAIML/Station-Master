@@ -84,3 +84,19 @@ These diagrams support the written explanations; they do not replace them.
 - [Theoretical and experimental probability](./probability-theoretical-experimental.svg)
 
 These diagrams support the written explanations; they do not replace them.
+
+
+## Statistics – Lesson 010
+- [Population and sample](./statistics-population-sample.svg)
+- [Types of data](./statistics-types-of-data.svg)
+- [Tally marks and frequency](./statistics-tally-frequency.svg)
+- [Grouped frequency table](./statistics-grouped-frequency.svg)
+- [Mean as an average](./statistics-mean.svg)
+- [Finding the median](./statistics-median.svg)
+- [Finding the mode](./statistics-mode.svg)
+- [Bar graph](./statistics-bar-graph.svg)
+- [Histogram](./statistics-histogram.svg)
+- [Line graph](./statistics-line-graph.svg)
+- [Pie chart](./statistics-pie-chart.svg)
+
+These diagrams support the written explanations; they do not replace them.

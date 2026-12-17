@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Line graph example</title>
+  <desc id="desc">A line graph displays how values change over time.</desc>
+  <rect width="960" height="520" rx="24" fill="#f8fafc"/>
+  <text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">Line graph example</text>
+  <text x="48" y="92" font-family="Arial, sans-serif" font-size="17" fill="#475569">A line graph displays how values change over time.</text>
+  
+    <line x1="130" y1="420" x2="850" y2="420" stroke="#475569" stroke-width="3"/>
+    <line x1="130" y1="150" x2="130" y2="420" stroke="#475569" stroke-width="3"/>
+    <polyline points="180,340 320,275 460,305 600,210 740,245 830,165" fill="none" stroke="#2563eb" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="180" cy="340" r="9" fill="#fff" stroke="#1d4ed8" stroke-width="4"/><circle cx="320" cy="275" r="9" fill="#fff" stroke="#1d4ed8" stroke-width="4"/><circle cx="460" cy="305" r="9" fill="#fff" stroke="#1d4ed8" stroke-width="4"/><circle cx="600" cy="210" r="9" fill="#fff" stroke="#1d4ed8" stroke-width="4"/><circle cx="740" cy="245" r="9" fill="#fff" stroke="#1d4ed8" stroke-width="4"/><circle cx="830" cy="165" r="9" fill="#fff" stroke="#1d4ed8" stroke-width="4"/>
+    <text x="180" y="455" text-anchor="middle" font-family="Arial" font-size="18" fill="#172554">Mon</text><text x="310" y="455" text-anchor="middle" font-family="Arial" font-size="18" fill="#172554">Tue</text><text x="440" y="455" text-anchor="middle" font-family="Arial" font-size="18" fill="#172554">Wed</text><text x="570" y="455" text-anchor="middle" font-family="Arial" font-size="18" fill="#172554">Thu</text><text x="700" y="455" text-anchor="middle" font-family="Arial" font-size="18" fill="#172554">Fri</text><text x="830" y="455" text-anchor="middle" font-family="Arial" font-size="18" fill="#172554">Sat</text>
+    <text x="480" y="495" text-anchor="middle" font-family="Arial" font-size="18" fill="#475569">Day</text>
+    <text x="70" y="280" text-anchor="middle" transform="rotate(-90 70 280)" font-family="Arial" font-size="18" fill="#475569">Recorded value</text>
+  
+</svg>

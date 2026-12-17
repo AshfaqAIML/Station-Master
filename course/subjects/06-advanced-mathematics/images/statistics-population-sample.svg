@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Population and sample</title>
+  <desc id="desc">A sample is selected from a larger group called the population.</desc>
+  <rect width="960" height="520" rx="24" fill="#f8fafc"/>
+  <text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">Population and sample</text>
+  <text x="48" y="92" font-family="Arial, sans-serif" font-size="17" fill="#475569">A sample is selected from a larger group called the population.</text>
+  
+    <rect x="70" y="145" width="820" height="300" rx="24" fill="#e2e8f0" stroke="#64748b" stroke-width="3"/>
+    <text x="480" y="185" text-anchor="middle" font-family="Arial" font-size="26" font-weight="700" fill="#334155">Population: all members of the group</text>
+    <circle cx="140" cy="240" r="22" fill="#fff" stroke="#94a3b8" stroke-width="3"/><circle cx="225" cy="240" r="22" fill="#93c5fd" stroke="#2563eb" stroke-width="3"/><circle cx="310" cy="240" r="22" fill="#fff" stroke="#94a3b8" stroke-width="3"/><circle cx="395" cy="240" r="22" fill="#fff" stroke="#94a3b8" stroke-width="3"/><circle cx="480" cy="240" r="22" fill="#93c5fd" stroke="#2563eb" stroke-width="3"/><circle cx="565" cy="240" r="22" fill="#fff" stroke="#94a3b8" stroke-width="3"/><circle cx="650" cy="240" r="22" fill="#fff" stroke="#94a3b8" stroke-width="3"/><circle cx="735" cy="240" r="22" fill="#93c5fd" stroke="#2563eb" stroke-width="3"/><circle cx="820" cy="240" r="22" fill="#fff" stroke="#94a3b8" stroke-width="3"/><circle cx="140" cy="325" r="22" fill="#fff" stroke="#94a3b8" stroke-width="3"/><circle cx="225" cy="325" r="22" fill="#93c5fd" stroke="#2563eb" stroke-width="3"/><circle cx="310" cy="325" r="22" fill="#fff" stroke="#94a3b8" stroke-width="3"/><circle cx="395" cy="325" r="22" fill="#fff" stroke="#94a3b8" stroke-width="3"/><circle cx="480" cy="325" r="22" fill="#93c5fd" stroke="#2563eb" stroke-width="3"/><circle cx="565" cy="325" r="22" fill="#fff" stroke="#94a3b8" stroke-width="3"/><circle cx="650" cy="325" r="22" fill="#fff" stroke="#94a3b8" stroke-width="3"/><circle cx="735" cy="325" r="22" fill="#93c5fd" stroke="#2563eb" stroke-width="3"/><circle cx="820" cy="325" r="22" fill="#fff" stroke="#94a3b8" stroke-width="3"/>
+    <rect x="320" y="395" width="320" height="35" rx="12" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+    <text x="480" y="420" text-anchor="middle" font-family="Arial" font-size="18" fill="#1e40af">Highlighted members: sample</text>
+  
+</svg>

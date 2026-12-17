@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Core CBT Subject  
 **Lesson pages:** 10  
-**Current content status:** 9 drafted; 1 planned.
+**Current content status:** 10 drafted; 0 planned.
 
 ## About this subject
 
@@ -35,11 +35,11 @@ Cover the Mathematics topics that build on the arithmetic foundations, including
 | 007 | [Trigonometry](lessons/007-trigonometry.md) | [Open PDF](lessons/007-trigonometry.pdf) | Drafted |
 | 008 | [Mensuration](lessons/008-mensuration.md) | [Open PDF](lessons/008-mensuration.pdf) | Drafted |
 | 009 | [Probability](lessons/009-probability.md) | [Open PDF](lessons/009-probability.pdf) | Drafted |
-| 010 | [Statistics](lessons/010-statistics.md) | Not generated | Planned |
+| 010 | [Statistics](lessons/010-statistics.md) | Build pending | Drafted |
 
 ## Latest lesson
 
-Lesson 009 – Probability explains random experiments, outcomes, sample spaces, events, equally likely outcomes, classical and experimental probability, complements, mutually exclusive and independent events, overlapping events, replacement, and simple tree diagrams. It includes 20 solved examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and eight original SVG diagrams.
+Lesson 010 – Statistics explains data, populations and samples, qualitative and quantitative data, frequency tables, class intervals, mean, median, mode, range, grouped means, bar graphs, histograms, line graphs and pie charts. It includes 20 solved examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and eleven original SVG diagrams. This completes the drafted lesson sequence for Subject 06; a full syllabus and quality review remains necessary.
 
 ## Syllabus note
 

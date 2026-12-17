@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Tally marks and frequency</title>
+  <desc id="desc">Each crossed group represents five observations.</desc>
+  <rect width="960" height="520" rx="24" fill="#f8fafc"/>
+  <text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">Tally marks and frequency</text>
+  <text x="48" y="92" font-family="Arial, sans-serif" font-size="17" fill="#475569">Each crossed group represents five observations.</text>
+  
+    <rect x="125" y="155" width="710" height="72" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="2"/><text x="175" y="200" text-anchor="middle" font-family="Arial" font-size="26" font-weight="700" fill="#172554">A</text><text x="470" y="200" text-anchor="middle" font-family="Arial" font-size="26" fill="#1d4ed8">||||/ |||</text><text x="750" y="200" text-anchor="middle" font-family="Arial" font-size="26" font-weight="700" fill="#172554">8</text><rect x="125" y="250" width="710" height="72" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="2"/><text x="175" y="295" text-anchor="middle" font-family="Arial" font-size="26" font-weight="700" fill="#172554">B</text><text x="470" y="295" text-anchor="middle" font-family="Arial" font-size="26" fill="#1d4ed8">||||/</text><text x="750" y="295" text-anchor="middle" font-family="Arial" font-size="26" font-weight="700" fill="#172554">5</text><rect x="125" y="345" width="710" height="72" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="2"/><text x="175" y="390" text-anchor="middle" font-family="Arial" font-size="26" font-weight="700" fill="#172554">C</text><text x="470" y="390" text-anchor="middle" font-family="Arial" font-size="26" fill="#1d4ed8">|||</text><text x="750" y="390" text-anchor="middle" font-family="Arial" font-size="26" font-weight="700" fill="#172554">3</text>
+    <text x="175" y="135" text-anchor="middle" font-family="Arial" font-size="19" fill="#475569">Category</text>
+    <text x="470" y="135" text-anchor="middle" font-family="Arial" font-size="19" fill="#475569">Tally</text>
+    <text x="750" y="135" text-anchor="middle" font-family="Arial" font-size="19" fill="#475569">Frequency</text>
+  
+</svg>
