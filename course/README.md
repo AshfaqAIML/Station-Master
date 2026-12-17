@@ -18,8 +18,9 @@ The course contains a course home, a subject index, numbered subject folders, le
 - **244-page combined Foundation Science reader PDF published**
 - **Foundation English Lessons 001–006 drafted, each with a separate answer key and an illustrated PDF**
 - **142-page combined Foundation English reader PDF published**
-- **Foundation Reasoning Lessons 001–005 drafted, each with a separate answer key; Lessons 001–004 have published illustrated PDFs (21, 23, 21 and 21 pages respectively); Lesson 005 PDF build is pending**
-- **77 lesson pages remain planned across the course**
+- **Foundation Reasoning Lessons 001–005 drafted, each with a separate answer key and illustrated PDFs (21, 23, 21, 21 and 23 pages respectively)**
+- **Mathematics – Arithmetic and Numerical Ability Lesson 001 drafted with a separate answer key; its illustrated PDF is 25 pages**
+- **76 lesson pages remain planned across the course**
 - Illustrated Markdown chapters with locally stored diagrams and a matching PDF for each full chapter
 - Separate question-bank, mock-exam and revision areas
 
