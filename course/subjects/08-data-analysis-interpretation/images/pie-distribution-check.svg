@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="title desc">
+<title id="title">Check all parts of the whole</title><desc id="desc">Original instructional diagram for Chapter 69 – Pie Charts.</desc>
+<rect width="960" height="560" fill="#ffffff"/><rect x="24" y="24" width="912" height="512" rx="24" fill="#fbfdff" stroke="#cbd5e1" stroke-width="3"/>
+<text x="58" y="82" font-family="Arial,sans-serif" font-size="32" font-weight="700" fill="#172554">Check all parts of the whole</text>
+<g font-family="Arial" font-size="27" font-weight="700" fill="#172554"><rect x="130" y="145" width="700" height="90" rx="18" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/><text x="480" y="200" text-anchor="middle">Angles add to 360°</text><rect x="130" y="270" width="700" height="90" rx="18" fill="#dcfce7" stroke="#0f766e" stroke-width="3"/><text x="480" y="325" text-anchor="middle">Percentages add to 100%</text><rect x="130" y="395" width="700" height="90" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="3"/><text x="480" y="450" text-anchor="middle">Category values add to total</text></g></svg>

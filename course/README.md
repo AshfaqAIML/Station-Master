@@ -22,7 +22,7 @@ The course contains a course home, a subject index, numbered subject folders, le
 - **Mathematics – Arithmetic and Numerical Ability Lesson 001 drafted with a separate answer key; its 26-page illustrated PDF is published**
 - **42 lesson pages remain planned across the course**
 - **Basic Science Lessons 001–012 drafted with separate answer keys and individual illustrated PDFs**
-- **Data Analysis and Interpretation Lessons 001–005 drafted with separate answer keys and original diagrams**
+- **Data Analysis and Interpretation Lessons 001–006 drafted with separate answer keys and original diagrams**
 - Illustrated Markdown chapters with locally stored diagrams and a matching PDF for each full chapter
 - Separate question-bank, mock-exam and revision areas
 

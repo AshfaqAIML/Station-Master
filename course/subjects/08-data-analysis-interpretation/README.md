@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Core CBT Subject  
 **Lesson pages:** 13  
-**Current content status:** 5 drafted; 8 planned.
+**Current content status:** 6 drafted; 7 planned.
 
 ## About this subject
 
@@ -29,7 +29,7 @@ The official notification describes Data Analysis and Interpretation as part of 
 | 003 | [Understanding Tables](lessons/003-understanding-tables.md) | [Open PDF](lessons/003-understanding-tables.pdf) | Drafted |
 | 004 | [Bar Graphs](lessons/004-bar-graphs.md) | [Open PDF](lessons/004-bar-graphs.pdf) | Drafted |
 | 005 | [Line Graphs](lessons/005-line-graphs.md) | [Open PDF](lessons/005-line-graphs.pdf) | Drafted |
-| 006 | [Pie Charts](lessons/006-pie-charts.md) | Not generated | Planned |
+| 006 | [Pie Charts](lessons/006-pie-charts.md) | Build triggered | Drafted |
 | 007 | [Scatter Plots](lessons/007-scatter-plots.md) | Not generated | Planned |
 | 008 | [Statistical Curves and Distributions](lessons/008-statistical-curves-and-distributions.md) | Not generated | Planned |
 | 009 | [Venn Diagrams](lessons/009-venn-diagrams.md) | Not generated | Planned |
@@ -44,7 +44,9 @@ The official notification describes Data Analysis and Interpretation as part of 
 
 ## Latest lesson
 
-Lesson 005 – Line Graphs teaches graph axes, plotted points, scales, increases, decreases, constant and fluctuating values, highest and lowest points, range, averages, slope, rate of change, multiple lines, intersections, interpolation, extrapolation and missing observations. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and twelve original SVG diagrams.
+Lesson 006 – Pie Charts teaches sectors, central angles, the 360-degree circle, fractions, percentages, angle-to-value and value-to-angle conversions, missing sectors, proportional comparisons, rounding and chart suitability. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and twelve original SVG diagrams. Its illustrated PDF build has been triggered.
+
+Lesson 005 – Line Graphs teaches graph axes, plotted points, scales, increases, decreases, constant and fluctuating values, highest and lowest points, range, averages, slope, rate of change, multiple lines, intersections, interpolation, extrapolation and missing observations. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and twelve original SVG diagrams. Its 23-page illustrated PDF is published.
 
 Lesson 004 – Bar Graphs teaches graph titles, axes, categories, scales, intervals, vertical and horizontal bars, single, grouped and stacked graphs, comparisons, totals, averages, percentages, percentage change, zero baselines, legends and misleading graph design. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and twelve original SVG diagrams.
 

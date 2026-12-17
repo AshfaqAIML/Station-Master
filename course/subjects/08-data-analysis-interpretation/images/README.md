@@ -64,3 +64,17 @@
 - [Comparing multiple lines](./line-graph-multiple-lines.svg)
 - [Interpolation between observations](./line-graph-interpolation.svg)
 - [Line graph solving method](./line-graph-solving-method.svg)
+
+## Pie Charts – Lesson 006
+- [Pie chart with five labelled sectors](./pie-chart-basic.svg)
+- [Anatomy of a pie chart](./pie-chart-anatomy.svg)
+- [A complete circle represents 360 degrees](./pie-circle-360-degrees.svg)
+- [Sector and central angle](./pie-sector-central-angle.svg)
+- [Converting angle into percentage](./pie-angle-to-percentage.svg)
+- [Converting percentage into angle](./pie-percentage-to-angle.svg)
+- [Converting angle into actual value](./pie-angle-to-value.svg)
+- [Finding a missing sector](./pie-missing-sector.svg)
+- [Checking angles, percentages and values](./pie-distribution-check.svg)
+- [Equal angles with different totals](./pie-comparing-different-totals.svg)
+- [Rounding displayed percentages](./pie-rounded-percentages.svg)
+- [A step-by-step pie-chart solving method](./pie-chart-solving-method.svg)
