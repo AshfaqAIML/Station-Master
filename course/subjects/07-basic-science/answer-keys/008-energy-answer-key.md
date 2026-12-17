@@ -20,7 +20,7 @@
 ## Practice set B – Answers
 
 1. \(PE=3\times10\times8=\) **240 J**.
-2. \(h=PE÷(mg)=400÷(5\times10)=\) **8 m**.
+2. \(h=PE÷(mg)=400÷\(5\times10\)=\) **8 m**.
 3. Efficiency \(=1,200÷1,500\times100=\) **80%**.
 4. Useful output \(=0.80\times2,000=\) **1,600 J**.
 5. Energy \(=2.5\text{ kW}\times2\text{ h}=\) **5 kWh**.
