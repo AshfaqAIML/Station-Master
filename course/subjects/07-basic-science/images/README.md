@@ -42,4 +42,14 @@ This folder contains original SVG diagrams used in the Basic Science lessons. SV
 - [Distance–time graph](./distance-time-graph.svg)
 - [Velocity–time graph](./velocity-time-graph.svg)
 
+## Speed and Velocity – Lesson 004
+
+- [Speed, distance and time formula triangle](./speed-formula-triangle.svg)
+- [Average speed over a journey](./average-speed-journey.svg)
+- [Speed compared with velocity](./speed-vs-velocity.svg)
+- [Uniform and changing speed](./uniform-changing-speed.svg)
+- [Converting speed units](./speed-unit-conversion.svg)
+- [Speed–time graph](./speed-time-graph.svg)
+- [Instantaneous speed compared with average speed](./instantaneous-average-speed.svg)
+
 These diagrams support the written explanations; they do not replace them.

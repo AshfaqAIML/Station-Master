@@ -24,8 +24,8 @@ Study the scientific concepts in the course plan through definitions, examples, 
 |---:|---|---|---|
 | 001 | [Units and Measurements](lessons/001-units-and-measurements.md) | [Open PDF](lessons/001-units-and-measurements.pdf) | Drafted |
 | 002 | [Mass, Weight and Density](lessons/002-mass-weight-and-density.md) | [Open PDF](lessons/002-mass-weight-and-density.pdf) | Drafted |
-| 003 | [Motion](lessons/003-motion.md) | PDF build pending | Drafted |
-| 004 | [Speed and Velocity](lessons/004-speed-and-velocity.md) | Not generated | Planned |
+| 003 | [Motion](lessons/003-motion.md) | [Open PDF](lessons/003-motion.pdf) | Drafted |
+| 004 | [Speed and Velocity](lessons/004-speed-and-velocity.md) | PDF build pending | Drafted |
 | 005 | [Relative Velocity](lessons/005-relative-velocity.md) | Not generated | Planned |
 | 006 | [Friction](lessons/006-friction.md) | Not generated | Planned |
 | 007 | [Work and Power](lessons/007-work-and-power.md) | Not generated | Planned |
@@ -41,7 +41,7 @@ Study the scientific concepts in the course plan through definitions, examples, 
 
 ## Latest lesson
 
-Lesson 003 – Motion introduces rest and motion relative to a reference point, distance and displacement, scalar and vector quantities, common types of motion, uniform and non-uniform motion, acceleration and simple motion graphs. It includes 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and seven original SVG diagrams.
+Lesson 004 – Speed and Velocity explains average speed, average velocity, instantaneous speed, units, conversions and simple numerical problems. It includes 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and original SVG diagrams.
 
 ## Completion rule
 
