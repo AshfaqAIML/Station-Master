@@ -48,6 +48,7 @@
 - [x] Basic Science – Lesson 007: Work and Power drafted with separate answer key and eleven original SVG diagrams
 - [x] Basic Science – Lesson 007 illustrated PDF generated and confirmed on the main branch (20 pages)
 - [x] Basic Science – Lesson 008: Energy drafted with separate answer key and fifteen original SVG diagrams
+- [x] Basic Science – Lesson 008 illustrated PDF generated and confirmed on the main branch (24 pages)
 - [x] Basic Science – Lesson 004 illustrated PDF generated and confirmed on the main branch (14 pages)
 - [x] Advanced Mathematics – Lessons 001–010 drafted with separate answer keys and individual illustrated PDFs
 - [x] Complete Advanced Mathematics and Applications reader generated and published (230 pages)
@@ -106,5 +107,5 @@ Do not equate the number of files with the number of completed lessons or with s
 - [x] Basic Science – Chapter 56 – Relative Velocity PDF generated and published (20 pages).
 - [x] Basic Science – Chapter 57 – Friction PDF generated and published (22 pages).
 - [x] Basic Science – Chapter 58 – Work and Power PDF generated and published (20 pages).
-- [ ] Basic Science – Chapter 59 – Energy PDF awaiting generation and verification.
+- [x] Basic Science – Chapter 59 – Energy PDF generated and published (24 pages).
 - [ ] Page-by-page visual review of Mathematics, Foundation English and Foundation Reasoning PDFs.

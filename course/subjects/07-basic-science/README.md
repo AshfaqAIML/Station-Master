@@ -29,7 +29,7 @@ Study the scientific concepts in the course plan through definitions, examples, 
 | 005 | [Relative Velocity](lessons/005-relative-velocity.md) | [Open PDF](lessons/005-relative-velocity.pdf) | Drafted |
 | 006 | [Friction](lessons/006-friction.md) | [Open PDF](lessons/006-friction.pdf) | Drafted |
 | 007 | [Work and Power](lessons/007-work-and-power.md) | [Open PDF](lessons/007-work-and-power.pdf) | Drafted |
-| 008 | [Energy](lessons/008-energy.md) | PDF build pending | Drafted |
+| 008 | [Energy](lessons/008-energy.md) | [Open PDF](lessons/008-energy.pdf) | Drafted |
 | 009 | [Kinetic Energy](lessons/009-kinetic-energy.md) | Not generated | Planned |
 | 010 | [Heat and Temperature](lessons/010-heat-and-temperature.md) | Not generated | Planned |
 | 011 | [Basic Electricity](lessons/011-basic-electricity.md) | Not generated | Planned |
