@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
-<rect width="1200" height="520" rx="24" fill="#f8fafc"/>
-<text x="600" y="55" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#15243a">Polygons are closed shapes with straight sides</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480">
+<rect width="1200" height="480" rx="24" fill="#f8fafc"/>
+<text x="600" y="55" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#15243a">Common polygons and their number of sides</text>
 <g stroke="#2563eb" stroke-width="5" fill="#dbeafe">
-<path d="M120 240 L200 120 L280 240 Z"/>
-<rect x="375" y="145" width="150" height="120"/>
-<path d="M685 130 L800 170 L800 290 L685 330 L570 290 L570 170 Z"/>
-<path d="M945 150 L1025 150 L1085 220 L1055 305 L915 305 L885 220 Z"/>
+<path d="M115 245 L205 115 L295 245 Z"/>
+<rect x="390" y="140" width="150" height="125"/>
+<path d="M700 125 L805 190 L765 310 L635 310 L595 190 Z"/>
+<path d="M970 130 L1050 130 L1110 190 L1110 270 L1050 330 L970 330 L910 270 L910 190 Z"/>
 </g>
 <g font-family="Arial" font-size="24" font-weight="700" fill="#1e3a8a" text-anchor="middle">
-<text x="200" y="380">Triangle</text><text x="450" y="380">Quadrilateral</text><text x="685" y="380">Hexagon</text><text x="985" y="380">Pentagon</text>
+<text x="205" y="365">Triangle (3)</text><text x="465" y="365">Quadrilateral (4)</text><text x="700" y="365">Pentagon (5)</text><text x="1010" y="365">Octagon (8)</text>
 </g>
-<text x="600" y="455" text-anchor="middle" font-family="Arial" font-size="23" fill="#334155">A polygon is closed and is made only from straight line segments.</text>
+<text x="600" y="425" text-anchor="middle" font-family="Arial" font-size="22" fill="#334155">Every polygon is a closed flat shape made only from straight sides.</text>
 </svg>

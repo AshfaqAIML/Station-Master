@@ -1,17 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470">
-<rect width="1200" height="470" rx="24" fill="#f8fafc"/>
-<text x="600" y="55" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#15243a">Angle pairs at a straight line and crossing lines</text>
-<g transform="translate(80 115)">
-<path d="M30 180 H480 M250 180 L370 75" stroke="#2563eb" stroke-width="8" fill="none" stroke-linecap="round"/>
-<path d="M250 180 L335 180 A85 85 0 0 0 314 122 Z" fill="#bfdbfe"/>
-<path d="M250 180 L185 180 A65 65 0 0 1 298 133 Z" fill="#fde68a" opacity=".75"/>
-<text x="240" y="255" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#1e3a8a">Linear pair</text>
-<text x="240" y="295" text-anchor="middle" font-family="Arial" font-size="22" fill="#334155">Adjacent angles total 180°</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430">
+<rect width="1200" height="430" rx="24" fill="#f8fafc"/>
+<text x="600" y="55" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#15243a">Parts of an angle: vertex and two arms</text>
+<path d="M600 320 L340 140 M600 320 L925 155" stroke="#2563eb" stroke-width="9" stroke-linecap="round"/>
+<circle cx="600" cy="320" r="10" fill="#dc2626"/>
+<path d="M535 275 A85 85 0 0 1 680 276" fill="none" stroke="#16a34a" stroke-width="6"/>
+<g font-family="Arial" font-size="28" font-weight="700" fill="#1e3a8a">
+<text x="315" y="130">A</text><text x="940" y="150">C</text><text x="620" y="350">B</text>
 </g>
-<g transform="translate(650 105)">
-<path d="M30 40 L430 300 M30 300 L430 40" stroke="#2563eb" stroke-width="8" fill="none" stroke-linecap="round"/>
-<path d="M230 170 L290 130 A70 70 0 0 1 290 210 Z" fill="#bfdbfe"/>
-<text x="230" y="350" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#1e3a8a">Vertically opposite angles</text>
-<text x="230" y="390" text-anchor="middle" font-family="Arial" font-size="22" fill="#334155">Opposite angles are equal</text>
+<g font-family="Arial" font-size="25" fill="#334155">
+<text x="260" y="220">Arm BA</text><text x="865" y="235">Arm BC</text><text x="710" y="305">∠ABC</text>
+<text x="600" y="395" text-anchor="middle" font-size="22">B is the common endpoint (vertex). The middle letter names the vertex.</text>
 </g>
 </svg>
