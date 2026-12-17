@@ -34,7 +34,7 @@ Cover the Mathematics topics that build on the arithmetic foundations, including
 | 006 | [Triangles and Circles](lessons/006-triangles-and-circles.md) | [Open PDF](lessons/006-triangles-and-circles.pdf) | Drafted |
 | 007 | [Trigonometry](lessons/007-trigonometry.md) | [Open PDF](lessons/007-trigonometry.pdf) | Drafted |
 | 008 | [Mensuration](lessons/008-mensuration.md) | [Open PDF](lessons/008-mensuration.pdf) | Drafted |
-| 009 | [Probability](lessons/009-probability.md) | Build pending | Drafted |
+| 009 | [Probability](lessons/009-probability.md) | [Open PDF](lessons/009-probability.pdf) | Drafted |
 | 010 | [Statistics](lessons/010-statistics.md) | Not generated | Planned |
 
 ## Latest lesson
