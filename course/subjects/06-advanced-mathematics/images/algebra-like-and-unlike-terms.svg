@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440">
+<rect width="1200" height="440" rx="24" fill="#f8fafc"/>
+<text x="600" y="54" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#15243a">Like terms share the same variable part</text>
+<rect x="80" y="125" width="300" height="210" rx="20" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<text x="230" y="175" text-anchor="middle" font-family="Arial" font-size="26" font-weight="700" fill="#1e3a8a">Like terms</text>
+<text x="230" y="240" text-anchor="middle" font-family="Arial" font-size="40" font-weight="700" fill="#1e3a8a">3x + 5x</text>
+<text x="230" y="292" text-anchor="middle" font-family="Arial" font-size="28" fill="#1e3a8a">= 8x</text>
+<rect x="450" y="125" width="300" height="210" rx="20" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+<text x="600" y="175" text-anchor="middle" font-family="Arial" font-size="26" font-weight="700" fill="#14532d">Same variable</text>
+<text x="600" y="240" text-anchor="middle" font-family="Arial" font-size="40" font-weight="700" fill="#14532d">x and x</text>
+<text x="600" y="292" text-anchor="middle" font-family="Arial" font-size="24" fill="#14532d">Add coefficients</text>
+<rect x="820" y="125" width="300" height="210" rx="20" fill="#fee2e2" stroke="#dc2626" stroke-width="3"/>
+<text x="970" y="175" text-anchor="middle" font-family="Arial" font-size="26" font-weight="700" fill="#991b1b">Unlike terms</text>
+<text x="970" y="240" text-anchor="middle" font-family="Arial" font-size="40" font-weight="700" fill="#991b1b">3x + 5y</text>
+<text x="970" y="292" text-anchor="middle" font-family="Arial" font-size="24" fill="#991b1b">Keep separate</text>
+<text x="600" y="390" text-anchor="middle" font-family="Arial" font-size="22" fill="#334155">The variable part, including its powers, must match exactly.</text>
+</svg>

@@ -11,4 +11,14 @@ This folder contains original SVG diagrams used in the lesson pages. SVG files r
 | [Words to expression](./algebra-words-to-expression.svg) | Chapter 42 | Shows how to translate a sentence into algebra. |
 | [Expression, equation and formula](./algebra-expression-equation-formula.svg) | Chapter 42 | Compares three important algebra forms. |
 
+## Algebraic Operations – Lesson 002
+
+| Image | Used in | What it explains |
+|---|---|---|
+| [Like and unlike terms](./algebra-like-and-unlike-terms.svg) | Chapter 43 | Shows which terms can be combined. |
+| [Addition by grouping](./algebra-addition-groups.svg) | Chapter 43 | Groups variable terms and constants before adding. |
+| [Subtraction and brackets](./algebra-subtraction-brackets.svg) | Chapter 43 | Shows how every sign changes when a bracket is subtracted. |
+| [Distributive property](./algebra-distributive-property.svg) | Chapter 43 | Shows how the outside factor multiplies every term inside. |
+| [Simplification steps](./algebra-simplification-steps.svg) | Chapter 43 | Shows a safe order for simplifying an expression. |
+
 These diagrams support the written explanations; they do not replace them.
