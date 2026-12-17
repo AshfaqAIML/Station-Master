@@ -325,6 +325,8 @@ When comparing two frequency distributions, ask:
 
 ![Comparison of symmetric, right-skewed and uniform distribution shapes](../images/comparing-distribution-shapes.svg)
 
+![A step-by-step method for interpreting statistical distributions](../images/distribution-interpretation-method.svg)
+
 A taller peak does not always mean a larger total. It may simply mean that more observations fall into a narrower class. Check the total frequencies and class widths before drawing a conclusion.
 
 ## 16. Worked examples – from basic to examination level
@@ -659,7 +661,7 @@ Answer all questions:
 9. What percentage of learners scored from 20 to below 30?
 10. If two more learners are added to the 30–40 class, what will its new frequency be?
 
-## 20. Chapter-end test – Multiple-choice questions
+## Chapter-end test – Multiple-choice questions
 
 Choose one correct answer for each question.
 
@@ -753,7 +755,7 @@ B. Individual observations within each class are unknown
 C. Frequencies are always percentages  
 D. A midpoint is the upper class boundary
 
-## 21. Chapter summary
+## 20. Chapter summary
 
 - A statistical distribution shows how observations are spread across values or groups.
 - Frequency is the count of observations in a value or class.
@@ -770,7 +772,7 @@ D. A midpoint is the upper class boundary
 - For unequal histogram class widths, use frequency density when interpreting rectangle heights.
 - A grouped-data mean based on midpoints is an estimate, not necessarily the exact mean.
 
-## 22. Answer key and publication note
+## 21. Answer key and publication note
 
 The separate answer key contains explanations for Practice Set A, worked calculations for Practice Set B, and the checked answers to all 15 multiple-choice questions.
 
