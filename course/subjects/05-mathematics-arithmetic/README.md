@@ -27,7 +27,7 @@ Build the arithmetic and numerical methods needed for the Mathematics portion of
 | No. | Lesson / chapter | PDF | Status |
 |---:|---|---|---|
 | 001 | [Number System](lessons/001-number-system.md) | [PDF – 26 pages](lessons/001-number-system.pdf) | Drafted |
-| 002 | [LCM and HCF](lessons/002-lcm-and-hcf.md) | [PDF](lessons/002-lcm-and-hcf.pdf) | Drafted |
+| 002 | [LCM and HCF](lessons/002-lcm-and-hcf.md) | Build pending | Drafted |
 | 003 | [Ratio and Proportion](lessons/003-ratio-and-proportion.md) | Build pending | Drafted |
 | 004 | [Average](lessons/004-average.md) | Not generated | Planned |
 | 005 | [Percentage](lessons/005-percentage.md) | Not generated | Planned |
