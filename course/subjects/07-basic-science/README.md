@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Core CBT Subject  
 **Lesson pages:** 12  
-**Current content status:** 3 drafted; 9 planned.
+**Current content status:** 4 drafted; 8 planned.
 
 ## About this subject
 
@@ -25,7 +25,7 @@ Study the scientific concepts in the course plan through definitions, examples, 
 | 001 | [Units and Measurements](lessons/001-units-and-measurements.md) | [Open PDF](lessons/001-units-and-measurements.pdf) | Drafted |
 | 002 | [Mass, Weight and Density](lessons/002-mass-weight-and-density.md) | [Open PDF](lessons/002-mass-weight-and-density.pdf) | Drafted |
 | 003 | [Motion](lessons/003-motion.md) | [Open PDF](lessons/003-motion.pdf) | Drafted |
-| 004 | [Speed and Velocity](lessons/004-speed-and-velocity.md) | PDF build pending | Drafted |
+| 004 | [Speed and Velocity](lessons/004-speed-and-velocity.md) | [Open PDF](lessons/004-speed-and-velocity.pdf) | Drafted |
 | 005 | [Relative Velocity](lessons/005-relative-velocity.md) | Not generated | Planned |
 | 006 | [Friction](lessons/006-friction.md) | Not generated | Planned |
 | 007 | [Work and Power](lessons/007-work-and-power.md) | Not generated | Planned |
