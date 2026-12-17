@@ -128,4 +128,22 @@ This folder contains original SVG diagrams used in the Basic Science lessons. SV
 - [Braking force and negative work](./force-distance-braking-work.svg)
 - [Compare two kinetic energies](./kinetic-energy-comparison.svg)
 
+## Heat and Temperature – Lesson 010
+
+- [Heat and temperature compared](./heat-temperature-distinction.svg)
+- [Celsius Fahrenheit and Kelvin scales](./temperature-scales.svg)
+- [Parts of a liquid-in-glass thermometer](./thermometer-parts.svg)
+- [Thermal expansion of solids](./thermal-expansion-solids.svg)
+- [Thermal expansion of liquids](./thermal-expansion-liquids.svg)
+- [Thermal expansion of gases](./thermal-expansion-gases.svg)
+- [Changes between solid liquid and gas](./changes-of-state.svg)
+- [Heating curve and change of state](./heating-curve-state-change.svg)
+- [Specific heat capacity formula](./specific-heat-capacity.svg)
+- [Latent heat during melting](./latent-heat-melting.svg)
+- [Conduction along a metal rod](./heat-conduction-metal-rod.svg)
+- [Convection currents in a liquid](./convection-currents.svg)
+- [Radiation from the Sun](./heat-radiation-sun.svg)
+- [Thermal conductors and insulators](./thermal-conductors-insulators.svg)
+- [Railway track thermal expansion](./railway-thermal-expansion.svg)
+
 These diagrams support the written explanations; they do not replace them.

@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Core CBT Subject  
 **Lesson pages:** 12  
-**Current content status:** 9 drafted; 3 planned.
+**Current content status:** 10 drafted; 2 planned.
 
 ## About this subject
 
@@ -31,7 +31,7 @@ Study the scientific concepts in the course plan through definitions, examples, 
 | 007 | [Work and Power](lessons/007-work-and-power.md) | [Open PDF](lessons/007-work-and-power.pdf) | Drafted |
 | 008 | [Energy](lessons/008-energy.md) | [Open PDF](lessons/008-energy.pdf) | Drafted |
 | 009 | [Kinetic Energy](lessons/009-kinetic-energy.md) | [Open PDF](lessons/009-kinetic-energy.pdf) | Drafted |
-| 010 | [Heat and Temperature](lessons/010-heat-and-temperature.md) | Not generated | Planned |
+| 010 | [Heat and Temperature](lessons/010-heat-and-temperature.md) | [Open PDF](lessons/010-heat-and-temperature.pdf) | Drafted |
 | 011 | [Basic Electricity](lessons/011-basic-electricity.md) | Not generated | Planned |
 | 012 | [Levers and Simple Machines](lessons/012-levers-and-simple-machines.md) | Not generated | Planned |
 
@@ -41,7 +41,7 @@ Study the scientific concepts in the course plan through definitions, examples, 
 
 ## Latest lesson
 
-Lesson 009 – Kinetic Energy explains the energy of motion, the formula KE = ½mv², the effects of mass and speed, unit conversion, the derivation from work, the work–energy theorem and braking examples. It includes 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and fifteen original SVG diagrams.
+Lesson 010 – Heat and Temperature explains heat, temperature, temperature scales, thermometers, thermal expansion, changes of state, specific heat capacity, latent heat, conduction, convection and radiation. It includes 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and fifteen original SVG diagrams.
 
 ## Completion rule
 
