@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="t d">
+<title id="t">Relative motion depends on the observer</title><desc id="d">A train passenger is stationary relative to another passenger but moving relative to a platform observer.</desc>
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="40" y="48" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#17324d">Relative motion depends on the observer</text>
+
+<rect x="70" y="105" width="590" height="170" rx="18" fill="#e8f2fb" stroke="#3976a8" stroke-width="3"/>
+<rect x="100" y="150" width="480" height="80" rx="12" fill="#3976a8"/>
+<rect x="145" y="165" width="65" height="35" rx="6" fill="#ffffff"/><rect x="235" y="165" width="65" height="35" rx="6" fill="#ffffff"/><rect x="325" y="165" width="65" height="35" rx="6" fill="#ffffff"/>
+<circle cx="205" cy="245" r="18" fill="#17324d"/><circle cx="480" cy="245" r="18" fill="#17324d"/>
+<text x="270" y="220" font-family="Arial,sans-serif" fill="#17324d" font-size="20" fill="#ffffff" text-anchor="middle">Moving train</text>
+<path d="M125 115 H560" stroke="#1f8a70" stroke-width="5"/><path d="M540 102 L560 115 L540 128" fill="none" stroke="#1f8a70" stroke-width="5"/>
+<text x="340" y="95" font-family="Arial,sans-serif" fill="#17324d" font-size="18" text-anchor="middle">Train moves relative to platform</text>
+<path d="M690 250 V125" stroke="#d97706" stroke-width="5"/><path d="M678 145 L690 125 L702 145" fill="none" stroke="#d97706" stroke-width="5"/>
+<circle cx="690" cy="280" r="18" fill="#d97706"/><text x="690" y="320" font-family="Arial,sans-serif" fill="#17324d" font-size="18" text-anchor="middle">Platform observer</text>
+<text x="775" y="160" font-family="Arial,sans-serif" fill="#17324d" font-size="19" text-anchor="middle">Passenger appears</text><text x="775" y="188" font-family="Arial,sans-serif" fill="#17324d" font-size="19" text-anchor="middle">to move</text>
+<text x="350" y="355" font-family="Arial,sans-serif" fill="#17324d" font-size="20" font-weight="700" text-anchor="middle">Passenger beside you: at rest relative to you</text>
+</svg>

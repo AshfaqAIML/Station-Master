@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="t d">
+<title id="t">Two trains crossing completely</title><desc id="d">The trains must clear each other, so the relative distance is the sum of their lengths.</desc>
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="40" y="48" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#17324d">Two trains crossing completely</text>
+
+<rect x="100" y="125" width="300" height="58" rx="10" fill="#dbeafe" stroke="#3976a8" stroke-width="3"/><rect x="560" y="225" width="240" height="58" rx="10" fill="#fee2e2" stroke="#c2410c" stroke-width="3"/>
+<path d="M120 95 H360" stroke="#3976a8" stroke-width="6"/><path d="M340 78 L360 95 L340 112" fill="none" stroke="#3976a8" stroke-width="6"/>
+<path d="M780 195 H590" stroke="#c2410c" stroke-width="6"/><path d="M610 178 L590 195 L610 212" fill="none" stroke="#c2410c" stroke-width="6"/>
+<text x="250" y="65" font-family="Arial,sans-serif" fill="#17324d" font-size="20" text-anchor="middle">Train A: 100 m</text><text x="680" y="165" font-family="Arial,sans-serif" fill="#17324d" font-size="20" text-anchor="middle">Train B: 150 m</text>
+<text x="480" y="340" font-family="Arial,sans-serif" fill="#17324d" font-size="24" font-weight="700" text-anchor="middle">Distance to clear = 100 + 150 = 250 m</text><text x="480" y="380" font-family="Arial,sans-serif" fill="#17324d" font-size="19" text-anchor="middle">Time = combined length ÷ relative speed</text>
+</svg>

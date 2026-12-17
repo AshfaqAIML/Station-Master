@@ -52,4 +52,16 @@ This folder contains original SVG diagrams used in the Basic Science lessons. SV
 - [Speed–time graph](./speed-time-graph.svg)
 - [Instantaneous speed compared with average speed](./instantaneous-average-speed.svg)
 
+## Relative Velocity – Lesson 005
+
+- [Observers and reference frames](./relative-velocity-reference-frames.svg)
+- [Positive and negative velocity directions](./relative-velocity-direction-signs.svg)
+- [Same-direction motion](./same-direction-relative-velocity.svg)
+- [Opposite-direction motion](./opposite-direction-relative-velocity.svg)
+- [Walking inside a moving train](./person-walking-in-train.svg)
+- [A faster train overtaking another train](./train-overtaking-relative-motion.svg)
+- [Two trains crossing](./trains-crossing-relative-motion.svg)
+- [Catching up and closing a gap](./relative-motion-catch-up.svg)
+- [Boat moving with and against a river current](./boat-and-river-current.svg)
+
 These diagrams support the written explanations; they do not replace them.

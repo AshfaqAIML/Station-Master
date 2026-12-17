@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="t d">
+<title id="t">Walking inside a moving train</title><desc id="d">The person's ground velocity combines the train velocity and walking velocity.</desc>
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="40" y="48" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#17324d">Walking inside a moving train</text>
+
+<rect x="100" y="130" width="760" height="145" rx="22" fill="#e8f2fb" stroke="#3976a8" stroke-width="4"/>
+<rect x="170" y="155" width="90" height="52" rx="8" fill="#ffffff"/><rect x="700" y="155" width="90" height="52" rx="8" fill="#ffffff"/>
+<circle cx="430" cy="165" r="17" fill="#d97706"/><path d="M430 182 L430 225 M430 195 L405 210 M430 195 L455 210 M430 225 L410 250 M430 225 L450 250" stroke="#17324d" stroke-width="7" stroke-linecap="round"/>
+<path d="M175 90 H780" stroke="#3976a8" stroke-width="8"/><path d="M755 70 L780 90 L755 110" fill="none" stroke="#3976a8" stroke-width="8"/>
+<text x="480" y="65" font-family="Arial,sans-serif" fill="#17324d" font-size="21" text-anchor="middle">Train: 60 km/h east</text>
+<path d="M435 295 H590" stroke="#d97706" stroke-width="7"/><path d="M565 275 L590 295 L565 315" fill="none" stroke="#d97706" stroke-width="7"/>
+<text x="510" y="345" font-family="Arial,sans-serif" fill="#17324d" font-size="20" text-anchor="middle">Person walking forward: 5 km/h</text>
+<text x="480" y="390" font-family="Arial,sans-serif" fill="#17324d" font-size="22" font-weight="700" text-anchor="middle">Ground speed = 60 + 5 = 65 km/h east</text>
+</svg>
