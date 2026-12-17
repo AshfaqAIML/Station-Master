@@ -1,6 +1,6 @@
 # Foundation Reasoning – Lesson Illustrations
 
-These original SVG diagrams are stored with the Foundation Reasoning lessons. They explain pattern rules, everyday relationships and comparison strategies. SVG files remain sharp when enlarged.
+These original SVG diagrams are stored with the Foundation Reasoning lessons. They explain pattern rules, everyday relationships, comparison strategies and number sequences. SVG files remain sharp when enlarged.
 
 | Image | Used in | What it explains |
 |---|---|---|
@@ -23,5 +23,12 @@ These original SVG diagrams are stored with the Foundation Reasoning lessons. Th
 | [Shape features](./difference-shape-features.svg) | Lesson 003 | Compares common shapes by sides and corners. |
 | [Word groups](./difference-word-groups.svg) | Lesson 003 | Shows how words can be grouped by meaning or type. |
 | [Solving checklist](./difference-solving-checklist.svg) | Lesson 003 | Gives five steps for solving an odd-one-out question. |
+| [Forward and backward](./number-pattern-forward-backward.svg) | Lesson 004 | Shows counting forward and backward on a number line. |
+| [Skip counting](./number-pattern-skip-counting.svg) | Lesson 004 | Shows equal jumps when counting by 2, 5 and 10. |
+| [Increasing sequence](./number-pattern-increasing.svg) | Lesson 004 | Shows a fixed addition step in an increasing sequence. |
+| [Decreasing sequence](./number-pattern-decreasing.svg) | Lesson 004 | Shows a fixed subtraction step in a decreasing sequence. |
+| [Missing number](./number-pattern-missing-number.svg) | Lesson 004 | Shows how to compare steps on both sides of a missing term. |
+| [Alternating steps](./number-pattern-alternating-steps.svg) | Lesson 004 | Shows two simple steps taking turns in a sequence. |
+| [Solving checklist](./number-pattern-solving-checklist.svg) | Lesson 004 | Gives a six-step check for solving number-pattern questions. |
 
 The diagrams support the explanations; they do not replace the written lessons.

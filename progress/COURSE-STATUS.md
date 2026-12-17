@@ -26,6 +26,9 @@
 - [x] Foundation Reasoning – Lesson 003: Identifying Differences drafted with separate answer key
 - [x] Seven original local SVG diagrams added for Foundation Reasoning Lesson 003
 - [x] Foundation Reasoning Lesson 003 illustrated PDF generated and published (21 pages)
+- [x] Foundation Reasoning – Lesson 004: Basic Number Patterns drafted with separate answer key
+- [x] Seven original local SVG diagrams added for Foundation Reasoning Lesson 004
+- [ ] Foundation Reasoning Lesson 004 illustrated PDF – build pending
 - [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs
 
 ## Subject inventory
@@ -45,7 +48,7 @@
 
 ### 04-foundation-reasoning – Foundation Reasoning
 - Lesson pages: 5
-- Content status: 3 drafted; 2 planned
+- Content status: 4 drafted; 1 planned
 
 ### 05-mathematics-arithmetic – Mathematics – Arithmetic and Numerical Ability
 - Lesson pages: 8
@@ -81,7 +84,7 @@
 
 ## Immediate next task
 
-Complete the page-by-page visual review of the Foundation Reasoning lesson PDFs. Then continue with **Subject 04 – Foundation Reasoning – Lesson 004: Basic Number Patterns**.
+Complete the page-by-page visual review of the Foundation Reasoning lesson PDFs. Then continue with **Subject 04 – Foundation Reasoning – Lesson 005: Simple Logical Thinking**.
 
 ## Completion labels
 
@@ -102,5 +105,6 @@ Do not equate the number of files with the number of completed lessons.
 - [x] Complete Foundation English reader generated and published (142 pages).
 - [x] Foundation Reasoning Lesson 001 – Understanding Patterns illustrated PDF generated and published (21 pages).
 - [x] Foundation Reasoning Lesson 002 – Recognising Relationships illustrated PDF generated and published (23 pages).
-- [x] Foundation Reasoning Lesson 003 – Identifying Differences PDF generated and published (22 pages).
+- [x] Foundation Reasoning Lesson 003 – Identifying Differences illustrated PDF generated and published (21 pages).
+- [ ] Foundation Reasoning Lesson 004 – Basic Number Patterns PDF build pending.
 - [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs.
