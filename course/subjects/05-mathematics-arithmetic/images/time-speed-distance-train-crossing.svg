@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460">
+<rect width="1200" height="460" rx="24" fill="#f8fafc"/>
+<text x="600" y="58" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#15243a">What distance does a train cover?</text>
+<text x="100" y="135" font-family="Arial" font-size="25" font-weight="700" fill="#334155">Crossing a pole</text>
+<rect x="110" y="180" width="420" height="74" rx="12" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<rect x="130" y="193" width="62" height="48" rx="6" fill="#2563eb"/>
+<rect x="215" y="193" width="62" height="48" rx="6" fill="#2563eb"/>
+<rect x="300" y="193" width="62" height="48" rx="6" fill="#2563eb"/>
+<rect x="385" y="193" width="62" height="48" rx="6" fill="#2563eb"/>
+<path d="M520 250 V140 M500 140 H540" stroke="#475569" stroke-width="6" fill="none"/>
+<text x="320" y="300" text-anchor="middle" font-family="Arial" font-size="21" fill="#1e3a8a">Distance = train length</text>
+<line x1="600" y1="120" x2="600" y2="370" stroke="#cbd5e1" stroke-width="2"/>
+<text x="670" y="135" font-family="Arial" font-size="25" font-weight="700" fill="#334155">Crossing a platform</text>
+<rect x="680" y="180" width="250" height="74" rx="12" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<rect x="695" y="193" width="48" height="48" rx="6" fill="#2563eb"/>
+<rect x="760" y="193" width="48" height="48" rx="6" fill="#2563eb"/>
+<rect x="825" y="193" width="48" height="48" rx="6" fill="#2563eb"/>
+<rect x="930" y="245" width="200" height="26" rx="5" fill="#d1d5db" stroke="#64748b" stroke-width="2"/>
+<text x="930" y="315" text-anchor="middle" font-family="Arial" font-size="21" fill="#334155">Train length + platform length</text>
+<text x="600" y="405" text-anchor="middle" font-family="Arial" font-size="23" fill="#334155">Time = total distance ÷ speed (use metres and metres per second)</text>
+</svg>

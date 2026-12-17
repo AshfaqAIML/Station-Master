@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430">
+<rect width="1200" height="430" rx="24" fill="#f8fafc"/>
+<text x="600" y="58" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#15243a">The distance, speed and time triangle</text>
+<path d="M600 115 L360 350 L840 350 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="5"/>
+<path d="M480 232 H720" stroke="#2563eb" stroke-width="5"/>
+<path d="M600 115 V232" stroke="#2563eb" stroke-width="5"/>
+<text x="600" y="205" text-anchor="middle" font-family="Arial" font-size="40" font-weight="700" fill="#1e3a8a">Distance</text>
+<text x="480" y="305" text-anchor="middle" font-family="Arial" font-size="37" font-weight="700" fill="#1e3a8a">Speed</text>
+<text x="720" y="305" text-anchor="middle" font-family="Arial" font-size="37" font-weight="700" fill="#1e3a8a">Time</text>
+<text x="600" y="397" text-anchor="middle" font-family="Arial" font-size="22" fill="#334155">D = S × T  •  S = D ÷ T  •  T = D ÷ S</text>
+</svg>

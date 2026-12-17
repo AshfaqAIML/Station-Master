@@ -32,12 +32,14 @@
 - [x] Mathematics – Lesson 004: Average drafted with separate worked answer key
 - [x] Mathematics – Lesson 005: Percentage drafted with separate worked answer key
 - [x] Mathematics – Lesson 006: Profit, Loss and Discount drafted with separate worked answer key and four original SVG diagrams
+- [x] Mathematics – Lesson 007: Time, Speed and Distance drafted with separate worked answer key and four original SVG diagrams
 - [x] Mathematics – Lesson 002 illustrated PDF generated and published
 - [x] Mathematics – Lesson 003 illustrated PDF generated and published
 - [x] Mathematics – Lesson 004 illustrated PDF generated and published
 - [x] Mathematics – Lesson 005 illustrated PDF generated and published
-- [ ] Mathematics – Lesson 006 illustrated PDF build and publication pending
-- [ ] Mathematics – Lessons 002–006 answer-key calculations and chapter content quality review pending
+- [x] Mathematics – Lesson 006 illustrated PDF generated and published
+- [ ] Mathematics – Lesson 007 illustrated PDF build and publication pending
+- [ ] Mathematics – Lessons 002–007 answer-key calculations and chapter content quality review pending
 - [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs
 
 ## Subject inventory
@@ -61,7 +63,7 @@
 
 ### 05-mathematics-arithmetic – Mathematics – Arithmetic and Numerical Ability
 - Lesson pages: 8
-- Content status: 6 drafted; 2 planned
+- Content status: 7 drafted; 1 planned
 
 ### 06-advanced-mathematics – Advanced Mathematics and Applications
 - Lesson pages: 10
@@ -93,12 +95,12 @@
 
 ## Course totals
 
-- Drafted lesson pages: **39 of 110**
-- Planned lesson pages: **71 of 110**
+- Drafted lesson pages: **40 of 110**
+- Planned lesson pages: **70 of 110**
 
 ## Immediate next task
 
-Continue with **Subject 05 – Mathematics: Arithmetic and Numerical Ability – Lesson 007: Time, Speed and Distance**. Calculation verification for Mathematics Lessons 002–006 remains open. Page-by-page visual review of Foundation English and Foundation Reasoning PDFs also remains open.
+Continue with **Subject 05 – Mathematics: Arithmetic and Numerical Ability – Lesson 008: Power and Work**. Calculation verification for Mathematics Lessons 002–007 remains open. Page-by-page visual review of Foundation English and Foundation Reasoning PDFs also remains open.
 
 ## Completion labels
 
@@ -127,5 +129,6 @@ Do not equate the number of files with the number of completed lessons.
 - [x] Mathematics – Arithmetic and Numerical Ability Lesson 003 – Ratio and Proportion PDF generated and published.
 - [x] Mathematics – Arithmetic and Numerical Ability Lesson 004 – Average PDF generated and published.
 - [x] Mathematics – Arithmetic and Numerical Ability Lesson 005 – Percentage PDF generated and published.
-- [ ] Mathematics – Arithmetic and Numerical Ability Lesson 006 – Profit, Loss and Discount PDF build and publication pending.
+- [x] Mathematics – Arithmetic and Numerical Ability Lesson 006 – Profit, Loss and Discount PDF generated and published.
+- [ ] Mathematics – Arithmetic and Numerical Ability Lesson 007 – Time, Speed and Distance PDF build and publication pending.
 - [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs.
