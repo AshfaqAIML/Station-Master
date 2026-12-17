@@ -78,3 +78,18 @@
 - [Equal angles with different totals](./pie-comparing-different-totals.svg)
 - [Rounding displayed percentages](./pie-rounded-percentages.svg)
 - [A step-by-step pie-chart solving method](./pie-chart-solving-method.svg)
+
+## Scatter Plots – Lesson 007
+- [A basic scatter plot of paired observations](./scatter-basic.svg)
+- [Axes and ordered pairs](./scatter-anatomy.svg)
+- [Plotting a point from coordinates](./scatter-plotting-points.svg)
+- [Positive association](./scatter-positive-association.svg)
+- [Negative association](./scatter-negative-association.svg)
+- [Little or no clear association](./scatter-no-clear-association.svg)
+- [Comparing strong and weak patterns](./scatter-strength-comparison.svg)
+- [An outlier away from the main pattern](./scatter-outlier.svg)
+- [Clusters of nearby observations](./scatter-clusters.svg)
+- [Interpolation within the observed range](./scatter-interpolation.svg)
+- [Extrapolation beyond the observed range](./scatter-extrapolation-caution.svg)
+- [Association does not prove causation](./scatter-correlation-not-causation.svg)
+- [A step-by-step scatter plot method](./scatter-solving-method.svg)
