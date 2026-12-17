@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="t d">
+<title id="t">Friction can cause heat and wear</title><desc id="d">Rubbing parts can become hot and gradually lose material.</desc>
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="40" y="48" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#17324d">Friction can cause heat and wear</text>
+
+<rect x="100" y="155" width="300" height="95" rx="12" fill="#dbeafe" stroke="#3976a8" stroke-width="4"/><rect x="520" y="155" width="300" height="95" rx="12" fill="#e2e8f0" stroke="#64748b" stroke-width="4"/>
+<path d="M420 170 Q455 135 480 170 Q505 135 520 170" stroke="#c2410c" fill="none" stroke-width="7"/><path d="M420 210 Q455 175 480 210 Q505 175 520 210" stroke="#d97706" fill="none" stroke-width="7"/>
+<text x="250" y="210" font-family="Arial,sans-serif" fill="#17324d" font-size="24" font-weight="700" text-anchor="middle">Moving part</text><text x="670" y="210" font-family="Arial,sans-serif" fill="#17324d" font-size="24" font-weight="700" text-anchor="middle">Worn surface</text>
+<text x="470" y="300" font-family="Arial,sans-serif" fill="#17324d" font-size="22" text-anchor="middle">Friction → heat + gradual wear</text><text x="470" y="345" font-family="Arial,sans-serif" fill="#17324d" font-size="19" text-anchor="middle">Some mechanical energy is changed into thermal energy.</text>
+</svg>

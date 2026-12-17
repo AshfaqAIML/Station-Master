@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Core CBT Subject  
 **Lesson pages:** 12  
-**Current content status:** 5 drafted; 7 planned.
+**Current content status:** 6 drafted; 6 planned.
 
 ## About this subject
 
@@ -27,7 +27,7 @@ Study the scientific concepts in the course plan through definitions, examples, 
 | 003 | [Motion](lessons/003-motion.md) | [Open PDF](lessons/003-motion.pdf) | Drafted |
 | 004 | [Speed and Velocity](lessons/004-speed-and-velocity.md) | [Open PDF](lessons/004-speed-and-velocity.pdf) | Drafted |
 | 005 | [Relative Velocity](lessons/005-relative-velocity.md) | [Open PDF](lessons/005-relative-velocity.pdf) | Drafted |
-| 006 | [Friction](lessons/006-friction.md) | Not generated | Planned |
+| 006 | [Friction](lessons/006-friction.md) | PDF build pending | Drafted |
 | 007 | [Work and Power](lessons/007-work-and-power.md) | Not generated | Planned |
 | 008 | [Energy](lessons/008-energy.md) | Not generated | Planned |
 | 009 | [Kinetic Energy](lessons/009-kinetic-energy.md) | Not generated | Planned |
@@ -41,7 +41,7 @@ Study the scientific concepts in the course plan through definitions, examples, 
 
 ## Latest lesson
 
-Lesson 005 – Relative Velocity explains relative motion, reference frames, same- and opposite-direction movement, train and person problems, overtaking, crossing, catching up, river current and wind. It includes 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and nine original SVG diagrams.
+Lesson 006 – Friction explains static, limiting, sliding, rolling and fluid friction; normal reaction; the coefficient of friction; useful and harmful effects; and ways to increase or reduce friction. It includes 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and eleven original SVG diagrams.
 
 ## Completion rule
 

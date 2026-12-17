@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="t d">
+<title id="t">Surfaces have tiny irregularities</title><desc id="d">Magnified surface bumps interact and resist sliding.</desc>
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="40" y="48" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#17324d">Surfaces have tiny irregularities</text>
+
+<path d="M75 300 L110 270 L150 292 L195 245 L240 285 L285 252 L330 290 L375 245 L420 285 L465 250 L510 290 L555 248 L600 288 L650 250 L700 290 L750 260 L820 295 L885 280 L885 340 L75 340 Z" fill="#dbeafe" stroke="#3976a8" stroke-width="4"/>
+<path d="M75 155 L120 125 L155 150 L205 110 L250 155 L295 120 L340 155 L385 115 L430 150 L475 120 L520 158 L565 115 L610 152 L655 120 L700 160 L750 125 L800 155 L850 130 L885 150 L885 215 L75 215 Z" fill="#dcfce7" stroke="#1f8a70" stroke-width="4"/>
+<path d="M480 210 V245" stroke="#c2410c" stroke-width="5"/><path d="M465 230 L480 245 L495 230" fill="none" stroke="#c2410c" stroke-width="5"/>
+<text x="480" y="90" font-family="Arial,sans-serif" fill="#17324d" font-size="20" text-anchor="middle">Upper surface</text><text x="480" y="390" font-family="Arial,sans-serif" fill="#17324d" font-size="20" text-anchor="middle">Lower surface</text>
+<text x="480" y="225" font-family="Arial,sans-serif" fill="#17324d" font-size="18" text-anchor="middle">Contact</text>
+</svg>

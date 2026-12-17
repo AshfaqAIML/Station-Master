@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="t d">
+<title id="t">Streamlined shapes reduce air resistance</title><desc id="d">A streamlined shape lets air flow around it with less disturbance than a blunt shape.</desc>
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="40" y="48" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#17324d">Streamlined shapes reduce air resistance</text>
+
+<path d="M100 190 Q180 100 420 165 Q470 185 420 215 Q180 270 100 190" fill="#dbeafe" stroke="#3976a8" stroke-width="4"/>
+<path d="M540 165 H800 V225 H540 Z" fill="#fee2e2" stroke="#c2410c" stroke-width="4"/>
+<g stroke="#1f8a70" stroke-width="4" fill="none"><path d="M45 130 H850"/><path d="M45 190 H850"/><path d="M45 250 H850"/></g>
+<text x="270" y="325" font-family="Arial,sans-serif" fill="#17324d" font-size="22" text-anchor="middle">Streamlined</text><text x="670" y="325" font-family="Arial,sans-serif" fill="#17324d" font-size="22" text-anchor="middle">Blunt shape</text>
+<text x="480" y="375" font-family="Arial,sans-serif" fill="#17324d" font-size="19" text-anchor="middle">Smoother airflow usually means less drag.</text>
+</svg>

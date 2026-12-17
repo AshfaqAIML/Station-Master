@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="t d">
+<title id="t">Static friction adjusts up to a limit</title><desc id="d">Static friction matches the push until it reaches maximum static friction.</desc>
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="40" y="48" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#17324d">Static friction adjusts up to a limit</text>
+
+<path d="M130 325 H850" stroke="#17324d" stroke-width="3"/><path d="M130 325 V90" stroke="#17324d" stroke-width="3"/>
+<path d="M130 325 L590 115" stroke="#3976a8" stroke-width="6"/><path d="M590 115 L790 160" stroke="#c2410c" stroke-width="6"/>
+<path d="M590 115 V325" stroke="#64748b" stroke-dasharray="8 8" stroke-width="3"/>
+<text x="480" y="380" font-family="Arial,sans-serif" fill="#17324d" font-size="19" text-anchor="middle">Applied push (increasing) →</text><text x="60" y="205" font-family="Arial,sans-serif" fill="#17324d" font-size="18" text-anchor="middle" transform="rotate(-90 60 205)">Friction force</text>
+<text x="580" y="90" font-family="Arial,sans-serif" fill="#17324d" font-size="17" text-anchor="middle">Limiting value</text><text x="760" y="135" font-family="Arial,sans-serif" fill="#17324d" font-size="17" text-anchor="middle">Sliding</text><text x="290" y="220" font-family="Arial,sans-serif" fill="#17324d" font-size="18">Static friction</text>
+</svg>

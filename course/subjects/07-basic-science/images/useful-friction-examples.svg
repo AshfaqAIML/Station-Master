@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="t d">
+<title id="t">Useful friction in everyday life</title><desc id="d">Friction gives grip for walking, braking and writing.</desc>
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="40" y="48" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#17324d">Useful friction in everyday life</text>
+
+<g transform="translate(80,110)"><path d="M20 120 Q90 85 155 120 L155 155 H20 Z" fill="#dbeafe" stroke="#3976a8" stroke-width="4"/><path d="M50 80 L80 30 L110 80" stroke="#17324d" stroke-width="6" fill="none"/><path d="M10 165 H180" stroke="#1f8a70" stroke-width="6"/><text x="95" y="220" font-family="Arial,sans-serif" fill="#17324d" font-size="21" text-anchor="middle">Walking grip</text></g>
+<g transform="translate(390,100)"><circle cx="90" cy="100" r="65" fill="#e2e8f0" stroke="#64748b" stroke-width="5"/><circle cx="90" cy="100" r="25" fill="#ffffff" stroke="#64748b" stroke-width="4"/><rect x="135" y="35" width="28" height="60" rx="5" fill="#c2410c"/><text x="95" y="220" font-family="Arial,sans-serif" fill="#17324d" font-size="21" text-anchor="middle">Braking</text></g>
+<g transform="translate(690,100)"><rect x="25" y="45" width="130" height="130" fill="#fef3c7" stroke="#d97706" stroke-width="4"/><path d="M70 55 L110 155" stroke="#17324d" stroke-width="8"/><text x="90" y="220" font-family="Arial,sans-serif" fill="#17324d" font-size="21" text-anchor="middle">Writing</text></g>
+</svg>

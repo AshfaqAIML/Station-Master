@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="t d">
+<title id="t">Common ways to reduce friction</title><desc id="d">Lubrication, ball bearings and rollers reduce unwanted resistance.</desc>
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="40" y="48" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#17324d">Common ways to reduce friction</text>
+
+<g transform="translate(65,120)"><rect x="15" y="55" width="190" height="45" rx="8" fill="#dbeafe" stroke="#3976a8" stroke-width="3"/><path d="M25 120 Q100 95 195 120" stroke="#1f8a70" stroke-width="8" fill="none"/><text x="110" y="175" font-family="Arial,sans-serif" fill="#17324d" font-size="20" text-anchor="middle">Lubrication</text><text x="110" y="205" font-family="Arial,sans-serif" fill="#17324d" font-size="16" text-anchor="middle">Oil / grease layer</text></g>
+<g transform="translate(375,120)"><rect x="15" y="55" width="190" height="45" rx="8" fill="#dbeafe" stroke="#3976a8" stroke-width="3"/><circle cx="55" cy="122" r="20" fill="#dcfce7" stroke="#1f8a70" stroke-width="4"/><circle cx="115" cy="122" r="20" fill="#dcfce7" stroke="#1f8a70" stroke-width="4"/><circle cx="175" cy="122" r="20" fill="#dcfce7" stroke="#1f8a70" stroke-width="4"/><text x="110" y="175" font-family="Arial,sans-serif" fill="#17324d" font-size="20" text-anchor="middle">Ball bearings</text></g>
+<g transform="translate(685,120)"><rect x="15" y="55" width="190" height="45" rx="8" fill="#dbeafe" stroke="#3976a8" stroke-width="3"/><circle cx="55" cy="125" r="20" fill="#e2e8f0" stroke="#64748b" stroke-width="4"/><circle cx="115" cy="125" r="20" fill="#e2e8f0" stroke="#64748b" stroke-width="4"/><circle cx="175" cy="125" r="20" fill="#e2e8f0" stroke="#64748b" stroke-width="4"/><text x="110" y="175" font-family="Arial,sans-serif" fill="#17324d" font-size="20" text-anchor="middle">Rollers / wheels</text></g>
+</svg>

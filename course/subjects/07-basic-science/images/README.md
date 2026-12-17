@@ -64,4 +64,18 @@ This folder contains original SVG diagrams used in the Basic Science lessons. SV
 - [Catching up and closing a gap](./relative-motion-catch-up.svg)
 - [Boat moving with and against a river current](./boat-and-river-current.svg)
 
+## Friction – Lesson 006
+
+- [Friction opposing sliding](./friction-opposes-motion.svg)
+- [Surface irregularities at contact](./surface-irregularities-friction.svg)
+- [Types of friction](./types-of-friction.svg)
+- [Normal reaction and friction on a block](./normal-force-and-friction.svg)
+- [Coefficient of friction](./coefficient-of-friction.svg)
+- [Static friction up to its limiting value](./static-friction-adjusts.svg)
+- [Useful examples of friction](./useful-friction-examples.svg)
+- [Harmful effects of friction](./harmful-effects-friction.svg)
+- [Methods to reduce friction](./reducing-friction-methods.svg)
+- [Streamlined shapes and fluid drag](./streamlined-shape-and-drag.svg)
+- [Applied force and friction force graph](./friction-force-graph.svg)
+
 These diagrams support the written explanations; they do not replace them.

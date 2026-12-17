@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="t d">
+<title id="t">Friction formula</title><desc id="d">The simple sliding-friction model relates friction to coefficient and normal reaction.</desc>
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="40" y="48" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#17324d">Friction formula</text>
+
+<rect x="130" y="110" width="700" height="220" rx="18" fill="#f1f5f9" stroke="#64748b" stroke-width="3"/>
+<text x="480" y="190" font-family="Arial,sans-serif" fill="#17324d" font-size="42" font-weight="700" text-anchor="middle">Fₖ = μₖ × N</text>
+<text x="285" y="255" font-family="Arial,sans-serif" fill="#17324d" font-size="22" text-anchor="middle">Fₖ = sliding friction</text><text x="480" y="255" font-family="Arial,sans-serif" fill="#17324d" font-size="22" text-anchor="middle">μₖ = coefficient</text><text x="690" y="255" font-family="Arial,sans-serif" fill="#17324d" font-size="22" text-anchor="middle">N = normal reaction</text>
+<text x="480" y="385" font-family="Arial,sans-serif" fill="#17324d" font-size="20" text-anchor="middle">Friction and normal reaction: newtons (N); coefficient: no unit</text>
+</svg>
