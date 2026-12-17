@@ -35,7 +35,7 @@ Cover the Mathematics topics that build on the arithmetic foundations, including
 | 007 | [Trigonometry](lessons/007-trigonometry.md) | [Open PDF](lessons/007-trigonometry.pdf) | Drafted |
 | 008 | [Mensuration](lessons/008-mensuration.md) | [Open PDF](lessons/008-mensuration.pdf) | Drafted |
 | 009 | [Probability](lessons/009-probability.md) | [Open PDF](lessons/009-probability.pdf) | Drafted |
-| 010 | [Statistics](lessons/010-statistics.md) | Build pending | Drafted |
+| 010 | [Statistics](lessons/010-statistics.md) | [Open PDF](lessons/010-statistics.pdf) | Drafted |
 
 ## Latest lesson
 
@@ -48,3 +48,12 @@ This subject is intended to address the advanced Mathematics topics in the RRB S
 ## Completion rule
 
 This subject is complete only when every lesson has full explanations, solved examples, exercises, an assessment and checked answers, followed by a syllabus and quality review. A list of lesson files does not mean the subject content is finished.
+
+
+## Complete subject reader
+
+All ten lesson PDFs have been combined into one reader.
+
+- [Open Advanced Mathematics and Applications – Complete Reader (230 pages)](./editions/06-advanced-mathematics-COMPLETE-READER.pdf)
+
+The combined reader is provided for continuous study. The individual PDFs remain available in the lesson list above.

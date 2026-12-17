@@ -52,6 +52,7 @@
 - [x] Advanced Mathematics – Lesson 009: Probability drafted with separate answer key and eight original SVG diagrams
 - [x] Advanced Mathematics – Lesson 009 illustrated PDF generated and confirmed on the main branch
 - [x] Advanced Mathematics – Lesson 010: Statistics drafted with separate answer key and eleven original SVG diagrams
+- [x] Advanced Mathematics – Lesson 010 illustrated PDF generated and confirmed on the main branch
 - [ ] Advanced Mathematics – Lesson 010 illustrated PDF build and publication pending
 - [ ] Full coverage and quality review of Advanced Mathematics Lessons 001–010
 - [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs
@@ -150,5 +151,7 @@ Do not equate the number of files with the number of completed lessons or with s
 - [x] Advanced Mathematics and Applications – Chapter 48 – Trigonometry PDF generated and published.
 - [x] Advanced Mathematics and Applications – Chapter 49 – Mensuration PDF generated and published.
 - [x] Advanced Mathematics and Applications – Chapter 50 – Probability PDF generated and published.
+- [x] Advanced Mathematics and Applications – Chapter 51 – Statistics PDF generated and published.
+- [x] Complete Advanced Mathematics and Applications reader generated and published (230 pages).
 - [ ] Advanced Mathematics and Applications – Chapter 51 – Statistics PDF build and publication pending.
 - [ ] Page-by-page visual review of Mathematics, Foundation English and Foundation Reasoning PDFs.
