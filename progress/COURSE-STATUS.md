@@ -33,12 +33,14 @@
 - [ ] Full explanations, diagrams, examples and chapter structure review for Chapters 34–41
 - [ ] Broader CEN syllabus coverage through Subjects 06–08
 - [x] Subject 06 – Advanced Mathematics and Applications created
-- [x] Advanced Mathematics – Lesson 001: Introduction to Algebra drafted with a separate answer key and four original SVG diagrams
-- [x] Advanced Mathematics – Lesson 001 illustrated PDF build succeeded and PDF confirmed on the main branch
-- [x] Advanced Mathematics – Lesson 002: Algebraic Operations drafted with a separate answer key and five original SVG diagrams
-- [x] Advanced Mathematics – Lesson 002 illustrated PDF build succeeded and PDF confirmed on the main branch
-- [x] Advanced Mathematics – Lesson 003: Linear Equations drafted with a separate answer key and five original SVG diagrams
-- [ ] Advanced Mathematics – Lesson 003 illustrated PDF build and publication pending
+- [x] Advanced Mathematics – Lesson 001: Introduction to Algebra drafted with separate answer key and four original SVG diagrams
+- [x] Advanced Mathematics – Lesson 001 illustrated PDF generated and confirmed on the main branch
+- [x] Advanced Mathematics – Lesson 002: Algebraic Operations drafted with separate answer key and five original SVG diagrams
+- [x] Advanced Mathematics – Lesson 002 illustrated PDF generated and confirmed on the main branch
+- [x] Advanced Mathematics – Lesson 003: Linear Equations drafted with separate answer key and five original SVG diagrams
+- [x] Advanced Mathematics – Lesson 003 illustrated PDF generated and confirmed on the main branch
+- [x] Advanced Mathematics – Lesson 004: Arithmetic Progression drafted with separate answer key and five original SVG diagrams
+- [ ] Advanced Mathematics – Lesson 004 illustrated PDF build and publication pending
 - [ ] Full coverage and quality review of Advanced Mathematics Lessons 001–010
 - [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs
 
@@ -69,7 +71,7 @@
 
 ### 06-advanced-mathematics – Advanced Mathematics and Applications
 - Lesson pages: 10
-- Content status: 3 drafted; 7 planned
+- Content status: 4 drafted; 6 planned
 
 ### 07-basic-science – Basic Science
 - Lesson pages: 12
@@ -97,12 +99,12 @@
 
 ## Course totals
 
-- Drafted lesson pages: **44 of 110**
-- Planned lesson pages: **66 of 110**
+- Drafted lesson pages: **45 of 110**
+- Planned lesson pages: **65 of 110**
 
 ## Immediate next task
 
-Continue with **Subject 06 – Advanced Mathematics and Applications – Lesson 004: Arithmetic Progression**. Keep the visual inspection of all eight Mathematics PDFs and the Foundation English/Foundation Reasoning PDFs on the quality checklist.
+Continue with **Subject 06 – Advanced Mathematics and Applications – Lesson 005: Basic Geometry**. Keep the visual inspection of all eight Mathematics PDFs and the Foundation English/Foundation Reasoning PDFs on the quality checklist.
 
 ## Completion labels
 
@@ -129,5 +131,6 @@ Do not equate the number of files with the number of completed lessons or with s
 - [x] Mathematics – Arithmetic and Numerical Ability Chapters 34–41 illustrated PDFs generated and published.
 - [x] Advanced Mathematics and Applications – Chapter 42 – Introduction to Algebra PDF generated and published.
 - [x] Advanced Mathematics and Applications – Chapter 43 – Algebraic Operations PDF generated and published.
-- [ ] Advanced Mathematics and Applications – Chapter 44 – Linear Equations PDF build and publication pending.
+- [x] Advanced Mathematics and Applications – Chapter 44 – Linear Equations PDF generated and published.
+- [ ] Advanced Mathematics and Applications – Chapter 45 – Arithmetic Progression PDF build and publication pending.
 - [ ] Page-by-page visual review of Mathematics, Foundation English and Foundation Reasoning PDFs.

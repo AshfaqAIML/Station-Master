@@ -31,4 +31,14 @@ This folder contains original SVG diagrams used in the lesson pages. SVG files r
 | [Checking a solution](./linear-equation-checking.svg) | Chapter 44 | Shows how to test a value in the original equation. |
 | [Word problem to equation](./linear-equation-word-problem.svg) | Chapter 44 | Shows how a written statement becomes an equation. |
 
+## Arithmetic Progression – Lesson 004
+
+| Image | Used in | What it explains |
+|---|---|---|
+| [Common difference](./ap-common-difference.svg) | Chapter 45 | Shows equal steps between consecutive terms. |
+| [Types of common difference](./ap-types-of-difference.svg) | Chapter 45 | Compares positive, negative and zero common differences. |
+| [Inserting arithmetic means](./ap-inserting-means.svg) | Chapter 45 | Shows how to divide the gap into equal steps. |
+| [nth-term formula](./ap-nth-term-formula.svg) | Chapter 45 | Explains why the formula contains n − 1. |
+| [Sum by pairing](./ap-sum-pairing.svg) | Chapter 45 | Shows the pairing idea behind the AP sum formula. |
+
 These diagrams support the written explanations; they do not replace them.

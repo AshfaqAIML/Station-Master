@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="450" viewBox="0 0 1200 450">
+<rect width="1200" height="450" rx="24" fill="#f8fafc"/><text x="600" y="55" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#15243a">The nth-term formula counts equal steps</text>
+<g font-family="Arial" font-size="25" text-anchor="middle" fill="#1e3a8a"><text x="180" y="150">1st</text><text x="390" y="150">2nd</text><text x="600" y="150">3rd</text><text x="810" y="150">4th</text><text x="1020" y="150">nth</text></g>
+<path d="M180 210 H1020" stroke="#64748b" stroke-width="5"/>
+<g fill="#dbeafe" stroke="#2563eb" stroke-width="3"><circle cx="180" cy="210" r="34"/><circle cx="390" cy="210" r="34"/><circle cx="600" cy="210" r="34"/><circle cx="810" cy="210" r="34"/><circle cx="1020" cy="210" r="34"/></g>
+<g font-family="Arial" font-size="27" font-weight="700" text-anchor="middle" fill="#1e3a8a"><text x="180" y="219">a</text><text x="390" y="219">a+d</text><text x="600" y="219">a+2d</text><text x="810" y="219">a+3d</text><text x="1020" y="219">a+(n−1)d</text></g>
+<text x="600" y="330" text-anchor="middle" font-family="Arial" font-size="30" font-weight="700" fill="#312e81">Tₙ = a + (n − 1)d</text><text x="600" y="385" text-anchor="middle" font-family="Arial" font-size="22" fill="#334155">There are n − 1 steps after the first term.</text></svg>
