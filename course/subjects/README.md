@@ -9,7 +9,7 @@ This directory contains the learner-facing subject folders. Open a subject, then
 | [Foundation English](./03-foundation-english/README.md) | 6 | 6 drafted; 0 planned | Foundation |
 | [Foundation Reasoning](./04-foundation-reasoning/README.md) | 5 | 5 drafted; 0 planned | Foundation |
 | [Mathematics – Arithmetic and Numerical Ability](./05-mathematics-arithmetic/README.md) | 8 | 8 drafted; 0 planned | Core CBT Subject |
-| [Advanced Mathematics and Applications](./06-advanced-mathematics/README.md) | 10 | 5 drafted; 5 planned | Core CBT Subject |
+| [Advanced Mathematics and Applications](./06-advanced-mathematics/README.md) | 10 | 6 drafted; 4 planned | Core CBT Subject |
 | [Basic Science](./07-basic-science/README.md) | 12 | 0 drafted; 12 planned | Core CBT Subject |
 | [Data Analysis and Interpretation](./08-data-analysis-interpretation/README.md) | 13 | 0 drafted; 13 planned | Core CBT Subject |
 | [Logical Reasoning](./09-logical-reasoning/README.md) | 9 | 0 drafted; 9 planned | Core CBT Subject |
@@ -17,4 +17,4 @@ This directory contains the learner-facing subject folders. Open a subject, then
 | [Mental Reasoning](./11-mental-reasoning/README.md) | 5 | 0 drafted; 5 planned | Core CBT Subject |
 | [Computer Based Aptitude Test (CBAT) Preparation](./12-cbat-preparation/README.md) | 12 | 0 drafted; 12 planned | Separate Aptitude Stage |
 
-**Reading experience:** Lesson pages are Markdown chapters with embedded local diagrams where they improve understanding. Open a subject README for its lesson list. Each lesson is stored as a separate Markdown file inside that subject's lessons folder. Published answer keys are stored inside the matching subject's answer-keys folder.
+**Reading experience:** Lesson pages are Markdown chapters with local diagrams where useful. Each lesson is stored separately in its subject's lessons folder. Answer keys are stored in the matching answer-keys folder.

@@ -39,4 +39,13 @@ This folder contains original SVG diagrams used in the lesson pages. SVG files r
 - [Polygons](./geometry-polygons.svg)
 - [Quadrilaterals](./geometry-quadrilaterals.svg)
 
+## Triangles and Circles – Lesson 006
+- [Triangle types by sides](./triangles-by-sides.svg)
+- [Triangle types by angles](./triangle-angle-types.svg)
+- [Triangle angle sum and exterior angle](./triangle-angle-sum.svg)
+- [Special lines in a triangle](./triangle-special-lines.svg)
+- [Pythagorean theorem](./pythagoras-right-triangle.svg)
+- [Parts of a circle](./circle-parts.svg)
+- [Chord and tangent properties](./circle-chord-tangent.svg)
+
 These diagrams support the written explanations; they do not replace them.

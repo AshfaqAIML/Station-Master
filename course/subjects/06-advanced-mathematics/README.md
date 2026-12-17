@@ -4,11 +4,11 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Core CBT Subject  
 **Lesson pages:** 10  
-**Current content status:** 5 drafted; 5 planned.
+**Current content status:** 6 drafted; 4 planned.
 
 ## About this subject
 
-Cover the Mathematics topics that build on the arithmetic foundations, including algebra, linear equations, arithmetic progression, geometry, trigonometry, mensuration, probability and statistics.
+This subject builds on arithmetic and covers algebra, linear equations, arithmetic progression, geometry, trigonometry, mensuration, probability and statistics.
 
 ## How to study
 
@@ -16,7 +16,7 @@ Cover the Mathematics topics that build on the arithmetic foundations, including
 2. Read the full explanation before attempting the exercises.
 3. Write your answers before opening the separate answer key.
 4. Revisit a lesson when practice shows that the concept is not clear.
-5. A page marked **Planned** is only an outline. A page marked **Drafted** contains full teaching content but still needs review.
+5. **Planned** means only an outline exists. **Drafted** means full teaching content is present but still needs review.
 
 ## Original diagrams
 
@@ -31,7 +31,7 @@ Cover the Mathematics topics that build on the arithmetic foundations, including
 | 003 | [Linear Equations](lessons/003-linear-equations.md) | [Open PDF](lessons/003-linear-equations.pdf) | Drafted |
 | 004 | [Arithmetic Progression](lessons/004-arithmetic-progression.md) | [Open PDF](lessons/004-arithmetic-progression.pdf) | Drafted |
 | 005 | [Basic Geometry](lessons/005-basic-geometry.md) | Build pending | Drafted |
-| 006 | [Triangles and Circles](lessons/006-triangles-and-circles.md) | Not generated | Planned |
+| 006 | [Triangles and Circles](lessons/006-triangles-and-circles.md) | Build pending | Drafted |
 | 007 | [Trigonometry](lessons/007-trigonometry.md) | Not generated | Planned |
 | 008 | [Mensuration](lessons/008-mensuration.md) | Not generated | Planned |
 | 009 | [Probability](lessons/009-probability.md) | Not generated | Planned |
@@ -39,12 +39,12 @@ Cover the Mathematics topics that build on the arithmetic foundations, including
 
 ## Latest lesson
 
-Lesson 005 – Basic Geometry explains points, lines, line segments, rays, planes, angle types, complementary and supplementary angles, adjacent and vertically opposite angles, parallel and perpendicular lines, polygons, polygon angle sums and common quadrilaterals. It includes 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and eight original SVG diagrams.
+Lesson 006 – Triangles and Circles covers triangle types, angle rules, triangle inequality, special lines, Pythagoras, circle parts, chords, tangents, secants, circumference and area. It includes 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and seven original SVG diagrams.
 
 ## Syllabus note
 
-This subject is intended to address the advanced Mathematics topics in the RRB Station Master CBT course plan. A lesson being drafted does not mean the complete syllabus is covered. The subject should be checked against the applicable official CEN notification and any later corrigendum before it is marked syllabus-verified.
+A drafted lesson does not prove complete syllabus coverage. Check this subject against the applicable official CEN notification and later corrigenda before marking it syllabus-verified.
 
 ## Completion rule
 
-This subject is complete only when every lesson has full explanations, solved examples, exercises, an assessment and checked answers, followed by a syllabus and quality review. A list of lesson files does not mean the subject content is finished.
+This subject is complete only when every lesson has full explanations, solved examples, exercises, an assessment and checked answers, followed by syllabus and quality review.

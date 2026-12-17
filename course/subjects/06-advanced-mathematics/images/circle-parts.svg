@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="320" viewBox="0 0 760 320" role="img" aria-labelledby="title desc">
+<title id="title">Parts of a circle</title><desc id="desc">Original educational geometry diagram for the Station Master mathematics course.</desc>
+<rect x="1" y="1" width="758" height="318" rx="18" fill="#fff" stroke="#d6dce5" stroke-width="2"/>
+<style>text{font-family:Arial,sans-serif;fill:#172033}.heading{font-size:22px;font-weight:700}.label{font-size:17px}.small{font-size:14px}.shape{fill:#eaf2ff;stroke:#2463a6;stroke-width:4;stroke-linejoin:round}.line{stroke:#2463a6;stroke-width:4;fill:none;stroke-linecap:round}.dash{stroke:#64748b;stroke-width:2.5;stroke-dasharray:7 6;fill:none}.accent{stroke:#c05621;stroke-width:3;fill:none}.point{fill:#172033}</style>
+<text x="380" y="35" class="heading" text-anchor="middle">Important parts of a circle</text>
+<circle cx="250" cy="175" r="105" fill="#eff6ff" stroke="#2463a6" stroke-width="4"/><path d="M250 175 L355 175 M250 175 L302 84 M145 175 L355 175" class="line"/><path d="M250 70 L250 280" class="dash"/><circle cx="250" cy="175" r="5" class="point"/><text x="260" y="195" class="label">Centre</text><text x="300" y="165" class="label">Radius</text><text x="258" y="62" class="label">Diameter</text><text x="150" y="160" class="label">Chord</text>
+<text x="460" y="95" class="label">Arc: curved part</text><text x="460" y="140" class="label">Sector: two radii</text><text x="460" y="165" class="label">and an arc</text><text x="460" y="210" class="label">Segment: chord</text><text x="460" y="235" class="label">and an arc</text></svg>
