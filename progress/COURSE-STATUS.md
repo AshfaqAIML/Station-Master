@@ -23,7 +23,7 @@
 - [x] Foundation Reasoning Lesson 003 – Identifying Differences PDF generated and published (21 pages)
 - [x] Foundation Reasoning Lesson 004 – Basic Number Patterns PDF generated and published (21 pages)
 - [x] Foundation Reasoning Lesson 005 – Simple Logical Thinking PDF generated and published (23 pages)
-- [x] Page-by-page visual review of all Foundation English and Foundation Reasoning PDFs remains pending
+- [ ] Page-by-page visual review of all Foundation English and Foundation Reasoning PDFs remains pending
 - [x] Subject 05 – Mathematics: Arithmetic and Numerical Ability started
 - [x] Mathematics – Lesson 001: Number System drafted with separate answer key and seven original SVG diagrams
 - [ ] Mathematics – Lesson 001 PDF generation and publication

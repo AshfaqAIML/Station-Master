@@ -62,8 +62,8 @@ For each number, report only the divisors from the given list that divide it wit
    - It is even; digit sum is 9; last two digits 60; last digit 0; it passes the 6 test; last three digits 360 are divisible by 8; digit sum 9 is divisible by 9; and it ends in 0. It is not divisible by 11.
 4. **121:** 11.  
    - (121=11\times11). It is not divisible by any other number in the list.
-5. **1,008:** 2, 3, 4, 6 and 8.  
-   - It is even; digit sum is 9; last two digits 08; it passes the 6 test; and last three digits 008 (8) are divisible by 8. It is not divisible by 5, 9, 10 or 11.
+5. **1,008:** 2, 3, 4, 6, 8 and 9.  
+   - It is even; digit sum is 9, which is divisible by 9; last two digits 08 are divisible by 4; it passes the 6 test; and last three digits 008 (8) are divisible by 8. It is not divisible by 5, 10 or 11.
 6. **1,234:** 2.  
    - It ends in 4, so it is divisible by 2. Its digit sum is 10, so it is not divisible by 3 or 9. Last two digits 34 are not divisible by 4; last three digits 234 are not divisible by 8; and it does not pass the other tests.
 

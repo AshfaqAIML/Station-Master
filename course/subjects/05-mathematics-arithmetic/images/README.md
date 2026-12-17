@@ -10,6 +10,6 @@ These original SVG diagrams support Lesson 001. They are stored locally so they 
 | [Factors and multiples](./number-system-factors-multiples.svg) | Lesson 001 | Contrasts a finite factor list with an endless sequence of multiples. |
 | [Divisibility rules](./number-system-divisibility-rules.svg) | Lesson 001 | Summarises quick tests for divisibility by 2, 3, 4, 5, 6, 8, 9, 10 and 11. |
 | [Remainder division](./number-system-remainder-division.svg) | Lesson 001 | Shows how a quotient and remainder describe a division. |
-| [Rational and irrational numbers](./number-system-rational-irrational.svg) | Lesson 001 | Compares terminating/repeating decimals with non-repeating, non-terminating decimals. |
+| [Rational and irrational numbers](./number-system-rational-irrational.svg) | Lesson 001 | Compares fractions and terminating/repeating decimals with irrational numbers. |
 
 The diagrams support the written explanations; they do not replace them.
