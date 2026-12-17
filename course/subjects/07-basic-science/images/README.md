@@ -168,4 +168,26 @@ This folder contains original SVG diagrams used in the Basic Science lessons. SV
 - [Direct and alternating current](./ac-dc-waveforms.svg)
 - [A simple electromagnet](./electromagnet-coil.svg)
 
+## Levers and Simple Machines – Lesson 012
+
+- [Six traditional simple machines](./six-simple-machines.svg)
+- [Parts of a lever](./lever-parts.svg)
+- [Effort arm and load arm](./lever-arms.svg)
+- [Moment of a force](./moment-of-force.svg)
+- [Principle of moments](./principle-of-moments.svg)
+- [First-class lever](./first-class-lever.svg)
+- [Second-class lever](./second-class-lever.svg)
+- [Third-class lever](./third-class-lever.svg)
+- [Three classes of levers compared](./three-classes-of-levers.svg)
+- [Mechanical advantage](./mechanical-advantage.svg)
+- [Machine efficiency](./machine-efficiency.svg)
+- [Fixed pulley](./fixed-pulley.svg)
+- [Movable pulley](./movable-pulley.svg)
+- [Block and tackle](./block-and-tackle.svg)
+- [Inclined plane](./inclined-plane.svg)
+- [Wheel and axle](./wheel-and-axle.svg)
+- [Wedge machine](./wedge-machine.svg)
+- [Screw machine](./screw-machine.svg)
+- [Everyday simple machines](./everyday-simple-machines.svg)
+
 These diagrams support the written explanations; they do not replace them.

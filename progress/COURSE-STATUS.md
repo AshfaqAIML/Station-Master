@@ -52,6 +52,7 @@
 - [x] Basic Science – Lesson 009: Kinetic Energy drafted with separate answer key and fifteen original SVG diagrams
 - [x] Basic Science – Lesson 010: Heat and Temperature drafted with separate answer key and fifteen original SVG diagrams
 - [x] Basic Science – Lesson 011: Basic Electricity drafted with separate answer key and nineteen original SVG diagrams
+- [x] Basic Science – Lesson 012: Levers and Simple Machines drafted with separate answer key and nineteen original SVG diagrams
 - [x] Basic Science – Lesson 009 illustrated PDF generated and confirmed on the main branch (26 pages)
 - [x] Basic Science – Lesson 004 illustrated PDF generated and confirmed on the main branch (14 pages)
 - [x] Advanced Mathematics – Lessons 001–010 drafted with separate answer keys and individual illustrated PDFs
@@ -69,7 +70,7 @@
 | Foundation Reasoning | 5 | 5 | 0 |
 | Mathematics – Arithmetic and Numerical Ability | 8 | 8 | 0 |
 | Advanced Mathematics and Applications | 10 | 10 | 0 |
-| Basic Science | 12 | 11 | 1 |
+| Basic Science | 12 | 12 | 0 |
 | Data Analysis and Interpretation | 13 | 0 | 13 |
 | Logical Reasoning | 9 | 0 | 9 |
 | English Reading Comprehension | 8 | 0 | 8 |
@@ -78,12 +79,12 @@
 
 ## Course totals
 
-- Drafted lesson pages: **62 of 110**
-- Planned lesson pages: **48 of 110**
+- Drafted lesson pages: **63 of 110**
+- Planned lesson pages: **47 of 110**
 
 ## Immediate next task
 
-Continue with **Subject 07 – Basic Science – Lesson 012: Levers and Simple Machines** after Lesson 011's illustrated PDF is generated and verified. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
+Basic Science Lessons 001–012 are now drafted. Verify the pending Basic Science PDFs and complete a subject-level content and diagram audit before moving to the next planned subject. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
 
 ## Completion labels
 
@@ -114,5 +115,6 @@ Do not equate the number of files with the number of completed lessons or with s
 - [x] Basic Science – Chapter 59 – Energy PDF generated and published (24 pages).
 - [x] Basic Science – Chapter 60 – Kinetic Energy PDF generated and published (26 pages).
 - [x] Basic Science – Chapter 61 – Heat and Temperature PDF generated and published (27 pages).
-- [ ] Basic Science – Chapter 62 – Basic Electricity PDF build triggered; awaiting generated file and publication.
+- [ ] Basic Science – Chapter 62 – Basic Electricity PDF build pending; the latest course build will regenerate it.
+- [ ] Basic Science – Chapter 63 – Levers and Simple Machines PDF build triggered; awaiting generated file and publication.
 - [ ] Page-by-page visual review of Mathematics, Foundation English and Foundation Reasoning PDFs.

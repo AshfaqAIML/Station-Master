@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Core CBT Subject  
 **Lesson pages:** 12  
-**Current content status:** 11 drafted; 1 planned.
+**Current content status:** 12 drafted; 0 planned.
 
 ## About this subject
 
@@ -33,7 +33,7 @@ Study the scientific concepts in the course plan through definitions, examples, 
 | 009 | [Kinetic Energy](lessons/009-kinetic-energy.md) | [Open PDF](lessons/009-kinetic-energy.pdf) | Drafted |
 | 010 | [Heat and Temperature](lessons/010-heat-and-temperature.md) | [Open PDF](lessons/010-heat-and-temperature.pdf) | Drafted |
 | 011 | [Basic Electricity](lessons/011-basic-electricity.md) | Build triggered | Drafted |
-| 012 | [Levers and Simple Machines](lessons/012-levers-and-simple-machines.md) | Not generated | Planned |
+| 012 | [Levers and Simple Machines](lessons/012-levers-and-simple-machines.md) | Build triggered | Drafted |
 
 ## Original diagrams
 
