@@ -547,13 +547,15 @@ For example, when the total work is fixed and all workers work at the same rate:
 - More workers generally take fewer days.
 - Fewer workers generally take more days.
 
-For inverse proportion:
+For inverse proportion, the product of the two related quantities stays the same before and after the change:
 
-**First value × Its matching second value = Second value × Its matching first value.**
+**First value × Its matching second value = New first value × Its new matching second value.**
 
-In a workers-and-days question:
+For a workers-and-days question:
 
-Workers₁ × Days₁ = Workers₂ × Days₂.
+**Workers₁ × Days₁ = Workers₂ × Days₂.**
+
+For example, if 6 workers take 12 days, the fixed amount of work is 6 × 12 = 72 worker-days.
 
 This rule assumes that every worker works at the same rate and the total work does not change.
 

@@ -40,9 +40,13 @@
 - [x] Mathematics – Lesson 005 illustrated PDF generated and published
 - [x] Mathematics – Lesson 006 illustrated PDF generated and published
 - [x] Mathematics – Lesson 007 illustrated PDF generated and published
-- [ ] Mathematics – Lesson 008 illustrated PDF build and publication pending
-- [ ] Mathematics – Lessons 002–008 answer-key calculations and chapter content quality review pending
-- [ ] Subject 05 – full syllabus coverage and content review pending
+- [x] Mathematics – Lesson 008 illustrated PDF generated and published
+- [x] Initial answer-key arithmetic review for Chapters 34–41 completed; no numerical discrepancy identified in this pass
+- [x] Chapter 36 inverse-proportion formula explanation clarified
+- [x] CEN 08/2026 syllabus crosswalk added; remaining topics mapped to Subjects 06–08
+- [ ] Page-by-page visual inspection of all eight Mathematics PDFs
+- [ ] Full explanations, diagrams, examples and chapter structure review for Chapters 34–41
+- [ ] Broader CEN syllabus coverage through Subjects 06–08
 - [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs
 
 ## Subject inventory
@@ -67,7 +71,8 @@
 ### 05-mathematics-arithmetic – Mathematics – Arithmetic and Numerical Ability
 - Lesson pages: 8
 - Content status: 8 drafted; 0 planned
-- Content sequence: drafted; chapter, answer-key and syllabus verification remain pending
+- Initial answer-key arithmetic review: no numerical discrepancy identified
+- Page-by-page PDF visual review and full explanatory review remain pending
 
 ### 06-advanced-mathematics – Advanced Mathematics and Applications
 - Lesson pages: 10
@@ -104,7 +109,7 @@
 
 ## Immediate next task
 
-Complete the Subject 05 quality pass: verify Mathematics Chapters 35–41 and their answer keys, review the subject's syllabus alignment, and inspect the generated PDFs. The page-by-page visual review of Foundation English and Foundation Reasoning PDFs also remains open.
+Continue with **Subject 06 – Advanced Mathematics and Applications – Lesson 001: Introduction to Algebra**. Keep the visual inspection of all eight Mathematics PDFs and the Foundation English/Foundation Reasoning PDFs on the quality checklist.
 
 ## Completion labels
 
@@ -135,5 +140,5 @@ Do not equate the number of files with the number of completed lessons.
 - [x] Mathematics – Arithmetic and Numerical Ability Lesson 005 – Percentage PDF generated and published.
 - [x] Mathematics – Arithmetic and Numerical Ability Lesson 006 – Profit, Loss and Discount PDF generated and published.
 - [x] Mathematics – Arithmetic and Numerical Ability Lesson 007 – Time, Speed and Distance PDF generated and published.
-- [ ] Mathematics – Arithmetic and Numerical Ability Lesson 008 – Power and Work PDF build and publication pending.
-- [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs.
+- [x] Mathematics – Arithmetic and Numerical Ability Lesson 008 – Power and Work PDF generated and published.
+- [ ] Page-by-page visual review of Mathematics, Foundation English and Foundation Reasoning PDFs.

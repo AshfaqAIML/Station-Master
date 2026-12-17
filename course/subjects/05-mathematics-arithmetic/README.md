@@ -33,11 +33,15 @@ Build the arithmetic and numerical methods needed for the Mathematics portion of
 | 005 | [Percentage](lessons/005-percentage.md) | [PDF](lessons/005-percentage.pdf) | Drafted |
 | 006 | [Profit, Loss and Discount](lessons/006-profit-loss-and-discount.md) | [PDF](lessons/006-profit-loss-and-discount.pdf) | Drafted |
 | 007 | [Time, Speed and Distance](lessons/007-time-speed-and-distance.md) | [PDF](lessons/007-time-speed-and-distance.pdf) | Drafted |
-| 008 | [Power and Work](lessons/008-power-and-work.md) | Build pending | Drafted |
+| 008 | [Power and Work](lessons/008-power-and-work.md) | [PDF](lessons/008-power-and-work.pdf) | Drafted |
 
-## Subject completion status
+## Quality-audit status
 
-All eight lesson pages now contain full teaching content and separate answer keys. This means the subject's content drafting stage is complete. It does **not** mean that all calculations, explanations, syllabus coverage and PDF layouts have been fully reviewed or verified. Those quality checks remain necessary before the subject is labelled fully complete.
+The initial answer-key arithmetic review for Chapters 34–41 has been completed. No numerical discrepancy was identified in the reviewed answer keys. One inverse-proportion formula explanation in Chapter 36 was clarified.
+
+All eight illustrated PDFs are present and their automated build runs succeeded. A page-by-page visual inspection of all eight PDFs is still pending.
+
+Read the [Subject 05 Quality Audit](./QUALITY-AUDIT.md) for the chapter findings and the official CEN 08/2026 syllabus crosswalk.
 
 ## Latest lesson
 
@@ -57,9 +61,13 @@ Lesson 002 – LCM and HCF introduces factors, multiples, HCF and LCM by listing
 
 Lesson 001 introduces natural numbers, whole numbers, integers, rational and irrational numbers, even and odd numbers, prime and composite numbers, factors, multiples, divisibility rules and remainders. It includes 22 step-by-step solved examples, six exercises, a 15-question test, a separate worked answer key and seven original SVG diagrams. Its illustrated PDF is generated and published.
 
-## Syllabus note
+## Important syllabus note
 
-Number System is explicitly named in the Mathematics portion of CEN 08/2026. The lessons in this subject provide a progressive arithmetic and numerical foundation. The specific scope of each examination should be checked against the applicable official notification before the course is marked syllabus-verified.
+These eight lessons cover the core arithmetic sequence listed in CEN 08/2026. They do **not** cover the entire Basic Science, Mathematical and Analytical Capability section by themselves.
+
+The remaining mathematics topics are planned in [Subject 06 – Advanced Mathematics and Applications](../06-advanced-mathematics/README.md). The physics and basic-science topics are planned in [Subject 07 – Basic Science](../07-basic-science/README.md). The Data Analysis and Interpretation part is planned in [Subject 08 – Data Analysis and Interpretation](../08-data-analysis-interpretation/README.md).
+
+The official notification describes its topic list as illustrative and not necessarily exhaustive. See the [official CEN 08/2026 notification](https://rrb.indianrailways.gov.in/-/image/1793016771817CEN_08_2026_StationMaster.pdf/examsDocuments), Para 15.1.
 
 ## Completion rule
 
