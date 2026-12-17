@@ -19,14 +19,14 @@ Attempt each question before reading its answer. The explanations show the metho
 
 ## Exercise 2 – Rational or irrational?
 
-1. **Rational.** (12=\frac{12}{1}).
+1. **Rational.** `12 = 12/1`.
 2. **Rational.** It is already written as a fraction of two integers, with a non-zero denominator.
-3. **Rational.** (0.25=\frac{25}{100}=\frac{1}{4}).
+3. **Rational.** `0.25 = 25/100 = 1/4`.
 4. **Rational.** The digit 7 repeats. A repeating decimal can be written as a fraction.
 5. **Irrational.** The square root of 5 cannot be written as an exact fraction of two integers.
 6. **Irrational.** Pi cannot be written as an exact fraction of two integers.
-7. **Rational.** (-9=\frac{-9}{1}).
-8. **Rational.** (\sqrt{16}=4=\frac{4}{1}). A square root is not automatically irrational; check its value.
+7. **Rational.** `-9 = -9/1`.
+8. **Rational.** `√16 = 4 = 4/1`. A square root is not automatically irrational; check its value.
 
 ## Exercise 3 – Even, odd, prime or composite?
 
@@ -45,8 +45,8 @@ Attempt each question before reading its answer. The explanations show the metho
 2. **1, 2, 4, 8 and 16.** These divide 16 exactly.
 3. **5, 10, 15, 20, 25 and 30.** Multiply 5 by 1 through 6.
 4. **9, 18, 27, 36 and 45.** Multiply 9 by 1 through 5.
-5. **Yes.** (56\div7=8) with no remainder.
-6. **No.** (25\div4=6) remainder 1, so 25 is not a multiple of 4.
+5. **Yes.** `56 ÷ 7 = 8` with no remainder.
+6. **No.** `25 ÷ 4 = 6` remainder 1, so 25 is not a multiple of 4.
 7. **(1, 20), (2, 10), (4, 5).** Each pair multiplies to 20.
 8. **A factor divides a number exactly. A multiple is made by multiplying a number.** For example, 3 is a factor of 12, while 12 is a multiple of 3.
 
@@ -57,11 +57,11 @@ For each number, report only the divisors from the given list that divide it wit
 1. **120:** 2, 3, 4, 5, 6, 8 and 10.  
    - It is even; digit sum is 3; last two digits 20; last digit 0; it passes the 6 test; 120 is divisible by 8; and it ends in 0. It is not divisible by 9 or 11.
 2. **225:** 3, 5 and 9.  
-   - Digit sum is (2+2+5=9), so it is divisible by 3 and 9. It ends in 5, so it is divisible by 5. It is not divisible by 2, 4, 6, 8, 10 or 11.
+   - Digit sum is `2 + 2 + 5 = 9`, so it is divisible by 3 and 9. It ends in 5, so it is divisible by 5. It is not divisible by 2, 4, 6, 8, 10 or 11.
 3. **360:** 2, 3, 4, 5, 6, 8, 9 and 10.  
    - It is even; digit sum is 9; last two digits 60; last digit 0; it passes the 6 test; last three digits 360 are divisible by 8; digit sum 9 is divisible by 9; and it ends in 0. It is not divisible by 11.
 4. **121:** 11.  
-   - (121=11\times11). It is not divisible by any other number in the list.
+   - `121 = 11 × 11`. It is not divisible by any other number in the list.
 5. **1,008:** 2, 3, 4, 6, 8 and 9.  
    - It is even; digit sum is 9, which is divisible by 9; last two digits 08 are divisible by 4; it passes the 6 test; and last three digits 008 (8) are divisible by 8. It is not divisible by 5, 10 or 11.
 6. **1,234:** 2.  
@@ -120,19 +120,19 @@ The last two digits are 16, which is divisible by 4. Therefore 1,316 is divisibl
 
 **10. Correct answer: B – 132.**
 
-132 is even, so it is divisible by 2. Its digit sum is (1+3+2=6), so it is divisible by 3. A number divisible by both 2 and 3 is divisible by 6.
+132 is even, so it is divisible by 2. Its digit sum is `1 + 3 + 2 = 6`, so it is divisible by 3. A number divisible by both 2 and 3 is divisible by 6.
 
 **11. Correct answer: A – 121.**
 
-(121=11\times11). It is divisible by 11.
+`121 = 11 × 11`. It is divisible by 11.
 
 **12. Correct answer: C – 5.**
 
-(6\times4=24), and (29-24=5). The remainder is 5.
+`6 × 4 = 24`, and `29 - 24 = 5`. The remainder is 5.
 
 **13. Correct answer: C – 43.**
 
-Number = divisor × quotient + remainder. So (5\times8+3=40+3=43).
+Number = divisor × quotient + remainder. So `5 × 8 + 3 = 40 + 3 = 43`.
 
 **14. Correct answer: D – 9.**
 
