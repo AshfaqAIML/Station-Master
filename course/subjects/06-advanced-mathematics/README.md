@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Core CBT Subject  
 **Lesson pages:** 10  
-**Current content status:** 2 drafted; 8 planned.
+**Current content status:** 3 drafted; 7 planned.
 
 ## About this subject
 
@@ -27,8 +27,8 @@ Cover the Mathematics topics that build on the arithmetic foundations, including
 | No. | Lesson / chapter | PDF | Status |
 |---:|---|---|---|
 | 001 | [Introduction to Algebra](lessons/001-introduction-to-algebra.md) | [Open PDF](lessons/001-introduction-to-algebra.pdf) | Drafted |
-| 002 | [Algebraic Operations](lessons/002-algebraic-operations.md) | Build pending | Drafted |
-| 003 | [Linear Equations](lessons/003-linear-equations.md) | Not generated | Planned |
+| 002 | [Algebraic Operations](lessons/002-algebraic-operations.md) | [Open PDF](lessons/002-algebraic-operations.pdf) | Drafted |
+| 003 | [Linear Equations](lessons/003-linear-equations.md) | Build pending | Drafted |
 | 004 | [Arithmetic Progression](lessons/004-arithmetic-progression.md) | Not generated | Planned |
 | 005 | [Basic Geometry](lessons/005-basic-geometry.md) | Not generated | Planned |
 | 006 | [Triangles and Circles](lessons/006-triangles-and-circles.md) | Not generated | Planned |
@@ -39,7 +39,7 @@ Cover the Mathematics topics that build on the arithmetic foundations, including
 
 ## Latest lesson
 
-Lesson 002 – Algebraic Operations builds on the introductory algebra chapter. It covers like and unlike terms, addition and subtraction of expressions, bracket signs, multiplication and division of terms, the distributive property, multiplication of two simple brackets and multi-step simplification. It includes 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and five original SVG diagrams.
+Lesson 003 – Linear Equations teaches the meaning of an equation and its solution, the balance principle, inverse operations, one-step and multi-step equations, variables on both sides, brackets, fractions and decimals, checking solutions and converting word problems into equations. It includes 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and five original SVG diagrams.
 
 ## Syllabus note
 

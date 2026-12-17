@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="450" viewBox="0 0 1200 450">
+<rect width="1200" height="450" rx="24" fill="#f8fafc"/>
+<text x="600" y="55" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#15243a">An equation behaves like a balanced scale</text>
+<path d="M600 125 V320 M400 320 H800 M450 320 L400 365 H500 Z M750 320 L700 365 H800 Z" fill="none" stroke="#475569" stroke-width="8" stroke-linejoin="round"/>
+<path d="M280 170 H920" stroke="#2563eb" stroke-width="10" stroke-linecap="round"/>
+<path d="M350 170 L310 270 H390 Z M850 170 L810 270 H890 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="4"/>
+<rect x="310" y="120" width="80" height="50" rx="10" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<rect x="810" y="120" width="80" height="50" rx="10" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<text x="350" y="155" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700" fill="#1e3a8a">x + 4</text>
+<text x="850" y="155" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700" fill="#1e3a8a">10</text>
+<text x="600" y="400" text-anchor="middle" font-family="Arial" font-size="24" fill="#334155">Both sides must stay equal. Do the same operation on each side.</text>
+</svg>

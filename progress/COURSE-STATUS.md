@@ -36,7 +36,9 @@
 - [x] Advanced Mathematics – Lesson 001: Introduction to Algebra drafted with a separate answer key and four original SVG diagrams
 - [x] Advanced Mathematics – Lesson 001 illustrated PDF build succeeded and PDF confirmed on the main branch
 - [x] Advanced Mathematics – Lesson 002: Algebraic Operations drafted with a separate answer key and five original SVG diagrams
-- [ ] Advanced Mathematics – Lesson 002 illustrated PDF build and publication pending
+- [x] Advanced Mathematics – Lesson 002 illustrated PDF build succeeded and PDF confirmed on the main branch
+- [x] Advanced Mathematics – Lesson 003: Linear Equations drafted with a separate answer key and five original SVG diagrams
+- [ ] Advanced Mathematics – Lesson 003 illustrated PDF build and publication pending
 - [ ] Full coverage and quality review of Advanced Mathematics Lessons 001–010
 - [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs
 
@@ -67,7 +69,7 @@
 
 ### 06-advanced-mathematics – Advanced Mathematics and Applications
 - Lesson pages: 10
-- Content status: 2 drafted; 8 planned
+- Content status: 3 drafted; 7 planned
 
 ### 07-basic-science – Basic Science
 - Lesson pages: 12
@@ -95,12 +97,12 @@
 
 ## Course totals
 
-- Drafted lesson pages: **43 of 110**
-- Planned lesson pages: **67 of 110**
+- Drafted lesson pages: **44 of 110**
+- Planned lesson pages: **66 of 110**
 
 ## Immediate next task
 
-Continue with **Subject 06 – Advanced Mathematics and Applications – Lesson 003: Linear Equations**. Keep the visual inspection of all eight Mathematics PDFs and the Foundation English/Foundation Reasoning PDFs on the quality checklist.
+Continue with **Subject 06 – Advanced Mathematics and Applications – Lesson 004: Arithmetic Progression**. Keep the visual inspection of all eight Mathematics PDFs and the Foundation English/Foundation Reasoning PDFs on the quality checklist.
 
 ## Completion labels
 
@@ -126,5 +128,6 @@ Do not equate the number of files with the number of completed lessons or with s
 - [x] Foundation Reasoning Lesson 005 – Simple Logical Thinking PDF generated and published.
 - [x] Mathematics – Arithmetic and Numerical Ability Chapters 34–41 illustrated PDFs generated and published.
 - [x] Advanced Mathematics and Applications – Chapter 42 – Introduction to Algebra PDF generated and published.
-- [ ] Advanced Mathematics and Applications – Chapter 43 – Algebraic Operations PDF build and publication pending.
+- [x] Advanced Mathematics and Applications – Chapter 43 – Algebraic Operations PDF generated and published.
+- [ ] Advanced Mathematics and Applications – Chapter 44 – Linear Equations PDF build and publication pending.
 - [ ] Page-by-page visual review of Mathematics, Foundation English and Foundation Reasoning PDFs.

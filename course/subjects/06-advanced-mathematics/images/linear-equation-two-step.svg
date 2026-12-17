@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470">
+<rect width="1200" height="470" rx="24" fill="#f8fafc"/>
+<text x="600" y="55" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#15243a">Solving a two-step equation</text>
+<rect x="90" y="125" width="300" height="95" rx="16" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<text x="240" y="184" text-anchor="middle" font-family="Arial" font-size="35" font-weight="700" fill="#1e3a8a">3x + 4 = 19</text>
+<path d="M400 172 H480" stroke="#64748b" stroke-width="6"/><path d="M460 152 L485 172 L460 192" fill="none" stroke="#64748b" stroke-width="6"/>
+<rect x="505" y="125" width="300" height="95" rx="16" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+<text x="655" y="184" text-anchor="middle" font-family="Arial" font-size="35" font-weight="700" fill="#78350f">3x = 15</text>
+<path d="M815 172 H895" stroke="#64748b" stroke-width="6"/><path d="M875 152 L900 172 L875 192" fill="none" stroke="#64748b" stroke-width="6"/>
+<rect x="920" y="125" width="190" height="95" rx="16" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+<text x="1015" y="184" text-anchor="middle" font-family="Arial" font-size="35" font-weight="700" fill="#14532d">x = 5</text>
+<text x="240" y="275" text-anchor="middle" font-family="Arial" font-size="23" fill="#334155">Start</text>
+<text x="655" y="275" text-anchor="middle" font-family="Arial" font-size="23" fill="#334155">Subtract 4</text>
+<text x="1015" y="275" text-anchor="middle" font-family="Arial" font-size="23" fill="#334155">Divide by 3</text>
+<rect x="260" y="335" width="680" height="75" rx="18" fill="#e0e7ff" stroke="#4f46e5" stroke-width="3"/>
+<text x="600" y="382" text-anchor="middle" font-family="Arial" font-size="27" font-weight="700" fill="#312e81">Reverse the operations in the correct order.</text>
+</svg>

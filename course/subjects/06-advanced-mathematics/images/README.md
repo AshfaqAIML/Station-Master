@@ -21,4 +21,14 @@ This folder contains original SVG diagrams used in the lesson pages. SVG files r
 | [Distributive property](./algebra-distributive-property.svg) | Chapter 43 | Shows how the outside factor multiplies every term inside. |
 | [Simplification steps](./algebra-simplification-steps.svg) | Chapter 43 | Shows a safe order for simplifying an expression. |
 
+## Linear Equations – Lesson 003
+
+| Image | Used in | What it explains |
+|---|---|---|
+| [Equation balance](./linear-equation-balance.svg) | Chapter 44 | Explains why the same operation must be applied to both sides. |
+| [Inverse operations](./linear-equation-inverse-operations.svg) | Chapter 44 | Shows how to undo an operation to isolate the variable. |
+| [Two-step solution](./linear-equation-two-step.svg) | Chapter 44 | Demonstrates a two-step equation. |
+| [Checking a solution](./linear-equation-checking.svg) | Chapter 44 | Shows how to test a value in the original equation. |
+| [Word problem to equation](./linear-equation-word-problem.svg) | Chapter 44 | Shows how a written statement becomes an equation. |
+
 These diagrams support the written explanations; they do not replace them.
