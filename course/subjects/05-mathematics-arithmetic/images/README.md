@@ -53,4 +53,12 @@ These original SVG diagrams are stored locally in this folder. They are used by 
 | [Relative speed](./time-speed-distance-relative-motion.svg) | Chapter 40 | Compares same-direction and opposite-direction movement. |
 | [Train crossing](./time-speed-distance-train-crossing.svg) | Chapter 40 | Shows the distance used when crossing a pole or platform. |
 
+## Power and Work – Lesson 008
+| Image | Used in | What it explains |
+|---|---|---|
+| [Force and displacement](./work-power-force-displacement.svg) | Chapter 41 | Shows force causing displacement in the same direction. |
+| [Work at different angles](./work-power-angle-types.svg) | Chapter 41 | Compares force and displacement at different angles. |
+| [Work and time](./work-power-work-time.svg) | Chapter 41 | Shows how power depends on work completed per unit time. |
+| [Efficiency](./work-power-efficiency.svg) | Chapter 41 | Shows energy input, useful output and efficiency. |
+
 These diagrams support the written explanations; they do not replace them.

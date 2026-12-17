@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440">
+<rect width="1200" height="440" rx="24" fill="#f8fafc"/>
+<text x="600" y="58" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#15243a">Power compares work done over time</text>
+<rect x="110" y="135" width="410" height="210" rx="20" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<text x="315" y="195" text-anchor="middle" font-family="Arial" font-size="27" font-weight="700" fill="#1e3a8a">Machine A</text>
+<text x="315" y="245" text-anchor="middle" font-family="Arial" font-size="25" fill="#1e3a8a">600 J in 10 s</text>
+<text x="315" y="300" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#1e3a8a">60 W</text>
+<rect x="680" y="135" width="410" height="210" rx="20" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+<text x="885" y="195" text-anchor="middle" font-family="Arial" font-size="27" font-weight="700" fill="#14532d">Machine B</text>
+<text x="885" y="245" text-anchor="middle" font-family="Arial" font-size="25" fill="#14532d">600 J in 20 s</text>
+<text x="885" y="300" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#14532d">30 W</text>
+<text x="600" y="395" text-anchor="middle" font-family="Arial" font-size="23" fill="#334155">Both do the same work, but Machine A does it faster and has greater power.</text>
+</svg>

@@ -24,7 +24,7 @@
 - [x] Foundation Reasoning Lesson 004 – Basic Number Patterns PDF generated and published (21 pages)
 - [x] Foundation Reasoning Lesson 005 – Simple Logical Thinking PDF generated and published (23 pages)
 - [ ] Page-by-page visual review of all Foundation English and Foundation Reasoning PDFs remains pending
-- [x] Subject 05 – Mathematics: Arithmetic and Numerical Ability started
+- [x] Subject 05 – Mathematics: Arithmetic and Numerical Ability created
 - [x] Mathematics – Lesson 001: Number System drafted with separate answer key and seven original SVG diagrams
 - [x] Mathematics – Lesson 001 illustrated PDF generated and published (26 pages)
 - [x] Mathematics – Lesson 002: LCM and HCF drafted with separate worked answer key
@@ -33,13 +33,16 @@
 - [x] Mathematics – Lesson 005: Percentage drafted with separate worked answer key
 - [x] Mathematics – Lesson 006: Profit, Loss and Discount drafted with separate worked answer key and four original SVG diagrams
 - [x] Mathematics – Lesson 007: Time, Speed and Distance drafted with separate worked answer key and four original SVG diagrams
+- [x] Mathematics – Lesson 008: Power and Work drafted with separate worked answer key and four original SVG diagrams
 - [x] Mathematics – Lesson 002 illustrated PDF generated and published
 - [x] Mathematics – Lesson 003 illustrated PDF generated and published
 - [x] Mathematics – Lesson 004 illustrated PDF generated and published
 - [x] Mathematics – Lesson 005 illustrated PDF generated and published
 - [x] Mathematics – Lesson 006 illustrated PDF generated and published
-- [ ] Mathematics – Lesson 007 illustrated PDF build and publication pending
-- [ ] Mathematics – Lessons 002–007 answer-key calculations and chapter content quality review pending
+- [x] Mathematics – Lesson 007 illustrated PDF generated and published
+- [ ] Mathematics – Lesson 008 illustrated PDF build and publication pending
+- [ ] Mathematics – Lessons 002–008 answer-key calculations and chapter content quality review pending
+- [ ] Subject 05 – full syllabus coverage and content review pending
 - [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs
 
 ## Subject inventory
@@ -63,7 +66,8 @@
 
 ### 05-mathematics-arithmetic – Mathematics – Arithmetic and Numerical Ability
 - Lesson pages: 8
-- Content status: 7 drafted; 1 planned
+- Content status: 8 drafted; 0 planned
+- Content sequence: drafted; chapter, answer-key and syllabus verification remain pending
 
 ### 06-advanced-mathematics – Advanced Mathematics and Applications
 - Lesson pages: 10
@@ -95,12 +99,12 @@
 
 ## Course totals
 
-- Drafted lesson pages: **40 of 110**
-- Planned lesson pages: **70 of 110**
+- Drafted lesson pages: **41 of 110**
+- Planned lesson pages: **69 of 110**
 
 ## Immediate next task
 
-Continue with **Subject 05 – Mathematics: Arithmetic and Numerical Ability – Lesson 008: Power and Work**. Calculation verification for Mathematics Lessons 002–007 remains open. Page-by-page visual review of Foundation English and Foundation Reasoning PDFs also remains open.
+Complete the Subject 05 quality pass: verify Mathematics Chapters 35–41 and their answer keys, review the subject's syllabus alignment, and inspect the generated PDFs. The page-by-page visual review of Foundation English and Foundation Reasoning PDFs also remains open.
 
 ## Completion labels
 
@@ -130,5 +134,6 @@ Do not equate the number of files with the number of completed lessons.
 - [x] Mathematics – Arithmetic and Numerical Ability Lesson 004 – Average PDF generated and published.
 - [x] Mathematics – Arithmetic and Numerical Ability Lesson 005 – Percentage PDF generated and published.
 - [x] Mathematics – Arithmetic and Numerical Ability Lesson 006 – Profit, Loss and Discount PDF generated and published.
-- [ ] Mathematics – Arithmetic and Numerical Ability Lesson 007 – Time, Speed and Distance PDF build and publication pending.
+- [x] Mathematics – Arithmetic and Numerical Ability Lesson 007 – Time, Speed and Distance PDF generated and published.
+- [ ] Mathematics – Arithmetic and Numerical Ability Lesson 008 – Power and Work PDF build and publication pending.
 - [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs.
