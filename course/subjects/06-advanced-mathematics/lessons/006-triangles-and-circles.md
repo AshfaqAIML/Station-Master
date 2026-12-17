@@ -1,427 +1,867 @@
 # Lesson 6 – Triangles and Circles
 
-**Course:** [RRB Station Master – Complete Study Course](../../../README.md)  
+**Chapter:** 47  
 **Subject:** [Advanced Mathematics and Applications](../README.md)  
-**Lesson:** 006 of 010 · **Chapter:** 047 · **Level:** Beginner to CBT practice
+**Course:** [RRB Station Master – Complete Study Course](../../../README.md)  
+**Lesson:** 006 of 010  
+**Level:** Beginner to examination level  
+**Status:** Drafted – answer key and diagrams included; illustrated PDF build follows publication.
 
-## Learning objectives
+## What you will learn
 
-After this lesson, you should be able to classify triangles, find missing angles, apply triangle side rules, identify special lines, use Pythagoras, recognise parts of a circle and solve basic chord, tangent, diameter and circumference questions.
+By the end of this lesson, you should be able to:
+
+- identify the parts and different types of triangles;
+- use the angle-sum and exterior-angle rules;
+- check whether three given lengths can form a triangle;
+- recognise the median, altitude, angle bisector and perpendicular bisector;
+- solve basic right-triangle questions using Pythagoras' theorem;
+- identify the main parts and properties of a circle;
+- solve simple questions about radii, diameters, chords and tangents;
+- distinguish geometric properties from perimeter and area calculations.
+
+## Before you begin
+
+A triangle and a circle are two common plane figures. A triangle is made of three straight sides. A circle is a round closed curve whose points are all at the same distance from one fixed point.
+
+You already studied lines, angles and basic geometry in Lesson 005. This lesson uses those ideas to study triangles and circles in greater detail.
+
+---
 
 # Part A – Triangles
 
-## 1. Parts of a triangle
+## 1. What is a triangle?
 
-A **triangle** is a closed plane figure made from three straight line segments. In triangle ABC:
+A **triangle** is a closed plane figure made by joining three straight line segments.
 
-- **Vertices:** A, B and C are its three corner points.
-- **Sides:** AB, BC and CA are its three line segments.
-- **Angles:** ∠A, ∠B and ∠C are its three interior angles.
-- **Base:** Any side may be selected as the base.
-- **Altitude (height):** A perpendicular line from a vertex to the opposite side or its extended line.
+A triangle has:
 
-Every triangle has three sides, three vertices and three interior angles.
+- 3 sides;
+- 3 corners, called **vertices**;
+- 3 interior angles.
 
-![Triangle and its angles](../images/triangle-angle-sum.svg)
+In triangle ABC:
 
-## 2. Types of triangles according to sides
+- AB, BC and CA are the sides;
+- A, B and C are the vertices;
+- ∠A, ∠B and ∠C are the interior angles.
 
-**Equilateral:** Three equal sides. All three angles are equal, so each is 60°.
+The symbol △ means triangle. Therefore, △ABC means triangle ABC.
 
-**Isosceles:** Two equal sides. The angles opposite those equal sides are equal. The third side is the base, and the angles next to it are the base angles.
+![A triangle with three sides and three vertices](../images/triangle-parts.svg)
 
-**Scalene:** Three unequal sides. Its three angles are also unequal.
-
-![Triangle types by sides](../images/triangles-by-sides.svg)
-
-## 3. Types of triangles according to angles
-
-- **Acute-angled:** All three angles are less than 90°.
-- **Right-angled:** One angle is exactly 90°. The side opposite the right angle is the **hypotenuse**, the longest side.
-- **Obtuse-angled:** One angle is greater than 90°.
-
-A triangle cannot have two right angles or two obtuse angles because its interior angles total only 180°.
-
-![Triangle types by angles](../images/triangle-angle-types.svg)
-
-## 4. Angle-sum property
+## 2. The angle-sum property
 
 The three interior angles of every triangle add up to **180°**.
 
 \[
-A+B+C=180^\circ
+\angle A+\angle B+\angle C=180^\circ
 \]
 
-For example, if two angles are 50° and 60°, the third is \(180°-50°-60°=70°\).
+This rule is true for every triangle, regardless of its shape or size.
 
-## 5. Exterior-angle property
+### Example
 
-An **exterior angle** is formed when one side of a triangle is extended. It equals the sum of the two opposite interior angles (the two angles not next to it).
+Two angles of a triangle are 50° and 60°. Find the third angle.
+
+Step 1: Add the known angles.
+
+50° + 60° = 110°
+
+Step 2: Subtract their sum from 180°.
+
+180° − 110° = 70°
+
+**Answer: The third angle is 70°.**
+
+![Triangle angle sum](../images/triangle-angle-sum.svg)
+
+### Remember
+
+When two interior angles are known, the third angle is:
 
 \[
-\text{Exterior angle}=\text{remote interior angle 1}+\text{remote interior angle 2}
+180^\circ-(\text{first angle}+\text{second angle})
 \]
 
-If the two opposite interior angles are 45° and 65°, the exterior angle is 110°. The exterior angle and the interior angle next to it form a straight line, so they add up to 180°.
+## 3. Types of triangles according to their sides
 
-![Triangle angle facts](../images/triangle-angle-sum.svg)
+Triangles can be grouped by comparing the lengths of their sides.
 
-## 6. Triangle inequality and side-angle relationship
+### Equilateral triangle
 
-The sum of any two sides of a triangle must be **greater than** the third side. For sides \(a,b,c\):
+An **equilateral triangle** has all three sides equal.
+
+Its three interior angles are also equal. Since their total is 180°:
+
+180° ÷ 3 = 60°
+
+So, every equilateral triangle has three 60° angles.
+
+### Isosceles triangle
+
+An **isosceles triangle** has two equal sides.
+
+The angles opposite those equal sides are also equal. These two angles are called the **base angles**.
+
+For example, if the vertex angle is 40°, the two base angles together are:
+
+180° − 40° = 140°
+
+Each base angle is:
+
+140° ÷ 2 = 70°
+
+### Scalene triangle
+
+A **scalene triangle** has three sides of different lengths. Its three angles are also different.
+
+![Triangle types according to sides](../images/triangle-types-by-sides.svg)
+
+| Type | Side lengths | Important fact |
+|---|---|---|
+| Equilateral | All three equal | Every angle is 60° |
+| Isosceles | Two equal | Opposite base angles are equal |
+| Scalene | All different | No equal sides |
+
+## 4. Types of triangles according to their angles
+
+Triangles can also be grouped by looking at their interior angles.
+
+### Acute-angled triangle
+
+An **acute-angled triangle** has all three angles smaller than 90°.
+
+Example: 50°, 60° and 70°.
+
+### Right-angled triangle
+
+A **right-angled triangle** has exactly one angle equal to 90°.
+
+The side opposite the right angle is called the **hypotenuse**. It is the longest side of a right-angled triangle.
+
+The other two sides are often called the legs.
+
+### Obtuse-angled triangle
+
+An **obtuse-angled triangle** has one angle greater than 90°.
+
+It cannot have two obtuse angles, because the sum of the three angles must be 180°.
+
+![Triangle types according to angles](../images/triangle-types-by-angles.svg)
+
+| Type | Angle condition |
+|---|---|
+| Acute-angled | All three angles are less than 90° |
+| Right-angled | One angle is exactly 90° |
+| Obtuse-angled | One angle is greater than 90° |
+
+**Important:** A triangle can be described in both ways. For example, a triangle can be both isosceles and right-angled.
+
+## 5. Exterior angle of a triangle
+
+An **exterior angle** is formed when one side of a triangle is extended beyond a vertex.
+
+The exterior angle is equal to the sum of the two interior opposite angles.
 
 \[
-a+b>c,\quad a+c>b,\quad b+c>a
+\text{Exterior angle}=\text{Remote interior angle 1}+\text{Remote interior angle 2}
 \]
 
-So 3 cm, 4 cm and 5 cm can form a triangle. But 2 cm, 3 cm and 5 cm cannot, because 2 + 3 equals 5, not more than 5.
+The two interior angles that are not next to the exterior angle are called the **remote interior angles**.
 
-Also remember:
-- The largest side is opposite the largest angle.
-- The smallest side is opposite the smallest angle.
-- Equal sides are opposite equal angles.
+### Example
 
-## 7. Special lines in a triangle
+The two remote interior angles are 45° and 65°. Find the exterior angle.
 
-![Median and altitude](../images/triangle-special-lines.svg)
+45° + 65° = 110°
 
-- **Median:** Joins a vertex to the midpoint of the opposite side. It divides that side into two equal lengths.
-- **Altitude:** A perpendicular line from a vertex to the opposite side or its extended line. It meets the line at 90°.
-- **Angle bisector:** Divides an angle into two equal angles. A 60° angle becomes two 30° angles.
-- **Perpendicular bisector:** Cuts a side into two equal parts at 90°. It does not have to start from a vertex.
+**Answer: 110°.**
 
-Do not confuse them: a median divides a side; an altitude makes a right angle; an angle bisector divides an angle.
+The exterior angle and the interior angle next to it form a straight line, so their sum is 180°.
 
-## 8. Pythagorean theorem
+![Exterior angle property](../images/triangle-exterior-angle.svg)
 
-This rule works **only in a right-angled triangle**. The square of the hypotenuse equals the sum of the squares of the other two sides.
+## 6. The triangle inequality rule
+
+Not every three lengths can form a triangle.
+
+For three lengths to form a triangle, the sum of any two sides must be **greater than** the third side.
+
+For sides a, b and c:
+
+- a + b must be greater than c;
+- b + c must be greater than a;
+- c + a must be greater than b.
+
+### Example 1: Can 3 cm, 4 cm and 5 cm form a triangle?
+
+3 + 4 = 7, which is greater than 5.  
+4 + 5 = 9, which is greater than 3.  
+5 + 3 = 8, which is greater than 4.
+
+All three conditions are satisfied.
+
+**Answer: Yes, they can form a triangle.**
+
+### Example 2: Can 2 cm, 3 cm and 6 cm form a triangle?
+
+2 + 3 = 5, which is not greater than 6.
+
+**Answer: No, they cannot form a triangle.**
+
+### Quick check
+
+The sum of the two shorter sides must be greater than the longest side. This is a quick way to reject an impossible set of three lengths.
+
+## 7. Important lines and parts in a triangle
+
+A triangle contains special lines that are useful in geometry.
+
+### Base
+
+A **base** is the side chosen as the bottom side for a particular explanation or calculation. Any side of a triangle can be chosen as its base.
+
+### Height or altitude
+
+An **altitude** is a perpendicular line drawn from a vertex to the opposite side, or to the line containing that side.
+
+The altitude makes a 90° angle with the base line. In an obtuse triangle, an altitude may fall outside the triangle.
+
+### Median
+
+A **median** joins a vertex to the midpoint of the opposite side. It divides that opposite side into two equal parts.
+
+A triangle has three medians.
+
+### Angle bisector
+
+An **angle bisector** divides an angle into two equal angles.
+
+For example, an angle of 80° becomes two angles of 40° each.
+
+### Perpendicular bisector
+
+A **perpendicular bisector** cuts a side into two equal parts at 90°. It does not have to pass through a vertex.
+
+![Special lines in a triangle](../images/triangle-special-lines.svg)
+
+Do not confuse these terms:
+
+| Line | What it does |
+|---|---|
+| Altitude | Goes from a vertex and meets the opposite side line at 90° |
+| Median | Goes from a vertex to the midpoint of the opposite side |
+| Angle bisector | Divides an angle into two equal angles |
+| Perpendicular bisector | Divides a side into two equal parts at 90° |
+
+## 8. Pythagoras' theorem
+
+Pythagoras' theorem applies **only to a right-angled triangle**.
+
+It says:
+
+> The square of the hypotenuse is equal to the sum of the squares of the other two sides.
+
+If the two shorter sides are a and b and the hypotenuse is c:
 
 \[
-c^2=a^2+b^2
+a^2+b^2=c^2
 \]
 
-Here, \(c\) is the hypotenuse, opposite the right angle.
+![Pythagoras theorem](../images/triangle-pythagoras.svg)
 
-![Pythagorean theorem](../images/pythagoras-right-triangle.svg)
+### Example 1: Find the hypotenuse
 
-**To find the hypotenuse:** for shorter sides 3 cm and 4 cm:
+The shorter sides of a right-angled triangle are 3 cm and 4 cm.
 
-\[
-c^2=3^2+4^2=9+16=25,\quad c=5\text{ cm}
-\]
+Step 1: Write the formula.
 
-**To find a shorter side:** for hypotenuse 13 cm and another side 5 cm:
+a² + b² = c²
 
-\[
-a^2=13^2-5^2=169-25=144,\quad a=12\text{ cm}
-\]
+Step 2: Put in the values.
 
-Common Pythagorean triples are 3–4–5, 5–12–13, 6–8–10, 7–24–25 and 8–15–17. Multiples of these triples also work.
+3² + 4² = c²
 
-## 9. Congruent triangles – basic idea
+9 + 16 = c²
 
-Two triangles are **congruent** when they have the same shape and size. Their matching sides and matching angles are equal.
+25 = c²
 
-- **SSS:** All three matching sides are equal.
-- **SAS:** Two matching sides and the angle between them are equal.
-- **ASA:** Two matching angles and the side between them are equal.
-- **RHS:** For right triangles, the hypotenuse and one matching side are equal.
+Step 3: Take the square root.
 
-Equal angles alone do not prove congruence; triangles with equal angles can have different sizes.
+c = √25 = 5
+
+**Answer: The hypotenuse is 5 cm.**
+
+### Example 2: Find a missing shorter side
+
+The hypotenuse is 13 cm and one shorter side is 5 cm.
+
+a² + b² = c²
+
+5² + b² = 13²
+
+25 + b² = 169
+
+b² = 169 − 25 = 144
+
+b = √144 = 12
+
+**Answer: The missing side is 12 cm.**
+
+### Common Pythagorean triples
+
+These groups of whole numbers often appear in examination questions:
+
+| Shorter side | Shorter side | Hypotenuse |
+|---:|---:|---:|
+| 3 | 4 | 5 |
+| 5 | 12 | 13 |
+| 6 | 8 | 10 |
+| 7 | 24 | 25 |
+| 8 | 15 | 17 |
+| 9 | 12 | 15 |
+
+Every multiple of a Pythagorean triple is also a triple. For example, multiplying 3, 4 and 5 by 2 gives 6, 8 and 10.
+
+## 9. Basic triangle congruence
+
+Two triangles are **congruent** when they have exactly the same shape and the same size. One can be placed over the other so that all corresponding sides and angles match.
+
+The common tests are:
+
+- **SSS (Side–Side–Side):** all three corresponding sides are equal.
+- **SAS (Side–Angle–Side):** two corresponding sides and the included angle are equal.
+- **ASA (Angle–Side–Angle):** two corresponding angles and the included side are equal.
+- **RHS (Right angle–Hypotenuse–Side):** in two right-angled triangles, the hypotenuse and one corresponding side are equal.
+
+These are tests for proving triangles congruent. Merely having three equal angles (AAA) proves the same shape, not necessarily the same size.
+
+## 10. Triangle facts to remember
+
+1. The interior angles of a triangle add up to 180°.
+2. An equilateral triangle has three equal sides and three 60° angles.
+3. Equal sides of an isosceles triangle have equal opposite angles.
+4. A scalene triangle has no equal sides.
+5. A triangle has at most one right angle and at most one obtuse angle.
+6. The sum of any two sides must be greater than the third side.
+7. The exterior angle equals the sum of the two remote interior angles.
+8. Pythagoras' theorem is used only for a right-angled triangle.
+9. The hypotenuse is opposite the 90° angle and is the longest side.
+
+---
 
 # Part B – Circles
 
-## 10. What is a circle?
+## 11. What is a circle?
 
-A **circle** is the set of points in a plane that are all the same distance from one fixed point. The fixed point is the **centre**. The fixed distance is the **radius**.
+A **circle** is a closed curved line. Every point on the circle is at the same distance from a fixed point.
+
+That fixed point is called the **centre**.
+
+The distance from the centre to any point on the circle is called the **radius**.
+
+A circle is not the same as a filled circular region. The circle is the boundary; the circular region includes the space inside it.
 
 ![Parts of a circle](../images/circle-parts.svg)
 
-## 11. Parts of a circle
+## 12. Important parts of a circle
 
-| Term | Easy meaning |
-|---|---|
-| Centre | The fixed point in the middle. |
-| Radius | A line segment from the centre to the circle. |
-| Diameter | A chord that passes through the centre. |
-| Chord | A line segment joining two points on the circle. |
-| Circumference | The complete distance around the circle. |
-| Arc | A part of the curved boundary. |
-| Sector | Region between two radii and the arc between them. |
-| Segment | Region between a chord and its corresponding arc. |
-| Tangent | A straight line touching the circle at exactly one point. |
-| Secant | A straight line cutting the circle at two points. |
+### Centre
 
-## 12. Radius and diameter
+The fixed point in the middle of a circle. It is often named O.
 
-The diameter passes through the centre and joins two points on the circle.
+### Radius
+
+A line segment from the centre to any point on the circle.
+
+All radii of the same circle are equal.
+
+### Diameter
+
+A line segment that passes through the centre and joins two points on the circle.
+
+The diameter is twice the radius.
 
 \[
-d=2r\qquad r=\frac{d}{2}
+d=2r \qquad\text{and}\qquad r=\frac d2
 \]
 
-If radius = 6 cm, diameter = 12 cm. If diameter = 18 cm, radius = 9 cm. The diameter is the longest chord of a circle.
+The diameter is the longest chord of a circle.
 
-## 13. Chord properties
+### Chord
 
-A **chord** is a line segment joining any two points on a circle.
+A **chord** is a line segment joining any two points on the circle.
+
+A diameter is a special chord because it passes through the centre.
+
+### Arc
+
+An **arc** is a part of the circle's curved boundary.
+
+### Sector
+
+A **sector** is the region enclosed by two radii and the arc between them. It may look like a slice of pizza.
+
+### Segment
+
+A **segment** is the region between a chord and the arc connected to that chord.
+
+### Tangent
+
+A **tangent** is a straight line that touches a circle at exactly one point.
+
+That point is called the **point of contact** or **point of tangency**.
+
+### Secant
+
+A **secant** is a straight line that cuts a circle at two points.
+
+![Circle lines and regions](../images/circle-lines-and-regions.svg)
+
+## 13. Radius and diameter questions
+
+The diameter is always twice the radius.
+
+### Example 1
+
+The radius of a circle is 7 cm. Find its diameter.
+
+Diameter = 2 × radius
+
+= 2 × 7
+
+**Answer: 14 cm.**
+
+### Example 2
+
+The diameter of a circle is 18 cm. Find its radius.
+
+Radius = diameter ÷ 2
+
+= 18 ÷ 2
+
+**Answer: 9 cm.**
+
+### Example 3
+
+A circle has a diameter of 20 cm. Is a chord of 21 cm possible?
+
+No. The diameter is the longest chord. A chord cannot be longer than 20 cm.
+
+**Answer: No.**
+
+## 14. Important properties of chords
+
+A chord joins two points on a circle. Remember these basic properties:
 
 1. The diameter is the longest chord.
-2. Equal chords of the same circle (or equal circles) are at equal distances from their centres.
-3. Chords at equal distances from the centre of the same circle are equal.
-4. A perpendicular from the centre to a chord divides the chord into two equal parts.
+2. Equal chords of the same circle are at equal distances from the centre.
+3. Chords at equal distances from the centre are equal.
+4. A perpendicular drawn from the centre to a chord bisects the chord, meaning it divides the chord into two equal parts.
 
-If OP is perpendicular to chord AB, then P is its midpoint: \(AP=PB\).
+### Example
 
-![Chord and tangent](../images/circle-chord-tangent.svg)
+A circle has a radius of 13 cm. The perpendicular distance from the centre to a chord is 5 cm. Find the length of the chord.
 
-## 14. Tangent and secant
+The perpendicular from the centre bisects the chord.
 
-A **tangent** touches a circle at exactly one point. This is the **point of contact**. The radius to this point is perpendicular to the tangent:
+One half of the chord, the perpendicular distance and the radius form a right-angled triangle.
 
-\[
-\text{Radius}\perp\text{Tangent}
-\]
+Using Pythagoras:
 
-The angle between them is 90°.
+Half-chord² + 5² = 13²
 
-A **secant** passes through a circle and meets its boundary at two points. Easy difference: a tangent touches once; a secant cuts through at two points.
+Half-chord² = 169 − 25 = 144
 
-### Tangents from the same external point
+Half-chord = 12 cm
 
-Two tangents drawn from one point outside a circle have equal lengths. If PA and PB are tangents from P, then \(PA=PB\).
+Full chord = 2 × 12 = 24 cm
 
-## 15. Circumference and area – first look
+**Answer: The chord is 24 cm long.**
 
-The **circumference** is the complete distance around a circle.
+![Perpendicular from centre to chord](../images/circle-chord-property.svg)
+
+## 15. Important properties of tangents
+
+A tangent touches a circle at exactly one point.
+
+The radius drawn to the point of contact is perpendicular to the tangent. Therefore, it makes a 90° angle with the tangent.
+
+If two tangents are drawn from the same point outside a circle, their lengths are equal.
+
+### Example
+
+Two tangents are drawn from an outside point P to a circle, touching it at A and B. If PA = 8 cm, then PB is also 8 cm.
+
+**Answer: PB = 8 cm.**
+
+![Tangent and radius](../images/circle-tangent.svg)
+
+## 16. Circumference and area – an introduction
+
+The next lesson on mensuration will explain perimeter and area in detail. For now, learn the names and formulas.
+
+### Circumference
+
+The **circumference** is the distance around a circle.
 
 \[
 C=2\pi r=\pi d
 \]
 
-The symbol \(\pi\) (pi) is approximately 3.14. Use \(\frac{22}{7}\) when the question specifies it or when convenient.
+### Area
 
-If radius = 7 cm:
-
-\[
-C=2\times\frac{22}{7}\times7=44\text{ cm}
-\]
-
-The area is:
+The **area** is the amount of flat surface inside the circle.
 
 \[
 A=\pi r^2
 \]
 
-For radius 7 cm, \(A=\frac{22}{7}\times7\times7=154\text{ cm}^2\).
+Here, π (pi) is approximately 3.14159. In many basic questions, you may be asked to use 22/7 or 3.14. Follow the value given in the question.
 
-Area and circumference will be studied in greater detail in the separate **Mensuration** lesson. Circumference is a length; area is measured in square units.
+**Do not confuse:** circumference is a length and is measured in units such as cm or m. Area is measured in square units such as cm² or m².
 
-# Part C – 20 worked examples
+## 17. Circle facts to remember
 
-## Example 1 – Missing triangle angle
+1. A radius joins the centre to the circle.
+2. A diameter passes through the centre and joins two points on the circle.
+3. Diameter = 2 × radius.
+4. Radius = diameter ÷ 2.
+5. Every diameter is a chord, but not every chord is a diameter.
+6. The diameter is the longest chord.
+7. A perpendicular from the centre to a chord bisects that chord.
+8. A tangent touches a circle at one point.
+9. A secant crosses a circle at two points.
+10. The tangent is perpendicular to the radius at the point of contact.
 
-Two angles are 52° and 63°. The third is \(180°-(52°+63°)=65°\).
+---
 
-**Answer: 65°.**
+# Part C – Solved examples
 
-## Example 2 – Equilateral angle
+Try each example yourself before reading its solution.
 
-Each angle is \(180°÷3=60°\).
+## Triangle examples
 
-**Answer: 60° each.**
+### Example 1 – Find the third angle
 
-## Example 3 – Isosceles base angles
+Two angles are 48° and 72°.
 
-Vertex angle = 40°. The base angles are equal: \((180°-40°)÷2=70°\).
+Third angle = 180° − (48° + 72°)
 
-**Answer: 70° each.**
+= 180° − 120° = **60°**.
 
-## Example 4 – Triangle classification
+### Example 2 – Isosceles triangle
 
-Angles are 90°, 35° and 55°. One angle is 90°.
+The vertex angle of an isosceles triangle is 36°. Find each base angle.
 
-**Answer: Right-angled triangle.**
+Sum of base angles = 180° − 36° = 144°.
 
-## Example 5 – Exterior angle
+Each base angle = 144° ÷ 2 = **72°**.
 
-Opposite interior angles are 45° and 62°. Exterior angle = \(45°+62°=107°\).
+### Example 3 – Equilateral triangle
 
-**Answer: 107°.**
+Find each angle of an equilateral triangle.
 
-## Example 6 – Can three lengths form a triangle?
+Each angle = 180° ÷ 3 = **60°**.
 
-Test 4 cm, 6 cm and 9 cm. Since \(4+6=10>9\), and the other pair checks also pass, these lengths can form a triangle.
+### Example 4 – Exterior angle
 
-**Answer: Yes.**
+The two remote interior angles are 42° and 68°.
 
-## Example 7 – Range of a third side
+Exterior angle = 42° + 68° = **110°**.
 
-Two sides are 5 cm and 8 cm. The third side \(x\) must satisfy \(8-5<x<8+5\).
+### Example 5 – Find a missing remote angle
 
-**Answer: \(3<x<13\) cm.**
+An exterior angle is 125°. One remote interior angle is 55°.
 
-## Example 8 – Hypotenuse
+Other remote angle = 125° − 55° = **70°**.
 
-Shorter sides are 6 cm and 8 cm. \(c^2=6^2+8^2=36+64=100\), so \(c=10\) cm.
+### Example 6 – Check the side lengths
 
-**Answer: 10 cm.**
+Can 4 cm, 6 cm and 9 cm form a triangle?
 
-## Example 9 – Missing shorter side
+4 + 6 = 10 > 9. The other two sums are also greater than the remaining side.
 
-Hypotenuse = 13 cm; one shorter side = 5 cm. \(a^2=13^2-5^2=169-25=144\), so \(a=12\) cm.
+**Yes**, they can form a triangle.
 
-**Answer: 12 cm.**
+### Example 7 – Check an impossible triangle
 
-## Example 10 – Isosceles base angle
+Can 4 cm, 5 cm and 10 cm form a triangle?
 
-Vertex angle = 100°. Each base angle = \((180°-100°)÷2=40°\).
+4 + 5 = 9, which is less than 10.
 
-**Answer: 40° each.**
+**No**, they cannot form a triangle.
 
-## Example 11 – Diameter
+### Example 8 – Use Pythagoras
 
-Radius = 7 cm. \(d=2×7=14\) cm.
+The shorter sides are 6 cm and 8 cm.
 
-**Answer: 14 cm.**
+Hypotenuse² = 6² + 8² = 36 + 64 = 100.
 
-## Example 12 – Radius
+Hypotenuse = √100 = **10 cm**.
 
-Diameter = 18 cm. \(r=18÷2=9\) cm.
+### Example 9 – Find a shorter side
 
-**Answer: 9 cm.**
+The hypotenuse is 17 cm and one shorter side is 8 cm.
 
-## Example 13 – Circumference from radius
+Missing side² = 17² − 8² = 289 − 64 = 225.
 
-Radius = 7 cm; use \(\pi=22/7\). \(C=2×(22/7)×7=44\) cm.
+Missing side = √225 = **15 cm**.
 
-**Answer: 44 cm.**
+### Example 10 – Identify the type by sides
 
-## Example 14 – Circumference from diameter
+A triangle has sides 7 cm, 7 cm and 10 cm.
 
-Diameter = 14 cm. \(C=(22/7)×14=44\) cm.
+Two sides are equal, so it is an **isosceles triangle**.
 
-**Answer: 44 cm.**
+### Example 11 – Identify the type by angles
 
-## Example 15 – Chord length
+A triangle has angles 100°, 40° and 40°.
 
-A perpendicular from the centre divides a chord into equal halves. One half is 5 cm, so whole chord = \(2×5=10\) cm.
+It has one angle greater than 90°, so it is **obtuse-angled**. Its two equal angles also show that it is isosceles.
 
-**Answer: 10 cm.**
+### Example 12 – Median
 
-## Example 16 – Radius and tangent
+A median meets the opposite side at its midpoint. If that side is 14 cm long, the two parts are:
 
-The angle between a radius and tangent at the point of contact is always 90°.
+14 ÷ 2 = **7 cm each**.
 
-**Answer: 90°.**
+### Example 13 – Angle bisector
 
-## Example 17 – Equal tangents
+An angle of 86° is divided into two equal parts.
 
-PA and PB are tangents from the same external point. If PA = 8 cm, then PB = 8 cm.
+86° ÷ 2 = **43° each**.
 
-**Answer: 8 cm.**
+## Circle examples
 
-## Example 18 – Area of a circle
+### Example 14 – Find the diameter
 
-Radius = 7 cm; use \(\pi=22/7\). \(A=(22/7)×7×7=154\text{ cm}^2\).
+Radius = 9 cm.
 
-**Answer: 154 cm².**
+Diameter = 2 × 9 = **18 cm**.
 
-## Example 19 – Identify a region
+### Example 15 – Find the radius
 
-A region bounded by two radii and the arc between them is a **sector**.
+Diameter = 26 cm.
 
-**Answer: Sector.**
+Radius = 26 ÷ 2 = **13 cm**.
 
-## Example 20 – Chord using Pythagoras
+### Example 16 – Chord and diameter
 
-Radius = 13 cm; perpendicular distance from centre to chord = 5 cm. The perpendicular bisects the chord. Half chord squared = \(13^2-5^2=144\), so half chord = 12 cm and whole chord = 24 cm.
+The diameter is 15 cm. Can a chord be 16 cm long?
 
-**Answer: 24 cm.**
+No. A chord cannot be longer than the diameter.
+
+### Example 17 – Equal tangents
+
+A tangent from P to a circle is 11 cm. Find the length of the second tangent from P.
+
+Tangents from the same outside point are equal.
+
+**Answer: 11 cm.**
+
+### Example 18 – Chord using Pythagoras
+
+Radius = 10 cm and the perpendicular distance from the centre to a chord = 6 cm.
+
+Half-chord² = 10² − 6² = 100 − 36 = 64.
+
+Half-chord = 8 cm.
+
+Full chord = 2 × 8 = **16 cm**.
+
+### Example 19 – Circumference
+
+Radius = 7 cm. Use π = 22/7.
+
+C = 2 × π × r
+
+= 2 × 22/7 × 7
+
+= **44 cm**.
+
+### Example 20 – Area
+
+Radius = 7 cm. Use π = 22/7.
+
+A = π × r²
+
+= 22/7 × 7 × 7
+
+= **154 cm²**.
+
+---
 
 # Part D – Practice exercises
 
-Attempt these without opening the answer key.
+Try these questions without looking at the answer key. Write each step in your notebook.
 
-## Practice Set A – Triangles
+## Practice Set 1 – Triangles
 
-1. Find the third angle when the other two are 48° and 72°.
-2. Find each angle of an equilateral triangle.
-3. An isosceles triangle has vertex angle 36°. Find each base angle.
-4. A triangle has angles 90°, 40° and 50°. Classify it by its angles.
-5. The two remote interior angles are 38° and 57°. Find the exterior angle.
-6. Can sides 3 cm, 4 cm and 8 cm form a triangle? Explain.
-7. Two sides are 7 cm and 10 cm. State the possible range of the third side \(x\).
-8. Find the hypotenuse when the shorter sides are 5 cm and 12 cm.
-9. Hypotenuse = 10 cm; one shorter side = 6 cm. Find the other shorter side.
-10. What is the line from a vertex to the midpoint of the opposite side called?
+1. Two angles of a triangle are 35° and 85°. Find the third angle.
+2. An isosceles triangle has a vertex angle of 50°. Find each base angle.
+3. What is each angle of an equilateral triangle?
+4. An exterior angle is 130°. One remote interior angle is 65°. Find the other remote interior angle.
+5. Can sides 5 cm, 7 cm and 13 cm form a triangle? Give a reason.
+6. Classify a triangle with sides 8 cm, 8 cm and 12 cm according to its sides.
+7. Classify a triangle with angles 90°, 35° and 55° according to its angles.
+8. A right-angled triangle has shorter sides 9 cm and 12 cm. Find its hypotenuse.
+9. The hypotenuse is 25 cm and one shorter side is 7 cm. Find the other shorter side.
+10. A side of a triangle is 18 cm. A median meets it at its midpoint. Find the length of each half.
 
-## Practice Set B – Circles
+## Practice Set 2 – Circles and mixed geometry
 
-11. Find the diameter when radius = 11 cm.
-12. Find the radius when diameter = 26 cm.
-13. Find circumference when diameter = 21 cm. Use \(\pi=22/7\).
-14. A perpendicular from the centre bisects a chord; one half is 6 cm. Find the whole chord.
-15. What is the angle between a radius and tangent at their contact point?
-16. How many points does a tangent have in common with a circle?
-17. Two tangents from the same external point are 9 cm and \(x\) cm. Find \(x\).
-18. What is the longest chord of a circle called?
-19. What is the region between a chord and its corresponding arc called?
-20. Radius = 10 cm and chord = 16 cm. Find the perpendicular distance from the centre to the chord.
+1. Find the diameter of a circle whose radius is 12 cm.
+2. Find the radius of a circle whose diameter is 32 cm.
+3. What is the longest chord of a circle called?
+4. How many points does a tangent have in common with a circle?
+5. A tangent from an outside point has length 9 cm. What is the length of the other tangent from the same point?
+6. A circle has radius 10 cm. Can a chord of length 21 cm exist?
+7. A circle has radius 13 cm and the perpendicular distance from its centre to a chord is 5 cm. Find the chord length.
+8. What angle does the radius make with a tangent at the point of contact?
+9. Find the circumference when the radius is 14 cm. Use π = 22/7.
+10. Find the area when the radius is 7 cm. Use π = 22/7.
+
+---
 
 # Part E – Chapter-end test
 
-Choose one correct answer.
+Choose the one correct answer for each question.
 
-1. Triangle interior-angle sum: A. 90°; B. 180°; C. 270°; D. 360°.
-2. Each angle of an equilateral triangle: A. 30°; B. 45°; C. 60°; D. 90°.
-3. A triangle with one angle greater than 90°: A. Acute; B. Right; C. Obtuse; D. Equilateral.
-4. An exterior angle equals: A. Adjacent interior angle; B. Sum of the two opposite interior angles; C. Half the angle sum; D. Always 90°.
-5. Which set can form a triangle? A. 2, 3, 5; B. 3, 4, 8; C. 4, 5, 6; D. 1, 2, 4.
-6. The hypotenuse is: A. Opposite smallest angle; B. Opposite the right angle; C. Next to every angle; D. Equal to the base.
-7. Hypotenuse for shorter sides 9 cm and 12 cm: A. 13 cm; B. 14 cm; C. 15 cm; D. 21 cm.
-8. A median joins: A. Two midpoints; B. A vertex and midpoint of opposite side; C. Two vertices; D. Centre and a side.
-9. The diameter is: A. Half radius; B. Equal to radius; C. Twice radius; D. Three times radius.
-10. The longest chord is: A. Radius; B. Diameter; C. Arc; D. Tangent.
-11. A line touching a circle at one point is: A. Secant; B. Chord; C. Tangent; D. Diameter.
-12. Angle between tangent and radius at contact: A. 30°; B. 45°; C. 60°; D. 90°.
-13. A perpendicular from centre to a chord: A. Doubles chord; B. Bisects chord; C. Always makes diameter; D. Does not meet chord.
-14. Circumference for radius 7 cm, using 22/7: A. 22 cm; B. 44 cm; C. 77 cm; D. 154 cm.
-15. Two tangents from the same external point are: A. Unequal; B. Equal in length; C. Perpendicular; D. Radii.
+1. The sum of the interior angles of a triangle is:
+   - A. 90°
+   - B. 180°
+   - C. 270°
+   - D. 360°
 
-# Quick revision sheet
+2. Each angle of an equilateral triangle is:
+   - A. 45°
+   - B. 60°
+   - C. 90°
+   - D. 120°
 
-| Triangle fact | Rule |
+3. A triangle with exactly two equal sides is:
+   - A. Scalene
+   - B. Equilateral
+   - C. Isosceles
+   - D. Obtuse
+
+4. A triangle with one angle of 90° is:
+   - A. Acute-angled
+   - B. Right-angled
+   - C. Obtuse-angled
+   - D. Equilateral
+
+5. The exterior angle of a triangle is equal to:
+   - A. The sum of all three interior angles
+   - B. The difference of the two remote interior angles
+   - C. The sum of the two remote interior angles
+   - D. Half of the adjacent interior angle
+
+6. Which group cannot form a triangle?
+   - A. 3, 4, 5
+   - B. 5, 6, 8
+   - C. 2, 3, 7
+   - D. 6, 7, 8
+
+7. In a right-angled triangle, the side opposite the right angle is the:
+   - A. Median
+   - B. Base
+   - C. Hypotenuse
+   - D. Altitude
+
+8. If the shorter sides of a right-angled triangle are 5 cm and 12 cm, its hypotenuse is:
+   - A. 11 cm
+   - B. 12 cm
+   - C. 13 cm
+   - D. 17 cm
+
+9. A median joins a vertex to the:
+   - A. Centre of the circle
+   - B. Midpoint of the opposite side
+   - C. Opposite vertex
+   - D. Nearest angle
+
+10. A line that divides an angle into two equal angles is an:
+    - A. Altitude
+    - B. Median
+    - C. Angle bisector
+    - D. Secant
+
+11. The diameter of a circle is:
+    - A. Equal to its radius
+    - B. Half its radius
+    - C. Twice its radius
+    - D. Four times its radius
+
+12. The longest chord of a circle is the:
+    - A. Radius
+    - B. Diameter
+    - C. Arc
+    - D. Tangent
+
+13. A tangent touches a circle at:
+    - A. No point
+    - B. One point
+    - C. Two points
+    - D. Three points
+
+14. The angle between a radius and a tangent at the point of contact is:
+    - A. 45°
+    - B. 60°
+    - C. 90°
+    - D. 180°
+
+15. The circumference of a circle of radius 7 cm, using π = 22/7, is:
+    - A. 22 cm
+    - B. 44 cm
+    - C. 49 cm
+    - D. 154 cm
+
+---
+
+# Part F – Common mistakes to avoid
+
+1. **Forgetting 180°:** The three interior angles of a triangle always add up to 180°, not 360°.
+2. **Mixing triangle classifications:** Side-based names and angle-based names describe different features. A triangle can have one name from each group.
+3. **Using Pythagoras in every triangle:** It applies only when one angle is 90°.
+4. **Choosing the wrong hypotenuse:** The hypotenuse is always opposite the right angle.
+5. **Accepting impossible side lengths:** The sum of any two sides must be greater than the third.
+6. **Calling every chord a diameter:** Only the chord passing through the centre is a diameter.
+7. **Confusing radius and diameter:** The diameter is twice the radius.
+8. **Confusing tangent and secant:** A tangent touches at one point; a secant crosses at two points.
+9. **Mixing circumference and area:** Circumference is a length; area is measured in square units.
+10. **Forgetting units:** Write cm for lengths and cm² for areas.
+
+## Quick revision sheet
+
+| Topic | Rule or meaning |
 |---|---|
-| Interior angle sum | 180° |
-| Equilateral | 3 equal sides; 60° each |
-| Isosceles | 2 equal sides; opposite angles equal |
-| Exterior angle | Sum of two opposite interior angles |
+| Triangle angle sum | 180° |
+| Equilateral triangle | Three equal sides; each angle 60° |
+| Isosceles triangle | Two equal sides; opposite angles equal |
+| Scalene triangle | Three unequal sides |
+| Exterior angle | Sum of two remote interior angles |
 | Triangle inequality | Sum of any two sides is greater than the third |
-| Pythagoras | \(c^2=a^2+b^2\), right triangle only |
+| Pythagoras | a² + b² = c² for a right triangle |
+| Median | Vertex to midpoint of opposite side |
+| Altitude | Perpendicular from a vertex to the opposite side line |
+| Angle bisector | Divides an angle into two equal angles |
+| Radius | Centre to circle |
+| Diameter | 2 × radius |
+| Chord | Joins two points on a circle |
+| Tangent | Touches circle at one point |
+| Secant | Cuts circle at two points |
+| Circumference | 2πr or πd |
+| Area of a circle | πr² |
 
-| Circle fact | Rule |
-|---|---|
-| Diameter | \(d=2r\) |
-| Radius | \(r=d/2\) |
-| Circumference | \(C=2\pi r=\pi d\) |
-| Area | \(A=\pi r^2\) |
-| Longest chord | Diameter |
-| Perpendicular from centre to chord | Bisects chord |
-| Radius and tangent at contact | 90° |
-| Tangents from same external point | Equal lengths |
+## Final advice
 
-## Common mistakes
+First learn the definitions and the basic rules. Then practise the angle questions, side-length checks and Pythagoras questions. For circles, make sure you can identify each part before attempting numerical questions.
 
-1. Triangle angle sum is 180°, not 360°.
-2. In an isosceles triangle, only the two base angles are necessarily equal.
-3. Use Pythagoras only for a right-angled triangle.
-4. Not every chord is a diameter; a diameter passes through the centre.
-5. A tangent touches once; a secant cuts through at two points.
-6. A sector is bounded by two radii and an arc; a segment by a chord and an arc.
-7. Area uses square units; circumference uses ordinary length units.
-8. Triangle inequality requires the sum to be greater than the third side, not equal to it.
-
-**Self-check:** Before moving on, make sure you can find a missing triangle angle, distinguish a median from an altitude, use Pythagoras, identify a chord and tangent, and solve simple radius and circumference questions.
+Do not memorise a formula without understanding what each letter means. Draw a small labelled figure whenever a question describes a triangle or a circle.
 
 **Next lesson:** Lesson 007 – Trigonometry.
+
+**Separate answer key:** [Open the explained answer key](../answer-keys/006-triangles-and-circles-answer-key.md).
