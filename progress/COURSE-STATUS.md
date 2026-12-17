@@ -87,7 +87,7 @@
 
 ## Immediate next task
 
-Basic Science Lessons 001–012 are drafted, structurally audited and all 12 PDFs are regenerated and published. Data Analysis and Interpretation – Lessons 001–002 are drafted with separate answer keys and original diagrams. Lesson 002 – Reading Text-Based Data PDF is published (32 pages). Lesson 003 – Understanding Tables PDF is published (26 pages). Lesson 004 – Bar Graphs PDF is published (24 pages). Lesson 005 – Line Graphs has been drafted with a separate answer key and twelve original SVG diagrams; its illustrated PDF build has been triggered. Confirm that PDF before starting Lesson 006 – Pie Charts. Manual page-by-page visual inspection of the 12 Basic Science PDFs remains pending. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
+Basic Science Lessons 001–012 are drafted, structurally audited and all 12 PDFs are regenerated and published. Data Analysis and Interpretation – Lessons 001–002 are drafted with separate answer keys and original diagrams. Lesson 002 – Reading Text-Based Data PDF is published (32 pages). Lesson 003 – Understanding Tables PDF is published (26 pages). Lesson 004 – Bar Graphs PDF is published (24 pages). Lesson 005 – Line Graphs has been drafted with a separate answer key and twelve original SVG diagrams; its illustrated PDF is published (23 pages). Proceed to Lesson 006 – Pie Charts.  Manual page-by-page visual inspection of the 12 Basic Science PDFs remains pending. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
 
 ## Completion labels
 
@@ -106,7 +106,7 @@ Do not equate the number of files with the number of completed lessons or with s
 
 - [x] Data Analysis and Interpretation – Lesson 004: Bar Graphs drafted with a separate answer key and twelve original SVG diagrams; illustrated PDF generated and published (24 pages).
 
-- [x] Data Analysis and Interpretation – Lesson 005: Line Graphs drafted with a separate answer key and twelve original SVG diagrams.
+- [x] Data Analysis and Interpretation – Lesson 005: Line Graphs drafted with a separate answer key and twelve original SVG diagrams; illustrated PDF generated and published (23 pages).
 
 ## Illustrated PDF publishing
 
@@ -130,5 +130,6 @@ Do not equate the number of files with the number of completed lessons or with s
 - [x] Basic Science – Chapter 62 – Basic Electricity PDF generated and published (25 pages).
 - [x] Basic Science – Chapter 63 – Levers and Simple Machines PDF generated and published (27 pages).
 - [x] Basic Science – all 12 chapter PDFs regenerated and published after the diagram and lesson-navigation repairs.
+- [x] Data Analysis and Interpretation – Chapter 68 – Line Graphs illustrated PDF generated and published (23 pages).
 - [ ] Page-by-page visual review of all 12 Basic Science PDFs; automated generation, page counts and publication are verified, but manual page-by-page visual inspection remains pending.
 - [ ] Page-by-page visual review of Mathematics, Foundation English and Foundation Reasoning PDFs.

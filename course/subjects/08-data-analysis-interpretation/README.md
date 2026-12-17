@@ -28,7 +28,7 @@ The official notification describes Data Analysis and Interpretation as part of 
 | 002 | [Reading Text-Based Data](lessons/002-reading-text-based-data.md) | [Open PDF](lessons/002-reading-text-based-data.pdf) | Drafted |
 | 003 | [Understanding Tables](lessons/003-understanding-tables.md) | [Open PDF](lessons/003-understanding-tables.pdf) | Drafted |
 | 004 | [Bar Graphs](lessons/004-bar-graphs.md) | [Open PDF](lessons/004-bar-graphs.pdf) | Drafted |
-| 005 | [Line Graphs](lessons/005-line-graphs.md) | Build triggered | Drafted |
+| 005 | [Line Graphs](lessons/005-line-graphs.md) | [Open PDF](lessons/005-line-graphs.pdf) | Drafted |
 | 006 | [Pie Charts](lessons/006-pie-charts.md) | Not generated | Planned |
 | 007 | [Scatter Plots](lessons/007-scatter-plots.md) | Not generated | Planned |
 | 008 | [Statistical Curves and Distributions](lessons/008-statistical-curves-and-distributions.md) | Not generated | Planned |
