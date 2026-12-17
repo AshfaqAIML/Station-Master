@@ -25,7 +25,7 @@
 - [x] Foundation Reasoning Lesson 002 illustrated PDF generated and published (23 pages)
 - [x] Foundation Reasoning – Lesson 003: Identifying Differences drafted with separate answer key
 - [x] Seven original local SVG diagrams added for Foundation Reasoning Lesson 003
-- [x] Foundation Reasoning Lesson 003 illustrated PDF generated and published (22 pages)
+- [x] Foundation Reasoning Lesson 003 illustrated PDF generated and published (21 pages)
 - [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs
 
 ## Subject inventory

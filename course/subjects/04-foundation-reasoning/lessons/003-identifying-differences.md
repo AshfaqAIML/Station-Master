@@ -734,7 +734,7 @@ D. Always choose the last item
 - [Separate answer key with explanations](../answer-keys/003-identifying-differences-answer-key.md)
 - [Foundation Reasoning diagrams and image guide](../images/README.md)
 - [Previous lesson – Recognising Relationships](002-recognising-relationships.md)
-- [Illustrated PDF – 22 pages](003-identifying-differences.pdf)
+- [Illustrated PDF](003-identifying-differences.pdf)
 
 **Editorial status:** Drafted for teaching and answer-key review. The generated PDF will still need a separate page-by-page visual review.
 
