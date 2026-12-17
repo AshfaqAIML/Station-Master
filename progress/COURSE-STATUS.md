@@ -26,7 +26,7 @@
 - [ ] Page-by-page visual review of all Foundation English and Foundation Reasoning PDFs remains pending
 - [x] Subject 05 – Mathematics: Arithmetic and Numerical Ability started
 - [x] Mathematics – Lesson 001: Number System drafted with separate answer key and seven original SVG diagrams
-- [ ] Mathematics – Lesson 001 PDF generation and publication
+- [x] Mathematics – Lesson 001 illustrated PDF generated and published (26 pages)
 - [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs
 
 ## Subject inventory
@@ -111,5 +111,5 @@ Do not equate the number of files with the number of completed lessons.
 - [x] Foundation Reasoning Lesson 003 – Identifying Differences illustrated PDF generated and published (21 pages).
 - [x] Foundation Reasoning Lesson 004 – Basic Number Patterns PDF generated and published (21 pages).
 - [x] Foundation Reasoning Lesson 005 – Simple Logical Thinking PDF generated and published (23 pages).
-- [ ] Mathematics – Arithmetic and Numerical Ability Lesson 001 – Number System PDF generated and published.
+- [x] Mathematics – Arithmetic and Numerical Ability Lesson 001 – Number System PDF generated and published (26 pages).
 - [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs.
