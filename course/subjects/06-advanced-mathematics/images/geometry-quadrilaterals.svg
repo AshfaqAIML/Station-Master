@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540">
+<rect width="1200" height="540" rx="24" fill="#f8fafc"/>
+<text x="600" y="55" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#15243a">Common quadrilaterals</text>
+<g stroke="#2563eb" stroke-width="5" fill="#dbeafe">
+<rect x="95" y="135" width="200" height="110"/>
+<rect x="375" y="125" width="135" height="135"/>
+<path d="M650 125 L780 125 L820 245 L690 245 Z"/>
+<path d="M930 180 L1030 110 L1130 180 L1030 250 Z"/>
+</g>
+<g font-family="Arial" font-size="24" font-weight="700" fill="#1e3a8a" text-anchor="middle">
+<text x="195" y="310">Rectangle</text><text x="442" y="310">Square</text><text x="735" y="310">Parallelogram</text><text x="1030" y="310">Rhombus</text>
+</g>
+<g font-family="Arial" font-size="20" fill="#334155" text-anchor="middle">
+<text x="195" y="355">Opposite sides equal;</text><text x="195" y="385">all angles 90°</text>
+<text x="442" y="355">All sides equal;</text><text x="442" y="385">all angles 90°</text>
+<text x="735" y="355">Opposite sides parallel</text><text x="735" y="385">and equal</text>
+<text x="1030" y="355">All sides equal;</text><text x="1030" y="385">opposite angles equal</text>
+</g>
+<text x="600" y="475" text-anchor="middle" font-family="Arial" font-size="21" fill="#475569">A square is also a special rectangle and a special rhombus.</text>
+</svg>

@@ -40,7 +40,9 @@
 - [x] Advanced Mathematics – Lesson 003: Linear Equations drafted with separate answer key and five original SVG diagrams
 - [x] Advanced Mathematics – Lesson 003 illustrated PDF generated and confirmed on the main branch
 - [x] Advanced Mathematics – Lesson 004: Arithmetic Progression drafted with separate answer key and five original SVG diagrams
-- [ ] Advanced Mathematics – Lesson 004 illustrated PDF build and publication pending
+- [x] Advanced Mathematics – Lesson 004 illustrated PDF generated and confirmed on the main branch
+- [x] Advanced Mathematics – Lesson 005: Basic Geometry drafted with separate answer key and eight original SVG diagrams
+- [ ] Advanced Mathematics – Lesson 005 illustrated PDF build and publication pending
 - [ ] Full coverage and quality review of Advanced Mathematics Lessons 001–010
 - [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs
 
@@ -71,7 +73,7 @@
 
 ### 06-advanced-mathematics – Advanced Mathematics and Applications
 - Lesson pages: 10
-- Content status: 4 drafted; 6 planned
+- Content status: 5 drafted; 5 planned
 
 ### 07-basic-science – Basic Science
 - Lesson pages: 12
@@ -99,12 +101,12 @@
 
 ## Course totals
 
-- Drafted lesson pages: **45 of 110**
-- Planned lesson pages: **65 of 110**
+- Drafted lesson pages: **46 of 110**
+- Planned lesson pages: **64 of 110**
 
 ## Immediate next task
 
-Continue with **Subject 06 – Advanced Mathematics and Applications – Lesson 005: Basic Geometry**. Keep the visual inspection of all eight Mathematics PDFs and the Foundation English/Foundation Reasoning PDFs on the quality checklist.
+Continue with **Subject 06 – Advanced Mathematics and Applications – Lesson 006: Triangles and Circles**. Keep the visual inspection of all eight Mathematics PDFs and the Foundation English/Foundation Reasoning PDFs on the quality checklist.
 
 ## Completion labels
 
@@ -132,5 +134,6 @@ Do not equate the number of files with the number of completed lessons or with s
 - [x] Advanced Mathematics and Applications – Chapter 42 – Introduction to Algebra PDF generated and published.
 - [x] Advanced Mathematics and Applications – Chapter 43 – Algebraic Operations PDF generated and published.
 - [x] Advanced Mathematics and Applications – Chapter 44 – Linear Equations PDF generated and published.
-- [ ] Advanced Mathematics and Applications – Chapter 45 – Arithmetic Progression PDF build and publication pending.
+- [x] Advanced Mathematics and Applications – Chapter 45 – Arithmetic Progression PDF generated and published.
+- [ ] Advanced Mathematics and Applications – Chapter 46 – Basic Geometry PDF build and publication pending.
 - [ ] Page-by-page visual review of Mathematics, Foundation English and Foundation Reasoning PDFs.

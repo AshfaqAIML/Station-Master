@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+<rect width="1200" height="520" rx="24" fill="#f8fafc"/>
+<text x="600" y="55" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#15243a">Polygons are closed shapes with straight sides</text>
+<g stroke="#2563eb" stroke-width="5" fill="#dbeafe">
+<path d="M120 240 L200 120 L280 240 Z"/>
+<rect x="375" y="145" width="150" height="120"/>
+<path d="M685 130 L800 170 L800 290 L685 330 L570 290 L570 170 Z"/>
+<path d="M945 150 L1025 150 L1085 220 L1055 305 L915 305 L885 220 Z"/>
+</g>
+<g font-family="Arial" font-size="24" font-weight="700" fill="#1e3a8a" text-anchor="middle">
+<text x="200" y="380">Triangle</text><text x="450" y="380">Quadrilateral</text><text x="685" y="380">Hexagon</text><text x="985" y="380">Pentagon</text>
+</g>
+<text x="600" y="455" text-anchor="middle" font-family="Arial" font-size="23" fill="#334155">A polygon is closed and is made only from straight line segments.</text>
+</svg>

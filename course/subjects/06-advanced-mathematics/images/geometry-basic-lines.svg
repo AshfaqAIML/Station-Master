@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="450" viewBox="0 0 1200 450">
+<rect width="1200" height="450" rx="24" fill="#f8fafc"/>
+<text x="600" y="55" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#15243a">Point, line, line segment and ray</text>
+<g stroke="#2563eb" stroke-width="7" stroke-linecap="round" fill="none">
+<circle cx="150" cy="205" r="9" fill="#2563eb" stroke="none"/>
+<path d="M370 205 H550 M390 187 L370 205 L390 223 M530 187 L550 205 L530 223"/>
+<path d="M690 205 H850 M690 187 V223 M850 187 V223"/>
+<path d="M960 205 H1110 M1090 187 L1110 205 L1090 223 M960 187 V223"/>
+</g>
+<g font-family="Arial" font-size="25" font-weight="700" fill="#1e3a8a" text-anchor="middle">
+<text x="150" y="265">A</text><text x="460" y="265">Line AB</text><text x="770" y="265">Segment CD</text><text x="1035" y="265">Ray EF</text></g>
+<g font-family="Arial" font-size="21" fill="#334155" text-anchor="middle">
+<text x="150" y="325">Exact position</text><text x="460" y="325">Extends both ways</text><text x="770" y="325">Two endpoints</text><text x="1035" y="325">One endpoint</text>
+</g>
+</svg>

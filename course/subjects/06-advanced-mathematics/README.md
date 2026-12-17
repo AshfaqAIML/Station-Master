@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Core CBT Subject  
 **Lesson pages:** 10  
-**Current content status:** 4 drafted; 6 planned.
+**Current content status:** 5 drafted; 5 planned.
 
 ## About this subject
 
@@ -29,8 +29,8 @@ Cover the Mathematics topics that build on the arithmetic foundations, including
 | 001 | [Introduction to Algebra](lessons/001-introduction-to-algebra.md) | [Open PDF](lessons/001-introduction-to-algebra.pdf) | Drafted |
 | 002 | [Algebraic Operations](lessons/002-algebraic-operations.md) | [Open PDF](lessons/002-algebraic-operations.pdf) | Drafted |
 | 003 | [Linear Equations](lessons/003-linear-equations.md) | [Open PDF](lessons/003-linear-equations.pdf) | Drafted |
-| 004 | [Arithmetic Progression](lessons/004-arithmetic-progression.md) | Build pending | Drafted |
-| 005 | [Basic Geometry](lessons/005-basic-geometry.md) | Not generated | Planned |
+| 004 | [Arithmetic Progression](lessons/004-arithmetic-progression.md) | [Open PDF](lessons/004-arithmetic-progression.pdf) | Drafted |
+| 005 | [Basic Geometry](lessons/005-basic-geometry.md) | Build pending | Drafted |
 | 006 | [Triangles and Circles](lessons/006-triangles-and-circles.md) | Not generated | Planned |
 | 007 | [Trigonometry](lessons/007-trigonometry.md) | Not generated | Planned |
 | 008 | [Mensuration](lessons/008-mensuration.md) | Not generated | Planned |
@@ -39,7 +39,7 @@ Cover the Mathematics topics that build on the arithmetic foundations, including
 
 ## Latest lesson
 
-Lesson 004 – Arithmetic Progression explains sequences, first terms, common differences, positive, negative and zero differences, inserting arithmetic means, the nth-term formula, finding a term's position, and the sum of the first n terms. It includes 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and five original SVG diagrams.
+Lesson 005 – Basic Geometry explains points, lines, line segments, rays, planes, angle types, complementary and supplementary angles, adjacent and vertically opposite angles, parallel and perpendicular lines, polygons, polygon angle sums and common quadrilaterals. It includes 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and eight original SVG diagrams.
 
 ## Syllabus note
 

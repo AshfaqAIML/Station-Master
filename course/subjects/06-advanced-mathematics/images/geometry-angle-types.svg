@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="450" viewBox="0 0 1200 450">
+<rect width="1200" height="450" rx="24" fill="#f8fafc"/>
+<text x="600" y="55" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#15243a">Types of angles</text>
+<g stroke="#2563eb" stroke-width="8" stroke-linecap="round" fill="none">
+<path d="M140 300 H260 M140 300 L220 225"/>
+<path d="M390 300 H510 M390 300 V180"/>
+<path d="M640 300 H760 M640 300 L605 185"/>
+<path d="M890 300 H1010 M890 300 L785 235"/>
+</g>
+<g font-family="Arial" font-size="25" font-weight="700" text-anchor="middle" fill="#1e3a8a">
+<text x="200" y="360">Acute</text><text x="450" y="360">Right</text><text x="700" y="360">Obtuse</text><text x="950" y="360">Reflex</text>
+</g>
+<g font-family="Arial" font-size="22" text-anchor="middle" fill="#334155">
+<text x="200" y="395">less than 90°</text><text x="450" y="395">90°</text><text x="700" y="395">between 90° and 180°</text><text x="950" y="395">more than 180°</text>
+</g>
+</svg>
