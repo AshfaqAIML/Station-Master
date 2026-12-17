@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440">
+<rect width="1200" height="440" rx="24" fill="#f8fafc"/>
+<text x="600" y="55" text-anchor="middle" font-family="Arial" font-size="30" font-weight="700" fill="#15243a">How a discount changes the price</text>
+<rect x="90" y="130" width="300" height="175" rx="20" fill="#e0e7ff" stroke="#4f46e5" stroke-width="3"/>
+<text x="240" y="188" text-anchor="middle" font-family="Arial" font-size="26" font-weight="700" fill="#312e81">Marked price</text>
+<text x="240" y="245" text-anchor="middle" font-family="Arial" font-size="38" font-weight="700" fill="#312e81">₹2,000</text>
+<path d="M420 215 H515" stroke="#475569" stroke-width="6"/><path d="M500 198 L520 215 L500 232" fill="none" stroke="#475569" stroke-width="6"/>
+<rect x="535" y="130" width="250" height="175" rx="20" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+<text x="660" y="188" text-anchor="middle" font-family="Arial" font-size="26" font-weight="700" fill="#78350f">Discount</text>
+<text x="660" y="245" text-anchor="middle" font-family="Arial" font-size="38" font-weight="700" fill="#78350f">₹300</text>
+<path d="M815 215 H895" stroke="#475569" stroke-width="6"/><path d="M880 198 L900 215 L880 232" fill="none" stroke="#475569" stroke-width="6"/>
+<rect x="915" y="130" width="210" height="175" rx="20" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+<text x="1020" y="188" text-anchor="middle" font-family="Arial" font-size="26" font-weight="700" fill="#14532d">Selling price</text>
+<text x="1020" y="245" text-anchor="middle" font-family="Arial" font-size="38" font-weight="700" fill="#14532d">₹1,700</text>
+<text x="600" y="362" text-anchor="middle" font-family="Arial" font-size="24" fill="#334155">Discount = MP − SP = ₹2,000 − ₹1,700 = ₹300</text>
+<text x="600" y="400" text-anchor="middle" font-family="Arial" font-size="22" fill="#334155">Discount % = ₹300 ÷ ₹2,000 × 100 = 15%</text>
+</svg>

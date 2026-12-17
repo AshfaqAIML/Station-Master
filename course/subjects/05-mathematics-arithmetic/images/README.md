@@ -1,6 +1,8 @@
-# Number System – Lesson Illustrations
+# Mathematics – Arithmetic and Numerical Ability: Original Diagrams
 
-These original SVG diagrams support Lesson 001. They are stored locally so they remain available with the lesson and stay sharp when enlarged.
+These original SVG diagrams are stored locally in this folder. They are used by the corresponding lesson pages and remain sharp when enlarged.
+
+## Number System – Lesson 001
 
 | Image | Used in | What it explains |
 |---|---|---|
@@ -12,26 +14,16 @@ These original SVG diagrams support Lesson 001. They are stored locally so they 
 | [Remainder division](./number-system-remainder-division.svg) | Lesson 001 | Shows how a quotient and remainder describe a division. |
 | [Rational and irrational numbers](./number-system-rational-irrational.svg) | Lesson 001 | Compares fractions and terminating/repeating decimals with irrational numbers. |
 
-The diagrams support the written explanations; they do not replace them.
-
-
-## Ratio and Proportion – Lesson 003 illustrations
-
-These original SVG diagrams support Chapter 36. They are stored locally so they remain available with the lesson and stay sharp when enlarged.
+## Ratio and Proportion – Lesson 003
 
 | Image | Used in | What it explains |
 |---|---|---|
-| [Ratio bar 2 to 3](./ratio-bar-2-3.svg) | Chapter 36 | Shows a ratio as two red parts compared with three blue parts. |
+| [Ratio bar 2 to 3](./ratio-bar-2-3.svg) | Chapter 36 | Shows a ratio as two parts compared with three parts. |
 | [Equivalent ratios](./ratio-equivalent-ratios.svg) | Chapter 36 | Shows how multiplying both terms by the same number keeps a ratio equivalent. |
 | [Direct proportion](./direct-proportion-table.svg) | Chapter 36 | Shows how cost changes with the number of items at a fixed unit price. |
 | [Inverse proportion](./inverse-proportion-workers-days.svg) | Chapter 36 | Shows workers and days for the same fixed amount of work. |
 
-The diagrams support the written explanations; they do not replace them.
-
-
-## Average – Lesson 004 illustrations
-
-These original SVG diagrams support Chapter 37. They are stored locally so they remain available with the lesson and stay sharp when enlarged.
+## Average – Lesson 004
 
 | Image | Used in | What it explains |
 |---|---|---|
@@ -40,12 +32,7 @@ These original SVG diagrams support Chapter 37. They are stored locally so they 
 | [Combined groups](./average-combined-groups.svg) | Chapter 37 | Shows why group totals and group sizes are needed for a combined average. |
 | [Adding a value](./average-change-example.svg) | Chapter 37 | Shows that both the total and the count change when a new value is added. |
 
-The diagrams support the written explanations; they do not replace them.
-
-
-## Percentage – Lesson 005 illustrations
-
-These original SVG diagrams support Chapter 38. They are stored locally so they remain available with the lesson and stay sharp when enlarged.
+## Percentage – Lesson 005
 
 | Image | Used in | What it explains |
 |---|---|---|
@@ -54,4 +41,13 @@ These original SVG diagrams support Chapter 38. They are stored locally so they 
 | [Increase and decrease](./percentage-increase-decrease.svg) | Chapter 38 | Compares a 20% increase and decrease from the same starting value. |
 | [Successive changes](./percentage-successive-changes.svg) | Chapter 38 | Shows how two percentage changes are applied one after another. |
 
-The diagrams support the written explanations; they do not replace them.
+## Profit, Loss and Discount – Lesson 006
+
+| Image | Used in | What it explains |
+|---|---|---|
+| [Buying and selling flow](./profit-loss-cost-selling-flow.svg) | Chapter 39 | Shows the movement from buying an item to comparing cost price and selling price. |
+| [Profit and loss comparison](./profit-loss-comparison.svg) | Chapter 39 | Compares cost price and selling price and shows how profit/loss percentage is calculated. |
+| [Marked price and discount](./discount-marked-price.svg) | Chapter 39 | Shows how marked price, discount and selling price are connected. |
+| [Successive discounts](./successive-discounts.svg) | Chapter 39 | Shows why the second discount is taken from the reduced price. |
+
+These diagrams support the written explanations; they do not replace them.

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="450" viewBox="0 0 1200 450">
+<rect width="1200" height="450" rx="24" fill="#f8fafc"/>
+<text x="600" y="55" text-anchor="middle" font-family="Arial" font-size="30" font-weight="700" fill="#15243a">Successive discounts are applied one by one</text>
+<rect x="65" y="145" width="245" height="150" rx="18" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<text x="187" y="195" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#1e3a8a">Marked price</text>
+<text x="187" y="245" text-anchor="middle" font-family="Arial" font-size="34" font-weight="700" fill="#1e3a8a">₹1,000</text>
+<path d="M320 220 H380" stroke="#475569" stroke-width="5"/><path d="M365 205 L383 220 L365 235" fill="none" stroke="#475569" stroke-width="5"/>
+<rect x="400" y="145" width="235" height="150" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+<text x="517" y="195" text-anchor="middle" font-family="Arial" font-size="23" font-weight="700" fill="#78350f">After 20% off</text>
+<text x="517" y="245" text-anchor="middle" font-family="Arial" font-size="34" font-weight="700" fill="#78350f">₹800</text>
+<path d="M645 220 H700" stroke="#475569" stroke-width="5"/><path d="M685 205 L703 220 L685 235" fill="none" stroke="#475569" stroke-width="5"/>
+<rect x="720" y="145" width="210" height="150" rx="18" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/>
+<text x="825" y="195" text-anchor="middle" font-family="Arial" font-size="23" font-weight="700" fill="#4c1d95">Then 10% off</text>
+<text x="825" y="245" text-anchor="middle" font-family="Arial" font-size="34" font-weight="700" fill="#4c1d95">₹720</text>
+<path d="M940 220 H985" stroke="#475569" stroke-width="5"/><path d="M970 205 L988 220 L970 235" fill="none" stroke="#475569" stroke-width="5"/>
+<rect x="1005" y="145" width="145" height="150" rx="18" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+<text x="1077" y="195" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700" fill="#14532d">Final price</text>
+<text x="1077" y="245" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#14532d">₹720</text>
+<text x="600" y="362" text-anchor="middle" font-family="Arial" font-size="25" fill="#334155">Total reduction = ₹1,000 − ₹720 = ₹280</text>
+<text x="600" y="405" text-anchor="middle" font-family="Arial" font-size="23" font-weight="700" fill="#334155">Equivalent discount = 28%, not 30%</text>
+</svg>
