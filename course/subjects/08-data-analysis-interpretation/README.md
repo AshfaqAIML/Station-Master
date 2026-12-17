@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Core CBT Subject  
 **Lesson pages:** 13  
-**Current content status:** 2 drafted; 11 planned.
+**Current content status:** 3 drafted; 10 planned.
 
 ## About this subject
 
@@ -25,7 +25,8 @@ The official notification describes Data Analysis and Interpretation as part of 
 | No. | Lesson / chapter | PDF | Status |
 |---:|---|---|---|
 | 001 | [Introduction to Data](lessons/001-introduction-to-data.md) | [Open PDF](lessons/001-introduction-to-data.pdf) | Drafted |
-| 002 | [Reading Text-Based Data](lessons/002-reading-text-based-data.md) | Build triggered | Drafted |
+| 002 | [Reading Text-Based Data](lessons/002-reading-text-based-data.md) | [Open PDF](lessons/002-reading-text-based-data.pdf) | Drafted |
+| 003 | [Understanding Tables](lessons/003-understanding-tables.md) | Build triggered | Drafted |
 | 003 | [Understanding Tables](lessons/003-understanding-tables.md) | Not generated | Planned |
 | 004 | [Bar Graphs](lessons/004-bar-graphs.md) | Not generated | Planned |
 | 005 | [Line Graphs](lessons/005-line-graphs.md) | Not generated | Planned |
@@ -43,6 +44,8 @@ The official notification describes Data Analysis and Interpretation as part of 
 - [View the subject's original diagrams](./images/README.md)
 
 ## Latest lesson
+
+Lesson 003 – Understanding Tables teaches table anatomy, row and column headings, cell lookup, units, periods, grouped headings, totals, subtotals, comparisons, averages, ratios, percentages, missing values, timetables and cross-checking. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate answer key and ten original SVG diagrams.
 
 Lesson 002 – Reading Text-Based Data teaches skimming and scanning, locating explicit facts, following chronology, comparing values, interpreting conditions and exceptions, extracting totals, averages and percentages, calculating elapsed time, distinguishing sources and drawing supported inferences. It includes 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and eleven original SVG diagrams.
 
