@@ -25,28 +25,17 @@
 - [x] Foundation Reasoning Lesson 005 – Simple Logical Thinking PDF generated and published (23 pages)
 - [ ] Page-by-page visual review of all Foundation English and Foundation Reasoning PDFs remains pending
 - [x] Subject 05 – Mathematics: Arithmetic and Numerical Ability created
-- [x] Mathematics – Lesson 001: Number System drafted with separate answer key and seven original SVG diagrams
-- [x] Mathematics – Lesson 001 illustrated PDF generated and published (26 pages)
-- [x] Mathematics – Lesson 002: LCM and HCF drafted with separate worked answer key
-- [x] Mathematics – Lesson 003: Ratio and Proportion drafted with separate worked answer key
-- [x] Mathematics – Lesson 004: Average drafted with separate worked answer key
-- [x] Mathematics – Lesson 005: Percentage drafted with separate worked answer key
-- [x] Mathematics – Lesson 006: Profit, Loss and Discount drafted with separate worked answer key and four original SVG diagrams
-- [x] Mathematics – Lesson 007: Time, Speed and Distance drafted with separate worked answer key and four original SVG diagrams
-- [x] Mathematics – Lesson 008: Power and Work drafted with separate worked answer key and four original SVG diagrams
-- [x] Mathematics – Lesson 002 illustrated PDF generated and published
-- [x] Mathematics – Lesson 003 illustrated PDF generated and published
-- [x] Mathematics – Lesson 004 illustrated PDF generated and published
-- [x] Mathematics – Lesson 005 illustrated PDF generated and published
-- [x] Mathematics – Lesson 006 illustrated PDF generated and published
-- [x] Mathematics – Lesson 007 illustrated PDF generated and published
-- [x] Mathematics – Lesson 008 illustrated PDF generated and published
+- [x] Mathematics – Lessons 001–008: all eight chapter pages drafted with separate answer keys
+- [x] Mathematics – Lessons 001–008: all eight illustrated PDFs generated and present on the main branch
 - [x] Initial answer-key arithmetic review for Chapters 34–41 completed; no numerical discrepancy identified in this pass
-- [x] Chapter 36 inverse-proportion formula explanation clarified
 - [x] CEN 08/2026 syllabus crosswalk added; remaining topics mapped to Subjects 06–08
 - [ ] Page-by-page visual inspection of all eight Mathematics PDFs
 - [ ] Full explanations, diagrams, examples and chapter structure review for Chapters 34–41
 - [ ] Broader CEN syllabus coverage through Subjects 06–08
+- [x] Subject 06 – Advanced Mathematics and Applications created
+- [x] Advanced Mathematics – Lesson 001: Introduction to Algebra drafted with a separate answer key and four original SVG diagrams
+- [ ] Advanced Mathematics – Lesson 001 illustrated PDF build and publication pending
+- [ ] Full coverage and quality review of Advanced Mathematics Lessons 001–010
 - [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs
 
 ## Subject inventory
@@ -76,7 +65,7 @@
 
 ### 06-advanced-mathematics – Advanced Mathematics and Applications
 - Lesson pages: 10
-- Content status: 0 drafted; 10 planned
+- Content status: 1 drafted; 9 planned
 
 ### 07-basic-science – Basic Science
 - Lesson pages: 12
@@ -104,22 +93,22 @@
 
 ## Course totals
 
-- Drafted lesson pages: **41 of 110**
-- Planned lesson pages: **69 of 110**
+- Drafted lesson pages: **42 of 110**
+- Planned lesson pages: **68 of 110**
 
 ## Immediate next task
 
-Continue with **Subject 06 – Advanced Mathematics and Applications – Lesson 001: Introduction to Algebra**. Keep the visual inspection of all eight Mathematics PDFs and the Foundation English/Foundation Reasoning PDFs on the quality checklist.
+Continue with **Subject 06 – Advanced Mathematics and Applications – Lesson 002: Algebraic Operations**. Keep the visual inspection of all eight Mathematics PDFs and the Foundation English/Foundation Reasoning PDFs on the quality checklist.
 
 ## Completion labels
 
 - **Planned:** The page exists as a lesson outline; full teaching content is not written.
 - **Drafted:** Full lesson content exists but needs review.
-- **Reviewed:** Teaching explanations and structure have been checked.
-- **Verified:** Calculations, answer keys and sources have been checked as applicable.
+- **Reviewed:** Teaching explanations, examples, diagrams and structure have been checked.
+- **Verified:** Calculations, answer keys, syllabus alignment and visuals have been checked as applicable.
 - **Published:** The content is confirmed in the remote GitHub branch.
 
-Do not equate the number of files with the number of completed lessons.
+Do not equate the number of files with the number of completed lessons or with syllabus verification.
 
 ## Illustrated PDF publishing
 
@@ -129,16 +118,10 @@ Do not equate the number of files with the number of completed lessons.
 - [x] Foundation English Lessons 001–006 illustrated PDFs generated and published (24, 27, 23, 22, 23 and 23 pages).
 - [x] Complete Foundation English reader generated and published (142 pages).
 - [x] Foundation Reasoning Lesson 001 – Understanding Patterns illustrated PDF generated and published (21 pages).
-- [x] Foundation Reasoning Lesson 002 – Recognising Relationships illustrated PDF generated and published (23 pages).
-- [x] Foundation Reasoning Lesson 003 – Identifying Differences illustrated PDF generated and published (21 pages).
+- [x] Foundation Reasoning Lesson 002 – Recognising Relationships PDF generated and published (23 pages).
+- [x] Foundation Reasoning Lesson 003 – Identifying Differences PDF generated and published (21 pages).
 - [x] Foundation Reasoning Lesson 004 – Basic Number Patterns PDF generated and published (21 pages).
-- [x] Foundation Reasoning Lesson 005 – Simple Logical Thinking PDF generated and published (23 pages).
-- [x] Mathematics – Arithmetic and Numerical Ability Lesson 001 – Number System PDF generated and published (26 pages).
-- [x] Mathematics – Arithmetic and Numerical Ability Lesson 002 – LCM and HCF PDF generated and published.
-- [x] Mathematics – Arithmetic and Numerical Ability Lesson 003 – Ratio and Proportion PDF generated and published.
-- [x] Mathematics – Arithmetic and Numerical Ability Lesson 004 – Average PDF generated and published.
-- [x] Mathematics – Arithmetic and Numerical Ability Lesson 005 – Percentage PDF generated and published.
-- [x] Mathematics – Arithmetic and Numerical Ability Lesson 006 – Profit, Loss and Discount PDF generated and published.
-- [x] Mathematics – Arithmetic and Numerical Ability Lesson 007 – Time, Speed and Distance PDF generated and published.
-- [x] Mathematics – Arithmetic and Numerical Ability Lesson 008 – Power and Work PDF generated and published.
+- [x] Foundation Reasoning Lesson 005 – Simple Logical Thinking PDF generated and published.
+- [x] Mathematics – Arithmetic and Numerical Ability Chapters 34–41 illustrated PDFs generated and published.
+- [ ] Advanced Mathematics and Applications – Chapter 42 – Introduction to Algebra PDF build and publication pending.
 - [ ] Page-by-page visual review of Mathematics, Foundation English and Foundation Reasoning PDFs.
