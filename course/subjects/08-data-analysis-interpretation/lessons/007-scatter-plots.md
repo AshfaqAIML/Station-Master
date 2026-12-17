@@ -563,7 +563,7 @@ Answer all questions:
 9. Does the data suggest a positive association?
 10. Can we conclude from this table alone that study hours cause a higher score? Explain briefly.
 
-## 20. Chapter-end test – Multiple-choice questions
+## Chapter-end test – Multiple-choice questions
 
 Choose one correct answer for each question.
 
@@ -657,7 +657,7 @@ B. An extrapolation
 C. A vertical axis  
 D. A percentage
 
-## 21. Chapter summary
+## 20. Chapter summary
 
 - A scatter plot displays paired numerical observations as individual points.
 - Each point is written as (x, y): x first, y second.
@@ -670,7 +670,7 @@ D. A percentage
 - Interpolation estimates within the observed range; extrapolation estimates beyond it.
 - A scatter plot can suggest association but cannot by itself establish cause and effect.
 
-## 22. Answer key and publication note
+## 21. Answer key and publication note
 
 The separate answer key contains explanations for Practice Set A, worked calculations for Practice Set B, and the checked answers to all 15 multiple-choice questions.
 
