@@ -52,4 +52,11 @@ This folder contains original SVG diagrams used in the lesson pages. SVG files r
 - [Perpendicular from centre to chord](./circle-chord-property.svg)
 - [Tangent and radius](./circle-tangent.svg)
 
+## Trigonometry – Lesson 007
+- [Sides of a right-angled triangle](./trig-right-triangle-sides.svg)
+- [SOH–CAH–TOA memory guide](./trig-sohcahtoa.svg)
+- [Standard trigonometric values](./trig-standard-values.svg)
+- [Complementary angles](./trig-complementary-angles.svg)
+- [Angle of elevation](./trig-angle-of-elevation.svg)
+
 These diagrams support the written explanations; they do not replace them.
