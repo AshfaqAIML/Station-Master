@@ -27,14 +27,14 @@ Develop elementary pattern recognition and logical thinking before the formal re
 | No. | Lesson / chapter | PDF | Status |
 |---:|---|---|---|
 | 001 | [Understanding Patterns](lessons/001-understanding-patterns.md) | [PDF – 21 pages](lessons/001-understanding-patterns.pdf) | Drafted |
-| 002 | [Recognising Relationships](lessons/002-recognising-relationships.md) | PDF build pending | Drafted |
+| 002 | [Recognising Relationships](lessons/002-recognising-relationships.md) | [PDF – 23 pages](lessons/002-recognising-relationships.pdf) | Drafted |
 | 003 | [Identifying Differences](lessons/003-identifying-differences.md) | Not generated | Planned |
 | 004 | [Basic Number Patterns](lessons/004-basic-number-patterns.md) | Not generated | Planned |
 | 005 | [Simple Logical Thinking](lessons/005-simple-logical-thinking.md) | Not generated | Planned |
 
 ## Latest lesson
 
-Lesson 002 teaches how to find a connection between two things. It covers object and use, person and workplace, part and whole, member and group, similar and opposite meanings, cause and result, order, and basic analogy questions. A separate answer key is provided.
+Lesson 002 teaches how to find a connection between two things. It covers object and use, person and workplace, part and whole, member and group, similar and opposite meanings, cause and result, order, and basic analogy questions. A separate answer key is provided. Its illustrated PDF is 23 pages long.
 
 ## Completion rule
 

@@ -21,8 +21,8 @@
 - [x] Five original local SVG diagrams added for Foundation Reasoning Lesson 001
 - [x] Foundation Reasoning Lesson 001 illustrated PDF generated and published (21 pages)
 - [x] Foundation Reasoning – Lesson 002: Recognising Relationships drafted with separate answer key
-- [x] Six original local SVG diagrams added for Foundation Reasoning Lesson 002
-- [ ] Foundation Reasoning Lesson 002 illustrated PDF – build pending
+- [x] Seven original local SVG diagrams added for Foundation Reasoning Lesson 002
+- [x] Foundation Reasoning Lesson 002 illustrated PDF generated and published (23 pages)
 - [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs
 
 ## Subject inventory
@@ -98,5 +98,6 @@ Do not equate the number of files with the number of completed lessons.
 - [x] Foundation English Lessons 001–006 illustrated PDFs generated and published (24, 27, 23, 22, 23 and 23 pages).
 - [x] Complete Foundation English reader generated and published (142 pages).
 - [x] Foundation Reasoning Lesson 001 – Understanding Patterns illustrated PDF generated and published (21 pages).
-- [ ] Foundation Reasoning Lesson 002 – Recognising Relationships PDF build pending.
+- [x] Foundation Reasoning Lesson 002 – Recognising Relationships illustrated PDF generated and published (23 pages).
+- [x] Foundation Reasoning Lesson 002 – Recognising Relationships PDF generated and published (23 pages).
 - [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs.

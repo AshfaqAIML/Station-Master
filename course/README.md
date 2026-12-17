@@ -18,7 +18,7 @@ The course contains a course home, a subject index, numbered subject folders, le
 - **244-page combined Foundation Science reader PDF published**
 - **Foundation English Lessons 001–006 drafted, each with a separate answer key and an illustrated PDF**
 - **142-page combined Foundation English reader PDF published**
-- **Foundation Reasoning Lessons 001–002 drafted, each with a separate answer key; Lesson 001 has a 21-page illustrated PDF and Lesson 002 PDF build is pending**
+- **Foundation Reasoning Lessons 001–002 drafted, each with a separate answer key; Lesson 001 has a 21-page illustrated PDF and Lesson 002 has a 23-page illustrated PDF published**
 - **80 lesson pages remain planned across the course**
 - Illustrated Markdown chapters with locally stored diagrams and a matching PDF for each full chapter
 - Separate question-bank, mock-exam and revision areas
@@ -39,7 +39,7 @@ The lesson count follows the actual course plan. Chapter Markdown files are the 
 | 08 | [Data Analysis and Interpretation](./subjects/08-data-analysis-interpretation/README.md) | 13 | Core CBT Subject |
 | 09 | [Logical Reasoning](./subjects/09-logical-reasoning/README.md) | 9 | Core CBT Subject |
 | 10 | [English Reading Comprehension](./subjects/10-reading-comprehension/README.md) | 8 | Core CBT Subject |
-| 11 | [Mental Reasoning](./subjects/11-mental-reasoning/README.md) | 5 | Foundation |
+| 11 | [Mental Reasoning](./subjects/11-mental-reasoning/README.md) | 5 | Core CBT Subject |
 | 12 | [Computer Based Aptitude Test (CBAT) Preparation](./subjects/12-cbat-preparation/README.md) | 12 | Separate Aptitude Stage |
 
 Open the [complete subject index](./subjects/README.md) to browse every subject.
