@@ -679,7 +679,7 @@ Answer all questions:
 9. What percentage selected Categories B and D together?
 10. If the same percentage distribution is applied to a new survey of 500 people, how many people would be in Category A?
 
-## 15. Chapter-end test – Multiple-choice questions
+## Chapter-end test – Multiple-choice questions
 
 Choose one correct answer for each question.
 
@@ -773,7 +773,7 @@ B. Categories containing negative values
 C. Mutually exclusive survey responses  
 D. A budget divided into spending categories
 
-## 16. Chapter summary
+## 15. Chapter summary
 
 - A pie chart divides one complete circle into sectors.
 - The complete circle represents 360° and 100% of the total.
@@ -786,7 +786,7 @@ D. A budget divided into spending categories
 - Equal sector angles mean equal proportions, not necessarily equal counts when totals differ.
 - A pie chart is suitable for showing parts of one complete total, not every kind of dataset.
 
-## 17. Answer key and publication note
+## 16. Answer key and publication note
 
 The separate answer key contains explanations for Practice Set A, worked calculations for Practice Set B, and the checked answers to all 15 multiple-choice questions.
 
