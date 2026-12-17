@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="t d">
+<title id="t">Work, force and displacement</title><desc id="d">The triangle helps rearrange work equals force multiplied by displacement.</desc>
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="40" y="48" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#17324d">Work, force and displacement</text>
+
+<path d="M480 105 L290 320 H670 Z" fill="#e8f2fb" stroke="#3976a8" stroke-width="5"/><path d="M385 213 H575" stroke="#3976a8" stroke-width="4"/>
+<text x="480" y="195" font-family="Arial,sans-serif" fill="#17324d" font-size="44" font-weight="700" text-anchor="middle">W</text><text x="390" y="280" font-family="Arial,sans-serif" fill="#17324d" font-size="42" font-weight="700" text-anchor="middle">F</text><text x="570" y="280" font-family="Arial,sans-serif" fill="#17324d" font-size="42" font-weight="700" text-anchor="middle">s</text>
+<text x="480" y="375" font-family="Arial,sans-serif" fill="#17324d" font-size="22" text-anchor="middle">W = F × s   |   F = W ÷ s   |   s = W ÷ F</text>
+</svg>

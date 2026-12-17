@@ -78,4 +78,18 @@ This folder contains original SVG diagrams used in the Basic Science lessons. SV
 - [Streamlined shapes and fluid drag](./streamlined-shape-and-drag.svg)
 - [Applied force and friction force graph](./friction-force-graph.svg)
 
+## Work and Power – Lesson 007
+
+- [Force and displacement in work](./work-force-displacement.svg)
+- [Work formula triangle](./work-formula-triangle.svg)
+- [Positive, negative and zero work](./positive-negative-zero-work.svg)
+- [Angle between force and displacement](./work-angle-between-force-and-displacement.svg)
+- [Work done against gravity](./work-against-gravity.svg)
+- [Everyday and railway examples of work](./work-everyday-examples.svg)
+- [Power as work divided by time](./power-work-time.svg)
+- [Comparing power at different rates](./comparing-power-rates.svg)
+- [Power of a moving train](./power-force-speed-train.svg)
+- [Watt, kilowatt and horsepower](./power-unit-conversion.svg)
+- [Force–displacement graph and work](./force-displacement-work-graph.svg)
+
 These diagrams support the written explanations; they do not replace them.

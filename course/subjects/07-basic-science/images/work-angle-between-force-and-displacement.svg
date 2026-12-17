@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="t d">
+<title id="t">Angle between force and displacement</title><desc id="d">The angle theta is measured between the force direction and displacement direction.</desc>
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="40" y="48" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#17324d">Angle between force and displacement</text>
+
+<circle cx="420" cy="255" r="7" fill="#17324d"/><path d="M420 255 H790" stroke="#3976a8" stroke-width="7"/><path d="M760 235 L790 255 L760 275" fill="none" stroke="#3976a8" stroke-width="7"/>
+<path d="M420 255 L680 95" stroke="#1f8a70" stroke-width="7"/><path d="M648 96 L680 95 L669 125" fill="none" stroke="#1f8a70" stroke-width="7"/>
+<path d="M515 255 A95 95 0 0 0 500 203" fill="none" stroke="#c2410c" stroke-width="5"/>
+<text x="610" y="300" font-family="Arial,sans-serif" fill="#17324d" font-size="21" text-anchor="middle">Displacement (s)</text><text x="700" y="90" font-family="Arial,sans-serif" fill="#17324d" font-size="21" fill="#1f8a70">Force (F)</text><text x="525" y="225" font-family="Arial,sans-serif" fill="#17324d" font-size="26" font-weight="700">θ</text>
+<text x="480" y="380" font-family="Arial,sans-serif" fill="#17324d" font-size="23" text-anchor="middle">W = F × s × cos θ</text>
+</svg>

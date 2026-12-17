@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="t d">
+<title id="t">Same work, different power</title><desc id="d">Doing the same work in less time means a greater power.</desc>
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="40" y="48" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#17324d">Same work, different power</text>
+
+<rect x="100" y="135" width="300" height="150" rx="18" fill="#dbeafe" stroke="#3976a8" stroke-width="3"/><rect x="560" y="135" width="300" height="150" rx="18" fill="#dcfce7" stroke="#1f8a70" stroke-width="3"/>
+<text x="250" y="185" font-family="Arial,sans-serif" fill="#17324d" font-size="25" font-weight="700" text-anchor="middle">Motor A</text><text x="250" y="225" font-family="Arial,sans-serif" fill="#17324d" font-size="21" text-anchor="middle">1,000 J in 10 s</text><text x="250" y="260" font-family="Arial,sans-serif" fill="#17324d" font-size="22" text-anchor="middle">100 W</text>
+<text x="710" y="185" font-family="Arial,sans-serif" fill="#17324d" font-size="25" font-weight="700" text-anchor="middle">Motor B</text><text x="710" y="225" font-family="Arial,sans-serif" fill="#17324d" font-size="21" text-anchor="middle">1,000 J in 5 s</text><text x="710" y="260" font-family="Arial,sans-serif" fill="#17324d" font-size="22" text-anchor="middle">200 W</text>
+<text x="480" y="355" font-family="Arial,sans-serif" fill="#17324d" font-size="22" font-weight="700" text-anchor="middle">Motor B has greater power.</text>
+</svg>

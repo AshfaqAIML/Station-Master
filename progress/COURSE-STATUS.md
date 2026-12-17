@@ -45,6 +45,7 @@
 - [x] Basic Science – Lesson 005 illustrated PDF generated and confirmed on the main branch (20 pages)
 - [x] Basic Science – Lesson 006: Friction drafted with separate answer key and eleven original SVG diagrams
 - [x] Basic Science – Lesson 006 illustrated PDF generated and confirmed on the main branch (22 pages)
+- [x] Basic Science – Lesson 007: Work and Power drafted with separate answer key and eleven original SVG diagrams
 - [x] Basic Science – Lesson 004 illustrated PDF generated and confirmed on the main branch (14 pages)
 - [x] Advanced Mathematics – Lessons 001–010 drafted with separate answer keys and individual illustrated PDFs
 - [x] Complete Advanced Mathematics and Applications reader generated and published (230 pages)
@@ -61,7 +62,7 @@
 | Foundation Reasoning | 5 | 5 | 0 |
 | Mathematics – Arithmetic and Numerical Ability | 8 | 8 | 0 |
 | Advanced Mathematics and Applications | 10 | 10 | 0 |
-| Basic Science | 12 | 6 | 6 |
+| Basic Science | 12 | 7 | 5 |
 | Data Analysis and Interpretation | 13 | 0 | 13 |
 | Logical Reasoning | 9 | 0 | 9 |
 | English Reading Comprehension | 8 | 0 | 8 |
@@ -70,12 +71,12 @@
 
 ## Course totals
 
-- Drafted lesson pages: **57 of 110**
-- Planned lesson pages: **53 of 110**
+- Drafted lesson pages: **58 of 110**
+- Planned lesson pages: **52 of 110**
 
 ## Immediate next task
 
-Continue with **Subject 07 – Basic Science – Lesson 007: Work and Power** after Lesson 006's illustrated PDF is generated and verified. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
+Continue with **Subject 07 – Basic Science – Lesson 008: Energy** after Lesson 007's illustrated PDF is generated and verified. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
 
 ## Completion labels
 
@@ -102,4 +103,5 @@ Do not equate the number of files with the number of completed lessons or with s
 - [x] Basic Science – Chapter 55 – Speed and Velocity PDF generated and published (14 pages).
 - [x] Basic Science – Chapter 56 – Relative Velocity PDF generated and published (20 pages).
 - [x] Basic Science – Chapter 57 – Friction PDF generated and published (22 pages).
+- [ ] Basic Science – Chapter 58 – Work and Power PDF awaiting generation and verification.
 - [ ] Page-by-page visual review of Mathematics, Foundation English and Foundation Reasoning PDFs.

@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Core CBT Subject  
 **Lesson pages:** 12  
-**Current content status:** 6 drafted; 6 planned.
+**Current content status:** 7 drafted; 5 planned.
 
 ## About this subject
 
@@ -28,7 +28,7 @@ Study the scientific concepts in the course plan through definitions, examples, 
 | 004 | [Speed and Velocity](lessons/004-speed-and-velocity.md) | [Open PDF](lessons/004-speed-and-velocity.pdf) | Drafted |
 | 005 | [Relative Velocity](lessons/005-relative-velocity.md) | [Open PDF](lessons/005-relative-velocity.pdf) | Drafted |
 | 006 | [Friction](lessons/006-friction.md) | [Open PDF](lessons/006-friction.pdf) | Drafted |
-| 007 | [Work and Power](lessons/007-work-and-power.md) | Not generated | Planned |
+| 007 | [Work and Power](lessons/007-work-and-power.md) | PDF build pending | Drafted |
 | 008 | [Energy](lessons/008-energy.md) | Not generated | Planned |
 | 009 | [Kinetic Energy](lessons/009-kinetic-energy.md) | Not generated | Planned |
 | 010 | [Heat and Temperature](lessons/010-heat-and-temperature.md) | Not generated | Planned |
@@ -41,7 +41,7 @@ Study the scientific concepts in the course plan through definitions, examples, 
 
 ## Latest lesson
 
-Lesson 006 – Friction explains static, limiting, sliding, rolling and fluid friction; normal reaction; the coefficient of friction; useful and harmful effects; and ways to increase or reduce friction. It includes 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and eleven original SVG diagrams.
+Lesson 007 – Work and Power explains the scientific meaning of work, positive, negative and zero work, work at an angle, work against gravity, power, watt/kilowatt/horsepower conversions and railway applications. It includes 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and eleven original SVG diagrams.
 
 ## Completion rule
 

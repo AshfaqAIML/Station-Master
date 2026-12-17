@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="t d">
+<title id="t">Power, force and speed of a train</title><desc id="d">When tractive force and velocity point in the same direction, power equals force multiplied by speed.</desc>
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="40" y="48" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#17324d">Power, force and speed of a train</text>
+
+<rect x="140" y="170" width="550" height="110" rx="18" fill="#dbeafe" stroke="#3976a8" stroke-width="4"/><rect x="205" y="190" width="100" height="45" rx="6" fill="#ffffff"/><rect x="335" y="190" width="100" height="45" rx="6" fill="#ffffff"/><circle cx="250" cy="290" r="17" fill="#17324d"/><circle cx="600" cy="290" r="17" fill="#17324d"/>
+<path d="M700 220 H850" stroke="#1f8a70" stroke-width="8"/><path d="M825 200 L850 220 L825 240" fill="none" stroke="#1f8a70" stroke-width="8"/>
+<text x="770" y="185" font-family="Arial,sans-serif" fill="#17324d" font-size="20" fill="#1f8a70" text-anchor="middle">Speed v</text><path d="M130 110 H330" stroke="#c2410c" stroke-width="7"/><path d="M305 90 L330 110 L305 130" fill="none" stroke="#c2410c" stroke-width="7"/><text x="230" y="85" font-family="Arial,sans-serif" fill="#17324d" font-size="20" fill="#c2410c" text-anchor="middle">Tractive force F</text>
+<text x="420" y="235" font-family="Arial,sans-serif" fill="#17324d" font-size="28" font-weight="700" text-anchor="middle">TRAIN</text><text x="480" y="365" font-family="Arial,sans-serif" fill="#17324d" font-size="25" font-weight="700" text-anchor="middle">P = F × v</text>
+</svg>

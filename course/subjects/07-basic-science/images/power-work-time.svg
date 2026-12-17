@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="t d">
+<title id="t">Power is work done per unit time</title><desc id="d">Two equal work amounts shown over different time intervals.</desc>
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="40" y="48" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#17324d">Power is work done per unit time</text>
+
+<rect x="110" y="130" width="270" height="145" rx="18" fill="#dbeafe" stroke="#3976a8" stroke-width="3"/><rect x="580" y="130" width="270" height="145" rx="18" fill="#dcfce7" stroke="#1f8a70" stroke-width="3"/>
+<text x="245" y="180" font-family="Arial,sans-serif" fill="#17324d" font-size="27" font-weight="700" text-anchor="middle">600 J</text><text x="245" y="220" font-family="Arial,sans-serif" fill="#17324d" font-size="21" text-anchor="middle">in 20 seconds</text><text x="245" y="250" font-family="Arial,sans-serif" fill="#17324d" font-size="20" text-anchor="middle">30 W</text>
+<text x="715" y="180" font-family="Arial,sans-serif" fill="#17324d" font-size="27" font-weight="700" text-anchor="middle">600 J</text><text x="715" y="220" font-family="Arial,sans-serif" fill="#17324d" font-size="21" text-anchor="middle">in 10 seconds</text><text x="715" y="250" font-family="Arial,sans-serif" fill="#17324d" font-size="20" text-anchor="middle">60 W</text>
+<text x="480" y="355" font-family="Arial,sans-serif" fill="#17324d" font-size="25" font-weight="700" text-anchor="middle">P = W ÷ t</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="t d">
+<title id="t">Power unit conversions</title><desc id="d">One kilowatt is one thousand watts; one mechanical horsepower is approximately 746 watts.</desc>
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="40" y="48" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#17324d">Power unit conversions</text>
+
+<rect x="100" y="120" width="230" height="170" rx="18" fill="#dbeafe" stroke="#3976a8" stroke-width="3"/><rect x="365" y="120" width="230" height="170" rx="18" fill="#dcfce7" stroke="#1f8a70" stroke-width="3"/><rect x="630" y="120" width="230" height="170" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+<text x="215" y="185" font-family="Arial,sans-serif" fill="#17324d" font-size="38" font-weight="700" text-anchor="middle">W</text><text x="215" y="235" font-family="Arial,sans-serif" fill="#17324d" font-size="22" text-anchor="middle">Watt</text>
+<text x="480" y="185" font-family="Arial,sans-serif" fill="#17324d" font-size="38" font-weight="700" text-anchor="middle">kW</text><text x="480" y="235" font-family="Arial,sans-serif" fill="#17324d" font-size="22" text-anchor="middle">1 kW = 1,000 W</text>
+<text x="745" y="185" font-family="Arial,sans-serif" fill="#17324d" font-size="38" font-weight="700" text-anchor="middle">hp</text><text x="745" y="235" font-family="Arial,sans-serif" fill="#17324d" font-size="22" text-anchor="middle">1 hp ≈ 746 W</text>
+<text x="480" y="360" font-family="Arial,sans-serif" fill="#17324d" font-size="21" text-anchor="middle">Horsepower is a commonly used non-SI unit.</text>
+</svg>
