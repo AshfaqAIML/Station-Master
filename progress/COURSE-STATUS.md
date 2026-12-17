@@ -60,6 +60,9 @@
 - [ ] Full coverage and quality review of Advanced Mathematics Lessons 001–010
 - [ ] Page-by-page visual review of Mathematics, Foundation English and Foundation Reasoning PDFs
 
+- [x] Basic Science structural audit: all 12 lesson pages, 12 matching answer keys, 12 published chapter PDFs, 15 MCQs per lesson, direct answer-key links and embedded image references checked; missing Lesson 001 illustration and answer-key navigation repaired.
+- [ ] Final PDF refresh after the Lesson 001 diagram and Lesson 003–009 answer-key link repairs; GitHub Actions run #50085703779 is being checked.
+
 ## Subject inventory
 
 | Subject | Lesson pages | Drafted | Planned |
@@ -84,7 +87,7 @@
 
 ## Immediate next task
 
-Basic Science Lessons 001–012 are drafted. The structural audit is repairing the missing Lesson 001 instrument diagram and adding direct answer-key navigation for Lessons 003–009; the PDF workflow will refresh the affected files. After verifying that refresh, begin Subject 08 – Data Analysis and Interpretation. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
+Basic Science Lessons 001–012 are drafted and the structural file/link audit is complete. Confirm the refreshed PDFs from GitHub Actions run #50085703779, then begin Subject 08 – Data Analysis and Interpretation, Lesson 001 – Introduction to Data. Manual page-by-page visual inspection of the 12 Basic Science PDFs remains pending. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
 
 ## Completion labels
 
