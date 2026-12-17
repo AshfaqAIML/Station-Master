@@ -110,4 +110,22 @@ This folder contains original SVG diagrams used in the Basic Science lessons. SV
 - [Energy efficiency](./energy-efficiency.svg)
 - [Kilowatt-hour as a unit of energy](./kilowatt-hour-energy.svg)
 
+## Kinetic Energy – Lesson 009
+
+- [Kinetic energy in everyday motion](./kinetic-energy-moving-objects.svg)
+- [The kinetic energy formula](./kinetic-energy-formula.svg)
+- [Effect of mass on kinetic energy](./mass-effect-kinetic-energy.svg)
+- [Effect of speed on kinetic energy](./speed-effect-kinetic-energy.svg)
+- [Same mass, different speed](./same-mass-different-speed.svg)
+- [Same speed, different mass](./same-speed-different-mass.svg)
+- [Deriving the kinetic energy formula](./deriving-kinetic-energy.svg)
+- [The work–energy theorem](./work-energy-theorem.svg)
+- [Acceleration increases kinetic energy](./accelerating-object-kinetic-energy.svg)
+- [Kinetic energy of a moving train](./train-kinetic-energy.svg)
+- [Braking reduces kinetic energy](./braking-train-energy.svg)
+- [Convert speed before using the formula](./speed-unit-conversion-for-kinetic-energy.svg)
+- [Kinetic energy rises with speed squared](./kinetic-energy-speed-graph.svg)
+- [Braking force and negative work](./force-distance-braking-work.svg)
+- [Compare two kinetic energies](./kinetic-energy-comparison.svg)
+
 These diagrams support the written explanations; they do not replace them.

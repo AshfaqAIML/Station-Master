@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Core CBT Subject  
 **Lesson pages:** 12  
-**Current content status:** 8 drafted; 4 planned.
+**Current content status:** 9 drafted; 3 planned.
 
 ## About this subject
 
@@ -30,7 +30,7 @@ Study the scientific concepts in the course plan through definitions, examples, 
 | 006 | [Friction](lessons/006-friction.md) | [Open PDF](lessons/006-friction.pdf) | Drafted |
 | 007 | [Work and Power](lessons/007-work-and-power.md) | [Open PDF](lessons/007-work-and-power.pdf) | Drafted |
 | 008 | [Energy](lessons/008-energy.md) | [Open PDF](lessons/008-energy.pdf) | Drafted |
-| 009 | [Kinetic Energy](lessons/009-kinetic-energy.md) | Not generated | Planned |
+| 009 | [Kinetic Energy](lessons/009-kinetic-energy.md) | PDF generation pending | Drafted |
 | 010 | [Heat and Temperature](lessons/010-heat-and-temperature.md) | Not generated | Planned |
 | 011 | [Basic Electricity](lessons/011-basic-electricity.md) | Not generated | Planned |
 | 012 | [Levers and Simple Machines](lessons/012-levers-and-simple-machines.md) | Not generated | Planned |
@@ -41,7 +41,7 @@ Study the scientific concepts in the course plan through definitions, examples, 
 
 ## Latest lesson
 
-Lesson 008 – Energy explains common forms and stores of energy, potential energy, energy transfers and transformations, the law of conservation of energy, renewable and non-renewable sources, efficiency and the kilowatt-hour. It includes 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and fifteen original SVG diagrams.
+Lesson 009 – Kinetic Energy explains the energy of motion, the formula KE = ½mv², the effects of mass and speed, unit conversion, the derivation from work, the work–energy theorem and braking examples. It includes 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and fifteen original SVG diagrams.
 
 ## Completion rule
 
