@@ -59,4 +59,15 @@ This folder contains original SVG diagrams used in the lesson pages. SVG files r
 - [Complementary angles](./trig-complementary-angles.svg)
 - [Angle of elevation](./trig-angle-of-elevation.svg)
 
+## Mensuration – Lesson 008
+- [Perimeter, area, surface area and volume](./mensuration-measurement-types.svg)
+- [Square and rectangle](./mensuration-square-rectangle.svg)
+- [Circle circumference and area](./mensuration-circle.svg)
+- [Triangle and trapezium](./mensuration-triangle-trapezium.svg)
+- [Common solid shapes](./mensuration-solid-shapes.svg)
+- [Cube and cuboid](./mensuration-cube-cuboid.svg)
+- [Cylinder](./mensuration-cylinder.svg)
+- [Cone](./mensuration-cone.svg)
+- [Sphere and hemisphere](./mensuration-sphere-hemisphere.svg)
+
 These diagrams support the written explanations; they do not replace them.

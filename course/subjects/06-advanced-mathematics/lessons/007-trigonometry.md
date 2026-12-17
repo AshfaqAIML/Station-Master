@@ -767,7 +767,7 @@ For Questions 1–6, consider a right-angled triangle with opposite side 5 cm, a
 
 ---
 
-# Part G – Chapter-end test
+## Chapter-end test – Part G
 
 Choose one correct answer for each question.
 

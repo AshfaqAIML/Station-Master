@@ -44,9 +44,11 @@
 - [x] Advanced Mathematics – Lesson 005: Basic Geometry drafted with separate answer key and eight original SVG diagrams
 - [x] Advanced Mathematics – Lesson 005 illustrated PDF generated and confirmed on the main branch
 - [x] Advanced Mathematics – Lesson 006: Triangles and Circles drafted with separate answer key and eleven original SVG diagrams
-- [ ] Advanced Mathematics – Lesson 006 illustrated PDF build and publication pending
+- [ ] Advanced Mathematics – Lesson 006 illustrated PDF publication previously missed due to chapter-test heading format; corrected for the next build
 - [x] Advanced Mathematics – Lesson 007: Trigonometry drafted with separate answer key and five original SVG diagrams
-- [ ] Advanced Mathematics – Lesson 007 illustrated PDF build and publication pending
+- [ ] Advanced Mathematics – Lesson 007 illustrated PDF publication previously missed due to chapter-test heading format; corrected for the next build
+- [x] Advanced Mathematics – Lesson 008: Mensuration drafted with separate answer key and nine original SVG diagrams
+- [ ] Advanced Mathematics – Lesson 008 illustrated PDF build and publication pending
 - [ ] Full coverage and quality review of Advanced Mathematics Lessons 001–010
 - [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs
 
@@ -77,7 +79,7 @@
 
 ### 06-advanced-mathematics – Advanced Mathematics and Applications
 - Lesson pages: 10
-- Content status: 7 drafted; 3 planned
+- Content status: 8 drafted; 2 planned
 
 ### 07-basic-science – Basic Science
 - Lesson pages: 12
@@ -105,12 +107,12 @@
 
 ## Course totals
 
-- Drafted lesson pages: **48 of 110**
-- Planned lesson pages: **62 of 110**
+- Drafted lesson pages: **49 of 110**
+- Planned lesson pages: **61 of 110**
 
 ## Immediate next task
 
-Continue with **Subject 06 – Advanced Mathematics and Applications – Lesson 008: Mensuration**. Keep the visual inspection of all eight Mathematics PDFs and the Foundation English/Foundation Reasoning PDFs on the quality checklist. The PDF publication status for Advanced Mathematics Lessons 006 and 007 also remains to be confirmed.
+Continue with **Subject 06 – Advanced Mathematics and Applications – Lesson 009: Probability**. Keep the visual inspection of all eight Mathematics PDFs and the Foundation English/Foundation Reasoning PDFs on the quality checklist. Confirm the PDF publication for Chapters 47–49 before marking them complete.
 
 ## Completion labels
 
@@ -140,6 +142,7 @@ Do not equate the number of files with the number of completed lessons or with s
 - [x] Advanced Mathematics and Applications – Chapter 44 – Linear Equations PDF generated and published.
 - [x] Advanced Mathematics and Applications – Chapter 45 – Arithmetic Progression PDF generated and published.
 - [x] Advanced Mathematics and Applications – Chapter 46 – Basic Geometry PDF generated and published.
-- [ ] Advanced Mathematics and Applications – Chapter 47 – Triangles and Circles PDF build and publication pending.
-- [ ] Advanced Mathematics and Applications – Chapter 48 – Trigonometry PDF build and publication pending.
+- [ ] Advanced Mathematics and Applications – Chapter 47 – Triangles and Circles PDF publication pending.
+- [ ] Advanced Mathematics and Applications – Chapter 48 – Trigonometry PDF publication pending.
+- [ ] Advanced Mathematics and Applications – Chapter 49 – Mensuration PDF build and publication pending.
 - [ ] Page-by-page visual review of Mathematics, Foundation English and Foundation Reasoning PDFs.

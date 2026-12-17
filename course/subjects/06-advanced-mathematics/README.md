@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Core CBT Subject  
 **Lesson pages:** 10  
-**Current content status:** 7 drafted; 3 planned.
+**Current content status:** 8 drafted; 2 planned.
 
 ## About this subject
 
@@ -33,13 +33,13 @@ Cover the Mathematics topics that build on the arithmetic foundations, including
 | 005 | [Basic Geometry](lessons/005-basic-geometry.md) | [Open PDF](lessons/005-basic-geometry.pdf) | Drafted |
 | 006 | [Triangles and Circles](lessons/006-triangles-and-circles.md) | Build pending | Drafted |
 | 007 | [Trigonometry](lessons/007-trigonometry.md) | Build pending | Drafted |
-| 008 | [Mensuration](lessons/008-mensuration.md) | Not generated | Planned |
+| 008 | [Mensuration](lessons/008-mensuration.md) | Build pending | Drafted |
 | 009 | [Probability](lessons/009-probability.md) | Not generated | Planned |
 | 010 | [Statistics](lessons/010-statistics.md) | Not generated | Planned |
 
 ## Latest lesson
 
-Lesson 007 – Trigonometry explains the six trigonometric ratios, SOH–CAH–TOA, standard values for 0°, 30°, 45°, 60° and 90°, reciprocal relationships, identities, complementary angles, and basic height-and-distance applications. It includes 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and five original SVG diagrams.
+Lesson 008 – Mensuration explains units and conversions, perimeter and area of common 2D shapes, circumference and circle area, lateral/curved and total surface area, and volume of cubes, cuboids, cylinders, cones, spheres and hemispheres. It includes 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and nine original SVG diagrams.
 
 ## Syllabus note
 

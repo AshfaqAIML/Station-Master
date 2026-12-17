@@ -725,7 +725,7 @@ Try these questions without looking at the answer key. Write each step in your n
 
 ---
 
-# Part E – Chapter-end test
+## Chapter-end test – Part E
 
 Choose the one correct answer for each question.
 
