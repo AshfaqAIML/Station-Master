@@ -1,6 +1,6 @@
 # Foundation Reasoning – Lesson Illustrations
 
-These original SVG diagrams are stored with the Foundation Reasoning lessons. They explain pattern rules, everyday relationships, comparison strategies and number sequences. SVG files remain sharp when enlarged.
+These original SVG diagrams support Foundation Reasoning. They are stored locally so that they remain available with the lessons and stay sharp when enlarged.
 
 | Image | Used in | What it explains |
 |---|---|---|
@@ -30,5 +30,12 @@ These original SVG diagrams are stored with the Foundation Reasoning lessons. Th
 | [Missing number](./number-pattern-missing-number.svg) | Lesson 004 | Shows how to compare steps on both sides of a missing term. |
 | [Alternating steps](./number-pattern-alternating-steps.svg) | Lesson 004 | Shows two simple steps taking turns in a sequence. |
 | [Solving checklist](./number-pattern-solving-checklist.svg) | Lesson 004 | Gives a six-step check for solving number-pattern questions. |
+| [Fact or assumption](./logical-thinking-fact-or-assumption.svg) | Lesson 005 | Shows why carrying an umbrella does not prove that it is raining. |
+| [If–then rule](./logical-thinking-if-then.svg) | Lesson 005 | Shows the direction from a condition to its stated result. |
+| [Order line](./logical-thinking-order-line.svg) | Lesson 005 | Places events in order using before-and-after clues. |
+| [Elimination method](./logical-thinking-elimination.svg) | Lesson 005 | Removes choices that break a clue, leaving the only possible choice. |
+| [Reasoning table](./logical-thinking-table.svg) | Lesson 005 | Shows how to record known, removed and undecided choices. |
+| [Conclusion check](./logical-thinking-conclusion-check.svg) | Lesson 005 | Separates supported, contradicted and not-known conclusions. |
+| [Five solving steps](./logical-thinking-solving-steps.svg) | Lesson 005 | Gives a repeatable method for approaching a clue question. |
 
 The diagrams support the explanations; they do not replace the written lessons.

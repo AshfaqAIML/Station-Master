@@ -25,11 +25,13 @@
 - [x] Foundation Reasoning Lesson 002 illustrated PDF generated and published (23 pages)
 - [x] Foundation Reasoning – Lesson 003: Identifying Differences drafted with separate answer key
 - [x] Seven original local SVG diagrams added for Foundation Reasoning Lesson 003
-- [x] Foundation Reasoning Lesson 003 illustrated PDF generated and published (21 pages)
 - [x] Foundation Reasoning Lesson 004 illustrated PDF generated and published (21 pages)
 - [x] Foundation Reasoning – Lesson 004: Basic Number Patterns drafted with separate answer key
 - [x] Seven original local SVG diagrams added for Foundation Reasoning Lesson 004
 - [x] Foundation Reasoning Lesson 004 illustrated PDF generated and published (21 pages)
+- [x] Foundation Reasoning – Lesson 005: Simple Logical Thinking drafted with separate answer key
+- [x] Seven original local SVG diagrams added for Foundation Reasoning Lesson 005
+- [ ] Foundation Reasoning Lesson 005 PDF build and publication
 - [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs
 
 ## Subject inventory
@@ -45,11 +47,11 @@
 ### 03-foundation-english – Foundation English
 - Lesson pages: 6
 - Content status: 6 drafted; 0 planned
-- Content sequence: complete
 
 ### 04-foundation-reasoning – Foundation Reasoning
 - Lesson pages: 5
-- Content status: 4 drafted; 1 planned
+- Content status: 5 drafted; 0 planned
+- Content sequence: drafted; educational and page-by-page visual review remains pending
 
 ### 05-mathematics-arithmetic – Mathematics – Arithmetic and Numerical Ability
 - Lesson pages: 8
@@ -85,7 +87,7 @@
 
 ## Immediate next task
 
-Complete the page-by-page visual review of the Foundation Reasoning lesson PDFs. Then continue with **Subject 04 – Foundation Reasoning – Lesson 005: Simple Logical Thinking**.
+Complete the page-by-page visual review of the Foundation English and Foundation Reasoning lesson PDFs, including the newly published Lesson 005 PDF. Then begin **Subject 05 – Mathematics: Arithmetic and Numerical Ability**.
 
 ## Completion labels
 
@@ -108,4 +110,5 @@ Do not equate the number of files with the number of completed lessons.
 - [x] Foundation Reasoning Lesson 002 – Recognising Relationships illustrated PDF generated and published (23 pages).
 - [x] Foundation Reasoning Lesson 003 – Identifying Differences illustrated PDF generated and published (21 pages).
 - [x] Foundation Reasoning Lesson 004 – Basic Number Patterns PDF generated and published (21 pages).
+- [ ] Foundation Reasoning Lesson 005 – Simple Logical Thinking PDF generated and published.
 - [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs.
