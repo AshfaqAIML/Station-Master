@@ -18,3 +18,21 @@ This folder contains original SVG diagrams used in the Basic Science lessons. SV
 - [Zero error in an instrument](./zero-error.svg)
 
 These diagrams support the written explanations; they do not replace them.
+
+
+## Mass, Weight and Density – Lesson 002
+
+- [Mass, gravity and weight](./mass-weight-gravity.svg)
+- [Mass compared with weight](./mass-vs-weight.svg)
+- [Weight on Earth and the Moon](./weight-earth-moon.svg)
+- [Balances and spring balances](./mass-weight-instruments.svg)
+- [Same volume, different density](./density-same-volume.svg)
+- [Density formula triangle](./density-formula-triangle.svg)
+- [Volume of regular shapes](./volume-regular-shapes.svg)
+- [Water displacement method](./water-displacement.svg)
+- [Density unit conversion](./density-unit-conversion.svg)
+- [Relative density compared with water](./relative-density-scale.svg)
+- [Floating and sinking](./floating-sinking-density.svg)
+- [Upthrust and Archimedes' principle](./upthrust-archimedes-principle.svg)
+
+These diagrams support the written explanations; they do not replace them.

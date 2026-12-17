@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Weight changes with gravitational strength</title>
+  <desc id="desc">The same mass has different weight where gravity is different.</desc>
+  <rect width="960" height="520" rx="24" fill="#f8fafc"/>
+  <text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">Weight changes with gravitational strength</text>
+  <text x="48" y="92" font-family="Arial, sans-serif" font-size="17" fill="#475569">The same mass has different weight where gravity is different.</text>
+  
+    <circle cx="260" cy="280" r="105" fill="#bfdbfe" stroke="#2563eb" stroke-width="4"/>
+    <path d="M215 290 Q260 230 305 290" fill="none" stroke="#1d4ed8" stroke-width="6"/>
+    <text x="260" y="425" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#1e40af">Earth</text>
+    <circle cx="700" cy="280" r="65" fill="#e2e8f0" stroke="#64748b" stroke-width="4"/>
+    <text x="700" y="425" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#334155">Moon</text>
+    <rect x="405" y="180" width="150" height="70" rx="16" fill="#fff" stroke="#64748b" stroke-width="2"/>
+    <text x="480" y="225" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#172554">50 kg</text>
+    <text x="260" y="315" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700" fill="#1e3a8a">490 N</text>
+    <text x="700" y="315" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700" fill="#172554">80 N</text>
+    <text x="480" y="485" text-anchor="middle" font-family="Arial" font-size="18" fill="#475569">Mass remains 50 kg at both locations.</text>
+  
+</svg>

@@ -10,7 +10,7 @@ This directory contains the learner-facing subject folders. Open a subject, then
 | [Foundation Reasoning](./04-foundation-reasoning/README.md) | 5 | 5 drafted; 0 planned | Foundation |
 | [Mathematics – Arithmetic and Numerical Ability](./05-mathematics-arithmetic/README.md) | 8 | 8 drafted; 0 planned | Core CBT Subject |
 | [Advanced Mathematics and Applications](./06-advanced-mathematics/README.md) | 10 | 10 drafted; 0 planned | Core CBT Subject |
-| [Basic Science](./07-basic-science/README.md) | 12 | 1 drafted; 11 planned | Core CBT Subject |
+| [Basic Science](./07-basic-science/README.md) | 12 | 2 drafted; 10 planned | Core CBT Subject |
 | [Data Analysis and Interpretation](./08-data-analysis-interpretation/README.md) | 13 | 0 drafted; 13 planned | Core CBT Subject |
 | [Logical Reasoning](./09-logical-reasoning/README.md) | 9 | 0 drafted; 9 planned | Core CBT Subject |
 | [English Reading Comprehension](./10-reading-comprehension/README.md) | 8 | 0 drafted; 8 planned | Core CBT Subject |

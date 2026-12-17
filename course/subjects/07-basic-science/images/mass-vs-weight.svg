@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Mass and weight are different</title>
+  <desc id="desc">Mass describes matter; weight describes gravitational force.</desc>
+  <rect width="960" height="520" rx="24" fill="#f8fafc"/>
+  <text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">Mass and weight are different</text>
+  <text x="48" y="92" font-family="Arial, sans-serif" font-size="17" fill="#475569">Mass describes matter; weight describes gravitational force.</text>
+  
+    <rect x="95" y="150" width="350" height="290" rx="20" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+    <rect x="515" y="150" width="350" height="290" rx="20" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+    <text x="270" y="205" text-anchor="middle" font-family="Arial" font-size="28" font-weight="700" fill="#1e40af">Mass</text>
+    <text x="270" y="270" text-anchor="middle" font-family="Arial" font-size="45" font-weight="700" fill="#172554">50 kg</text>
+    <text x="270" y="325" text-anchor="middle" font-family="Arial" font-size="20" fill="#334155">Same on Earth and Moon</text>
+    <text x="690" y="205" text-anchor="middle" font-family="Arial" font-size="28" font-weight="700" fill="#92400e">Weight</text>
+    <text x="690" y="270" text-anchor="middle" font-family="Arial" font-size="38" font-weight="700" fill="#172554">490 N / 80 N</text>
+    <text x="690" y="325" text-anchor="middle" font-family="Arial" font-size="20" fill="#334155">Changes with gravity</text>
+    <text x="480" y="485" text-anchor="middle" font-family="Arial" font-size="18" fill="#475569">Illustration uses Earth g = 9.8 m/s² and Moon g = 1.6 m/s².</text>
+  
+</svg>

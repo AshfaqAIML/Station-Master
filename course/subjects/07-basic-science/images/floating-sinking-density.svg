@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Floating and sinking</title>
+  <desc id="desc">The object's average density compared with the liquid helps determine whether it floats.</desc>
+  <rect width="960" height="520" rx="24" fill="#f8fafc"/>
+  <text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">Floating and sinking</text>
+  <text x="48" y="92" font-family="Arial, sans-serif" font-size="17" fill="#475569">The object's average density compared with the liquid helps determine whether it floats.</text>
+  
+    <rect x="100" y="160" width="330" height="290" rx="20" fill="#fff" stroke="#2563eb" stroke-width="4"/>
+    <rect x="110" y="260" width="310" height="180" fill="#bfdbfe"/>
+    <line x1="110" y1="260" x2="420" y2="260" stroke="#1d4ed8" stroke-width="4"/>
+    <rect x="220" y="225" width="95" height="55" rx="8" fill="#d6d3d1" stroke="#57534e" stroke-width="3"/>
+    <path d="M267 220 V180 M252 195 L267 178 L282 195" fill="none" stroke="#0f766e" stroke-width="4"/>
+    <text x="265" y="475" text-anchor="middle" font-family="Arial" font-size="21" font-weight="700" fill="#166534">Floats</text>
+    <rect x="530" y="160" width="330" height="290" rx="20" fill="#fff" stroke="#2563eb" stroke-width="4"/>
+    <rect x="540" y="260" width="310" height="180" fill="#bfdbfe"/>
+    <line x1="540" y1="260" x2="850" y2="260" stroke="#1d4ed8" stroke-width="4"/>
+    <rect x="650" y="345" width="95" height="55" rx="8" fill="#64748b" stroke="#334155" stroke-width="3"/>
+    <path d="M697 285 V330 M682 315 L697 332 L712 315" fill="none" stroke="#dc2626" stroke-width="4"/>
+    <text x="695" y="475" text-anchor="middle" font-family="Arial" font-size="21" font-weight="700" fill="#b91c1c">Sinks</text>
+  
+</svg>

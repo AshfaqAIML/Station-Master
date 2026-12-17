@@ -36,6 +36,8 @@
 - [x] Subject 07 – Basic Science created
 - [x] Basic Science – Lesson 001: Units and Measurements drafted with separate answer key and twelve original SVG diagrams
 - [x] Basic Science – Lesson 001 illustrated PDF generated and confirmed on the main branch (32 pages)
+- [x] Basic Science – Lesson 002: Mass, Weight and Density drafted with separate answer key and twelve original SVG diagrams
+- [ ] Basic Science – Lesson 002 illustrated PDF build and publication pending
 - [x] Advanced Mathematics – Lesson 001: Introduction to Algebra drafted with separate answer key and four original SVG diagrams
 - [x] Advanced Mathematics – Lesson 001 illustrated PDF generated and confirmed on the main branch
 - [x] Advanced Mathematics – Lesson 002: Algebraic Operations drafted with separate answer key and five original SVG diagrams
@@ -90,7 +92,7 @@
 
 ### 07-basic-science – Basic Science
 - Lesson pages: 12
-- Content status: 1 drafted; 11 planned
+- Content status: 2 drafted; 10 planned
 
 ### 08-data-analysis-interpretation – Data Analysis and Interpretation
 - Lesson pages: 13
@@ -114,12 +116,12 @@
 
 ## Course totals
 
-- Drafted lesson pages: **52 of 110**
-- Planned lesson pages: **58 of 110**
+- Drafted lesson pages: **53 of 110**
+- Planned lesson pages: **57 of 110**
 
 ## Immediate next task
 
-Continue with **Subject 07 – Basic Science – Lesson 002: Mass, Weight and Density**. Subject 06 now has all ten lesson pages and PDFs published; its full coverage review, calculation review and page-by-page PDF inspection remain on the quality checklist. Also retain the pending visual reviews for Mathematics, Foundation English and Foundation Reasoning PDFs.
+Continue with **Subject 07 – Basic Science – Lesson 003: Motion**. Subject 06 has all ten lesson pages and PDFs published; its full coverage review, calculation review and page-by-page PDF inspection remain on the quality checklist. Also retain the pending visual reviews for Mathematics, Foundation English and Foundation Reasoning PDFs.
 
 ## Completion labels
 
@@ -156,4 +158,5 @@ Do not equate the number of files with the number of completed lessons or with s
 - [x] Advanced Mathematics and Applications – Chapter 51 – Statistics PDF generated and published.
 - [x] Complete Advanced Mathematics and Applications reader generated and published (230 pages).
 - [x] Basic Science – Chapter 52 – Units and Measurements PDF generated and published (32 pages).
+- [ ] Basic Science – Chapter 53 – Mass, Weight and Density PDF build and publication pending.
 - [ ] Page-by-page visual review of Mathematics, Foundation English and Foundation Reasoning PDFs.

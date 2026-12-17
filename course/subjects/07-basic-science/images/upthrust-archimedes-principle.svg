@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Upthrust and Archimedes' principle</title>
+  <desc id="desc">The fluid pushes upwards with a force equal to the weight of the displaced fluid.</desc>
+  <rect width="960" height="520" rx="24" fill="#f8fafc"/>
+  <text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">Upthrust and Archimedes' principle</text>
+  <text x="48" y="92" font-family="Arial, sans-serif" font-size="17" fill="#475569">The fluid pushes upwards with a force equal to the weight of the displaced fluid.</text>
+  
+    <rect x="220" y="160" width="520" height="275" rx="22" fill="#fff" stroke="#2563eb" stroke-width="4"/>
+    <rect x="230" y="230" width="500" height="195" fill="#bfdbfe"/>
+    <line x1="230" y1="230" x2="730" y2="230" stroke="#1d4ed8" stroke-width="4"/>
+    <rect x="395" y="205" width="170" height="115" rx="14" fill="#d1d5db" stroke="#475569" stroke-width="4"/>
+    <path d="M480 200 V130 M462 150 L480 128 L498 150" fill="none" stroke="#0f766e" stroke-width="5"/>
+    <path d="M480 322 V390 M462 370 L480 392 L498 370" fill="none" stroke="#dc2626" stroke-width="5"/>
+    <text x="535" y="150" font-family="Arial" font-size="23" font-weight="700" fill="#166534">Upthrust</text>
+    <text x="535" y="400" font-family="Arial" font-size="23" font-weight="700" fill="#b91c1c">Weight</text>
+    <text x="480" y="485" text-anchor="middle" font-family="Arial" font-size="18" fill="#475569">For a floating object at rest: upthrust = weight.</text>
+  
+</svg>

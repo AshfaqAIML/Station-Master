@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Same volume, different density</title>
+  <desc id="desc">When volumes are equal, the object with greater mass has greater density.</desc>
+  <rect width="960" height="520" rx="24" fill="#f8fafc"/>
+  <text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">Same volume, different density</text>
+  <text x="48" y="92" font-family="Arial, sans-serif" font-size="17" fill="#475569">When volumes are equal, the object with greater mass has greater density.</text>
+  
+    <rect x="125" y="185" width="260" height="180" rx="16" fill="#dbeafe" stroke="#2563eb" stroke-width="4"/>
+    <rect x="575" y="185" width="260" height="180" rx="16" fill="#cbd5e1" stroke="#475569" stroke-width="4"/>
+    <text x="255" y="255" text-anchor="middle" font-family="Arial" font-size="28" font-weight="700" fill="#1e40af">Wood</text>
+    <text x="255" y="305" text-anchor="middle" font-family="Arial" font-size="22" fill="#172554">Mass = 200 g</text>
+    <text x="705" y="255" text-anchor="middle" font-family="Arial" font-size="28" font-weight="700" fill="#334155">Metal</text>
+    <text x="705" y="305" text-anchor="middle" font-family="Arial" font-size="22" fill="#172554">Mass = 800 g</text>
+    <text x="480" y="405" text-anchor="middle" font-family="Arial" font-size="23" fill="#475569">Both blocks: Volume = 100 cm³</text>
+    <text x="480" y="455" text-anchor="middle" font-family="Arial" font-size="23" font-weight="700" fill="#172554">Wood: 2 g/cm³     Metal: 8 g/cm³</text>
+  
+</svg>

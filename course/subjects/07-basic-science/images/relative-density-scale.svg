@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Relative density compared with water</title>
+  <desc id="desc">Water is taken as the reference with relative density 1 in basic comparisons.</desc>
+  <rect width="960" height="520" rx="24" fill="#f8fafc"/>
+  <text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">Relative density compared with water</text>
+  <text x="48" y="92" font-family="Arial, sans-serif" font-size="17" fill="#475569">Water is taken as the reference with relative density 1 in basic comparisons.</text>
+  
+    <line x1="155" y1="300" x2="805" y2="300" stroke="#64748b" stroke-width="12" stroke-linecap="round"/>
+    <line x1="225" y1="270" x2="225" y2="330" stroke="#172554" stroke-width="4"/><text x="225" y="365" text-anchor="middle" font-family="Arial" font-size="23" fill="#172554">0.5</text><line x1="395" y1="270" x2="395" y2="330" stroke="#172554" stroke-width="4"/><text x="395" y="365" text-anchor="middle" font-family="Arial" font-size="23" fill="#172554">1</text><line x1="565" y1="270" x2="565" y2="330" stroke="#172554" stroke-width="4"/><text x="565" y="365" text-anchor="middle" font-family="Arial" font-size="23" fill="#172554">1.5</text><line x1="735" y1="270" x2="735" y2="330" stroke="#172554" stroke-width="4"/><text x="735" y="365" text-anchor="middle" font-family="Arial" font-size="23" fill="#172554">2</text>
+    <text x="225" y="215" text-anchor="middle" font-family="Arial" font-size="20" fill="#1d4ed8">Less dense</text>
+    <text x="395" y="215" text-anchor="middle" font-family="Arial" font-size="20" font-weight="700" fill="#166534">Water = 1</text>
+    <text x="650" y="215" text-anchor="middle" font-family="Arial" font-size="20" fill="#92400e">More dense</text>
+    <text x="480" y="445" text-anchor="middle" font-family="Arial" font-size="21" fill="#475569">Relative density has no unit.</text>
+  
+</svg>

@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Core CBT Subject  
 **Lesson pages:** 12  
-**Current content status:** 1 drafted; 11 planned.
+**Current content status:** 2 drafted; 10 planned.
 
 ## About this subject
 
@@ -23,7 +23,7 @@ Study the scientific concepts in the course plan through definitions, examples, 
 | No. | Lesson / chapter | PDF | Status |
 |---:|---|---|---|
 | 001 | [Units and Measurements](lessons/001-units-and-measurements.md) | [Open PDF](lessons/001-units-and-measurements.pdf) | Drafted |
-| 002 | [Mass, Weight and Density](lessons/002-mass-weight-and-density.md) | Not generated | Planned |
+| 002 | [Mass, Weight and Density](lessons/002-mass-weight-and-density.md) | Build pending | Drafted |
 | 003 | [Motion](lessons/003-motion.md) | Not generated | Planned |
 | 004 | [Speed and Velocity](lessons/004-speed-and-velocity.md) | Not generated | Planned |
 | 005 | [Relative Velocity](lessons/005-relative-velocity.md) | Not generated | Planned |
@@ -41,7 +41,7 @@ Study the scientific concepts in the course plan through definitions, examples, 
 
 ## Latest lesson
 
-Lesson 001 – Units and Measurements introduces physical quantities, the seven SI base quantities and units, common derived quantities, unit conversions, SI prefixes, scientific notation, measuring instruments, least count, accuracy, precision and measurement errors. It includes 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and twelve original SVG diagrams.
+Lesson 002 – Mass, Weight and Density explains mass, gravitational weight, the relation W = mg, density, volume, density-unit conversion, relative density, water displacement, floating, sinking and upthrust. It includes 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and twelve original SVG diagrams.
 
 ## Completion rule
 

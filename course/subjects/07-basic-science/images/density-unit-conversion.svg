@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Converting density units</title>
+  <desc id="desc">Use the complete conversion between g/cm³ and kg/m³.</desc>
+  <rect width="960" height="520" rx="24" fill="#f8fafc"/>
+  <text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">Converting density units</text>
+  <text x="48" y="92" font-family="Arial, sans-serif" font-size="17" fill="#475569">Use the complete conversion between g/cm³ and kg/m³.</text>
+  
+    <rect x="95" y="180" width="330" height="150" rx="20" fill="#dbeafe" stroke="#2563eb" stroke-width="4"/>
+    <rect x="535" y="180" width="330" height="150" rx="20" fill="#fef3c7" stroke="#d97706" stroke-width="4"/>
+    <text x="260" y="240" text-anchor="middle" font-family="Arial" font-size="34" font-weight="700" fill="#1e3a8a">1 g/cm³</text>
+    <text x="700" y="240" text-anchor="middle" font-family="Arial" font-size="34" font-weight="700" fill="#92400e">1,000 kg/m³</text>
+    <text x="480" y="255" text-anchor="middle" font-family="Arial" font-size="28" font-weight="700" fill="#475569">=</text>
+    <text x="480" y="395" text-anchor="middle" font-family="Arial" font-size="23" fill="#172554">Multiply by 1,000 → g/cm³ to kg/m³</text>
+    <text x="480" y="445" text-anchor="middle" font-family="Arial" font-size="23" fill="#172554">Divide by 1,000 → kg/m³ to g/cm³</text>
+  
+</svg>
