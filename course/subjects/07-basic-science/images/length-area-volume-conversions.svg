@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Length, area and volume conversions</title>
+  <desc id="desc">Square the factor for area; cube it for volume.</desc>
+  <rect width="960" height="520" rx="24" fill="#f8fafc"/>
+  <text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">Length, area and volume conversions</text>
+  <text x="48" y="92" font-family="Arial, sans-serif" font-size="17" fill="#475569">Square the factor for area; cube it for volume.</text>
+  
+    <rect x="105" y="155" width="750" height="75" rx="14" fill="#dbeafe" stroke="#64748b" stroke-width="2"/><text x="210" y="201" text-anchor="middle" font-family="Arial" font-size="23" font-weight="700" fill="#172554">Length</text><text x="500" y="201" text-anchor="middle" font-family="Arial" font-size="23" fill="#172554">1 m = 100 cm</text><text x="750" y="201" text-anchor="middle" font-family="Arial" font-size="18" fill="#475569">×100</text><rect x="105" y="255" width="750" height="75" rx="14" fill="#dcfce7" stroke="#64748b" stroke-width="2"/><text x="210" y="301" text-anchor="middle" font-family="Arial" font-size="23" font-weight="700" fill="#172554">Area</text><text x="500" y="301" text-anchor="middle" font-family="Arial" font-size="23" fill="#172554">1 m² = 10,000 cm²</text><text x="750" y="301" text-anchor="middle" font-family="Arial" font-size="18" fill="#475569">×100 ×100</text><rect x="105" y="355" width="750" height="75" rx="14" fill="#fef3c7" stroke="#64748b" stroke-width="2"/><text x="210" y="401" text-anchor="middle" font-family="Arial" font-size="23" font-weight="700" fill="#172554">Volume</text><text x="500" y="401" text-anchor="middle" font-family="Arial" font-size="23" fill="#172554">1 m³ = 1,000,000 cm³</text><text x="750" y="401" text-anchor="middle" font-family="Arial" font-size="18" fill="#475569">×100 ×100 ×100</text>
+  
+</svg>

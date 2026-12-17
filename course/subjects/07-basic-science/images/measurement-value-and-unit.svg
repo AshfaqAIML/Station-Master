@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">A measurement has two parts</title>
+  <desc id="desc">A numerical value needs a unit to communicate a measurement clearly.</desc>
+  <rect width="960" height="520" rx="24" fill="#f8fafc"/>
+  <text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">A measurement has two parts</text>
+  <text x="48" y="92" font-family="Arial, sans-serif" font-size="17" fill="#475569">A numerical value needs a unit to communicate a measurement clearly.</text>
+  
+    <rect x="125" y="185" width="710" height="190" rx="26" fill="#e2e8f0" stroke="#64748b" stroke-width="3"/>
+    <rect x="190" y="225" width="220" height="105" rx="16" fill="#bfdbfe" stroke="#2563eb" stroke-width="4"/>
+    <rect x="550" y="225" width="220" height="105" rx="16" fill="#fde68a" stroke="#d97706" stroke-width="4"/>
+    <text x="300" y="292" text-anchor="middle" font-family="Arial" font-size="54" font-weight="700" fill="#1e3a8a">5</text>
+    <text x="660" y="292" text-anchor="middle" font-family="Arial" font-size="54" font-weight="700" fill="#92400e">m</text>
+    <text x="480" y="290" text-anchor="middle" font-family="Arial" font-size="32" fill="#475569">+</text>
+    <text x="300" y="410" text-anchor="middle" font-family="Arial" font-size="22" fill="#1e40af">Number</text>
+    <text x="660" y="410" text-anchor="middle" font-family="Arial" font-size="22" fill="#92400e">Unit</text>
+    <text x="480" y="475" text-anchor="middle" font-family="Arial" font-size="23" font-weight="700" fill="#172554">5 metres</text>
+  
+</svg>

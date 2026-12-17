@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Reading a measuring cylinder</title>
+  <desc id="desc">Keep your eye level with the bottom of the concave meniscus for water.</desc>
+  <rect width="960" height="520" rx="24" fill="#f8fafc"/>
+  <text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">Reading a measuring cylinder</text>
+  <text x="48" y="92" font-family="Arial, sans-serif" font-size="17" fill="#475569">Keep your eye level with the bottom of the concave meniscus for water.</text>
+  
+    <rect x="370" y="145" width="220" height="295" rx="24" fill="#fff" stroke="#2563eb" stroke-width="5"/>
+    <path d="M378 290 Q480 350 582 290 L582 432 L378 432 Z" fill="#bfdbfe" opacity=".9"/>
+    <path d="M378 290 Q480 350 582 290" fill="none" stroke="#1d4ed8" stroke-width="4"/>
+    <line x1="590" y1="420" x2="640" y2="420" stroke="#475569" stroke-width="3"/><text x="655" y="426" font-family="Arial" font-size="16" fill="#334155">0</text><line x1="590" y1="372" x2="620" y2="372" stroke="#475569" stroke-width="3"/><text x="655" y="378" font-family="Arial" font-size="16" fill="#334155">10</text><line x1="590" y1="324" x2="640" y2="324" stroke="#475569" stroke-width="3"/><text x="655" y="330" font-family="Arial" font-size="16" fill="#334155">20</text><line x1="590" y1="276" x2="620" y2="276" stroke="#475569" stroke-width="3"/><text x="655" y="282" font-family="Arial" font-size="16" fill="#334155">30</text><line x1="590" y1="228" x2="640" y2="228" stroke="#475569" stroke-width="3"/><text x="655" y="234" font-family="Arial" font-size="16" fill="#334155">40</text><line x1="590" y1="180" x2="620" y2="180" stroke="#475569" stroke-width="3"/><text x="655" y="186" font-family="Arial" font-size="16" fill="#334155">50</text>
+    <line x1="200" y1="330" x2="755" y2="330" stroke="#dc2626" stroke-width="3" stroke-dasharray="8 7"/>
+    <circle cx="210" cy="330" r="12" fill="#dc2626"/>
+    <text x="200" y="295" font-family="Arial" font-size="20" fill="#b91c1c">Eye level</text>
+    <text x="480" y="485" text-anchor="middle" font-family="Arial" font-size="19" fill="#475569">Read at the bottom of the curve for water in a typical glass cylinder.</text>
+  
+</svg>

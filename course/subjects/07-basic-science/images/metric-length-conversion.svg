@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Metric length conversion ladder</title>
+  <desc id="desc">Move between common metric length units using powers of ten.</desc>
+  <rect width="960" height="520" rx="24" fill="#f8fafc"/>
+  <text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">Metric length conversion ladder</text>
+  <text x="48" y="92" font-family="Arial, sans-serif" font-size="17" fill="#475569">Move between common metric length units using powers of ten.</text>
+  
+    <rect x="95" y="145" width="770" height="58" rx="12" fill="#dbeafe" stroke="#64748b" stroke-width="2"/><text x="245" y="183" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#172554">km</text><text x="610" y="182" text-anchor="middle" font-family="Arial" font-size="20" fill="#334155">kilometre</text><rect x="95" y="228" width="770" height="58" rx="12" fill="#fef3c7" stroke="#64748b" stroke-width="2"/><text x="245" y="266" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#172554">m</text><text x="610" y="265" text-anchor="middle" font-family="Arial" font-size="20" fill="#334155">metre</text><rect x="95" y="311" width="770" height="58" rx="12" fill="#dbeafe" stroke="#64748b" stroke-width="2"/><text x="245" y="349" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#172554">cm</text><text x="610" y="348" text-anchor="middle" font-family="Arial" font-size="20" fill="#334155">centimetre</text><rect x="95" y="394" width="770" height="58" rx="12" fill="#fef3c7" stroke="#64748b" stroke-width="2"/><text x="245" y="432" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#172554">mm</text><text x="610" y="431" text-anchor="middle" font-family="Arial" font-size="20" fill="#334155">millimetre</text>
+    <text x="480" y="493" text-anchor="middle" font-family="Arial" font-size="19" fill="#475569">1 km = 1,000 m   |   1 m = 100 cm   |   1 cm = 10 mm</text>
+  
+</svg>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Zero error in a measuring instrument</title>
+  <desc id="desc">An instrument should show zero when the measured quantity is zero.</desc>
+  <rect width="960" height="520" rx="24" fill="#f8fafc"/>
+  <text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">Zero error in a measuring instrument</text>
+  <text x="48" y="92" font-family="Arial, sans-serif" font-size="17" fill="#475569">An instrument should show zero when the measured quantity is zero.</text>
+  
+    <rect x="105" y="165" width="320" height="230" rx="20" fill="#fff" stroke="#64748b" stroke-width="3"/>
+    <rect x="535" y="165" width="320" height="230" rx="20" fill="#fff" stroke="#64748b" stroke-width="3"/>
+    <text x="265" y="210" text-anchor="middle" font-family="Arial" font-size="23" font-weight="700" fill="#166534">Correct zero</text>
+    <text x="695" y="210" text-anchor="middle" font-family="Arial" font-size="23" font-weight="700" fill="#b91c1c">Zero error</text>
+    <line x1="160" y1="270" x2="160" y2="320" stroke="#475569" stroke-width="3"/><line x1="200" y1="270" x2="200" y2="320" stroke="#475569" stroke-width="3"/><line x1="240" y1="270" x2="240" y2="320" stroke="#475569" stroke-width="3"/><line x1="280" y1="270" x2="280" y2="320" stroke="#475569" stroke-width="3"/><line x1="320" y1="270" x2="320" y2="320" stroke="#475569" stroke-width="3"/><line x1="360" y1="270" x2="360" y2="320" stroke="#475569" stroke-width="3"/>
+    <line x1="590" y1="270" x2="590" y2="320" stroke="#475569" stroke-width="3"/><line x1="630" y1="270" x2="630" y2="320" stroke="#475569" stroke-width="3"/><line x1="670" y1="270" x2="670" y2="320" stroke="#475569" stroke-width="3"/><line x1="710" y1="270" x2="710" y2="320" stroke="#475569" stroke-width="3"/><line x1="750" y1="270" x2="750" y2="320" stroke="#475569" stroke-width="3"/><line x1="790" y1="270" x2="790" y2="320" stroke="#475569" stroke-width="3"/>
+    <line x1="160" y1="295" x2="360" y2="295" stroke="#2563eb" stroke-width="4"/>
+    <line x1="630" y1="295" x2="710" y2="295" stroke="#dc2626" stroke-width="4"/>
+    <text x="265" y="355" text-anchor="middle" font-family="Arial" font-size="18" fill="#166534">Pointer at zero</text>
+    <text x="695" y="355" text-anchor="middle" font-family="Arial" font-size="18" fill="#b91c1c">Pointer shifted from zero</text>
+    <text x="480" y="455" text-anchor="middle" font-family="Arial" font-size="19" fill="#475569">A zero correction must be applied in the correct direction.</text>
+  
+</svg>

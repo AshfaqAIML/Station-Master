@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Scientific notation</title>
+  <desc id="desc">A number is written as a value from 1 to less than 10 multiplied by a power of ten.</desc>
+  <rect width="960" height="520" rx="24" fill="#f8fafc"/>
+  <text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">Scientific notation</text>
+  <text x="48" y="92" font-family="Arial, sans-serif" font-size="17" fill="#475569">A number is written as a value from 1 to less than 10 multiplied by a power of ten.</text>
+  
+    <rect x="100" y="160" width="350" height="115" rx="18" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+    <rect x="510" y="160" width="350" height="115" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+    <text x="275" y="210" text-anchor="middle" font-family="Arial" font-size="35" font-weight="700" fill="#1e3a8a">45,000</text>
+    <text x="685" y="210" text-anchor="middle" font-family="Arial" font-size="35" font-weight="700" fill="#92400e">4.5 × 10⁴</text>
+    <text x="480" y="225" text-anchor="middle" font-family="Arial" font-size="20" fill="#475569">→</text>
+    <rect x="100" y="320" width="350" height="115" rx="18" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+    <rect x="510" y="320" width="350" height="115" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+    <text x="275" y="390" text-anchor="middle" font-family="Arial" font-size="35" font-weight="700" fill="#1e3a8a">0.00072</text>
+    <text x="685" y="390" text-anchor="middle" font-family="Arial" font-size="35" font-weight="700" fill="#92400e">7.2 × 10⁻⁴</text>
+  
+</svg>

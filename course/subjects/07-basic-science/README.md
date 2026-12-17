@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Core CBT Subject  
 **Lesson pages:** 12  
-**Current content status:** 0 drafted; 12 planned.
+**Current content status:** 1 drafted; 11 planned.
 
 ## About this subject
 
@@ -16,24 +16,32 @@ Study the scientific concepts in the course plan through definitions, examples, 
 2. Read the full explanation before attempting the exercises.
 3. Write your answers before opening the separate answer key, where one is available.
 4. Revisit a lesson when practice shows that the concept is not clear.
-5. A page marked **Planned** is only an outline. It is not complete study material.
+5. A page marked **Planned** is only an outline. A page marked **Drafted** contains full teaching content and a separate answer key, but still needs review.
 
 ## Lesson list
 
-| No. | Lesson / chapter | Status |
-|---:|---|---|
-| 001 | [Units and Measurements](lessons/001-units-and-measurements.md) | Planned |
-| 002 | [Mass, Weight and Density](lessons/002-mass-weight-and-density.md) | Planned |
-| 003 | [Motion](lessons/003-motion.md) | Planned |
-| 004 | [Speed and Velocity](lessons/004-speed-and-velocity.md) | Planned |
-| 005 | [Relative Velocity](lessons/005-relative-velocity.md) | Planned |
-| 006 | [Friction](lessons/006-friction.md) | Planned |
-| 007 | [Work and Power](lessons/007-work-and-power.md) | Planned |
-| 008 | [Energy](lessons/008-energy.md) | Planned |
-| 009 | [Kinetic Energy](lessons/009-kinetic-energy.md) | Planned |
-| 010 | [Heat and Temperature](lessons/010-heat-and-temperature.md) | Planned |
-| 011 | [Basic Electricity](lessons/011-basic-electricity.md) | Planned |
-| 012 | [Levers and Simple Machines](lessons/012-levers-and-simple-machines.md) | Planned |
+| No. | Lesson / chapter | PDF | Status |
+|---:|---|---|---|
+| 001 | [Units and Measurements](lessons/001-units-and-measurements.md) | Build pending | Drafted |
+| 002 | [Mass, Weight and Density](lessons/002-mass-weight-and-density.md) | Not generated | Planned |
+| 003 | [Motion](lessons/003-motion.md) | Not generated | Planned |
+| 004 | [Speed and Velocity](lessons/004-speed-and-velocity.md) | Not generated | Planned |
+| 005 | [Relative Velocity](lessons/005-relative-velocity.md) | Not generated | Planned |
+| 006 | [Friction](lessons/006-friction.md) | Not generated | Planned |
+| 007 | [Work and Power](lessons/007-work-and-power.md) | Not generated | Planned |
+| 008 | [Energy](lessons/008-energy.md) | Not generated | Planned |
+| 009 | [Kinetic Energy](lessons/009-kinetic-energy.md) | Not generated | Planned |
+| 010 | [Heat and Temperature](lessons/010-heat-and-temperature.md) | Not generated | Planned |
+| 011 | [Basic Electricity](lessons/011-basic-electricity.md) | Not generated | Planned |
+| 012 | [Levers and Simple Machines](lessons/012-levers-and-simple-machines.md) | Not generated | Planned |
+
+## Original diagrams
+
+- [View the Basic Science diagrams](./images/README.md)
+
+## Latest lesson
+
+Lesson 001 – Units and Measurements introduces physical quantities, the seven SI base quantities and units, common derived quantities, unit conversions, SI prefixes, scientific notation, measuring instruments, least count, accuracy, precision and measurement errors. It includes 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and twelve original SVG diagrams.
 
 ## Completion rule
 
