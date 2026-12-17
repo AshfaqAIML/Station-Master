@@ -30,10 +30,12 @@
 - [x] Mathematics – Lesson 002: LCM and HCF drafted with separate worked answer key
 - [x] Mathematics – Lesson 003: Ratio and Proportion drafted with separate worked answer key
 - [x] Mathematics – Lesson 004: Average drafted with separate worked answer key
+- [x] Mathematics – Lesson 005: Percentage drafted with separate worked answer key
 - [x] Mathematics – Lesson 002 illustrated PDF generated and published
 - [x] Mathematics – Lesson 003 illustrated PDF generated and published
-- [ ] Mathematics – Lesson 004 illustrated PDF build and publication pending
-- [ ] Mathematics – Lessons 002–004 answer-key calculations and chapter content quality review pending
+- [x] Mathematics – Lesson 004 illustrated PDF generated and published
+- [ ] Mathematics – Lesson 005 illustrated PDF build and publication pending
+- [ ] Mathematics – Lessons 002–005 answer-key calculations and chapter content quality review pending
 - [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs
 
 ## Subject inventory
@@ -57,7 +59,7 @@
 
 ### 05-mathematics-arithmetic – Mathematics – Arithmetic and Numerical Ability
 - Lesson pages: 8
-- Content status: 4 drafted; 4 planned
+- Content status: 5 drafted; 3 planned
 
 ### 06-advanced-mathematics – Advanced Mathematics and Applications
 - Lesson pages: 10
@@ -89,12 +91,12 @@
 
 ## Course totals
 
-- Drafted lesson pages: **37 of 110**
-- Planned lesson pages: **73 of 110**
+- Drafted lesson pages: **38 of 110**
+- Planned lesson pages: **72 of 110**
 
 ## Immediate next task
 
-Continue with **Subject 05 – Mathematics: Arithmetic and Numerical Ability – Lesson 005: Percentage**, after reviewing and verifying Lessons 002–004 and their answer keys. The page-by-page visual review of Foundation English and Foundation Reasoning PDFs remains an open quality task.
+Continue with **Subject 05 – Mathematics: Arithmetic and Numerical Ability – Lesson 006: Profit, Loss and Discount**, after reviewing and verifying Lessons 002–005 and their answer keys. The page-by-page visual review of Foundation English and Foundation Reasoning PDFs remains an open quality task.
 
 ## Completion labels
 
@@ -121,5 +123,6 @@ Do not equate the number of files with the number of completed lessons.
 - [x] Mathematics – Arithmetic and Numerical Ability Lesson 001 – Number System PDF generated and published (26 pages).
 - [x] Mathematics – Arithmetic and Numerical Ability Lesson 002 – LCM and HCF PDF generated and published.
 - [x] Mathematics – Arithmetic and Numerical Ability Lesson 003 – Ratio and Proportion PDF generated and published.
-- [ ] Mathematics – Arithmetic and Numerical Ability Lesson 004 – Average PDF build and publication pending.
+- [x] Mathematics – Arithmetic and Numerical Ability Lesson 004 – Average PDF generated and published.
+- [ ] Mathematics – Arithmetic and Numerical Ability Lesson 005 – Percentage PDF build and publication pending.
 - [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs.

@@ -41,3 +41,17 @@ These original SVG diagrams support Chapter 37. They are stored locally so they 
 | [Adding a value](./average-change-example.svg) | Chapter 37 | Shows that both the total and the count change when a new value is added. |
 
 The diagrams support the written explanations; they do not replace them.
+
+
+## Percentage – Lesson 005 illustrations
+
+These original SVG diagrams support Chapter 38. They are stored locally so they remain available with the lesson and stay sharp when enlarged.
+
+| Image | Used in | What it explains |
+|---|---|---|
+| [Percentage grid](./percentage-hundred-grid.svg) | Chapter 38 | Shows percentage as shaded parts out of 100. |
+| [Percentage of a quantity](./percentage-of-quantity.svg) | Chapter 38 | Shows how to calculate 20% of 200. |
+| [Increase and decrease](./percentage-increase-decrease.svg) | Chapter 38 | Compares a 20% increase and decrease from the same starting value. |
+| [Successive changes](./percentage-successive-changes.svg) | Chapter 38 | Shows how two percentage changes are applied one after another. |
+
+The diagrams support the written explanations; they do not replace them.
