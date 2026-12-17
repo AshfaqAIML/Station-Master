@@ -36,3 +36,17 @@
 - [Ranking values with their labels](./table-ranking-and-comparison.svg)
 - [Cross-checking totals](./table-cross-check.svg)
 - [Table-question solving method](./table-question-solving-method.svg)
+
+## Bar Graphs – Lesson 004
+- [A simple bar graph](./bar-graph-basic.svg)
+- [Main parts of a bar graph](./bar-graph-anatomy.svg)
+- [Reading scale intervals](./bar-graph-scale.svg)
+- [Vertical and horizontal bar graphs](./vertical-horizontal-bars.svg)
+- [A single bar graph](./single-bar-graph.svg)
+- [Grouped bar graph](./grouped-bar-graph.svg)
+- [Stacked bar graph](./stacked-bar-graph.svg)
+- [Percentage share from bars](./bar-graph-percentage.svg)
+- [Zero baseline and truncated axis](./zero-baseline-truncated-axis.svg)
+- [Legend and grouped data](./bar-graph-legend.svg)
+- [Common graph presentation errors](./bar-graph-common-errors.svg)
+- [Bar graph solving method](./bar-graph-solving-method.svg)
