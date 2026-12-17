@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Theoretical and experimental probability</title>
+  <desc id="desc">A fair coin has theoretical P(heads) = 0.5; a set of trials may produce a different proportion.</desc>
+  <rect width="960" height="520" rx="24" fill="#f8fafc"/>
+  <text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">Theoretical and experimental probability</text>
+  <text x="48" y="92" font-family="Arial, sans-serif" font-size="17" fill="#475569">A fair coin has theoretical P(heads) = 0.5; a set of trials may produce a different proportion.</text>
+  
+    <rect x="120" y="165" width="310" height="230" rx="20" fill="#dbeafe" stroke="#2563eb" stroke-width="4"/>
+    <rect x="530" y="165" width="310" height="230" rx="20" fill="#fef3c7" stroke="#d97706" stroke-width="4"/>
+    <text x="275" y="220" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#1e40af">Theoretical</text>
+    <text x="275" y="290" text-anchor="middle" font-family="Arial" font-size="48" font-weight="700" fill="#172554">0.50</text>
+    <text x="275" y="345" text-anchor="middle" font-family="Arial" font-size="19" fill="#334155">Expected from the model</text>
+    <text x="685" y="220" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#92400e">Experimental</text>
+    <text x="685" y="290" text-anchor="middle" font-family="Arial" font-size="48" font-weight="700" fill="#172554">0.56</text>
+    <text x="685" y="345" text-anchor="middle" font-family="Arial" font-size="19" fill="#334155">28 heads in 50 tosses</text>
+    <text x="480" y="455" text-anchor="middle" font-family="Arial" font-size="20" fill="#475569">Observed results can differ from theoretical probability.</text>
+  
+</svg>

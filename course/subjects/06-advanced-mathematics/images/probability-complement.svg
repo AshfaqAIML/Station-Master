@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">An event and its complement</title>
+  <desc id="desc">The event happens, or it does not happen. Together they cover the whole sample space.</desc>
+  <rect width="960" height="520" rx="24" fill="#f8fafc"/>
+  <text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">An event and its complement</text>
+  <text x="48" y="92" font-family="Arial, sans-serif" font-size="17" fill="#475569">The event happens, or it does not happen. Together they cover the whole sample space.</text>
+  
+    <rect x="120" y="170" width="720" height="230" rx="20" fill="#e2e8f0" stroke="#475569" stroke-width="3"/>
+    <path d="M140 190 Q140 180 160 180 H470 V390 H160 Q140 390 140 370 Z" fill="#bfdbfe"/>
+    <path d="M470 180 H800 Q820 180 820 200 V370 Q820 390 800 390 H470 Z" fill="#fde68a"/>
+    <line x1="470" y1="180" x2="470" y2="390" stroke="#475569" stroke-width="3" stroke-dasharray="9 8"/>
+    <text x="305" y="275" text-anchor="middle" font-family="Arial" font-size="28" font-weight="700" fill="#1e40af">Event A</text>
+    <text x="305" y="320" text-anchor="middle" font-family="Arial" font-size="20" fill="#1e40af">A happens</text>
+    <text x="645" y="275" text-anchor="middle" font-family="Arial" font-size="28" font-weight="700" fill="#92400e">Not A</text>
+    <text x="645" y="320" text-anchor="middle" font-family="Arial" font-size="20" fill="#92400e">A does not happen</text>
+    <text x="480" y="455" text-anchor="middle" font-family="Arial" font-size="23" fill="#172554">P(A) + P(not A) = 1</text>
+  
+</svg>

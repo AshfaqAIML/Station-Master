@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Mutually exclusive events</title>
+  <desc id="desc">For one die roll, an outcome cannot be both even and odd.</desc>
+  <rect width="960" height="520" rx="24" fill="#f8fafc"/>
+  <text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">Mutually exclusive events</text>
+  <text x="48" y="92" font-family="Arial, sans-serif" font-size="17" fill="#475569">For one die roll, an outcome cannot be both even and odd.</text>
+  
+    <rect x="95" y="155" width="770" height="280" rx="22" fill="#e2e8f0" stroke="#64748b" stroke-width="3"/>
+    <rect x="145" y="215" width="300" height="150" rx="18" fill="#bfdbfe" stroke="#2563eb" stroke-width="4"/>
+    <rect x="515" y="215" width="300" height="150" rx="18" fill="#fde68a" stroke="#d97706" stroke-width="4"/>
+    <text x="295" y="255" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#1e40af">Event A: Even</text>
+    <text x="295" y="315" text-anchor="middle" font-family="Arial" font-size="29" fill="#172554">{2, 4, 6}</text>
+    <text x="665" y="255" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#92400e">Event B: Odd</text>
+    <text x="665" y="315" text-anchor="middle" font-family="Arial" font-size="29" fill="#172554">{1, 3, 5}</text>
+    <text x="480" y="410" text-anchor="middle" font-family="Arial" font-size="19" fill="#475569">No shared outcome: A and B cannot happen together.</text>
+  
+</svg>

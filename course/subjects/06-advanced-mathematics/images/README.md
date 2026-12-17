@@ -71,3 +71,16 @@ This folder contains original SVG diagrams used in the lesson pages. SVG files r
 - [Sphere and hemisphere](./mensuration-sphere-hemisphere.svg)
 
 These diagrams support the written explanations; they do not replace them.
+
+
+## Probability – Lesson 009
+- [One coin toss and its outcomes](./probability-coin-outcomes.svg)
+- [An event as part of a sample space](./probability-event-subset.svg)
+- [Probability scale](./probability-scale.svg)
+- [Sample space of a standard die](./probability-dice-sample-space.svg)
+- [An event and its complement](./probability-complement.svg)
+- [Mutually exclusive events](./probability-mutually-exclusive-events.svg)
+- [Tree diagram for two coin tosses](./probability-tree-diagram.svg)
+- [Theoretical and experimental probability](./probability-theoretical-experimental.svg)
+
+These diagrams support the written explanations; they do not replace them.

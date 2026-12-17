@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Tree diagram: two coin tosses</title>
+  <desc id="desc">Each toss is independent and has a 1/2 chance of heads or tails.</desc>
+  <rect width="960" height="520" rx="24" fill="#f8fafc"/>
+  <text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">Tree diagram: two coin tosses</text>
+  <text x="48" y="92" font-family="Arial, sans-serif" font-size="17" fill="#475569">Each toss is independent and has a 1/2 chance of heads or tails.</text>
+  
+    <circle cx="120" cy="285" r="34" fill="#e2e8f0" stroke="#475569" stroke-width="3"/>
+    <text x="120" y="294" text-anchor="middle" font-family="Arial" font-size="22" fill="#172554">Start</text>
+    <path d="M155 275 L310 170 M155 295 L310 400" stroke="#64748b" stroke-width="3" fill="none"/>
+    <text x="220" y="205" font-family="Arial" font-size="20" fill="#1d4ed8">H (1/2)</text>
+    <text x="220" y="375" font-family="Arial" font-size="20" fill="#92400e">T (1/2)</text>
+    <circle cx="330" cy="155" r="25" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/><text x="330" y="163" text-anchor="middle" font-family="Arial" font-size="20" fill="#1e40af">H</text>
+    <circle cx="330" cy="405" r="25" fill="#fef3c7" stroke="#d97706" stroke-width="3"/><text x="330" y="413" text-anchor="middle" font-family="Arial" font-size="20" fill="#92400e">T</text>
+    <path d="M355 145 L540 95 M355 165 L540 210 M355 395 L540 345 M355 415 L540 460" stroke="#64748b" stroke-width="3" fill="none"/>
+    <text x="425" y="105" font-family="Arial" font-size="18" fill="#1d4ed8">H (1/2)</text>
+    <text x="425" y="205" font-family="Arial" font-size="18" fill="#92400e">T (1/2)</text>
+    <text x="425" y="350" font-family="Arial" font-size="18" fill="#1d4ed8">H (1/2)</text>
+    <text x="425" y="460" font-family="Arial" font-size="18" fill="#92400e">T (1/2)</text>
+    <rect x="560" y="72" width="105" height="45" rx="12" fill="#fff" stroke="#2563eb" stroke-width="2"/><text x="612" y="102" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#172554">HH</text><text x="700" y="102" font-family="Arial" font-size="18" fill="#475569">1/4</text><rect x="560" y="187" width="105" height="45" rx="12" fill="#fff" stroke="#2563eb" stroke-width="2"/><text x="612" y="217" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#172554">HT</text><text x="700" y="217" font-family="Arial" font-size="18" fill="#475569">1/4</text><rect x="560" y="322" width="105" height="45" rx="12" fill="#fff" stroke="#2563eb" stroke-width="2"/><text x="612" y="352" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#172554">TH</text><text x="700" y="352" font-family="Arial" font-size="18" fill="#475569">1/4</text><rect x="560" y="437" width="105" height="45" rx="12" fill="#fff" stroke="#2563eb" stroke-width="2"/><text x="612" y="467" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#172554">TT</text><text x="700" y="467" font-family="Arial" font-size="18" fill="#475569">1/4</text>
+  
+</svg>

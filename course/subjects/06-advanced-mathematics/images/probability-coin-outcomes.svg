@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">One coin toss</title>
+  <desc id="desc">The two equally likely outcomes of a fair coin.</desc>
+  <rect width="960" height="520" rx="24" fill="#f8fafc"/>
+  <text x="48" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172554">One coin toss</text>
+  <text x="48" y="92" font-family="Arial, sans-serif" font-size="17" fill="#475569">The two equally likely outcomes of a fair coin.</text>
+  
+    <circle cx="300" cy="290" r="105" fill="#dbeafe" stroke="#2563eb" stroke-width="5"/>
+    <text x="300" y="315" text-anchor="middle" font-family="Arial" font-size="80" font-weight="700" fill="#1d4ed8">H</text>
+    <circle cx="660" cy="290" r="105" fill="#fef3c7" stroke="#d97706" stroke-width="5"/>
+    <text x="660" y="315" text-anchor="middle" font-family="Arial" font-size="80" font-weight="700" fill="#92400e">T</text>
+    <text x="300" y="445" text-anchor="middle" font-family="Arial" font-size="25" fill="#172554">Heads</text>
+    <text x="660" y="445" text-anchor="middle" font-family="Arial" font-size="25" fill="#172554">Tails</text>
+    <text x="480" y="275" text-anchor="middle" font-family="Arial" font-size="25" fill="#475569">OR</text>
+    <text x="480" y="490" text-anchor="middle" font-family="Arial" font-size="18" fill="#475569">Sample space: S = {H, T}   |   n(S) = 2</text>
+  
+</svg>

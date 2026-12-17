@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Core CBT Subject  
 **Lesson pages:** 10  
-**Current content status:** 8 drafted; 2 planned.
+**Current content status:** 9 drafted; 1 planned.
 
 ## About this subject
 
@@ -31,15 +31,15 @@ Cover the Mathematics topics that build on the arithmetic foundations, including
 | 003 | [Linear Equations](lessons/003-linear-equations.md) | [Open PDF](lessons/003-linear-equations.pdf) | Drafted |
 | 004 | [Arithmetic Progression](lessons/004-arithmetic-progression.md) | [Open PDF](lessons/004-arithmetic-progression.pdf) | Drafted |
 | 005 | [Basic Geometry](lessons/005-basic-geometry.md) | [Open PDF](lessons/005-basic-geometry.pdf) | Drafted |
-| 006 | [Triangles and Circles](lessons/006-triangles-and-circles.md) | Build pending | Drafted |
-| 007 | [Trigonometry](lessons/007-trigonometry.md) | Build pending | Drafted |
-| 008 | [Mensuration](lessons/008-mensuration.md) | Build pending | Drafted |
-| 009 | [Probability](lessons/009-probability.md) | Not generated | Planned |
+| 006 | [Triangles and Circles](lessons/006-triangles-and-circles.md) | [Open PDF](lessons/006-triangles-and-circles.pdf) | Drafted |
+| 007 | [Trigonometry](lessons/007-trigonometry.md) | [Open PDF](lessons/007-trigonometry.pdf) | Drafted |
+| 008 | [Mensuration](lessons/008-mensuration.md) | [Open PDF](lessons/008-mensuration.pdf) | Drafted |
+| 009 | [Probability](lessons/009-probability.md) | Build pending | Drafted |
 | 010 | [Statistics](lessons/010-statistics.md) | Not generated | Planned |
 
 ## Latest lesson
 
-Lesson 008 – Mensuration explains units and conversions, perimeter and area of common 2D shapes, circumference and circle area, lateral/curved and total surface area, and volume of cubes, cuboids, cylinders, cones, spheres and hemispheres. It includes 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and nine original SVG diagrams.
+Lesson 009 – Probability explains random experiments, outcomes, sample spaces, events, equally likely outcomes, classical and experimental probability, complements, mutually exclusive and independent events, overlapping events, replacement, and simple tree diagrams. It includes 20 solved examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and eight original SVG diagrams.
 
 ## Syllabus note
 
