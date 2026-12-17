@@ -28,13 +28,13 @@ Develop elementary pattern recognition and logical thinking before the formal re
 |---:|---|---|---|
 | 001 | [Understanding Patterns](lessons/001-understanding-patterns.md) | [PDF – 21 pages](lessons/001-understanding-patterns.pdf) | Drafted |
 | 002 | [Recognising Relationships](lessons/002-recognising-relationships.md) | [PDF – 23 pages](lessons/002-recognising-relationships.pdf) | Drafted |
-| 003 | [Identifying Differences](lessons/003-identifying-differences.md) | PDF build pending | Drafted |
+| 003 | [Identifying Differences](lessons/003-identifying-differences.md) | [PDF – 22 pages](lessons/003-identifying-differences.pdf) | Drafted |
 | 004 | [Basic Number Patterns](lessons/004-basic-number-patterns.md) | Not generated | Planned |
 | 005 | [Simple Logical Thinking](lessons/005-simple-logical-thinking.md) | Not generated | Planned |
 
 ## Latest lesson
 
-Lesson 003 teaches how to compare a group of words, objects and shapes, find a feature shared by most items, and identify the item that does not fit. It covers categories, use, place, material, shape, properties and word groups. It also teaches how to avoid weak or unsupported odd-one-out rules. A separate answer key is provided.
+Lesson 003 teaches how to compare a group of words, objects and shapes, find a feature shared by most items, and identify the item that does not fit. It covers categories, use, place, material, shape, properties and word groups. It also teaches how to avoid weak or unsupported odd-one-out rules. A separate answer key is provided. Its illustrated PDF is 22 pages long.
 
 ## Completion rule
 
