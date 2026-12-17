@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Core CBT Subject  
 **Lesson pages:** 8  
-**Current content status:** 3 drafted; 5 planned.
+**Current content status:** 4 drafted; 4 planned.
 
 ## About this subject
 
@@ -27,15 +27,18 @@ Build the arithmetic and numerical methods needed for the Mathematics portion of
 | No. | Lesson / chapter | PDF | Status |
 |---:|---|---|---|
 | 001 | [Number System](lessons/001-number-system.md) | [PDF – 26 pages](lessons/001-number-system.pdf) | Drafted |
-| 002 | [LCM and HCF](lessons/002-lcm-and-hcf.md) | Build pending | Drafted |
-| 003 | [Ratio and Proportion](lessons/003-ratio-and-proportion.md) | Build pending | Drafted |
-| 004 | [Average](lessons/004-average.md) | Not generated | Planned |
+| 002 | [LCM and HCF](lessons/002-lcm-and-hcf.md) | [PDF](lessons/002-lcm-and-hcf.pdf) | Drafted |
+| 003 | [Ratio and Proportion](lessons/003-ratio-and-proportion.md) | [PDF](lessons/003-ratio-and-proportion.pdf) | Drafted |
+| 004 | [Average](lessons/004-average.md) | Build pending | Drafted |
 | 005 | [Percentage](lessons/005-percentage.md) | Not generated | Planned |
 | 006 | [Profit, Loss and Discount](lessons/006-profit-loss-and-discount.md) | Not generated | Planned |
 | 007 | [Time, Speed and Distance](lessons/007-time-speed-and-distance.md) | Not generated | Planned |
 | 008 | [Power and Work](lessons/008-power-and-work.md) | Not generated | Planned |
 
 ## Latest lesson
+
+Lesson 004 – Average explains the arithmetic mean from the beginning, including finding averages and totals, missing values, adding/removing/replacing values, combined group averages, equally spaced numbers and useful properties. It includes 20 solved examples, nine exercises, mixed practice, a 15-question test and a separate explained answer key. PDF generation and quality review are pending.
+
 
 Lesson 003 – Ratio and Proportion explains ratio notation, simplifying and comparing ratios, equivalent ratios, sharing quantities, proportion and missing terms, direct and inverse proportion, and the unitary method. It includes worked examples, ten exercises, mixed practice, a 15-question test and a separate explained answer key. PDF generation and quality review are pending.
 

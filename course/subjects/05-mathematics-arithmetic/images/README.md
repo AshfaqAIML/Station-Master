@@ -27,3 +27,17 @@ These original SVG diagrams support Chapter 36. They are stored locally so they 
 | [Inverse proportion](./inverse-proportion-workers-days.svg) | Chapter 36 | Shows workers and days for the same fixed amount of work. |
 
 The diagrams support the written explanations; they do not replace them.
+
+
+## Average – Lesson 004 illustrations
+
+These original SVG diagrams support Chapter 37. They are stored locally so they remain available with the lesson and stay sharp when enlarged.
+
+| Image | Used in | What it explains |
+|---|---|---|
+| [Average as an equal share](./average-sharing-example.svg) | Chapter 37 | Shows how a total can be shared equally to find the average. |
+| [Average formula](./average-sum-count-formula.svg) | Chapter 37 | Shows the sum divided by the number of values. |
+| [Combined groups](./average-combined-groups.svg) | Chapter 37 | Shows why group totals and group sizes are needed for a combined average. |
+| [Adding a value](./average-change-example.svg) | Chapter 37 | Shows that both the total and the count change when a new value is added. |
+
+The diagrams support the written explanations; they do not replace them.
