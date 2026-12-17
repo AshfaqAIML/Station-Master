@@ -44,7 +44,7 @@ The official notification describes Data Analysis and Interpretation as part of 
 
 ## Latest lesson
 
-Lesson 007 – Scatter Plots teaches paired observations, ordered pairs, coordinate axes, positive and negative associations, weak and strong patterns, outliers, clusters, interpolation, extrapolation, range and the distinction between association and causation. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and twelve original SVG diagrams. Its illustrated PDF build has been triggered.
+Lesson 007 – Scatter Plots teaches paired observations, ordered pairs, coordinate axes, positive and negative associations, weak and strong patterns, outliers, clusters, interpolation, extrapolation, range and the distinction between association and causation. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and thirteen original SVG diagrams. Its illustrated PDF build has been triggered.
 
 Lesson 006 – Pie Charts teaches sectors, central angles, the 360-degree circle, fractions, percentages, angle-to-value and value-to-angle conversions, missing sectors, proportional comparisons, rounding and chart suitability. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and twelve original SVG diagrams. Its 25-page illustrated PDF is published.
 
