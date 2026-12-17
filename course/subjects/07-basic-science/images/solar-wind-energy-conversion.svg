@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="t d">
+<title id="t">Solar and wind energy conversions</title><desc id="d">Solar panels convert sunlight into electricity; wind turbines use moving air to drive a generator.</desc>
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="40" y="48" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#17324d">Solar and wind energy conversions</text>
+
+<g transform="translate(80,115)"><circle cx="90" cy="65" r="36" fill="#fde68a" stroke="#d97706" stroke-width="4"/><path d="M90 10 V0 M90 130 V120 M35 65 H25 M155 65 H145" stroke="#d97706" stroke-width="5"/><path d="M25 155 L165 155 L145 230 L45 230 Z" fill="#dbeafe" stroke="#3976a8" stroke-width="4"/><path d="M65 155 L80 230 M110 155 L115 230 M25 190 H153" stroke="#3976a8" stroke-width="3"/><text x="95" y="275" font-family="Arial,sans-serif" fill="#17324d" font-size="20" text-anchor="middle">Solar panel</text><text x="95" y="305" font-family="Arial,sans-serif" fill="#17324d" font-size="17" text-anchor="middle">Light → electricity</text></g>
+<g transform="translate(580,100)"><path d="M110 95 V250" stroke="#64748b" stroke-width="8"/><circle cx="110" cy="95" r="13" fill="#17324d"/><path d="M110 95 L110 15 Q140 30 125 70 Z M110 95 L185 135 Q160 160 130 125 Z M110 95 L35 135 Q40 100 85 90 Z" fill="#dcfce7" stroke="#1f8a70" stroke-width="3"/><text x="110" y="275" font-family="Arial,sans-serif" fill="#17324d" font-size="20" text-anchor="middle">Wind turbine</text><text x="110" y="305" font-family="Arial,sans-serif" fill="#17324d" font-size="17" text-anchor="middle">Wind → mechanical → electricity</text></g>
+</svg>

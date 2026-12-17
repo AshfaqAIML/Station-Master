@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="t d">
+<title id="t">Common forms of energy</title><desc id="d">This visual summarises kinetic, potential, thermal, light, sound, electrical, chemical and nuclear energy.</desc>
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="40" y="48" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#17324d">Common forms of energy</text>
+
+<g font-size="18" text-anchor="middle" font-family="Arial,sans-serif" fill="#17324d">
+<rect x="45" y="95" width="200" height="90" rx="14" fill="#dbeafe" stroke="#3976a8" stroke-width="3"/><text x="145" y="135" font-size="22" font-weight="700">Kinetic</text><text x="145" y="163">Movement</text>
+<rect x="265" y="95" width="200" height="90" rx="14" fill="#dcfce7" stroke="#1f8a70" stroke-width="3"/><text x="365" y="135" font-size="22" font-weight="700">Potential</text><text x="365" y="163">Stored position / condition</text>
+<rect x="485" y="95" width="200" height="90" rx="14" fill="#fee2e2" stroke="#c2410c" stroke-width="3"/><text x="585" y="135" font-size="22" font-weight="700">Thermal</text><text x="585" y="163">Internal particle energy</text>
+<rect x="705" y="95" width="200" height="90" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="3"/><text x="805" y="135" font-size="22" font-weight="700">Light</text><text x="805" y="163">Radiant energy</text>
+<rect x="45" y="225" width="200" height="90" rx="14" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/><text x="145" y="265" font-size="22" font-weight="700">Sound</text><text x="145" y="293">Vibrations / waves</text>
+<rect x="265" y="225" width="200" height="90" rx="14" fill="#cffafe" stroke="#0891b2" stroke-width="3"/><text x="365" y="265" font-size="22" font-weight="700">Electrical</text><text x="365" y="293">Electric charges</text>
+<rect x="485" y="225" width="200" height="90" rx="14" fill="#fce7f3" stroke="#be185d" stroke-width="3"/><text x="585" y="265" font-size="22" font-weight="700">Chemical</text><text x="585" y="293">Stored in substances</text>
+<rect x="705" y="225" width="200" height="90" rx="14" fill="#e2e8f0" stroke="#475569" stroke-width="3"/><text x="805" y="265" font-size="22" font-weight="700">Nuclear</text><text x="805" y="293">Atomic nucleus</text>
+</g>
+</svg>

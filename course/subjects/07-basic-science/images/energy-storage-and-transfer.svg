@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="t d">
+<title id="t">Energy can be stored and transferred</title><desc id="d">A battery's chemical energy is transferred through a circuit and becomes light and thermal energy in a lamp.</desc>
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="40" y="48" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#17324d">Energy can be stored and transferred</text>
+
+<rect x="80" y="140" width="180" height="130" rx="16" fill="#dcfce7" stroke="#1f8a70" stroke-width="4"/><text x="170" y="195" font-family="Arial,sans-serif" fill="#17324d" font-size="24" font-weight="700" text-anchor="middle">Battery</text><text x="170" y="230" font-family="Arial,sans-serif" fill="#17324d" font-size="18" text-anchor="middle">Chemical store</text>
+<path d="M260 205 H410" stroke="#3976a8" stroke-width="7"/><path d="M385 185 L410 205 L385 225" fill="none" stroke="#3976a8" stroke-width="7"/><text x="335" y="175" font-family="Arial,sans-serif" fill="#17324d" font-size="18" text-anchor="middle">Electrical transfer</text>
+<rect x="430" y="140" width="180" height="130" rx="16" fill="#fef3c7" stroke="#d97706" stroke-width="4"/><path d="M520 155 Q580 210 520 245" stroke="#d97706" stroke-width="5" fill="none"/><text x="520" y="225" font-family="Arial,sans-serif" fill="#17324d" font-size="22" font-weight="700" text-anchor="middle">Lamp</text>
+<path d="M610 185 H770" stroke="#d97706" stroke-width="6"/><path d="M750 165 L770 185 L750 205" fill="none" stroke="#d97706" stroke-width="6"/><text x="690" y="155" font-family="Arial,sans-serif" fill="#17324d" font-size="18" text-anchor="middle">Light</text>
+<path d="M610 245 H770" stroke="#c2410c" stroke-width="6"/><path d="M750 225 L770 245 L750 265" fill="none" stroke="#c2410c" stroke-width="6"/><text x="690" y="285" font-family="Arial,sans-serif" fill="#17324d" font-size="18" text-anchor="middle">Thermal energy</text>
+<text x="480" y="365" font-family="Arial,sans-serif" fill="#17324d" font-size="20" text-anchor="middle">Energy is transferred and changes form; it is not destroyed.</text>
+</svg>

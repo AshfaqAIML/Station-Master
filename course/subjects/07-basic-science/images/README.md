@@ -92,4 +92,22 @@ This folder contains original SVG diagrams used in the Basic Science lessons. SV
 - [Watt, kilowatt and horsepower](./power-unit-conversion.svg)
 - [Force–displacement graph and work](./force-displacement-work-graph.svg)
 
+## Energy – Lesson 008
+
+- [Energy in everyday life](./energy-everyday-examples.svg)
+- [Common forms of energy](./forms-of-energy.svg)
+- [Gravitational potential energy](./gravitational-potential-energy.svg)
+- [Elastic potential energy](./elastic-potential-energy.svg)
+- [Energy storage and transfer](./energy-storage-and-transfer.svg)
+- [Common energy transformations](./energy-transformations.svg)
+- [Energy changes as an object falls](./falling-object-energy-conversion.svg)
+- [Energy changes in a pendulum](./pendulum-energy-changes.svg)
+- [Conservation of energy](./conservation-of-energy.svg)
+- [Renewable and non-renewable sources](./renewable-nonrenewable-sources.svg)
+- [Hydroelectric energy conversion](./hydroelectric-energy-conversion.svg)
+- [Solar and wind energy conversion](./solar-wind-energy-conversion.svg)
+- [Useful and other energy output](./useful-wasted-energy.svg)
+- [Energy efficiency](./energy-efficiency.svg)
+- [Kilowatt-hour as a unit of energy](./kilowatt-hour-energy.svg)
+
 These diagrams support the written explanations; they do not replace them.

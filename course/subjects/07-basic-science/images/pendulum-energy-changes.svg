@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="t d">
+<title id="t">Energy changes during a pendulum swing</title><desc id="d">At the ends potential energy is greatest and speed is momentarily zero; at the bottom kinetic energy is greatest.</desc>
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="40" y="48" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#17324d">Energy changes during a pendulum swing</text>
+
+<path d="M480 90 V115" stroke="#17324d" stroke-width="6"/><path d="M170 110 Q480 500 790 110" stroke="#64748b" stroke-width="3" stroke-dasharray="8 8" fill="none"/>
+<path d="M480 115 L245 300" stroke="#3976a8" stroke-width="5"/><circle cx="245" cy="300" r="28" fill="#dbeafe" stroke="#3976a8" stroke-width="4"/>
+<path d="M480 115 V350" stroke="#1f8a70" stroke-width="5"/><circle cx="480" cy="350" r="28" fill="#dcfce7" stroke="#1f8a70" stroke-width="4"/>
+<path d="M480 115 L715 300" stroke="#d97706" stroke-width="5"/><circle cx="715" cy="300" r="28" fill="#fef3c7" stroke="#d97706" stroke-width="4"/>
+<text x="245" y="350" font-family="Arial,sans-serif" fill="#17324d" font-size="18" text-anchor="middle">High PE</text><text x="480" y="405" font-family="Arial,sans-serif" fill="#17324d" font-size="18" text-anchor="middle">High KE</text><text x="715" y="350" font-family="Arial,sans-serif" fill="#17324d" font-size="18" text-anchor="middle">High PE</text><text x="480" y="65" font-family="Arial,sans-serif" fill="#17324d" font-size="20" text-anchor="middle">Fixed point</text>
+</svg>

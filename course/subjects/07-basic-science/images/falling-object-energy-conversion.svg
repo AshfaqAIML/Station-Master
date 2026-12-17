@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="t d">
+<title id="t">Potential energy changes as a ball falls</title><desc id="d">At the top potential energy is high; during the fall it changes into kinetic energy.</desc>
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="40" y="48" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#17324d">Potential energy changes as a ball falls</text>
+
+<path d="M90 335 H870" stroke="#17324d" stroke-width="6"/>
+<circle cx="230" cy="115" r="38" fill="#fef3c7" stroke="#d97706" stroke-width="4"/><circle cx="480" cy="220" r="38" fill="#dbeafe" stroke="#3976a8" stroke-width="4"/><circle cx="740" cy="300" r="38" fill="#dcfce7" stroke="#1f8a70" stroke-width="4"/>
+<path d="M230 165 V190" stroke="#1f8a70" stroke-width="5"/><path d="M215 175 L230 190 L245 175" fill="none" stroke="#1f8a70" stroke-width="5"/>
+<path d="M480 265 V290" stroke="#1f8a70" stroke-width="5"/><path d="M465 275 L480 290 L495 275" fill="none" stroke="#1f8a70" stroke-width="5"/>
+<text x="230" y="65" font-family="Arial,sans-serif" fill="#17324d" font-size="20" text-anchor="middle">Top: high PE</text><text x="480" y="155" font-family="Arial,sans-serif" fill="#17324d" font-size="20" text-anchor="middle">Falling: PE → KE</text><text x="740" y="245" font-family="Arial,sans-serif" fill="#17324d" font-size="20" text-anchor="middle">Near ground: high KE</text>
+<text x="480" y="385" font-family="Arial,sans-serif" fill="#17324d" font-size="21" text-anchor="middle">Ignoring air resistance, total mechanical energy stays constant.</text>
+</svg>

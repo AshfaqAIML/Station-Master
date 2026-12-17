@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="t d">
+<title id="t">A stretched spring stores energy</title><desc id="d">A spring stores elastic potential energy when stretched or compressed.</desc>
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="40" y="48" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#17324d">A stretched spring stores energy</text>
+
+<path d="M110 210 H185" stroke="#17324d" stroke-width="12"/><path d="M185 210 l25 -45 l35 90 l35 -90 l35 90 l35 -90 l35 90 l35 -45" fill="none" stroke="#3976a8" stroke-width="7"/><rect x="455" y="165" width="125" height="90" rx="8" fill="#dcfce7" stroke="#1f8a70" stroke-width="4"/><path d="M585 210 H810" stroke="#17324d" stroke-width="5"/>
+<path d="M610 125 H800" stroke="#1f8a70" stroke-width="5"/><path d="M780 105 L800 125 L780 145" fill="none" stroke="#1f8a70" stroke-width="5"/>
+<text x="515" y="220" font-family="Arial,sans-serif" fill="#17324d" font-size="22" font-weight="700" text-anchor="middle">Spring</text><text x="480" y="330" font-family="Arial,sans-serif" fill="#17324d" font-size="22" text-anchor="middle">Stretching or compressing stores elastic potential energy.</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="t d">
+<title id="t">Efficiency compares useful output with input</title><desc id="d">Efficiency is useful output energy divided by total input energy, multiplied by one hundred percent.</desc>
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="40" y="48" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#17324d">Efficiency compares useful output with input</text>
+
+<rect x="115" y="115" width="730" height="210" rx="20" fill="#f1f5f9" stroke="#64748b" stroke-width="3"/>
+<text x="480" y="185" font-family="Arial,sans-serif" fill="#17324d" font-size="37" font-weight="700" text-anchor="middle">Efficiency = Useful output ÷ Input</text><text x="480" y="245" font-family="Arial,sans-serif" fill="#17324d" font-size="31" font-weight="700" text-anchor="middle">× 100%</text>
+<text x="480" y="375" font-family="Arial,sans-serif" fill="#17324d" font-size="21" text-anchor="middle">Example: 400 J useful from 500 J input = 80%</text>
+</svg>
