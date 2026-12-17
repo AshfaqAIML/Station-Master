@@ -668,7 +668,7 @@ Choose one correct answer for each question.
    A. 2 : 3  
    B. 3 : 4  
    C. 4 : 5  
-   D. 6 : 9
+   D. 8 : 15
 
 2. What is the simplest form of 500 metres : 2 kilometres?  
    A. 1 : 2  
