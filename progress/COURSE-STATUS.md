@@ -99,8 +99,8 @@ Basic Science Lessons 001–012 are drafted, structurally audited and all 12 PDF
 
 Do not equate the number of files with the number of completed lessons or with syllabus verification.
 
-- [x] Data Analysis and Interpretation – Lesson 001: Introduction to Data drafted with a separate answer key and ten original SVG diagrams.
-- [x] Data Analysis and Interpretation – Lesson 002: Reading Text-Based Data drafted with a separate answer key and ten original SVG diagrams.
+- [x] Data Analysis and Interpretation – Lesson 001: Introduction to Data drafted with a separate answer key and ten original SVG diagrams; illustrated PDF generated and published (27 pages).
+- [x] Data Analysis and Interpretation – Lesson 002: Reading Text-Based Data drafted with a separate answer key and eleven original SVG diagrams.
 
 ## Illustrated PDF publishing
 

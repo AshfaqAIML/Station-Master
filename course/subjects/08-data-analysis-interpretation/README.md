@@ -44,7 +44,7 @@ The official notification describes Data Analysis and Interpretation as part of 
 
 ## Latest lesson
 
-Lesson 002 – Reading Text-Based Data teaches skimming and scanning, locating explicit facts, following chronology, comparing values, interpreting conditions and exceptions, extracting totals, averages and percentages, calculating elapsed time, distinguishing sources and drawing supported inferences. It includes 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and ten original SVG diagrams.
+Lesson 002 – Reading Text-Based Data teaches skimming and scanning, locating explicit facts, following chronology, comparing values, interpreting conditions and exceptions, extracting totals, averages and percentages, calculating elapsed time, distinguishing sources and drawing supported inferences. It includes 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and eleven original SVG diagrams.
 
 Lesson 001 – Introduction to Data explains datasets, observations, variables, categorical and numerical data, discrete and continuous values, populations, samples, data sources, data quality, context, raw data and supported inference. It includes 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and ten original SVG diagrams.
 
