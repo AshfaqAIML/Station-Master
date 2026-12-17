@@ -4,37 +4,47 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Core CBT Subject  
 **Lesson pages:** 13  
-**Current content status:** 0 drafted; 13 planned.
+**Current content status:** 1 drafted; 12 planned.
 
 ## About this subject
 
-Learn to read numerical, written, tabular and graphical information, combine sources, and draw valid conclusions.
+Learn to read numerical, written, tabular and graphical information, combine sources, and draw valid conclusions. The course begins with essential data vocabulary and gradually develops the skills required for the CEN 08/2026 Data Analysis and Interpretation section.
+
+The official notification describes Data Analysis and Interpretation as part of the Basic Science, Mathematical and Analytical Capability section. It names multi-source analysis from text, tables and graphical data, including charts, graphs, scatter plots, pie charts, statistical distributions, Venn diagrams, data sufficiency and data arrangement. Its list is illustrative and not necessarily exhaustive. The first lesson is a foundation for these skills rather than a separately named official subheading.
 
 ## How to study
 
 1. Start with Lesson 001 and move forward in numerical order.
 2. Read the full explanation before attempting the exercises.
-3. Write your answers before opening the separate answer key, where one is available.
+3. Attempt each practice set and chapter test before opening the separate answer key.
 4. Revisit a lesson when practice shows that the concept is not clear.
 5. A page marked **Planned** is only an outline. It is not complete study material.
 
 ## Lesson list
 
-| No. | Lesson / chapter | Status |
-|---:|---|---|
-| 001 | [Introduction to Data](lessons/001-introduction-to-data.md) | Planned |
-| 002 | [Reading Text-Based Data](lessons/002-reading-text-based-data.md) | Planned |
-| 003 | [Understanding Tables](lessons/003-understanding-tables.md) | Planned |
-| 004 | [Bar Graphs](lessons/004-bar-graphs.md) | Planned |
-| 005 | [Line Graphs](lessons/005-line-graphs.md) | Planned |
-| 006 | [Pie Charts](lessons/006-pie-charts.md) | Planned |
-| 007 | [Scatter Plots](lessons/007-scatter-plots.md) | Planned |
-| 008 | [Statistical Curves and Distributions](lessons/008-statistical-curves-and-distributions.md) | Planned |
-| 009 | [Venn Diagrams](lessons/009-venn-diagrams.md) | Planned |
-| 010 | [Data Sufficiency](lessons/010-data-sufficiency.md) | Planned |
-| 011 | [Data Arrangement](lessons/011-data-arrangement.md) | Planned |
-| 012 | [Multi-Source Data Analysis](lessons/012-multi-source-data-analysis.md) | Planned |
-| 013 | [Drawing Conclusions](lessons/013-drawing-conclusions.md) | Planned |
+| No. | Lesson / chapter | PDF | Status |
+|---:|---|---|---|
+| 001 | [Introduction to Data](lessons/001-introduction-to-data.md) | Build triggered | Drafted |
+| 002 | [Reading Text-Based Data](lessons/002-reading-text-based-data.md) | Not generated | Planned |
+| 003 | [Understanding Tables](lessons/003-understanding-tables.md) | Not generated | Planned |
+| 004 | [Bar Graphs](lessons/004-bar-graphs.md) | Not generated | Planned |
+| 005 | [Line Graphs](lessons/005-line-graphs.md) | Not generated | Planned |
+| 006 | [Pie Charts](lessons/006-pie-charts.md) | Not generated | Planned |
+| 007 | [Scatter Plots](lessons/007-scatter-plots.md) | Not generated | Planned |
+| 008 | [Statistical Curves and Distributions](lessons/008-statistical-curves-and-distributions.md) | Not generated | Planned |
+| 009 | [Venn Diagrams](lessons/009-venn-diagrams.md) | Not generated | Planned |
+| 010 | [Data Sufficiency](lessons/010-data-sufficiency.md) | Not generated | Planned |
+| 011 | [Data Arrangement](lessons/011-data-arrangement.md) | Not generated | Planned |
+| 012 | [Multi-Source Data Analysis](lessons/012-multi-source-data-analysis.md) | Not generated | Planned |
+| 013 | [Drawing Conclusions](lessons/013-drawing-conclusions.md) | Not generated | Planned |
+
+## Original diagrams
+
+- [View the subject's original diagrams](./images/README.md)
+
+## Latest lesson
+
+Lesson 001 – Introduction to Data explains datasets, observations, variables, categorical and numerical data, discrete and continuous values, populations, samples, data sources, data quality, context, raw data and supported inference. It includes 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and ten original SVG diagrams.
 
 ## Completion rule
 

@@ -61,7 +61,7 @@
 - [ ] Page-by-page visual review of Mathematics, Foundation English and Foundation Reasoning PDFs
 
 - [x] Basic Science structural audit: all 12 lesson pages, 12 matching answer keys, 12 published chapter PDFs, 15 MCQs per lesson, direct answer-key links and embedded image references checked; missing Lesson 001 illustration and answer-key navigation repaired.
-- [ ] Final PDF refresh after the Lesson 001 diagram and Lesson 003–009 answer-key link repairs; GitHub Actions run #50085703779 is being checked.
+- [x] Final PDF refresh after the Lesson 001 diagram and Lesson 003–009 answer-key link repairs completed successfully; all 12 PDFs are present on main.
 
 ## Subject inventory
 
@@ -74,7 +74,7 @@
 | Mathematics – Arithmetic and Numerical Ability | 8 | 8 | 0 |
 | Advanced Mathematics and Applications | 10 | 10 | 0 |
 | Basic Science | 12 | 12 | 0 |
-| Data Analysis and Interpretation | 13 | 0 | 13 |
+| Data Analysis and Interpretation | 13 | 1 | 12 |
 | Logical Reasoning | 9 | 0 | 9 |
 | English Reading Comprehension | 8 | 0 | 8 |
 | Mental Reasoning | 5 | 0 | 5 |
@@ -82,12 +82,12 @@
 
 ## Course totals
 
-- Drafted lesson pages: **63 of 110**
-- Planned lesson pages: **47 of 110**
+- Drafted lesson pages: **64 of 110**
+- Planned lesson pages: **46 of 110**
 
 ## Immediate next task
 
-Basic Science Lessons 001–012 are drafted and the structural file/link audit is complete. Confirm the refreshed PDFs from GitHub Actions run #50085703779, then begin Subject 08 – Data Analysis and Interpretation, Lesson 001 – Introduction to Data. Manual page-by-page visual inspection of the 12 Basic Science PDFs remains pending. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
+Basic Science Lessons 001–012 are drafted, structurally audited and all 12 PDFs are regenerated and published. Data Analysis and Interpretation – Lesson 001 is now drafted with a separate answer key and ten original diagrams. Continue with Lesson 002 – Reading Text-Based Data after its illustrated PDF is confirmed. Manual page-by-page visual inspection of the 12 Basic Science PDFs remains pending. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
 
 ## Completion labels
 
@@ -98,6 +98,8 @@ Basic Science Lessons 001–012 are drafted and the structural file/link audit i
 - **Published:** The content is confirmed in the remote GitHub branch.
 
 Do not equate the number of files with the number of completed lessons or with syllabus verification.
+
+- [x] Data Analysis and Interpretation – Lesson 001: Introduction to Data drafted with a separate answer key and ten original SVG diagrams.
 
 ## Illustrated PDF publishing
 
@@ -120,5 +122,6 @@ Do not equate the number of files with the number of completed lessons or with s
 - [x] Basic Science – Chapter 61 – Heat and Temperature PDF generated and published (27 pages).
 - [x] Basic Science – Chapter 62 – Basic Electricity PDF generated and published (25 pages).
 - [x] Basic Science – Chapter 63 – Levers and Simple Machines PDF generated and published (27 pages).
+- [x] Basic Science – all 12 chapter PDFs regenerated and published after the diagram and lesson-navigation repairs.
 - [ ] Page-by-page visual review of all 12 Basic Science PDFs; automated generation, page counts and publication are verified, but manual page-by-page visual inspection remains pending.
 - [ ] Page-by-page visual review of Mathematics, Foundation English and Foundation Reasoning PDFs.
