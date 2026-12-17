@@ -30,7 +30,7 @@ Study the scientific concepts in the course plan through definitions, examples, 
 | 006 | [Friction](lessons/006-friction.md) | [Open PDF](lessons/006-friction.pdf) | Drafted |
 | 007 | [Work and Power](lessons/007-work-and-power.md) | [Open PDF](lessons/007-work-and-power.pdf) | Drafted |
 | 008 | [Energy](lessons/008-energy.md) | [Open PDF](lessons/008-energy.pdf) | Drafted |
-| 009 | [Kinetic Energy](lessons/009-kinetic-energy.md) | PDF generation pending | Drafted |
+| 009 | [Kinetic Energy](lessons/009-kinetic-energy.md) | [Open PDF](lessons/009-kinetic-energy.pdf) | Drafted |
 | 010 | [Heat and Temperature](lessons/010-heat-and-temperature.md) | Not generated | Planned |
 | 011 | [Basic Electricity](lessons/011-basic-electricity.md) | Not generated | Planned |
 | 012 | [Levers and Simple Machines](lessons/012-levers-and-simple-machines.md) | Not generated | Planned |
