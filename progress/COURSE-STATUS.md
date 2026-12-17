@@ -84,7 +84,7 @@
 
 ## Immediate next task
 
-Basic Science Lessons 001–012 are now drafted. Verify the pending Basic Science PDFs and complete a subject-level content and diagram audit before moving to the next planned subject. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
+Basic Science Lessons 001–012 are now drafted. Verify Chapter 63's PDF and complete a subject-level content and diagram audit before moving to the next planned subject. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
 
 ## Completion labels
 
@@ -115,6 +115,6 @@ Do not equate the number of files with the number of completed lessons or with s
 - [x] Basic Science – Chapter 59 – Energy PDF generated and published (24 pages).
 - [x] Basic Science – Chapter 60 – Kinetic Energy PDF generated and published (26 pages).
 - [x] Basic Science – Chapter 61 – Heat and Temperature PDF generated and published (27 pages).
-- [ ] Basic Science – Chapter 62 – Basic Electricity PDF build pending; the latest course build will regenerate it.
+- [x] Basic Science – Chapter 62 – Basic Electricity PDF generated and published (25 pages).
 - [ ] Basic Science – Chapter 63 – Levers and Simple Machines PDF build triggered; awaiting generated file and publication.
 - [ ] Page-by-page visual review of Mathematics, Foundation English and Foundation Reasoning PDFs.
