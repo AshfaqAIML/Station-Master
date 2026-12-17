@@ -74,7 +74,7 @@
 | Mathematics – Arithmetic and Numerical Ability | 8 | 8 | 0 |
 | Advanced Mathematics and Applications | 10 | 10 | 0 |
 | Basic Science | 12 | 12 | 0 |
-| Data Analysis and Interpretation | 13 | 1 | 12 |
+| Data Analysis and Interpretation | 13 | 2 | 11 |
 | Logical Reasoning | 9 | 0 | 9 |
 | English Reading Comprehension | 8 | 0 | 8 |
 | Mental Reasoning | 5 | 0 | 5 |
@@ -82,12 +82,12 @@
 
 ## Course totals
 
-- Drafted lesson pages: **64 of 110**
-- Planned lesson pages: **46 of 110**
+- Drafted lesson pages: **65 of 110**
+- Planned lesson pages: **45 of 110**
 
 ## Immediate next task
 
-Basic Science Lessons 001–012 are drafted, structurally audited and all 12 PDFs are regenerated and published. Data Analysis and Interpretation – Lesson 001 is now drafted with a separate answer key and ten original diagrams. Continue with Lesson 002 – Reading Text-Based Data after its illustrated PDF is confirmed. Manual page-by-page visual inspection of the 12 Basic Science PDFs remains pending. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
+Basic Science Lessons 001–012 are drafted, structurally audited and all 12 PDFs are regenerated and published. Data Analysis and Interpretation – Lessons 001–002 are drafted with separate answer keys and original diagrams. Confirm the Lesson 002 illustrated PDF, then continue with Lesson 003 – Understanding Tables. Manual page-by-page visual inspection of the 12 Basic Science PDFs remains pending. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
 
 ## Completion labels
 
@@ -100,6 +100,7 @@ Basic Science Lessons 001–012 are drafted, structurally audited and all 12 PDF
 Do not equate the number of files with the number of completed lessons or with syllabus verification.
 
 - [x] Data Analysis and Interpretation – Lesson 001: Introduction to Data drafted with a separate answer key and ten original SVG diagrams.
+- [x] Data Analysis and Interpretation – Lesson 002: Reading Text-Based Data drafted with a separate answer key and ten original SVG diagrams.
 
 ## Illustrated PDF publishing
 
