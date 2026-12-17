@@ -29,12 +29,12 @@ Develop elementary pattern recognition and logical thinking before the formal re
 | 001 | [Understanding Patterns](lessons/001-understanding-patterns.md) | [PDF – 21 pages](lessons/001-understanding-patterns.pdf) | Drafted |
 | 002 | [Recognising Relationships](lessons/002-recognising-relationships.md) | [PDF – 23 pages](lessons/002-recognising-relationships.pdf) | Drafted |
 | 003 | [Identifying Differences](lessons/003-identifying-differences.md) | [PDF – 21 pages](lessons/003-identifying-differences.pdf) | Drafted |
-| 004 | [Basic Number Patterns](lessons/004-basic-number-patterns.md) | PDF build pending | Drafted |
+| 004 | [Basic Number Patterns](lessons/004-basic-number-patterns.md) | [PDF – 21 pages](lessons/004-basic-number-patterns.pdf) | Drafted |
 | 005 | [Simple Logical Thinking](lessons/005-simple-logical-thinking.md) | Not generated | Planned |
 
 ## Latest lesson
 
-Lesson 004 teaches counting forward and backward, skip counting by 2, 5 and 10, and simple increasing and decreasing number sequences. Learners practise finding fixed step sizes, completing missing terms and recognising a simple alternating rule. A separate answer key is provided.
+Lesson 004 teaches counting forward and backward, skip counting by 2, 5 and 10, and simple increasing and decreasing number sequences. Learners practise finding fixed step sizes, completing missing terms and recognising a simple alternating rule. A separate answer key is provided. Its illustrated PDF is 21 pages long.
 
 ## Completion rule
 

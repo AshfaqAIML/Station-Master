@@ -26,9 +26,10 @@
 - [x] Foundation Reasoning – Lesson 003: Identifying Differences drafted with separate answer key
 - [x] Seven original local SVG diagrams added for Foundation Reasoning Lesson 003
 - [x] Foundation Reasoning Lesson 003 illustrated PDF generated and published (21 pages)
+- [x] Foundation Reasoning Lesson 004 illustrated PDF generated and published (21 pages)
 - [x] Foundation Reasoning – Lesson 004: Basic Number Patterns drafted with separate answer key
 - [x] Seven original local SVG diagrams added for Foundation Reasoning Lesson 004
-- [ ] Foundation Reasoning Lesson 004 illustrated PDF – build pending
+- [x] Foundation Reasoning Lesson 004 illustrated PDF generated and published (21 pages)
 - [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs
 
 ## Subject inventory
@@ -106,5 +107,5 @@ Do not equate the number of files with the number of completed lessons.
 - [x] Foundation Reasoning Lesson 001 – Understanding Patterns illustrated PDF generated and published (21 pages).
 - [x] Foundation Reasoning Lesson 002 – Recognising Relationships illustrated PDF generated and published (23 pages).
 - [x] Foundation Reasoning Lesson 003 – Identifying Differences illustrated PDF generated and published (21 pages).
-- [ ] Foundation Reasoning Lesson 004 – Basic Number Patterns PDF build pending.
+- [x] Foundation Reasoning Lesson 004 – Basic Number Patterns PDF generated and published (21 pages).
 - [ ] Page-by-page visual review of the English and Foundation Reasoning PDFs.
