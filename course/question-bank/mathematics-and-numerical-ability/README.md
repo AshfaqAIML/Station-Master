@@ -3,7 +3,7 @@
 **Book:** 9 – Complete Topic-Wise Question Bank  
 **Collection:** Mathematics and Numerical Ability  
 **Source subject:** [Subject 05 – Mathematics: Arithmetic and Numerical Ability](../../subjects/05-mathematics-arithmetic/README.md)  
-**Status:** First topic set drafted and answer-audited; collection in progress
+**Status:** Number System Set 001 verified for question count, option structure, answer mapping and calculations; collection in progress
 
 ## Purpose
 
@@ -15,7 +15,7 @@ The questions here are original course material. They are not labelled as actual
 
 | Order | Topic | Source lesson | Question-bank status |
 |---:|---|---|---|
-| 001 | Number System | Subject 05, Lesson 001 – Chapter 34 | Set 001 drafted; 25 questions and separate explanations |
+| 001 | Number System | Subject 05, Lesson 001 – Chapter 34 | Set 001 verified; 25 questions and separate explanations |
 | 002 | LCM and HCF | Subject 05, Lesson 002 – Chapter 35 | Planned |
 | 003 | Ratio and Proportion | Subject 05, Lesson 003 – Chapter 36 | Planned |
 | 004 | Average | Subject 05, Lesson 004 – Chapter 37 | Planned |
