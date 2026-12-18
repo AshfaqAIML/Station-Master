@@ -144,7 +144,7 @@ The distance charge is ₹12 for each of k kilometres, giving ₹12k. Add the fi
 
 Total fare = **12k + 40**.
 
-### AM-ALG-L5-004 – Option C: 14
+### AM-ALG-L5-004 – Option B: 10
 Substitute x = 4:
 
 3(x + 2) − 2x = 3(4 + 2) − 2(4)  
