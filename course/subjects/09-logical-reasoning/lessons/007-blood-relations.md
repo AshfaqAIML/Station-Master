@@ -117,8 +117,8 @@ U is T's parent. U's gender is not stated. **Answer: parent.**
 **Example 5.** A is the son of B. B is the mother of C. How is A related to C?  
 A and C have the same mother, B. A is male. **Answer: brother.**
 
-**Example 6.** R is the father of S. S is the sister of T. How is R related to T?  
-S and T are siblings, and R is S's father. The question's family statement treats R as the father of the sibling group. **Answer: father.**
+**Example 6.** R is the father of both S and T. S is the sister of T. How is R related to T?  
+R is explicitly stated to be the father of both S and T. **Answer: father.**
 
 **Example 7.** K is the mother of L. L is the father of M. How is K related to M?  
 K is the mother of M's father. **Answer: paternal grandmother.**
@@ -138,11 +138,11 @@ When a question has several links, write one link per line. Do not skip an inter
 
 ![Relationship chain](../images/blood-chain-example.svg)
 
-**Example 11.** A is the mother of B. B is the brother of C. C is the father of D. How is A related to D?  
-A is the mother of B; B and C are siblings; C is D's father. A is the mother of D's father. **Answer: paternal grandmother.**
+**Example 11.** A is the mother of both B and C. B is the brother of C. C is the father of D. How is A related to D?  
+A is explicitly the mother of C, and C is D's father. Therefore A is D's paternal grandmother.
 
-**Example 12.** P is the father of Q. Q is the mother of R. R is the brother of S. How is P related to S?  
-P is Q's father; Q is S's mother. **Answer: maternal grandfather.**
+**Example 12.** P is the father of Q. Q is the mother of both R and S. R is the brother of S. How is P related to S?  
+Q is explicitly S's mother, and P is Q's father. Therefore P is S's maternal grandfather. **Answer: maternal grandfather.**
 
 **Example 13.** H is the sister of J. J is the mother of K. K is the father of L. How is H related to L?  
 H is the sister of L's grandmother. This is L's **great-aunt** (also called grand-aunt). 
@@ -182,7 +182,7 @@ Then **P + Q × R** means P is Q's father and Q is R's mother. Therefore P is R'
 ![Coded relationship symbols](../images/blood-coded-relations.svg)
 
 **Example 19.** If A + B means A is the father of B, and B − C means B is the sister of C, how is A related to C?  
-A is B's father. B and C are siblings. **Answer: father**, assuming the shared sibling relationship in the question.
+The code establishes that A is B's father and that B is C's sister. It does not establish whether A is also C's father, because B and C could share only their other parent. **Answer: cannot be determined.**
 
 **Example 20.** If X × Y means X is the mother of Y, and Y + Z means Y is the father of Z, how is X related to Z?  
 X is the mother of Z's father. **Answer: paternal grandmother.**
@@ -199,7 +199,7 @@ Remember:
 - A person's name does not prove their gender.
 - “Brother of my mother” is maternal uncle; “brother of my father” is paternal uncle.
 - A cousin's exact relationship may need the aunt/uncle link to be specified.
-- A half-sibling shares one parent; do not assume both parents are shared.
+- A half-sibling shares one parent; do not assume both parents are shared. If an answer depends on the same mother or father, the question must state that shared parent explicitly.
 - A step-relationship must be supported by the stated marriage or family arrangement.
 
 ## Quick revision table
@@ -242,7 +242,7 @@ Answer each question before checking the separate answer key.
 5. T is the sister of U. U is the father of V. How is T related to V?
 6. K is the brother of L. L is the mother of M. How is K related to M?
 7. A is the mother of B. B is the father of C. How is A related to C?
-8. D is the father of E. E is the sister of F. How is D related to F?
+8. D is the father of both E and F. E is the sister of F. How is D related to F?
 9. X is the daughter of Y. Y is the son of Z. How is Z related to X?
 10. H is the husband of J. J is the mother of K. What relationship is established between H and K by these facts alone?
 
@@ -251,8 +251,8 @@ Answer each question before checking the separate answer key.
 1. P is the father of Q. Q is the father of R. How is P related to R?
 2. A is the sister of B. B is the mother of C. How is A related to C?
 3. M is the brother of N. N is the father of O. How is M related to O?
-4. X is the mother of Y. Y is the sister of Z. Z is the father of W. How is X related to W?
-5. R is the father of S. S is the mother of T. T is the brother of U. How is R related to U?
+4. X is the mother of both Y and Z. Y is the sister of Z. Z is the father of W. How is X related to W?
+5. R is the father of S. S is the mother of both T and U. T is the brother of U. How is R related to U?
 6. A is the wife of B. B is the brother of C. How is A related to C?
 7. D is the mother of E. F is the husband of E. How is D related to F?
 8. If A + B means A is the father of B, and B × C means B is the mother of C, how is A related to C?
@@ -285,8 +285,8 @@ Choose one answer for each question.
     A. B is male  B. A is female  C. A is older  D. They share both parents
 11. A is the husband of B. B is the sister of C. A is C's:  
     A. Brother-in-law  B. Father-in-law  C. Nephew  D. Grandfather
-12. If A + B means A is the mother of B, and B − C means B is the brother of C, then A is C's:  
-    A. Father  B. Mother  C. Grandmother  D. Aunt
+12. If A + B means A is the mother of B, and B − C means B is the brother of C, what can be concluded about A's relationship to C?  
+    A. A is C's father  B. A is C's mother  C. A is C's grandmother  D. The relationship cannot be determined
 13. Two parent-child links from A to C mean A is C's:  
     A. Sibling  B. Grandparent  C. Cousin  D. Spouse
 14. Which is an unsupported assumption?  
