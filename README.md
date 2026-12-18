@@ -350,7 +350,7 @@ Each topic set should use five difficulty levels: Very Easy, Easy, Moderate, Dif
 | Ratio and Proportion – Set 001 | [Questions](course/question-bank/mathematics-and-numerical-ability/questions/ratio-and-proportion-set-001.md) | [Explained answers](course/question-bank/mathematics-and-numerical-ability/answer-keys/ratio-and-proportion-set-001-answer-key.md) |
 | Average – Set 001 | [Questions](course/question-bank/mathematics-and-numerical-ability/questions/average-set-001.md) | [Explained answers](course/question-bank/mathematics-and-numerical-ability/answer-keys/average-set-001-answer-key.md) |
 
-These six sets contain **150 original practice questions**. They are not actual previous-year questions. The next topic in the recorded sequence is **Time, Speed and Distance – Set 001**. Confirm the latest task in [Course Status](progress/COURSE-STATUS.md) and the collection README before continuing.
+These seven sets contain **175 original practice questions**. They are not actual previous-year questions. The next topic in the recorded sequence is **Power and Work – Set 001**. Confirm the latest task in [Course Status](progress/COURSE-STATUS.md) and the collection README before continuing.
 
 ### Book 10 – Tests and Mock Examinations
 
@@ -417,7 +417,7 @@ This section is a high-level snapshot, not a replacement for the live [Course St
 
 ### Explicitly recorded next work
 
-- **Next Book 9 task:** Time, Speed and Distance – Set 001, following the six completed Mathematics and Numerical Ability sets.
+- **Next Book 9 task:** Power and Work – Set 001, following the seven completed Mathematics and Numerical Ability sets.
 - The remaining Subject 05 question-bank topics are Time, Speed and Distance; and Power and Work.
 - The other six Book 9 collections still need to be created and populated.
 
