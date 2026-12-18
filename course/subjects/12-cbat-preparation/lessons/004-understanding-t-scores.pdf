@@ -1,0 +1,1377 @@
+%PDF-1.4
+%StationMasterCBAT102
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R 29 0 R 31 0 R 33 0 R] /Count 15 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3794 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 102) Tj ET
+BT /F1 7.0 Tf 40 728 Td 8 TL
+(Chapter 102   Understanding T-Scores) Tj T*
+() Tj T*
+(Course: RRB Station Master   Complete Study Course) Tj T*
+(Subject: Computer Based Aptitude Test \(CBAT\) Preparation) Tj T*
+(Lesson: 004 of 012) Tj T*
+(Level: Separate Aptitude Stage) Tj T*
+(Official reference: RDSO   Frequently Asked Questions on Aptitude Tests) Tj T*
+(Status: Drafted   full teaching content published; visual quality review remains separate.) Tj T*
+() Tj T*
+(Learning objectives) Tj T*
+() Tj T*
+(By the end of this lesson, you should be able to:) Tj T*
+() Tj T*
+(- Explain the difference between a raw score and a T-score.) Tj T*
+(- Understand mean and standard deviation in simple language.) Tj T*
+(- Use the RDSO T-score formula step by step.) Tj T*
+(- Interpret T = 50, T = 60, T = 40 and the qualifying threshold T = 42.) Tj T*
+(- Understand why a seemingly high raw score can convert to a T-score below 42.) Tj T*
+(- Recognise that T-scores can be outside the usual 20-to-80 range, including negative values.) Tj T*
+(- Explain why five Station Master aptitude tests can generate six scores.) Tj T*
+(- Understand RDSO's illustrative method for converting a composite T-score to a score out of 30.) Tj T*
+(- Check each required test score separately instead of relying only on an average.) Tj T*
+() Tj T*
+(Important terms) Tj T*
+() Tj T*
+(Term Simple meaning) Tj T*
+(--- ---) Tj T*
+(Raw score The direct score a candidate obtains in one test before conversion.) Tj T*
+(Mean The arithmetic average of scores in that test group.) Tj T*
+(Standard deviation \(SD\) A measure of how spread out the scores are around the mean.) Tj T*
+(T-score A standardised score calculated from a raw score, mean and standard deviation.) Tj T*
+(Standard score A score expressed on a common scale so relative results can be compared.) Tj T*
+(Norms Reference statistics or standards used to interpret test performance.) Tj T*
+(Z-value The number of standard deviations a raw score is above or below the mean.) Tj T*
+(Test battery The complete set of tests used in an aptitude assessment.) Tj T*
+(Composite T-score A combined score formed from the relevant test scores according to the) Tj T*
+(prescribed method.) Tj T*
+(Qualifying threshold The minimum required score to pass a specified test or component.) Tj T*
+(Weightage The proportion of marks assigned to a stage in the final merit calculation.) Tj T*
+() Tj T*
+(What is a raw score?) Tj T*
+() Tj T*
+(A raw score is the direct result obtained in a particular test before it is converted into a) Tj T*
+(standardised score.) Tj T*
+() Tj T*
+(For example, imagine a practice exercise has 30 questions and a learner answers 21 correctly. If) Tj T*
+(the exercise awards one point for every correct response and no other scoring rule applies, the) Tj T*
+(raw score is 21.) Tj T*
+() Tj T*
+(The raw score gives you the direct number. However, by itself it does not tell you how that) Tj T*
+(result compares with the performance of the candidates who appeared in that particular test.) Tj T*
+() Tj T*
+(A score of 21 may be well above the mean in one test and below the mean in another. This is why) Tj T*
+(RDSO uses the mean and standard deviation to convert a raw score into a T-score.) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+(Mean: the average score) Tj T*
+() Tj T*
+(The mean is the average of a group of scores.) Tj T*
+() Tj T*
+(Formula:) Tj T*
+() Tj T*
+(Mean = Sum of all scores / Number of scores) Tj T*
+() Tj T*
+(Example: five learners obtain 10, 12, 14, 16 and 18.) Tj T*
+() Tj T*
+(Sum = 10 + 12 + 14 + 16 + 18 = 70) Tj T*
+() Tj T*
+(Number of learners = 5) Tj T*
+() Tj T*
+(Mean = 70 / 5 = 14) Tj T*
+() Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 1 of 15) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 2792 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 102) Tj ET
+BT /F1 7.0 Tf 40 728 Td 8 TL
+(The mean is 14. A score of 14 is exactly at the average of this small example group.) Tj T*
+() Tj T*
+(In actual CBAT scoring, the relevant test mean is derived from the data of candidates who) Tj T*
+(appeared in that test. A candidate cannot reliably calculate the official mean from a small) Tj T*
+(coaching practice set.) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+(Standard deviation: how spread out are the scores?) Tj T*
+() Tj T*
+(The standard deviation tells us how closely scores are grouped around the mean.) Tj T*
+() Tj T*
+(- A small SD means that scores are relatively close to the mean.) Tj T*
+(- A large SD means that scores are more spread out.) Tj T*
+() Tj T*
+(Suppose two practice groups both have a mean of 50.) Tj T*
+() Tj T*
+(- Group A scores are mostly between 47 and 53.) Tj T*
+(- Group B scores are spread between 25 and 75.) Tj T*
+() Tj T*
+(The average is the same, but the spread is not. The standard deviation captures this spread) Tj T*
+(mathematically.) Tj T*
+() Tj T*
+(For the CBAT T-score formula, use the standard deviation belonging to the particular test. Do) Tj T*
+(not use a mean from one test and an SD from another.) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+(RDSO formula for calculating a T-score) Tj T*
+() Tj T*
+(RDSO gives the following formula:) Tj T*
+() Tj T*
+([) Tj T*
+(T = 50 + 10left\( rac{x- ext{Mean}}{SD} ight\)) Tj T*
+(]) Tj T*
+() Tj T*
+(Where:) Tj T*
+() Tj T*
+(- \(T\) = calculated T-score.) Tj T*
+(- \(x\) = candidate's raw score in that test.) Tj T*
+(- Mean = average score of candidates in that test.) Tj T*
+(- SD = standard deviation of the scores in that test.) Tj T*
+() Tj T*
+(The expression inside the brackets is the candidate's standardised distance from the mean. It is) Tj T*
+(commonly called a z-value.) Tj T*
+() Tj T*
+(The formula first expresses the raw score in standard-deviation units. It then multiplies that) Tj T*
+(value by 10 and adds 50.) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+(A useful way to remember the formula) Tj T*
+() Tj T*
+(Subtract   Divide   Multiply   Add) Tj T*
+() Tj T*
+(1. Subtract the mean from the raw score.) Tj T*
+(2. Divide the difference by the standard deviation.) Tj T*
+(3. Multiply the result by 10.) Tj T*
+(4. Add 50.) Tj T*
+() Tj T*
+(Always calculate the bracketed fraction first. Use brackets on a calculator to avoid an) Tj T*
+(order-of-operations error.) Tj T*
+() Tj T*
+(Worked calculation using the RDSO example) Tj T*
+() Tj T*
+(RDSO gives this example:) Tj T*
+() Tj T*
+(- Candidate's raw score = 20) Tj T*
+(- Mean = 14) Tj T*
+(- Standard deviation = 3) Tj T*
+() Tj T*
+(Step 1: Subtract the mean.) Tj T*
+() Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 2 of 15) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 2481 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 102) Tj ET
+BT /F1 7.0 Tf 40 728 Td 8 TL
+(20 - 14 = 6) Tj T*
+() Tj T*
+(Step 2: Divide by standard deviation.) Tj T*
+() Tj T*
+(6 / 3 = 2) Tj T*
+() Tj T*
+(Step 3: Multiply by 10.) Tj T*
+() Tj T*
+(2 x 10 = 20) Tj T*
+() Tj T*
+(Step 4: Add 50.) Tj T*
+() Tj T*
+(50 + 20 = 70) Tj T*
+() Tj T*
+(<text </text) Tj T*
+() Tj T*
+([) Tj T*
+(T=50+10left\( rac{20-14}{3} ight\)=70) Tj T*
+(]) Tj T*
+() Tj T*
+(The T-score is 70 . This is also the worked calculation shown in the RDSO FAQ.) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+(What do common T-scores mean?) Tj T*
+() Tj T*
+(The T-score is centred on 50.) Tj T*
+() Tj T*
+(Candidate's position T-score Meaning) Tj T*
+(--- ---: ---) Tj T*
+(At the mean 50 The raw score equals the test mean.) Tj T*
+(One SD above the mean 60 The candidate is one standard deviation above the mean.) Tj T*
+(One SD below the mean 40 The candidate is one standard deviation below the mean.) Tj T*
+(0.8 SD below the mean 42 This is the minimum aptitude qualifying threshold stated by RDSO.) Tj T*
+(Two SD above the mean 70 The candidate is two standard deviations above the mean.) Tj T*
+() Tj T*
+(This is a standardised comparison, not a percentage scale. T = 60 does not mean 60% correct, and) Tj T*
+(T = 42 does not mean 42 correct answers.) Tj T*
+() Tj T*
+(Why can a high raw score still produce T = 40?) Tj T*
+() Tj T*
+(RDSO gives an example in its FAQ:) Tj T*
+() Tj T*
+(- Total questions in the illustrative test = 100) Tj T*
+(- Mean = 85) Tj T*
+(- Standard deviation = 10) Tj T*
+(- Candidate's raw score = 75) Tj T*
+() Tj T*
+(Calculation:) Tj T*
+() Tj T*
+(75 - 85 = -10) Tj T*
+() Tj T*
+(-10 / 10 = -1) Tj T*
+() Tj T*
+(T = 50 + 10 x \(-1\) = 40) Tj T*
+() Tj T*
+(The raw score of 75 may look high when considered alone. But the mean of the test group is 85,) Tj T*
+(so the candidate is one standard deviation below the mean.) Tj T*
+() Tj T*
+(The converted T-score is 40, below the minimum qualifying value of 42. This example shows why) Tj T*
+(raw marks alone cannot determine CBAT qualification.) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+(Understanding the T-score 42 threshold) Tj T*
+() Tj T*
+(RDSO states that a candidate must secure a T-score of at least 42 in each test to qualify the) Tj T*
+(aptitude assessment.) Tj T*
+() Tj T*
+(Rearrange the formula:) Tj T*
+() Tj T*
+([) Tj T*
+(rac{x- ext{Mean}}{SD}= rac{T-50}{10}) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 3 of 15) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 2757 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 102) Tj ET
+BT /F1 7.0 Tf 40 728 Td 8 TL
+(]) Tj T*
+() Tj T*
+(For T = 42:) Tj T*
+() Tj T*
+([) Tj T*
+(rac{x- ext{Mean}}{SD}= rac{42-50}{10}=-0.8) Tj T*
+(]) Tj T*
+() Tj T*
+(This means T = 42 is 0.8 standard deviations below the test mean.) Tj T*
+() Tj T*
+(The requirement is 42 or above , not exactly 42. A score of 42 meets the stated minimum; a score) Tj T*
+(of 41 does not.) Tj T*
+() Tj T*
+(Most T-scores may fall between 20 and 80, as RDSO explains, but the formula does not impose) Tj T*
+(those as absolute limits.) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+(Why different tests need their own mean and SD) Tj T*
+() Tj T*
+(Suppose a candidate gets a raw score of 20 in two different tests.) Tj T*
+() Tj T*
+(- Test A: Mean = 14 and SD = 3. T = 70.) Tj T*
+(- Test B: Mean = 18 and SD = 4. T = 55.) Tj T*
+() Tj T*
+(The raw score is the same, but its position relative to the group is different.) Tj T*
+() Tj T*
+(That is why the mean and standard deviation must relate to the particular test. Do not assume) Tj T*
+(that the same raw score always produces the same T-score.) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+(Can a T-score be negative?) Tj T*
+() Tj T*
+(Yes. The T-score formula does not have a zero lower limit.) Tj T*
+() Tj T*
+(RDSO explains this with an example:) Tj T*
+() Tj T*
+(- Raw score = 0) Tj T*
+(- Mean = 40) Tj T*
+(- SD = 5) Tj T*
+() Tj T*
+(Calculation:) Tj T*
+() Tj T*
+(\(0 - 40\) / 5 = -8) Tj T*
+() Tj T*
+(T = 50 + 10 x \(-8\) = -30) Tj T*
+() Tj T*
+(The result is -30. This is mathematically possible even though such a score would be unusual.) Tj T*
+() Tj T*
+(A T-score is not a percentage. It is a transformed statistical value, and it is not) Tj T*
+(automatically restricted to the range 0 to 100.) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+(Five tests but six scores: an important RDSO detail) Tj T*
+() Tj T*
+(RDSO's FAQ explains that the Station Master / Traffic Assistant aptitude battery consists of) Tj T*
+(five different tests but generates six scores.) Tj T*
+() Tj T*
+(Why?) Tj T*
+() Tj T*
+(- Tests 1 to 4 generate one score each.) Tj T*
+(- Test 5 assesses two different dimensions of personality.) Tj T*
+(- Those two dimensions generate two separate scores.) Tj T*
+() Tj T*
+(Therefore, the total is five tests but six scores.) Tj T*
+() Tj T*
+(RDSO also says that both personality dimensions in Test 5 must meet the minimum T-score) Tj T*
+(requirement. If any one of the required attributes has a T-score below 42, the candidate is) Tj T*
+(declared unsuitable in that test.) Tj T*
+() Tj T*
+(This distinction matters: do not assume that the fifth test produces just one score or that the) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 4 of 15) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 3363 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 102) Tj ET
+BT /F1 7.0 Tf 40 728 Td 8 TL
+(two dimensions can compensate for each other.) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+(Composite score and the score out of 30) Tj T*
+() Tj T*
+(RDSO provides an illustrative calculation for a five-test aptitude battery. In that example:) Tj T*
+() Tj T*
+(- Composite T-score = 300) Tj T*
+(- Maximum T-score = 80 x 5 = 400) Tj T*
+(- Aptitude-test weightage = 30) Tj T*
+() Tj T*
+(The composite score out of 30 is:) Tj T*
+() Tj T*
+([) Tj T*
+(ext{Composite score}= rac{300}{400} imes30=22.5) Tj T*
+(]) Tj T*
+() Tj T*
+(So the example gives 22.5 out of 30 .) Tj T*
+() Tj T*
+(The important point is that this is RDSO's illustration of the composite-score calculation. The) Tj T*
+(same FAQ separately explains why five tests generate six scores, because Test 5 has two) Tj T*
+(personality dimensions. Use the applicable CEN, current RDSO instructions and official scorecard) Tj T*
+(for the prescribed calculation; do not invent a formula by adding or averaging values in a) Tj T*
+(different way.) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+(Every required test must qualify) Tj T*
+() Tj T*
+(The minimum T-score condition is applied to every required test or score component.) Tj T*
+() Tj T*
+(Imagine a candidate has these illustrative values:) Tj T*
+() Tj T*
+(Required score T-score Status) Tj T*
+(--- ---: ---) Tj T*
+(Test 1 60 Meets threshold) Tj T*
+(Test 2 55 Meets threshold) Tj T*
+(Test 3 41 Below threshold) Tj T*
+(Test 4 58 Meets threshold) Tj T*
+(Test 5   dimension A 63 Meets threshold) Tj T*
+(Test 5   dimension B 52 Meets threshold) Tj T*
+() Tj T*
+(The candidate has one score below 42. A high T-score in the other components cannot compensate) Tj T*
+(for it. RDSO's FAQ says the candidate must qualify each test and both personality dimensions of) Tj T*
+(Test 5.) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+(Common mistakes to avoid) Tj T*
+() Tj T*
+(- Treating a T-score as a percentage.) Tj T*
+(- Using the mean from one test and the SD from another.) Tj T*
+(- Forgetting to subtract the mean before dividing.) Tj T*
+(- Dividing by the wrong value or missing brackets on a calculator.) Tj T*
+(- Assuming T = 50 is the maximum.) Tj T*
+(- Assuming T-scores cannot be negative.) Tj T*
+(- Thinking a raw score that looks high must qualify.) Tj T*
+(- Treating 42 as an overall average rather than a per-test requirement.) Tj T*
+(- Assuming the fifth test generates only one score.) Tj T*
+(- Assuming a high score in one test can cancel a result below 42 in another.) Tj T*
+(- Treating RDSO's illustrative composite calculation as permission to calculate an official) Tj T*
+(result without the official data and instructions.) Tj T*
+() Tj T*
+(Official references) Tj T*
+() Tj T*
+(- RDSO   Frequently Asked Questions on Aptitude Tests \(PDF\)   Questions 4 to 8 explain the) Tj T*
+(T-score formula, composite score, negative values, the 42 criterion and the) Tj T*
+(five-tests/six-scores structure.) Tj T*
+(- RDSO   Assistant Station Master aptitude guidance \(PDF\)   background guidance; consult current) Tj T*
+(RRB instructions for the actual recruitment cycle.) Tj T*
+(- RRB official portal   check the CEN, corrigenda and official instructions for your post and) Tj T*
+(cycle.) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 5 of 15) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 2597 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 102) Tj ET
+BT /F1 7.0 Tf 40 728 Td 8 TL
+() Tj T*
+(Worked examples) Tj T*
+() Tj T*
+(These are original educational calculations. They are not official candidate results or) Tj T*
+(predictions of an actual CBAT score.) Tj T*
+() Tj T*
+(Example 1) Tj T*
+() Tj T*
+(Question: A test has a candidate raw score of 20, mean 14 and standard deviation 3. Calculate) Tj T*
+(the T-score.) Tj T*
+() Tj T*
+(Answer: 70.) Tj T*
+() Tj T*
+(Explanation: T = 50 + 10 x \(\(20 - 14\) / 3\) = 50 + 10 x 2 = 70. This is the worked example shown) Tj T*
+(in the RDSO FAQ.) Tj T*
+() Tj T*
+(Method: Subtract the mean from the raw score, divide by the standard deviation, multiply by 10,) Tj T*
+(then add 50.) Tj T*
+() Tj T*
+(Example 2) Tj T*
+() Tj T*
+(Question: A candidate scores exactly the test mean. What is the T-score?) Tj T*
+() Tj T*
+(Answer: 50.) Tj T*
+() Tj T*
+(Explanation: When x equals the mean, x - mean is zero. So T = 50 + 10 x 0 = 50.) Tj T*
+() Tj T*
+(Method: A score exactly at the group mean maps to T-score 50.) Tj T*
+() Tj T*
+(Example 3) Tj T*
+() Tj T*
+(Question: Raw score 18, mean 15, standard deviation 3. Find T.) Tj T*
+() Tj T*
+(Answer: 60.) Tj T*
+() Tj T*
+(Explanation: The difference is 3; 3 / 3 = 1. T = 50 + 10 = 60.) Tj T*
+() Tj T*
+(Method: The candidate is one standard deviation above the mean.) Tj T*
+() Tj T*
+(Example 4) Tj T*
+() Tj T*
+(Question: Raw score 12, mean 15, standard deviation 3. Find T.) Tj T*
+() Tj T*
+(Answer: 40.) Tj T*
+() Tj T*
+(Explanation: The difference is -3; -3 / 3 = -1. T = 50 - 10 = 40.) Tj T*
+() Tj T*
+(Method: A result one standard deviation below the mean maps to 40.) Tj T*
+() Tj T*
+(Example 5) Tj T*
+() Tj T*
+(Question: Raw score 75, mean 85, standard deviation 10. What is T?) Tj T*
+() Tj T*
+(Answer: 40.) Tj T*
+() Tj T*
+(Explanation: T = 50 + 10 x \(\(75 - 85\) / 10\) = 50 - 10 = 40. This is an RDSO illustration of a) Tj T*
+(high-looking raw score that falls below the qualifying T-score.) Tj T*
+() Tj T*
+(Method: Compare the score with the mean before judging whether the raw number is good.) Tj T*
+() Tj T*
+(Example 6) Tj T*
+() Tj T*
+(Question: Raw score 80, mean 70, standard deviation 10. Calculate T.) Tj T*
+() Tj T*
+(Answer: 60.) Tj T*
+() Tj T*
+(Explanation: \(80 - 70\) / 10 = 1. Therefore T = 50 + 10 = 60.) Tj T*
+() Tj T*
+(Method: A candidate one standard deviation above the mean gets T = 60.) Tj T*
+() Tj T*
+(Example 7) Tj T*
+() Tj T*
+(Question: Raw score 46, mean 50, standard deviation 5. Calculate T.) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 6 of 15) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 18 0 R >>
+endobj
+18 0 obj
+<< /Length 2617 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 102) Tj ET
+BT /F1 7.0 Tf 40 728 Td 8 TL
+() Tj T*
+(Answer: 42.) Tj T*
+() Tj T*
+(Explanation: \(46 - 50\) / 5 = -0.8. T = 50 + 10 x \(-0.8\) = 42.) Tj T*
+() Tj T*
+(Method: A T-score of 42 corresponds to 0.8 standard deviations below the mean.) Tj T*
+() Tj T*
+(Example 8) Tj T*
+() Tj T*
+(Question: Mean is 60 and standard deviation is 5. What raw score corresponds exactly to T = 42?) Tj T*
+() Tj T*
+(Answer: 56.) Tj T*
+() Tj T*
+(Explanation: T = 42 means \(x - 60\) / 5 = -0.8. Therefore x - 60 = -4 and x = 56.) Tj T*
+() Tj T*
+(Method: Rearrange the formula: x = mean + \(\(T - 50\) / 10\) x SD.) Tj T*
+() Tj T*
+(Example 9) Tj T*
+() Tj T*
+(Question: Raw score 16, mean 12, standard deviation 2. Find T.) Tj T*
+() Tj T*
+(Answer: 70.) Tj T*
+() Tj T*
+(Explanation: \(16 - 12\) / 2 = 2. T = 50 + 10 x 2 = 70.) Tj T*
+() Tj T*
+(Method: Two standard deviations above the mean maps to T = 70.) Tj T*
+() Tj T*
+(Example 10) Tj T*
+() Tj T*
+(Question: Raw score 9, mean 12, standard deviation 3. Find T.) Tj T*
+() Tj T*
+(Answer: 40.) Tj T*
+() Tj T*
+(Explanation: \(9 - 12\) / 3 = -1. T = 50 - 10 = 40.) Tj T*
+() Tj T*
+(Method: A result one standard deviation below the mean maps to 40.) Tj T*
+() Tj T*
+(Example 11) Tj T*
+() Tj T*
+(Question: The candidate score is 55, mean 50 and standard deviation 10. Find T.) Tj T*
+() Tj T*
+(Answer: 55.) Tj T*
+() Tj T*
+(Explanation: \(55 - 50\) / 10 = 0.5. T = 50 + 5 = 55.) Tj T*
+() Tj T*
+(Method: Half a standard deviation above the mean adds 5 T-score points.) Tj T*
+() Tj T*
+(Example 12) Tj T*
+() Tj T*
+(Question: The candidate score is 45, mean 50 and standard deviation 10. Find T.) Tj T*
+() Tj T*
+(Answer: 45.) Tj T*
+() Tj T*
+(Explanation: \(45 - 50\) / 10 = -0.5. T = 50 - 5 = 45.) Tj T*
+() Tj T*
+(Method: Half a standard deviation below the mean subtracts 5 points.) Tj T*
+() Tj T*
+(Example 13) Tj T*
+() Tj T*
+(Question: Two different tests both have raw score 20. Can you assume their T-scores are equal?) Tj T*
+() Tj T*
+(Answer: No.) Tj T*
+() Tj T*
+(Explanation: Each test has its own mean and standard deviation. The same raw score can have) Tj T*
+(different relative positions in different test groups.) Tj T*
+() Tj T*
+(Method: Never compare raw scores from different tests without their respective statistics.) Tj T*
+() Tj T*
+(Example 14) Tj T*
+() Tj T*
+(Question: A candidate's raw score stays at 70, but the test mean is 60 and SD is 10. Then in) Tj T*
+(another comparison, the mean is 70 and SD is 10. What are the T-scores?) Tj T*
+() Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 7 of 15) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 20 0 R >>
+endobj
+20 0 obj
+<< /Length 2826 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 102) Tj ET
+BT /F1 7.0 Tf 40 728 Td 8 TL
+(Answer: 60 in the first case; 50 in the second.) Tj T*
+() Tj T*
+(Explanation: First: 50 + 10 x \(10/10\) = 60. Second: the candidate is exactly at the mean, so T =) Tj T*
+(50.) Tj T*
+() Tj T*
+(Method: A T-score depends on the reference distribution, not just the raw score.) Tj T*
+() Tj T*
+(Example 15) Tj T*
+() Tj T*
+(Question: A test mean is 40 and SD is 5. A candidate scores 0. Calculate T.) Tj T*
+() Tj T*
+(Answer: -30.) Tj T*
+() Tj T*
+(Explanation: \(0 - 40\) / 5 = -8. T = 50 + 10 x \(-8\) = -30. RDSO notes that a T-score can be) Tj T*
+(negative.) Tj T*
+() Tj T*
+(Method: The formula is not capped at zero; a very low relative score can produce a negative) Tj T*
+(T-score.) Tj T*
+() Tj T*
+(Example 16) Tj T*
+() Tj T*
+(Question: A candidate has T-scores 60, 50, 70, 40 and 80 in five test components. What is their) Tj T*
+(sum?) Tj T*
+() Tj T*
+(Answer: 300.) Tj T*
+() Tj T*
+(Explanation: 60 + 50 + 70 + 40 + 80 = 300.) Tj T*
+() Tj T*
+(Method: Add the component T-scores carefully.) Tj T*
+() Tj T*
+(Example 17) Tj T*
+() Tj T*
+(Question: In RDSO's five-test composite-score illustration, the summed T-score is 300 and the) Tj T*
+(maximum is 400. Convert it to a score out of 30.) Tj T*
+() Tj T*
+(Answer: 22.5 out of 30.) Tj T*
+() Tj T*
+(Explanation: \(300 / 400\) x 30 = 22.5. This illustrates how the aptitude component can be) Tj T*
+(represented on a 30-point scale.) Tj T*
+() Tj T*
+(Method: Divide obtained composite by maximum composite, then multiply by the available) Tj T*
+(weightage.) Tj T*
+() Tj T*
+(Example 18) Tj T*
+() Tj T*
+(Question: A candidate has T-scores 50, 60, 45, 55 and 70 across five tests. Under the same) Tj T*
+(illustrative 5-test calculation, what is the score out of 30?) Tj T*
+() Tj T*
+(Answer: 21 out of 30.) Tj T*
+() Tj T*
+(Explanation: The sum is 280. Maximum is 400. \(280 / 400\) x 30 = 21.) Tj T*
+() Tj T*
+(Method: Add all five values, divide by 400, then multiply by 30.) Tj T*
+() Tj T*
+(Example 19) Tj T*
+() Tj T*
+(Question: A person obtains T-score 41 in one required test and 65 in the remaining tests. Does) Tj T*
+(the high score compensate for 41?) Tj T*
+() Tj T*
+(Answer: No.) Tj T*
+() Tj T*
+(Explanation: RDSO's stated suitability rule requires at least 42 in each test. A higher score in) Tj T*
+(another test does not cancel a failed component.) Tj T*
+() Tj T*
+(Method: Check every required score separately against the threshold.) Tj T*
+() Tj T*
+(Example 20) Tj T*
+() Tj T*
+(Question: A T-score is 42. Does that mean 42 percent of questions were correct?) Tj T*
+() Tj T*
+(Answer: No.) Tj T*
+() Tj T*
+(Explanation: It is a standard score based on the test mean and standard deviation, not a raw) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 8 of 15) Tj ET
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 22 0 R >>
+endobj
+22 0 obj
+<< /Length 3121 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 102) Tj ET
+BT /F1 7.0 Tf 40 728 Td 8 TL
+(percentage or number correct.) Tj T*
+() Tj T*
+(Method: Always distinguish raw score, percentage and T-score.) Tj T*
+() Tj T*
+(Practice Set A) Tj T*
+() Tj T*
+(Attempt these before opening the separate answer key. Show the formula and each calculation) Tj T*
+(step.) Tj T*
+() Tj T*
+(1. Write the RDSO T-score formula and define each symbol.) Tj T*
+(2. What T-score corresponds to a raw score exactly equal to the mean?) Tj T*
+(3. Raw score 24, mean 20, SD 4. Find T.) Tj T*
+(4. Raw score 18, mean 20, SD 4. Find T.) Tj T*
+(5. Mean 30, SD 5. What raw score gives T = 60?) Tj T*
+(6. Mean 50, SD 10. What raw score gives T = 42?) Tj T*
+(7. Why can the same raw score produce different T-scores on two tests?) Tj T*
+(8. What does T = 60 mean in standard deviation terms?) Tj T*
+(9. Can a T-score be negative?) Tj T*
+(10. What is the minimum qualifying T-score stated by RDSO for each required aptitude test?) Tj T*
+() Tj T*
+(Practice Set B) Tj T*
+() Tj T*
+(Use these questions to check whether you can apply the formula in new situations.) Tj T*
+() Tj T*
+(1. Raw score 32, mean 28, SD 2. Calculate T.) Tj T*
+(2. Raw score 11, mean 14, SD 3. Calculate T.) Tj T*
+(3. A test has mean 70 and SD 5. What raw score corresponds to T = 50?) Tj T*
+(4. A test has mean 80 and SD 10. Find raw score for T = 65.) Tj T*
+(5. Candidate T-scores are 55, 65, 60, 45 and 50. Find their sum.) Tj T*
+(6. Using a five-test maximum composite of 400, convert 280 to an aptitude component out of 30.) Tj T*
+(7. Why should the mean and SD be taken from the relevant test group rather than guessed?) Tj T*
+(8. If SD were zero, could the formula be used normally?) Tj T*
+(9. A candidate has T = 43 in four tests and T = 41 in the fifth. Is every test qualified?) Tj T*
+(10. Does T = 80 represent a maximum possible T-score?) Tj T*
+() Tj T*
+(Chapter-end test) Tj T*
+() Tj T*
+(Choose one correct answer for each question. These original MCQs are for revision and are not) Tj T*
+(official RRB questions.) Tj T*
+() Tj T*
+(1. Which formula is given by RDSO for converting raw score into a T-score?) Tj T*
+() Tj T*
+(A. T = 50 + 10 x \(\(x - Mean\) / SD\)) Tj T*
+(B. T = x / Mean x 100) Tj T*
+(C. T = Mean + SD) Tj T*
+(D. T = 42 + x) Tj T*
+() Tj T*
+(2. In the formula, what does x represent?) Tj T*
+() Tj T*
+(A. The maximum possible score) Tj T*
+(B. The candidate's score in that test) Tj T*
+(C. The number of candidates) Tj T*
+(D. The composite score) Tj T*
+() Tj T*
+(3. Which two statistical values are needed with the candidate's raw score?) Tj T*
+() Tj T*
+(A. Median and mode) Tj T*
+(B. Maximum and minimum) Tj T*
+(C. Mean and standard deviation) Tj T*
+(D. Percentage and rank) Tj T*
+() Tj T*
+(4. What T-score corresponds to a candidate exactly at the test mean?) Tj T*
+() Tj T*
+(A. 40) Tj T*
+(B. 42) Tj T*
+(C. 60) Tj T*
+(D. 50) Tj T*
+() Tj T*
+(5. A candidate is one standard deviation above the mean. What is the T-score?) Tj T*
+() Tj T*
+(A. 60) Tj T*
+(B. 55) Tj T*
+(C. 50) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 9 of 15) Tj ET
+endstream
+endobj
+23 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 24 0 R >>
+endobj
+24 0 obj
+<< /Length 2418 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 102) Tj ET
+BT /F1 7.0 Tf 40 728 Td 8 TL
+(D. 40) Tj T*
+() Tj T*
+(6. A candidate is one standard deviation below the mean. What is the T-score?) Tj T*
+() Tj T*
+(A. 70) Tj T*
+(B. 40) Tj T*
+(C. 50) Tj T*
+(D. 60) Tj T*
+() Tj T*
+(7. Raw score 20, mean 14 and SD 3. What is T?) Tj T*
+() Tj T*
+(A. 50) Tj T*
+(B. 60) Tj T*
+(C. 70) Tj T*
+(D. 80) Tj T*
+() Tj T*
+(8. Raw score 75, mean 85 and SD 10. What is T?) Tj T*
+() Tj T*
+(A. 50) Tj T*
+(B. 45) Tj T*
+(C. 42) Tj T*
+(D. 40) Tj T*
+() Tj T*
+(9. What does a T-score of 42 mean?) Tj T*
+() Tj T*
+(A. The standardised result is 0.8 SD below the test mean) Tj T*
+(B. 42 percent correct) Tj T*
+(C. 42 questions correct) Tj T*
+(D. The candidate ranked 42nd) Tj T*
+() Tj T*
+(10. Can T-scores be negative under the RDSO formula?) Tj T*
+() Tj T*
+(A. No, T-scores start at zero) Tj T*
+(B. Yes, the formula does not impose a lower limit of zero) Tj T*
+(C. Only if a candidate skips every question) Tj T*
+(D. Only for one category) Tj T*
+() Tj T*
+(11. Why can identical raw scores lead to different T-scores in two tests?) Tj T*
+() Tj T*
+(A. The formula changes randomly) Tj T*
+(B. The candidate's age is different) Tj T*
+(C. Each test has its own mean and standard deviation) Tj T*
+(D. The T-score is a percentage) Tj T*
+() Tj T*
+(12. What is the stated minimum qualification requirement in each aptitude test?) Tj T*
+() Tj T*
+(A. At least 30) Tj T*
+(B. At least 40) Tj T*
+(C. At least 50) Tj T*
+(D. At least 42) Tj T*
+() Tj T*
+(13. RDSO describes five tests but six generated scores. Why?) Tj T*
+() Tj T*
+(A. Test 5 measures two personality dimensions and produces two separate scores) Tj T*
+(B. One score is a bonus) Tj T*
+(C. The sixth score is the CBT score) Tj T*
+(D. Two tests are counted twice) Tj T*
+() Tj T*
+(14. Using RDSO's five-test illustration, a composite sum is 300 out of 400. What is the score) Tj T*
+(out of 30?) Tj T*
+() Tj T*
+(A. 20) Tj T*
+(B. 22.5) Tj T*
+(C. 25) Tj T*
+(D. 30) Tj T*
+() Tj T*
+(15. A candidate has T = 41 in one required score and 70 in all others. What is the qualification) Tj T*
+(outcome for the battery?) Tj T*
+() Tj T*
+(A. The 70s cancel the 41) Tj T*
+(B. The average decides automatically) Tj T*
+(C. The candidate fails the each-test threshold) Tj T*
+(D. The candidate qualifies because the total is high) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 10 of 15) Tj ET
+endstream
+endobj
+25 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 26 0 R >>
+endobj
+26 0 obj
+<< /Length 3034 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 102) Tj ET
+BT /F1 7.0 Tf 40 728 Td 8 TL
+() Tj T*
+(Quick revision) Tj T*
+() Tj T*
+(- Raw score is the direct score; T-score is a standardised score.) Tj T*
+(- Mean is the average. SD measures the spread of scores.) Tj T*
+(- RDSO formula: T = 50 + 10 x \(\(raw score - mean\) / SD\).) Tj T*
+(- T = 50 at the mean; T = 60 is one SD above; T = 40 is one SD below.) Tj T*
+(- T = 42 is 0.8 SD below the mean.) Tj T*
+(- A T-score is not a percentage and can be negative.) Tj T*
+(- Each test uses its own mean and standard deviation.) Tj T*
+(- RDSO describes five Station Master aptitude tests producing six scores because Test 5) Tj T*
+(generates two personality-dimension scores.) Tj T*
+(- Every required score must reach at least 42.) Tj T*
+(- RDSO's five-test illustration converts 300 out of 400 to 22.5 out of 30.) Tj T*
+(- Use official test data and the applicable CEN / RDSO instructions for actual score) Tj T*
+(interpretation.) Tj T*
+() Tj T*
+(Self-check) Tj T*
+() Tj T*
+(Before moving on, calculate a T-score from a raw score, mean and standard deviation without) Tj T*
+(looking at the worked example. Then explain why a score of 42 is not 42 percent and why every) Tj T*
+(required test score must meet the qualifying threshold.) Tj T*
+() Tj T*
+(Next: Chapter 103   Understanding the Official Test Structure.) Tj T*
+() Tj T*
+(Chapter 102   Understanding T-Scores: Separate Answer Key) Tj T*
+() Tj T*
+(Course: RRB Station Master   Complete Study Course) Tj T*
+(Subject: Computer Based Aptitude Test \(CBAT\) Preparation) Tj T*
+(Lesson: 004 of 012) Tj T*
+(Main formula: T = 50 + 10 x \(\(raw score - mean\) / standard deviation\)) Tj T*
+() Tj T*
+(Attempt the practice sets and chapter-end test before checking this answer key. All questions) Tj T*
+(are original learning exercises, not official RRB examination questions.) Tj T*
+() Tj T*
+(Worked-example answer check) Tj T*
+() Tj T*
+(Example Answer) Tj T*
+(---: ---) Tj T*
+(1 70.) Tj T*
+(2 50.) Tj T*
+(3 60.) Tj T*
+(4 40.) Tj T*
+(5 40.) Tj T*
+(6 60.) Tj T*
+(7 42.) Tj T*
+(8 56.) Tj T*
+(9 70.) Tj T*
+(10 40.) Tj T*
+(11 55.) Tj T*
+(12 45.) Tj T*
+(13 No.) Tj T*
+(14 60 in the first case; 50 in the second.) Tj T*
+(15 -30.) Tj T*
+(16 300.) Tj T*
+(17 22.5 out of 30.) Tj T*
+(18 21 out of 30.) Tj T*
+(19 No.) Tj T*
+(20 No.) Tj T*
+() Tj T*
+(Practice Set A   Answers and explanations) Tj T*
+() Tj T*
+(A1. T = 50 + 10 x \(\(x - mean\) / SD\). x is the candidate's raw score, mean is the test mean and) Tj T*
+(SD is the standard deviation.) Tj T*
+() Tj T*
+(Question: Write the RDSO T-score formula and define each symbol.) Tj T*
+() Tj T*
+(Explanation: T = 50 + 10 x \(\(x - mean\) / SD\). x is the candidate's raw score, mean is the test) Tj T*
+(mean and SD is the standard deviation.) Tj T*
+() Tj T*
+(A2. 50, because the difference from the mean is zero.) Tj T*
+() Tj T*
+(Question: What T-score corresponds to a raw score exactly equal to the mean?) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 11 of 15) Tj ET
+endstream
+endobj
+27 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 28 0 R >>
+endobj
+28 0 obj
+<< /Length 2743 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 102) Tj ET
+BT /F1 7.0 Tf 40 728 Td 8 TL
+() Tj T*
+(Explanation: 50, because the difference from the mean is zero.) Tj T*
+() Tj T*
+(A3. 60: \(24 - 20\) / 4 = 1; 50 + 10 = 60.) Tj T*
+() Tj T*
+(Question: Raw score 24, mean 20, SD 4. Find T.) Tj T*
+() Tj T*
+(Explanation: 60: \(24 - 20\) / 4 = 1; 50 + 10 = 60.) Tj T*
+() Tj T*
+(A4. 45: \(18 - 20\) / 4 = -0.5; 50 - 5 = 45.) Tj T*
+() Tj T*
+(Question: Raw score 18, mean 20, SD 4. Find T.) Tj T*
+() Tj T*
+(Explanation: 45: \(18 - 20\) / 4 = -0.5; 50 - 5 = 45.) Tj T*
+() Tj T*
+(A5. 35: one SD above the mean.) Tj T*
+() Tj T*
+(Question: Mean 30, SD 5. What raw score gives T = 60?) Tj T*
+() Tj T*
+(Explanation: 35: one SD above the mean.) Tj T*
+() Tj T*
+(A6. 42: \(42 - 50\) / 10 = -0.8; 50 - 8 = 42.) Tj T*
+() Tj T*
+(Question: Mean 50, SD 10. What raw score gives T = 42?) Tj T*
+() Tj T*
+(Explanation: 42: \(42 - 50\) / 10 = -0.8; 50 - 8 = 42.) Tj T*
+() Tj T*
+(A7. Each test can have a different mean and standard deviation.) Tj T*
+() Tj T*
+(Question: Why can the same raw score produce different T-scores on two tests?) Tj T*
+() Tj T*
+(Explanation: Each test can have a different mean and standard deviation.) Tj T*
+() Tj T*
+(A8. The candidate's raw score is one standard deviation above the test mean.) Tj T*
+() Tj T*
+(Question: What does T = 60 mean in standard deviation terms?) Tj T*
+() Tj T*
+(Explanation: The candidate's raw score is one standard deviation above the test mean.) Tj T*
+() Tj T*
+(A9. Yes. RDSO's formula does not impose a zero lower limit.) Tj T*
+() Tj T*
+(Question: Can a T-score be negative?) Tj T*
+() Tj T*
+(Explanation: Yes. RDSO's formula does not impose a zero lower limit.) Tj T*
+() Tj T*
+(A10. At least 42 in every required test.) Tj T*
+() Tj T*
+(Question: What is the minimum qualifying T-score stated by RDSO for each required aptitude test?) Tj T*
+() Tj T*
+(Explanation: At least 42 in every required test.) Tj T*
+() Tj T*
+(Practice Set B   Answers and explanations) Tj T*
+() Tj T*
+(B1. 70: \(32 - 28\) / 2 = 2; 50 + 20 = 70.) Tj T*
+() Tj T*
+(Question: Raw score 32, mean 28, SD 2. Calculate T.) Tj T*
+() Tj T*
+(Explanation: 70: \(32 - 28\) / 2 = 2; 50 + 20 = 70.) Tj T*
+() Tj T*
+(B2. 40: \(11 - 14\) / 3 = -1; 50 - 10 = 40.) Tj T*
+() Tj T*
+(Question: Raw score 11, mean 14, SD 3. Calculate T.) Tj T*
+() Tj T*
+(Explanation: 40: \(11 - 14\) / 3 = -1; 50 - 10 = 40.) Tj T*
+() Tj T*
+(B3. 70, the mean.) Tj T*
+() Tj T*
+(Question: A test has mean 70 and SD 5. What raw score corresponds to T = 50?) Tj T*
+() Tj T*
+(Explanation: 70, the mean.) Tj T*
+() Tj T*
+(B4. 95: 65 is 1.5 standard deviations above 50; 80 + 15 = 95.) Tj T*
+() Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 12 of 15) Tj ET
+endstream
+endobj
+29 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 30 0 R >>
+endobj
+30 0 obj
+<< /Length 3056 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 102) Tj ET
+BT /F1 7.0 Tf 40 728 Td 8 TL
+(Question: A test has mean 80 and SD 10. Find raw score for T = 65.) Tj T*
+() Tj T*
+(Explanation: 95: 65 is 1.5 standard deviations above 50; 80 + 15 = 95.) Tj T*
+() Tj T*
+(B5. 275.) Tj T*
+() Tj T*
+(Question: Candidate T-scores are 55, 65, 60, 45 and 50. Find their sum.) Tj T*
+() Tj T*
+(Explanation: 275.) Tj T*
+() Tj T*
+(B6. 21: \(280 / 400\) x 30 = 21.) Tj T*
+() Tj T*
+(Question: Using a five-test maximum composite of 400, convert 280 to an aptitude component out) Tj T*
+(of 30.) Tj T*
+() Tj T*
+(Explanation: 21: \(280 / 400\) x 30 = 21.) Tj T*
+() Tj T*
+(B7. They are statistical reference values derived from candidate performance in that test;) Tj T*
+(guessing them produces an unreliable T-score.) Tj T*
+() Tj T*
+(Question: Why should the mean and SD be taken from the relevant test group rather than guessed?) Tj T*
+() Tj T*
+(Explanation: They are statistical reference values derived from candidate performance in that) Tj T*
+(test; guessing them produces an unreliable T-score.) Tj T*
+() Tj T*
+(B8. No. Division by zero is undefined; a valid T-score calculation requires a usable standard) Tj T*
+(deviation.) Tj T*
+() Tj T*
+(Question: If SD were zero, could the formula be used normally?) Tj T*
+() Tj T*
+(Explanation: No. Division by zero is undefined; a valid T-score calculation requires a usable) Tj T*
+(standard deviation.) Tj T*
+() Tj T*
+(B9. No. At least one test is below 42.) Tj T*
+() Tj T*
+(Question: A candidate has T = 43 in four tests and T = 41 in the fifth. Is every test qualified?) Tj T*
+() Tj T*
+(Explanation: No. At least one test is below 42.) Tj T*
+() Tj T*
+(B10. No. RDSO says most scores usually fall between 20 and 80, but the formula does not rule out) Tj T*
+(values outside that range.) Tj T*
+() Tj T*
+(Question: Does T = 80 represent a maximum possible T-score?) Tj T*
+() Tj T*
+(Explanation: No. RDSO says most scores usually fall between 20 and 80, but the formula does not) Tj T*
+(rule out values outside that range.) Tj T*
+() Tj T*
+(Chapter-end test   Answer key) Tj T*
+() Tj T*
+(Question Correct option Correct answer) Tj T*
+(---: :---: ---) Tj T*
+(1 A T = 50 + 10 x \(\(x - Mean\) / SD\)) Tj T*
+(2 B The candidate's score in that test) Tj T*
+(3 C Mean and standard deviation) Tj T*
+(4 D 50) Tj T*
+(5 A 60) Tj T*
+(6 B 40) Tj T*
+(7 C 70) Tj T*
+(8 D 40) Tj T*
+(9 A The standardised result is 0.8 SD below the test mean) Tj T*
+(10 B Yes, the formula does not impose a lower limit of zero) Tj T*
+(11 C Each test has its own mean and standard deviation) Tj T*
+(12 D At least 42) Tj T*
+(13 A Test 5 measures two personality dimensions and produces two separate scores) Tj T*
+(14 B 22.5) Tj T*
+(15 C The candidate fails the each-test threshold) Tj T*
+() Tj T*
+(Chapter-end test   Explanations) Tj T*
+() Tj T*
+(Question 1   Option A) Tj T*
+() Tj T*
+(Question: Which formula is given by RDSO for converting raw score into a T-score?) Tj T*
+() Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 13 of 15) Tj ET
+endstream
+endobj
+31 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 32 0 R >>
+endobj
+32 0 obj
+<< /Length 2559 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 102) Tj ET
+BT /F1 7.0 Tf 40 728 Td 8 TL
+(Correct answer: T = 50 + 10 x \(\(x - Mean\) / SD\)) Tj T*
+() Tj T*
+(Explanation: RDSO states T = 50 + 10 times the difference between raw score and mean divided by) Tj T*
+(standard deviation.) Tj T*
+() Tj T*
+(Question 2   Option B) Tj T*
+() Tj T*
+(Question: In the formula, what does x represent?) Tj T*
+() Tj T*
+(Correct answer: The candidate's score in that test) Tj T*
+() Tj T*
+(Explanation: x is the candidate's raw score in the particular test.) Tj T*
+() Tj T*
+(Question 3   Option C) Tj T*
+() Tj T*
+(Question: Which two statistical values are needed with the candidate's raw score?) Tj T*
+() Tj T*
+(Correct answer: Mean and standard deviation) Tj T*
+() Tj T*
+(Explanation: RDSO says the mean and standard deviation are derived from data of candidates who) Tj T*
+(appeared in the test.) Tj T*
+() Tj T*
+(Question 4   Option D) Tj T*
+() Tj T*
+(Question: What T-score corresponds to a candidate exactly at the test mean?) Tj T*
+() Tj T*
+(Correct answer: 50) Tj T*
+() Tj T*
+(Explanation: When x equals the mean, the fraction is zero, so T = 50.) Tj T*
+() Tj T*
+(Question 5   Option A) Tj T*
+() Tj T*
+(Question: A candidate is one standard deviation above the mean. What is the T-score?) Tj T*
+() Tj T*
+(Correct answer: 60) Tj T*
+() Tj T*
+(Explanation: The standardised difference is +1; 50 + 10 x 1 = 60.) Tj T*
+() Tj T*
+(Question 6   Option B) Tj T*
+() Tj T*
+(Question: A candidate is one standard deviation below the mean. What is the T-score?) Tj T*
+() Tj T*
+(Correct answer: 40) Tj T*
+() Tj T*
+(Explanation: The standardised difference is -1; 50 - 10 = 40.) Tj T*
+() Tj T*
+(Question 7   Option C) Tj T*
+() Tj T*
+(Question: Raw score 20, mean 14 and SD 3. What is T?) Tj T*
+() Tj T*
+(Correct answer: 70) Tj T*
+() Tj T*
+(Explanation: \(20 - 14\) / 3 = 2; T = 50 + 20 = 70.) Tj T*
+() Tj T*
+(Question 8   Option D) Tj T*
+() Tj T*
+(Question: Raw score 75, mean 85 and SD 10. What is T?) Tj T*
+() Tj T*
+(Correct answer: 40) Tj T*
+() Tj T*
+(Explanation: The standardised difference is -1; T = 40.) Tj T*
+() Tj T*
+(Question 9   Option A) Tj T*
+() Tj T*
+(Question: What does a T-score of 42 mean?) Tj T*
+() Tj T*
+(Correct answer: The standardised result is 0.8 SD below the test mean) Tj T*
+() Tj T*
+(Explanation: T = 42 corresponds to \(x - mean\) / SD = -0.8.) Tj T*
+() Tj T*
+(Question 10   Option B) Tj T*
+() Tj T*
+(Question: Can T-scores be negative under the RDSO formula?) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 14 of 15) Tj ET
+endstream
+endobj
+33 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 34 0 R >>
+endobj
+34 0 obj
+<< /Length 2659 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 102) Tj ET
+BT /F1 7.0 Tf 40 728 Td 8 TL
+() Tj T*
+(Correct answer: Yes, the formula does not impose a lower limit of zero) Tj T*
+() Tj T*
+(Explanation: RDSO explicitly explains that negative T-scores are mathematically possible.) Tj T*
+() Tj T*
+(Question 11   Option C) Tj T*
+() Tj T*
+(Question: Why can identical raw scores lead to different T-scores in two tests?) Tj T*
+() Tj T*
+(Correct answer: Each test has its own mean and standard deviation) Tj T*
+() Tj T*
+(Explanation: T-scores are calculated relative to each test's reference distribution.) Tj T*
+() Tj T*
+(Question 12   Option D) Tj T*
+() Tj T*
+(Question: What is the stated minimum qualification requirement in each aptitude test?) Tj T*
+() Tj T*
+(Correct answer: At least 42) Tj T*
+() Tj T*
+(Explanation: RDSO states a minimum T-score of 42 in each test.) Tj T*
+() Tj T*
+(Question 13   Option A) Tj T*
+() Tj T*
+(Question: RDSO describes five tests but six generated scores. Why?) Tj T*
+() Tj T*
+(Correct answer: Test 5 measures two personality dimensions and produces two separate scores) Tj T*
+() Tj T*
+(Explanation: The fifth test produces separate scores for two personality dimensions; both must) Tj T*
+(qualify.) Tj T*
+() Tj T*
+(Question 14   Option B) Tj T*
+() Tj T*
+(Question: Using RDSO's five-test illustration, a composite sum is 300 out of 400. What is the) Tj T*
+(score out of 30?) Tj T*
+() Tj T*
+(Correct answer: 22.5) Tj T*
+() Tj T*
+(Explanation: \(300 / 400\) x 30 = 22.5.) Tj T*
+() Tj T*
+(Question 15   Option C) Tj T*
+() Tj T*
+(Question: A candidate has T = 41 in one required score and 70 in all others. What is the) Tj T*
+(qualification outcome for the battery?) Tj T*
+() Tj T*
+(Correct answer: The candidate fails the each-test threshold) Tj T*
+() Tj T*
+(Explanation: Each required test score must reach at least 42; high scores elsewhere do not) Tj T*
+(compensate.) Tj T*
+() Tj T*
+(Review your mistakes) Tj T*
+() Tj T*
+(- Formula error: I did not follow subtract, divide, multiply and add in order.) Tj T*
+(- Reference error: I used the wrong mean or standard deviation.) Tj T*
+(- Interpretation error: I treated the T-score as a percentage.) Tj T*
+(- Threshold error: I checked only the average instead of every required score.) Tj T*
+(- Composite error: I added or averaged scores without following the prescribed method.) Tj T*
+() Tj T*
+(Rework the calculation and verify each step. In an actual CBAT, use the official result and) Tj T*
+(prescribed scorecard; a practice calculation cannot recreate the official candidate norms.) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 15 of 15) Tj ET
+endstream
+endobj
+xref
+0 35
+0000000000 65535 f 
+0000000031 00000 n 
+0000000080 00000 n 
+0000000234 00000 n 
+0000000304 00000 n 
+0000000379 00000 n 
+0000000515 00000 n 
+0000004360 00000 n 
+0000004496 00000 n 
+0000007339 00000 n 
+0000007476 00000 n 
+0000010009 00000 n 
+0000010147 00000 n 
+0000012956 00000 n 
+0000013094 00000 n 
+0000016509 00000 n 
+0000016647 00000 n 
+0000019296 00000 n 
+0000019434 00000 n 
+0000022103 00000 n 
+0000022241 00000 n 
+0000025119 00000 n 
+0000025257 00000 n 
+0000028430 00000 n 
+0000028568 00000 n 
+0000031038 00000 n 
+0000031176 00000 n 
+0000034262 00000 n 
+0000034400 00000 n 
+0000037195 00000 n 
+0000037333 00000 n 
+0000040441 00000 n 
+0000040579 00000 n 
+0000043190 00000 n 
+0000043328 00000 n 
+trailer
+<< /Size 35 /Root 1 0 R >>
+startxref
+46039
+%%EOF

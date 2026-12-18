@@ -1,16 +1,16 @@
-# Chapter 101 – Official Rules and Qualification Requirements: Image Index
+# Chapter 102 – Understanding T-Scores: Image Index
 
-These original SVG diagrams are stored locally and embedded in the matching lesson. They explain the rule categories in CEN 08/2026 and are not official RRB forms or screenshots.
+These original local SVG teaching diagrams support the formula and score interpretation in the lesson. They are not official RRB test screenshots or candidate scorecards.
 
-1. [Station Master recruitment stages](001-recruitment-flow.svg) – The CEN 08/2026 selection sequence
-2. [Eligibility checklist](002-eligibility-check.svg) – Check post, qualification, age, category and medical conditions
-3. [Age is tied to a date](003-age-date-check.svg) – Use the notification's cut-off date, not today's date
-4. [Education evidence](004-education-proof.svg) – The required qualification must exist by the closing date
-5. [A-2 medical standard](005-medical-a2.svg) – CEN 08/2026 summary; read the full medical standard
-6. [CBT qualifying percentages](006-cbt-thresholds.svg) – Category thresholds stated in CEN 08/2026
-7. [CBAT shortlisting](007-cbat-shortlisting.svg) – Based on CBT merit and RRB-wise vacancies
-8. [CBAT battery qualification](008-cbat-qualification.svg) – Each test battery must meet the minimum
-9. [Vision certificate requirement](009-vision-certificate.svg) – Prepare the correct original annexure for the CBAT day
-10. [Final merit weightage](010-merit-weightage.svg) – 70:30 after qualifying all CBAT batteries
-11. [Document verification](011-document-verification.svg) – Original records must match the application
-12. [Official-source hierarchy](012-official-source-map.svg) – Use the exact CEN and subsequent official updates
+1. [T-score formula](001-t-score-formula.svg) – Convert a raw result into a standardised score
+2. [The mean and T = 50](002-mean-and-centre.svg) – The test mean maps to the centre of the T-score scale
+3. [What standard deviation means](003-standard-deviation.svg) – A measure of how spread out scores are
+4. [T-score reference points](004-t-score-scale.svg) – Illustrative positions in standard deviation units
+5. [A worked conversion](005-worked-calculation.svg) – Raw 20, mean 14 and SD 3
+6. [A high raw score can still be below average](006-below-mean-example.svg) – Raw 75, mean 85 and SD 10
+7. [Understanding the 42 threshold](007-threshold-42.svg) – A score of 42 is 0.8 standard deviations below the mean
+8. [Different tests, different norms](008-different-tests.svg) – The same raw score can map to different T-scores
+9. [Negative T-scores are possible](009-negative-t-score.svg) – The formula is not capped at zero
+10. [Five tests can generate six scores](010-five-tests-six-scores.svg) – RDSO says test 5 measures two personality dimensions
+11. [Composite score illustration](011-composite-score.svg) – RDSO's five-test example, scaled to 30 points
+12. [Every required score matters](012-every-test-must-pass.svg) – A high result cannot compensate for a failed test
