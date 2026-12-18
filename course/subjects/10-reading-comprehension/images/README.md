@@ -49,4 +49,20 @@ Existing diagrams are retained: [Topic and main idea](./main-idea-vs-topic.svg),
 - [Mixed structure](./logical-mixed-structure.svg)
 - [Six-step method](./logical-six-step-method.svg)
 
+
+## Lesson 007 – Writer's Style and Purpose
+
+- [Purpose types](./writer-purpose-types.svg)
+- [Purpose map](./writer-purpose-map.svg)
+- [Tone spectrum](./writer-tone-spectrum.svg)
+- [Positive and negative tone](./writer-positive-negative.svg)
+- [Formal and informal style](./writer-formal-informal.svg)
+- [Audience clues](./writer-audience-clues.svg)
+- [Fact and opinion](./writer-fact-opinion.svg)
+- [Balanced writing and bias](./writer-balance-bias.svg)
+- [Word choice and mood](./writer-word-choice.svg)
+- [Rhetorical question](./writer-rhetorical-question.svg)
+- [Purpose and evidence](./writer-purpose-evidence.svg)
+- [Six-step method](./writer-six-step-method.svg)
+
 The illustrations support the written explanations. They do not replace reading the full lesson.

@@ -46,18 +46,18 @@
 | Basic Science | 12 | 12 | 0 |
 | Data Analysis and Interpretation | 13 | 13 | 0 |
 | Logical Reasoning | 9 | 9 | 0 |
-| English Reading Comprehension | 8 | 6 | 2 |
+| English Reading Comprehension | 8 | 7 | 1 |
 | Mental Reasoning | 5 | 0 | 5 |
 | CBAT Preparation | 12 | 0 | 12 |
 
 ## Course totals
 
-- Drafted lesson pages: **91 of 110**
-- Planned lesson pages: **19 of 110**
+- Drafted lesson pages: **92 of 110**
+- Planned lesson pages: **18 of 110**
 
 ## Immediate next task
 
-Chapter 91 – Logical Structure is published with its separate explained answer key, twelve original SVG diagrams and a structurally verified 15-page illustrated PDF. Next, develop Chapter 92 – Writer's Style and Purpose. Page-by-page visual review of previously published PDF groups remains on the quality checklist.
+Chapter 92 – Writer's Style and Purpose is published with its separate explained answer key, twelve original SVG diagrams and a structurally verified 15-page illustrated PDF. Next, develop Chapter 93 – Drawing Conclusions and Inference. Page-by-page visual review of previously published PDF groups remains on the quality checklist.
 
 ## Completion labels
 
