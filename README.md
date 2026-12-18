@@ -350,7 +350,7 @@ Each topic set should use five difficulty levels: Very Easy, Easy, Moderate, Dif
 | Ratio and Proportion – Set 001 | [Questions](course/question-bank/mathematics-and-numerical-ability/questions/ratio-and-proportion-set-001.md) | [Explained answers](course/question-bank/mathematics-and-numerical-ability/answer-keys/ratio-and-proportion-set-001-answer-key.md) |
 | Average – Set 001 | [Questions](course/question-bank/mathematics-and-numerical-ability/questions/average-set-001.md) | [Explained answers](course/question-bank/mathematics-and-numerical-ability/answer-keys/average-set-001-answer-key.md) |
 
-These five sets contain **125 original practice questions**. They are not actual previous-year questions. The next topic in the recorded sequence is **Profit, Loss and Discount – Set 001**. Confirm the latest task in [Course Status](progress/COURSE-STATUS.md) and the collection README before continuing.
+These six sets contain **150 original practice questions**. They are not actual previous-year questions. The next topic in the recorded sequence is **Time, Speed and Distance – Set 001**. Confirm the latest task in [Course Status](progress/COURSE-STATUS.md) and the collection README before continuing.
 
 ### Book 10 – Tests and Mock Examinations
 
@@ -413,12 +413,12 @@ This section is a high-level snapshot, not a replacement for the live [Course St
 - The subject folders contain separate answer-key files and locally stored diagrams.
 - 109 individual lesson PDFs and 10 combined reader PDFs are present in the checked repository inventory.
 - Subject lesson pages are at different stages of drafting, checking and visual review. Consult each subject README for its own status.
-- Book 9 has five published and checked topic sets (125 original questions) in Mathematics and Numerical Ability.
+- Book 9 has six published and checked topic sets (150 original questions) in Mathematics and Numerical Ability.
 
 ### Explicitly recorded next work
 
-- **Next Book 9 task:** Profit, Loss and Discount – Set 001, following the five completed Mathematics and Numerical Ability sets.
-- The remaining Subject 05 question-bank topics are Profit, Loss and Discount; Time, Speed and Distance; and Power and Work.
+- **Next Book 9 task:** Time, Speed and Distance – Set 001, following the six completed Mathematics and Numerical Ability sets.
+- The remaining Subject 05 question-bank topics are Time, Speed and Distance; and Power and Work.
 - The other six Book 9 collections still need to be created and populated.
 
 ### Recorded quality and publication checks
