@@ -581,7 +581,7 @@ The local bus service introduced a printed timetable at every major stop. Passen
 A group of neighbours started a book exchange. Each person can leave a book and take another one. The group says this helps residents share books without buying every title.
 
 5. What is the central message?
-6. Which option would be too narrow: sharing books, buying every title, or the book exchange?
+6. Which is a supporting detail rather than the main idea: the book exchange helps neighbours share books, or each person can leave a book and take another one?
 
 ### Passage 4
 
