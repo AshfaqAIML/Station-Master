@@ -2,7 +2,7 @@
 
 **Book:** 9 – Complete Topic-Wise Question Bank  
 **Source subject:** [Subject 06 – Advanced Mathematics and Applications](../../subjects/06-advanced-mathematics/README.md)  
-**Status:** In progress · Five topic sets published (125 original questions)
+**Status:** In progress · Six topic sets published (150 original questions)
 
 ## Purpose
 
@@ -17,7 +17,7 @@ This collection provides original topic-wise practice for the algebraic, geometr
 | 003 | Linear Equations | Subject 06, Lesson 003 – Chapter 44 | Set 001 published; 25 original questions and separate explained key |
 | 004 | Arithmetic Progression | Subject 06, Lesson 004 – Chapter 45 | Set 001 published; 25 original questions and separate explained key |
 | 005 | Basic Geometry | Subject 06, Lesson 005 – Chapter 46 | Set 001 published; 25 original questions and separate explained key |
-| 006 | Triangles and Circles | Subject 06, Lesson 006 | Planned |
+| 006 | Triangles and Circles | Subject 06, Lesson 006 – Chapter 47 | Set 001 published; 25 original questions and separate explained key |
 | 007 | Trigonometry | Subject 06, Lesson 007 | Planned |
 | 008 | Mensuration | Subject 06, Lesson 008 | Planned |
 | 009 | Probability | Subject 06, Lesson 009 | Planned |
@@ -58,7 +58,7 @@ The set covers AP recognition, common differences, missing terms, arithmetic mea
 
 The set covers geometric basics, angle types and relationships, parallel and perpendicular lines, polygons, interior-angle sums and quadrilaterals. It follows Chapter 46 and does not move ahead into triangles, circles or mensuration.
 
-## Quality policy
+## Triangles and Circles – Set 001\n\n- [Open learner question set – 25 MCQs](./questions/triangles-and-circles-set-001.md)\n- [Open separate explained answer key](./answer-keys/triangles-and-circles-set-001-answer-key.md)\n\nThe set covers triangle classifications, angle and exterior-angle properties, triangle inequality, special lines, Pythagoras' theorem, congruence, circle parts, chord and tangent properties, circumference and area. It follows Chapter 47 and stays within the source lesson.\n\n## Quality policy
 
 Attempt the learner set before opening the answer key. Every set must contain five questions at each difficulty level, unique IDs, four options per question, exactly one correct answer, detailed matching explanations, checked calculations and reciprocal links. Generated questions are original practice, not verified previous-year questions.
 
@@ -66,4 +66,4 @@ Attempt the learner set before opening the answer key. Every set must contain fi
 
 See the [Book 9 course outline](../course_outline_document.md) for the complete source hierarchy, collection design, question-ID conventions and publication QA.
 
-**Next task:** Triangles and Circles – Set 001 (Subject 06, Lesson 006).
+**Next task:** Trigonometry – Set 001 (Subject 06, Lesson 007).
