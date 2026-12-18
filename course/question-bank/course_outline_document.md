@@ -5,7 +5,7 @@
 **Stage:** Stage 4 – Practice and Question Banks  
 **Book:** Book 9 – Complete Topic-Wise Question Bank  
 **Prepared:** 18 December 2026  
-**Status:** Master planning reference; Mathematics and Numerical Ability is complete with eight verified sets (200 questions), and Advanced Mathematics is complete with ten published sets (Introduction to Algebra, Algebraic Operations, Linear Equations, Arithmetic Progression, Basic Geometry, Triangles and Circles, Trigonometry, Mensuration, Probability and Statistics; 250 questions). Book 9 total: 450 original questions across eighteen sets.
+**Status:** Master planning reference; Mathematics and Numerical Ability is complete with eight verified sets (200 questions), Advanced Mathematics is complete with ten published sets (250 questions), and Basic Science has begun with Units and Measurements – Set 001 (25 questions). Book 9 total: 475 original questions across nineteen sets.
 
 ---
 
@@ -178,10 +178,11 @@ The following Set 001 learner files and separate answer keys are published:
 | Mensuration | [Set 001](./advanced-mathematics/questions/mensuration-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/mensuration-set-001-answer-key.md) | Verified |
 | Probability | [Set 001](./advanced-mathematics/questions/probability-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/probability-set-001-answer-key.md) | Verified |
 | Statistics | [Set 001](./advanced-mathematics/questions/statistics-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/statistics-set-001-answer-key.md) | Published; content checks passed; rendered visual review pending |
+| Units and Measurements | [Set 001](./basic-science/questions/units-and-measurements-set-001.md) | [Answer key](./basic-science/answer-keys/units-and-measurements-set-001-answer-key.md) | Published; content checks passed; rendered visual review pending |
 
-Each set contains 25 original questions across five difficulty levels. The eighteen published sets contain 450 questions in total. These are original practice questions, not actual previous-year questions.
+Each set contains 25 original questions across five difficulty levels. The nineteen published sets contain 475 questions in total. These are original practice questions, not actual previous-year questions.
 
-**Next Book 9 task:** Begin Basic Science with Units and Measurements – Set 001 (Subject 07, Lesson 001). Read the source lesson and separate answer key before drafting.
+**Next Book 9 task:** Basic Science – Mass, Weight and Density, Set 001 (Subject 07, Lesson 002 – Chapter 53). Read the source lesson and separate answer key before drafting.
 
 ## Repository layout
 
@@ -247,4 +248,4 @@ All mathematical expressions in learner-facing question sets and answer keys mus
 
 **Initial planning decision:** Begin the new Question Bank stage with the Mathematics and Numerical Ability collection, Number System Set 001. Keep each learner question set and its detailed answer key separate.
 
-**Current continuation point:** Statistics – Set 001 is published and verified. Mathematics and Numerical Ability is complete (8 sets, 200 questions); Advanced Mathematics is complete (10 sets, 250 questions). Total Book 9 publication: 18 sets, 450 original questions. Continue with Basic Science – Units and Measurements, Set 001 (Subject 07, Lesson 001).
+**Current continuation point:** Units and Measurements – Set 001 is published; content checks passed and rendered visual review remains pending. Mathematics and Numerical Ability is complete (8 sets, 200 questions); Advanced Mathematics is complete (10 sets, 250 questions); Basic Science has one published set (25 questions). Total Book 9 publication: 19 sets, 475 original questions. Continue with Mass, Weight and Density – Set 001 (Subject 07, Lesson 002).
