@@ -71,6 +71,88 @@ Every chapter should include, as appropriate:
 - Teach the normal method before shortcuts.
 - Verify numerical answers independently.
 
+### Mathematical notation and rendering
+
+- Write equations in ordinary readable mathematical notation wherever possible. Do not expose raw LaTeX commands such as `\\frac`, `\\sqrt`, `\\times` or `\\div` to learners.
+- For GitHub-rendered Markdown, use supported math delimiters: single dollar signs for inline mathematics (for example, `$12 / 3 = 4# Project Standards – RRB Station Master Study Course
+
+## Project objective
+
+Create a complete course that takes a student from weak or zero prior knowledge to examination readiness for the RRB Station Master recruitment examination.
+
+The course must read like a professional textbook series, not disconnected short notes. Do not assume that the learner already understands Mathematics, Science, English comprehension, or Reasoning.
+
+## Teaching rules
+
+1. Use very simple, clear English.
+2. Explain every difficult word in ordinary language.
+3. Begin each topic with the basic idea.
+4. Do not skip prerequisite concepts.
+5. Explain why a formula works before asking the learner to use it.
+6. Show easy examples before difficult examples.
+7. Show every step in numerical solutions.
+8. Explain the reason for each step.
+9. Use tables and diagrams when they improve understanding.
+10. Connect abstract ideas to everyday examples.
+11. Increase difficulty gradually.
+12. Include practice after teaching each topic.
+13. Do not replace complete lessons with short definitions.
+14. Avoid unnecessarily advanced language.
+
+## Required course components
+
+- Beginner foundation lessons
+- Detailed subject-wise textbooks
+- Solved examples
+- Topic-wise exercises
+- Multiple-choice questions
+- Examination-style practice questions
+- Chapter-end tests
+- Subject-wise tests
+- Mixed practice tests
+- Full-length CBT mock examinations
+- Separate CBAT preparation
+- Revision notes and formula sheets
+- Final examination strategy
+- Independent quality and syllabus audit
+
+## Standard chapter structure
+
+Every chapter should include, as appropriate:
+
+1. Chapter introduction
+2. Learning objectives
+3. Prerequisite knowledge
+4. Simple explanation of the basic idea
+5. Important terms and meanings
+6. Detailed concept explanation
+7. Everyday examples
+8. Step-by-step solved examples
+9. Intermediate examples
+10. Examination-style examples
+11. Common mistakes
+12. Chapter summary
+13. Practice exercises
+14. Answer key in a separate section or file
+15. Chapter-end test
+
+## Subject-specific requirements
+
+### Mathematics
+
+- Explain mathematical symbols and terms.
+- Explain the reason behind formulas.
+- Align digits by place value in column methods.
+- Show every calculation step.
+- Teach the normal method before shortcuts.
+- Verify numerical answers independently.
+
+) and double dollar signs on separate lines for display mathematics (for example, `$\\frac{12}{3}=4$`).
+- Never put a LaTeX expression inside square brackets alone, such as `[ \\frac{12}{3}=4 ]`; this is not a reliable math delimiter and may display as raw text.
+- Do not place equations in inline code or fenced code blocks unless the purpose is explicitly to teach source syntax.
+- Prefer simple forms when they are equally clear: write `12 ÷ 3 = 4` for a basic division fact; use a rendered fraction when the fraction layout helps understanding.
+- Preview mathematical content in GitHub Markdown and in generated PDFs where applicable. Check that fractions, powers, roots, symbols and multi-line working are readable on mobile and desktop.
+
 ### Science
 
 - Explain concepts with familiar examples.
