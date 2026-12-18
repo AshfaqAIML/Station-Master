@@ -225,4 +225,4 @@ Create comparable subject folders for the other planned collections. Retain the 
 
 **Initial planning decision:** Begin the new Question Bank stage with the Mathematics and Numerical Ability collection, Number System Set 001. Keep each learner question set and its detailed answer key separate.
 
-**Current continuation point:** Profit, Loss and Discount – Set 001 is now published and verified. Continue next with Time, Speed and Distance – Set 001.
+**Current continuation point:** Time, Speed and Distance – Set 001 is now published and verified. Continue next with Power and Work – Set 001.
