@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Separate Aptitude Stage  
 **Lesson pages:** 12  
-**Current content status:** 1 drafted; 11 planned.
+**Current content status:** 2 drafted; 10 planned.
 
 ## About this subject
 
@@ -24,7 +24,7 @@ This subject introduces the purpose of the aptitude stage and develops supportin
 | No. | Lesson / chapter | Status |
 |---:|---|---|
 | 001 | [Introduction to CBAT](lessons/001-introduction-to-cbat.md) | Drafted |
-| 002 | [CBT and CBAT – Key Differences](lessons/002-cbt-and-cbat-key-differences.md) | Planned |
+| 002 | [CBT and CBAT – Key Differences](lessons/002-cbt-and-cbat-key-differences.md) | Drafted |
 | 003 | [Official Rules and Qualification Requirements](lessons/003-official-rules-and-qualification-requirements.md) | Planned |
 | 004 | [Understanding T-Scores](lessons/004-understanding-t-scores.md) | Planned |
 | 005 | [Understanding the Official Test Structure](lessons/005-understanding-the-official-test-structure.md) | Planned |
@@ -39,8 +39,14 @@ This subject introduces the purpose of the aptitude stage and develops supportin
 ## Published Chapter 99 package
 
 - [Lesson 001 – Introduction to CBAT](lessons/001-introduction-to-cbat.md)
-- [Separate answer key with explanations](answer-keys/001-introduction-to-cbat-answer-key.md)
+- [Separate answer key](answer-keys/001-introduction-to-cbat-answer-key.md)
 - [Illustrated PDF – 15 pages](lessons/001-introduction-to-cbat.pdf)
+
+## Published Chapter 100 package
+
+- [Lesson 002 – CBT and CBAT: Key Differences](lessons/002-cbt-and-cbat-key-differences.md)
+- [Separate answer key with explanations](answer-keys/002-cbt-and-cbat-key-differences-answer-key.md)
+- [Illustrated PDF – 15 pages](lessons/002-cbt-and-cbat-key-differences.pdf)
 - [Original SVG image index](images/README.md)
 
 ## Completion rule
