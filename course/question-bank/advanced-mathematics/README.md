@@ -2,7 +2,7 @@
 
 **Book:** 9 – Complete Topic-Wise Question Bank  
 **Source subject:** [Subject 06 – Advanced Mathematics and Applications](../../subjects/06-advanced-mathematics/README.md)  
-**Status:** In progress · Six topic sets published (150 original questions)
+**Status:** In progress · Eight topic sets published (200 original questions)
 
 ## Purpose
 
@@ -19,7 +19,7 @@ This collection provides original topic-wise practice for the algebraic, geometr
 | 005 | Basic Geometry | Subject 06, Lesson 005 – Chapter 46 | Set 001 published; 25 original questions and separate explained key |
 | 006 | Triangles and Circles | Subject 06, Lesson 006 – Chapter 47 | Set 001 published; 25 original questions and separate explained key |
 | 007 | Trigonometry | Subject 06, Lesson 007 – Chapter 48 | Set 001 published; 25 original questions and separate explained key |
-| 008 | Mensuration | Subject 06, Lesson 008 | Planned |
+| 008 | Mensuration | Subject 06, Lesson 008 – Chapter 49 | Set 001 published; 25 original questions and separate explained key |
 | 009 | Probability | Subject 06, Lesson 009 | Planned |
 | 010 | Statistics | Subject 06, Lesson 010 | Planned |
 
@@ -72,6 +72,13 @@ The set covers triangle classifications, angle and exterior-angle properties, tr
 
 The set covers right-triangle ratios, all six trigonometric ratios, standard-angle values, undefined values, complementary-angle relationships, identities and simple height-and-distance applications. It follows Chapter 48 and stays within Lesson 007.
 
+## Mensuration – Set 001
+
+- [Open learner question set – 25 MCQs](./questions/mensuration-set-001.md)
+- [Open separate explained answer key](./answer-keys/mensuration-set-001-answer-key.md)
+
+The set covers measurement units, perimeter, area, circles, surface area, volume, common solids and practical applications. It follows Chapter 49 and stays within Lesson 008.
+
 ## Quality policy
 
 Attempt the learner set before opening the answer key. Every set must contain five questions at each difficulty level, unique IDs, four options per question, exactly one correct answer, detailed matching explanations, checked calculations and reciprocal links. Generated questions are original practice, not verified previous-year questions.
@@ -80,4 +87,4 @@ Attempt the learner set before opening the answer key. Every set must contain fi
 
 See the [Book 9 course outline](../course_outline_document.md) for the complete source hierarchy, collection design, question-ID conventions and publication QA.
 
-**Next task:** Mensuration – Set 001 (Subject 06, Lesson 008).
+**Next task:** Probability – Set 001 (Subject 06, Lesson 009).
