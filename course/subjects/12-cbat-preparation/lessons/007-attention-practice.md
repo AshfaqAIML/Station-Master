@@ -45,6 +45,8 @@ Imagine a station information display with train numbers, platforms, times and d
 
 RDSO's Indian Railway Technical Bulletin describes attention as selecting inputs for awareness and discusses selective, sustained, divided and alternating attention. These are useful general concepts for understanding how attention works; this course does not claim that every category is a separately named CBAT test. [RDSO – Indian Railway Technical Bulletin, May 2021](https://rdso.indianrailways.gov.in/uploads/files/IRTB-%20May%202021_website.pdf).
 
+**Source qualification:** The front matter of this May 2021 bulletin explicitly says it is not an official publication and that neither the Government of India, the Railway Board nor RDSO is responsible for the opinions or statements in it. Use the article only as conceptual background. It is not an official RRB syllabus, current test specification or guarantee of the live CBAT format. Current CEN notices and the latest candidate instructions take priority.
+
 ![The attention filter](../images/001-attention-filter.svg)
 
 ## Selective attention – focus on the required target
