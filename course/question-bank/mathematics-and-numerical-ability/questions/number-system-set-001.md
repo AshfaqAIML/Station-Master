@@ -7,7 +7,7 @@
 **Question count:** 25  
 **Format:** Single-answer multiple-choice questions  
 **Question label:** Original topic practice / examination-style practice  
-**Status:** Drafted; independent answer verification required before marking verified
+**Status:** Verified – 25 questions, five difficulty levels, answer mapping and calculations checked
 
 > These are original practice questions prepared for this course. They are not claimed to be actual previous-year questions, official RRB questions, or predictions of a future paper.
 
