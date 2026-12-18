@@ -14,7 +14,7 @@
 - [x] Foundation Reasoning Lessons 001–005 drafted with separate answer keys and illustrated PDFs
 - [ ] Page-by-page visual review of all Foundation English and Foundation Reasoning PDFs remains pending
 - [x] Mathematics – Arithmetic and Numerical Ability Lessons 001–008 drafted with separate answer keys and illustrated PDFs
-- [x] Advanced Mathematics and Applications Lessons 001–010 drafted with separate answer keys and individual illustrated PDFs
+- [x] Advanced Mathematics and Applications Lessons 001–010 drafted with illustrated PDFs; complete reader is 230 pages
 - [ ] Full coverage and quality review of Advanced Mathematics Lessons 001–010
 - [x] Basic Science Lessons 001–012 drafted with separate answer keys and original diagrams; all twelve illustrated PDFs are present on main
 - [x] Data Analysis and Interpretation Lessons 001–013 drafted with separate answer keys, original diagrams and illustrated PDFs
@@ -23,25 +23,11 @@
 - [ ] Page-by-page visual review of all nine Logical Reasoning PDFs; publication is verified, but manual page-by-page visual inspection remains pending
 - [ ] Page-by-page visual review of Mathematics, Foundation English and Foundation Reasoning PDFs
 - [x] English Reading Comprehension Lessons 001–008 drafted with separate explained answer keys, original diagrams and individual 15-page illustrated PDFs
-- [x] Mental Reasoning – Lesson 001 – Analogy drafted with 20 worked examples, two 10-question practice sets, a 15-question test and a separate explained answer key
-- [x] Mental Reasoning – Lesson 001 – twelve original SVG diagrams published and embedded in the lesson
-- [x] Mental Reasoning – Lesson 001 illustrated PDF generated and structurally verified on main (15 pages; PDF 1.4)
-- [x] Mental Reasoning – Lesson 002 – Series Completion drafted with 20 worked examples, two 10-question practice sets, a 15-question test and a separate explained answer key
-- [x] Mental Reasoning – Lesson 002 – twelve original SVG diagrams published and embedded in the lesson
-- [x] Mental Reasoning – Lesson 002 illustrated PDF generated and structurally verified on main (15 pages; PDF 1.4)
-- [x] Mental Reasoning – Lesson 003 – Coding and Decoding drafted with 20 worked examples, two 10-question practice sets, a 15-question test and a separate explained answer key
-- [x] Mental Reasoning – Lesson 003 – twelve original SVG diagrams published and embedded in the lesson
-- [x] Mental Reasoning – Lesson 003 illustrated PDF generated and structurally verified on main (15 pages; PDF 1.4)
-- [x] Mental Reasoning – Lesson 004 – Ranking drafted with 20 worked examples, two 10-question practice sets, a 15-question test and a separate explained answer key
-- [x] Mental Reasoning – Lesson 004 – twelve original SVG diagrams published and embedded in the lesson
-- [x] Mental Reasoning – Lesson 004 illustrated PDF generated and structurally verified on main (15 pages; PDF 1.4)
-- [x] Mental Reasoning – Lesson 005 – Arrangements drafted with 20 worked examples, two 10-question practice sets, a 15-question test and a separate explained answer key
-- [x] Mental Reasoning – Lesson 005 – twelve original SVG diagrams published and embedded in the lesson
-- [x] Mental Reasoning – Lesson 005 illustrated PDF generated and structurally verified on main (15 pages; PDF 1.4)
-- [ ] Page-by-page visual review of all Mental Reasoning PDFs remains pending; structural publication checks are tracked separately from visual inspection
-- [x] CBAT Preparation – Lesson 001 – Introduction to CBAT drafted using current Station Master CEN 08/2026 and RDSO guidance, with 20 worked examples, two 10-question practice sets, a 15-question test and a separate explained answer key
-- [x] CBAT Preparation – Lesson 001 – twelve original SVG diagrams published and embedded in the lesson
-- [x] CBAT Preparation – Lesson 001 illustrated PDF generated and structurally verified on main (15 pages; PDF 1.4)
+- [x] Mental Reasoning Lessons 001–005 drafted with 20 worked examples, two 10-question practice sets, a 15-question test, separate explained answer keys, original diagrams and individual 15-page illustrated PDFs
+- [ ] Page-by-page visual review of all Mental Reasoning PDFs remains pending
+- [x] CBAT Preparation – Chapter 99 / Lesson 001 – Introduction to CBAT drafted with 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and 12 original SVG diagrams
+- [x] CBAT Preparation – Chapter 99 illustrated PDF published and structurally verified on main (15 pages; PDF 1.4; includes separate answer key)
+- [ ] Page-by-page visual review of Chapter 99 PDF remains pending; structural checks are not a substitute for visual inspection
 
 ## Subject inventory
 | Subject | Lesson pages | Drafted | Planned |
@@ -64,7 +50,7 @@
 - Planned lesson pages: **11 of 110**
 
 ## Immediate next task
-Chapter 99 – Introduction to CBAT is published with a separate explained answer key, twelve original SVG diagrams and a structurally verified 15-page illustrated PDF. Next, develop Chapter 100 – CBT and CBAT: Key Differences in Subject 12, CBAT Preparation. Use current official RRB/RDSO documents for any rules, qualification requirements or test structure; do not present practice material as official test content. Page-by-page visual review of previously published PDF groups remains on the quality checklist.
+Chapter 99 – Introduction to CBAT is published with 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key, twelve original SVG diagrams and a structurally verified 15-page illustrated PDF. CBAT-specific rules must be checked against the applicable CEN, RRB notices and current RDSO instructions. Practice content is supplementary, not an official test paper. Next: Chapter 100 – CBT and CBAT: Key Differences. Page-by-page visual review of previously published PDF groups remains on the quality checklist.
 
 ## Completion labels
 - **Planned:** The page exists as a lesson outline; full teaching content is not written.

@@ -1,481 +1,499 @@
 # Chapter 99 – Introduction to CBAT
 
-> **Status: Full lesson published on `main`; page-by-page visual review pending.**
-
 **Course:** [RRB Station Master – Complete Study Course](../../../README.md)  
 **Subject:** [Computer Based Aptitude Test (CBAT) Preparation](../README.md)  
 **Lesson:** 001 of 012  
-**Chapter:** 99  
-**Level:** Separate Aptitude Stage
-
-## Important notice about the rules used in this lesson
-
-This chapter uses the **Station Master recruitment notice CEN 08/2026** as its current cycle reference. The notice sets out a single-stage Computer Based Test (CBT), followed by CBAT, Document Verification and Medical Examination. Always read the current CEN and any later corrigendum for the recruitment cycle in which you apply. A rule from an older NTPC cycle must not automatically be carried into a newer notice.
+**Level:** Separate Aptitude Stage  
+**Status:** Drafted – full teaching content published; visual quality review remains separate.
 
 ## Learning objectives
 
-By the end of this lesson, you should be able to explain the full form and broad purpose of CBAT, identify where it fits into the current Station Master selection process, explain how candidates are shortlisted, recognise the key introductory rules, explain why every required test battery must be qualified, and distinguish official information from independent practice material.
+By the end of this chapter, you should be able to explain CBAT in the RRB Station Master context, describe its purpose, distinguish aptitude assessment from a subject-knowledge paper, recognise broad preparation skills, follow task instructions carefully and identify the official documents that control your recruitment cycle.
 
-## What does CBAT mean?
+## Important words
 
-**CBAT** stands for **Computer Based Aptitude Test**. It is an aptitude assessment conducted on a computer.
-
-For Station Master recruitment, CBAT is a specific stage in the Railway Recruitment Boards' selection process. It is not simply another general-knowledge paper and it is not the same as the regular CBT.
-
-![Meaning of CBAT](../images/cbat-meaning.svg)
-
-## Why is an aptitude test used?
-
-RDSO explains that aptitude tests are used for safety-category railway posts to assess relevant **cognitive and personality attributes**. The purpose is to help identify candidates who have the attributes considered important for safe train operation.
-
-In everyday language:
-- **Cognitive attributes** relate to how a person notices information, understands it, reasons and responds.
-- **Personality attributes** relate to certain behavioural characteristics assessed through the prescribed test.
-
-This is a broad explanation of the purpose. It does not mean that a learner can diagnose their own suitability from a casual online quiz. The official test and its prescribed scoring method determine the result.
-
-![Purpose of aptitude testing](../images/cbat-purpose.svg)
-
-## Where CBAT fits in the current Station Master selection process
-
-For CEN 08/2026, the stated sequence is:
-
-1. **Single-stage CBT:** Candidates take the Computer Based Test.
-2. **CBAT:** Candidates shortlisted on the basis of CBT merit appear for the Computer Based Aptitude Test.
-3. **Document Verification (DV):** Candidates who qualify CBAT are considered for the later merit and document-verification stage.
-4. **Medical Examination:** The required railway medical examination is part of the selection process.
-
-![Current Station Master selection route](../images/cbat-selection-route.svg)
-
-The number of stages and their names can change between recruitment notices. An older NTPC cycle may have used two CBT stages. Do not copy that old sequence into your notes for CEN 08/2026.
-
-## CBT and CBAT are not interchangeable
-
-The two assessments have different roles.
-
-| CBT | CBAT |
+| Term | Simple meaning |
 |---|---|
-| A computer-based examination used in the current notice for initial merit and shortlisting. | A computer-based aptitude assessment for candidates shortlisted for the Station Master post. |
-| The current CEN 08/2026 specifies 100 questions and 120 minutes. | It is organised into the prescribed aptitude test batteries. |
-| The current CEN states a one-third mark deduction for each wrong CBT answer. | The current CEN states there is no negative marking in CBAT. |
-| Its normalized marks are used to shortlist candidates for CBAT. | A candidate must qualify every required battery to be considered for Station Master merit. |
+| Aptitude | Ability to notice, understand, organise or respond to information in a task. |
+| CBAT | Computer Based Aptitude Test. |
+| CBT | Computer Based Test or Testing. |
+| Cognitive | Related to thinking, attention, memory, understanding and reasoning. |
+| Personality attributes | Patterns in a person's usual preferences or ways of responding. |
+| Test battery | A group of separate tests used within one assessment programme. |
+| Accuracy | Correct responses as a proportion of attempted responses. |
+| Raw score | A direct score before statistical conversion. |
+| T-score | A standardised score calculated using a statistical method; covered in Chapter 102. |
+| Official notice | A recruitment document issued by the relevant RRB or railway authority. |
+| Practice item | A learning question; it is not necessarily an official examination question. |
 
-![Different roles of CBT and CBAT](../images/cbat-cbt-vs-cbat.svg)
+## What is CBAT?
 
-The detailed CBT subject distribution belongs to the CBT syllabus. This subject is focused on CBAT. The next lesson will compare CBT and CBAT in greater detail.
+CBAT means **Computer Based Aptitude Test**. In RRB Station Master recruitment material, it refers to an aptitude assessment delivered using a computer. It is not simply another general knowledge or textbook-recall paper.
 
-## How candidates are shortlisted for CBAT
+The Research Designs and Standards Organisation (RDSO) explains that aptitude testing for safety-related railway posts is intended to assess cognitive and personality attributes relevant to safe train operation. Its published FAQ also states that aptitude testing for Station Masters and Traffic Assistants recruited through RRBs is conducted in computer-based mode. Read the [official RDSO FAQ](https://rdso.indianrailways.gov.in/uploads/File/FAQ%20.pdf).
 
-CEN 08/2026 states that candidates are shortlisted for CBAT on the basis of their CBT merit. The stated shortlisting extent is **eight times the RRB-wise vacancies**. The Railway Administration may increase or decrease this extent as required.
+The main idea is that CBAT is an assessment of suitability-related attributes through prescribed tasks. The exact eligibility, sequence, test instructions, duration, scoring and qualifying requirements must be checked in the official notice and instructions for the recruitment cycle you are applying under.
 
-Example: Suppose an RRB has 100 vacancies and the shortlisting rate is exactly eight times the vacancies.
+![CBAT overview](../images/001-cbat-overview.svg)
 
-100 × 8 = **800 candidates**
+## Why is an aptitude assessment used?
 
-This is only a mathematical illustration. It is not a promise that exactly 800 candidates will be called in every RRB or every recruitment cycle.
+Some railway roles involve responsibilities where people need to notice information, remain attentive, understand instructions and respond carefully. RDSO describes aptitude testing as one way to assess cognitive and personality attributes considered relevant to safe train operation.
 
-![CBAT shortlisting process](../images/cbat-shortlisting.svg)
+A practice puzzle cannot measure a person's complete suitability for a real job. A home practice score also cannot predict or replace an official result. The formal assessment follows its prescribed process and scoring rules.
 
-## Vision Certificate
+A useful comparison:
 
-The current CEN requires shortlisted candidates to produce the prescribed **Vision Certificate in original** at CBAT. The notice refers to Annexure VI and Annexure VIA. A candidate who does not produce the required original certificate will not be permitted to appear in CBAT.
+- A subject paper may ask you to explain a term or use a formula.
+- An aptitude task may ask you to identify a pattern, compare symbols, remember an order or follow a rule.
+- A personality questionnaire may ask about usual preferences or reactions. It should be answered honestly, not as an attempt to guess an ideal personality.
 
-Do not use a random medical form or a certificate downloaded from an unrelated website. Read the relevant annexure in the current CEN and follow its instructions about the applicable format.
+![Knowledge test versus aptitude task](../images/002-knowledge-versus-aptitude.svg)
 
-![Vision certificate requirement](../images/cbat-vision-certificate.svg)
+## Broad preparation areas
 
-## Language of the CBAT
+The following are **learning categories used by this course**, not a claim that each heading is the official name of a current CBAT test. The exact test battery must come from the applicable RRB/RDSO instructions.
 
-CEN 08/2026 states that the CBAT questions and answer options will be available in English and Hindi.
+| Preparation area | Meaning | Simple practice |
+|---|---|---|
+| Observation | Notice details accurately | Find a changed symbol. |
+| Attention | Stay with the required target | Count one specified letter. |
+| Memory | Retain and recall information | Remember a list and its order. |
+| Spatial awareness | Understand positions and directions | Follow a sequence of turns. |
+| Information ordering | Place information in a logical sequence | Arrange dependent steps. |
+| Decision discipline | Apply the stated rule | Select only items meeting a condition. |
+| Response consistency | Answer honestly and consistently | Respond truthfully to self-report items. |
 
-![CBAT language options](../images/cbat-language.svg)
+![Preparation skills map](../images/003-preparation-skills.svg)
 
-## The minimum T-score rule
+## How it differs from a normal subject paper
 
-A **T-score** is a standardised score. It is not the same thing as the raw number of answers a candidate gets correct.
+In a conventional subject examination, success often depends on learning concepts, remembering information and solving subject questions. An aptitude assessment may give you an unfamiliar task controlled by a specific instruction. You must understand the instruction, identify the relevant information and respond accurately.
 
-Under CEN 08/2026, candidates must obtain a minimum **T-score of 42 in each test battery** to qualify. The notice states that this minimum applies irrespective of category and that no relaxation in this minimum T-score is permitted.
+Computer-based delivery means the assessment is presented through a computer interface. It does **not** automatically make the test a computer-programming examination. Do not assume that coding, typing speed or advanced computer knowledge is being tested merely because a computer is used.
 
-For example:
+![Aptitude task cycle](../images/004-task-cycle.svg)
 
-| Battery | T-score | Meets 42? |
-|---|---:|---|
-| Battery 1 | 55 | Yes |
-| Battery 2 | 48 | Yes |
-| Battery 3 | 39 | No |
-| Battery 4 | 51 | Yes |
+## A careful method for each task
 
-The candidate has not met the requirement in every battery because Battery 3 is below 42. Strong scores in other batteries do not replace the requirement to qualify each one.
+1. **Read:** Read the full instruction, including words such as only, exactly, before, after, greater than and at least.
+2. **Understand:** Identify what the task asks you to find, remember, compare or arrange.
+3. **Check the example:** Work through the example before starting the main items.
+4. **Respond:** Apply the rule to the current item. Do not add assumptions.
+5. **Review:** When the practice format permits, check whether the response follows the rule.
+6. **Learn:** Record the type of error and practise that skill again.
 
-![Minimum T-score in every battery](../images/cbat-t-score.svg)
+RDSO's published advice for computer-based aptitude tests includes understanding examples, staying focused, keeping the allotted time in mind, moving on from a difficult question rather than spending too long on it, and using any interval between tests to relax and refocus. Follow the instructions shown in your own test; a practice routine cannot override official instructions.
 
-RDSO explains that T-scores are calculated using statistical norms based on the test group's mean and standard deviation. The detailed formula and calculations will be taught in **Lesson 004 – Understanding T-Scores**.
+![Response routine](../images/005-response-routine.svg)
 
-## Five tests and six scores: an RDSO explanation
+## Speed and accuracy
 
-RDSO's published FAQ explains a point that may initially seem confusing: the Station Master/Traffic Assistant aptitude battery has five tests, but six scores can be generated.
+Speed is the time taken to complete a task. Accuracy is the proportion of attempted responses that are correct. Consider both.
 
-Why? According to the FAQ, the fifth test evaluates two different dimensions of personality and produces two separate scores. Both dimensions must meet the required minimum for the candidate to be declared suitable in that test.
+Suppose two learners each practise for two minutes:
 
-This is an explanation of the score count in the RDSO FAQ. It should not be used to guess the current test sequence, interface or exact content. For official guidance, follow the latest RDSO candidate resources and the applicable RRB notice.
+- Learner A attempts 20 items and gets 12 correct.
+- Learner B attempts 18 items and gets 17 correct.
 
-![Five tests and six scores](../images/cbat-five-tests-six-scores.svg)
+Learner A attempts more items, but also makes more errors. Learner B has higher accuracy. A useful practice plan should improve accuracy first and then build a steady pace without careless mistakes.
 
-## Is there negative marking in CBAT?
+Do not use a small practice score as a prediction of an official CBAT score. The official assessment defines its own scoring method.
 
-CEN 08/2026 states that there is **no negative marking in CBAT**.
+![Speed and accuracy](../images/006-speed-accuracy.svg)
 
-Do not confuse this with the CBT rule. The same CEN specifies a one-third mark deduction for each wrong CBT answer. These are separate stages with separate marking rules.
+## Common mistakes to avoid
 
-![CBT and CBAT marking rules](../images/cbat-no-negative-marking.svg)
+- Starting before reading the whole instruction.
+- Assuming a task uses a familiar rule when the written rule is different.
+- Confusing 'greater than' with 'greater than or equal to'.
+- Counting a target twice or skipping it.
+- Remembering a list but losing its order.
+- Spending too long on one difficult practice item.
+- Increasing speed before learning a reliable method.
+- Treating a self-created practice score as an official result.
+- Inventing an ideal answer on a personality questionnaire.
+- Relying on an old guide or coaching summary instead of the applicable official notice.
 
-No negative marking does not mean that candidates should click randomly. Read instructions carefully, manage time and make considered responses.
+![Error prevention checklist](../images/007-error-check.svg)
 
-## How CBT and CBAT contribute to combined merit
+## Which official details must you check?
 
-CEN 08/2026 states that the merit list is drawn only from candidates who qualify CBAT. For combined merit, the notification gives:
-- **70% weightage** to the marks obtained in CBT.
-- **30% weightage** to the marks obtained in CBAT.
+Before a recruitment examination, use the exact CEN and notices for your post and cycle. Confirm:
 
-Illustrative calculation: Suppose a candidate has a CBT contribution score of 80 out of 100 and a CBAT contribution score of 90 out of 100.
+- Whether the post and recruitment cycle require an aptitude assessment.
+- Which candidates are called and after which stage.
+- The date, venue, reporting time and identity documents.
+- Official test instructions, permitted items and accessibility provisions.
+- Prescribed test battery, duration, scoring method and qualifying requirements.
+- How the aptitude result is used in the final merit process.
+- Any correction, clarification or revised notice.
 
-CBT contribution = 80 × 0.70 = 56
+This chapter explains the purpose and learning approach. It does **not** replace the official CEN, e-call letter, test instructions or RRB announcements.
 
-CBAT contribution = 90 × 0.30 = 27
+Official references:
 
-Combined illustrative score = 56 + 27 = **83 out of 100**
+- [RDSO – Frequently Asked Questions on Aptitude Tests (PDF)](https://rdso.indianrailways.gov.in/uploads/File/FAQ%20.pdf)
+- [RDSO – Assistant Station Master aptitude guidance (PDF)](https://rdso.indianrailways.gov.in/works/uploads/File/ASM_guidline.pdf) – an older guide; use it for background only and do not assume its paper-based instructions apply to a current computer-based test.
+- [RRB Chandigarh official recruitment portal](https://www.rrbcdg.gov.in/) – use the RRB responsible for your notification.
 
-This example assumes both contribution scores are already expressed on a comparable 100-point scale for the purpose of demonstrating the 70:30 calculation. It is not a substitute for the official RRB scoring and normalization method.
+## Worked examples
 
-![Combined merit weightage](../images/cbat-weightage.svg)
+These are original learning examples for this course. They are not copied from an official CBAT paper.
 
-## What happens if a candidate does not qualify CBAT?
+### Example 1
 
-A high CBT score cannot replace the requirement to qualify CBAT. The current CEN says that only candidates qualifying in CBAT are considered for the Station Master merit list.
+**Question:** A question asks whether 17 x 8 = 136. Is this mainly knowledge or aptitude?
 
-Remember two separate ideas:
-1. **Qualifying condition:** Meet the minimum T-score in every required test battery.
-2. **Combined merit:** Among candidates who qualify CBAT, the merit calculation uses the stated 70:30 CBT-to-CBAT weightage.
+**Answer:** Mainly a knowledge check.
 
-Do not treat the weighted score as a way to cancel a failed battery.
+**Explanation:** It tests a learned calculation, whereas aptitude exercises focus on processing information under given rules.
 
-## Official information and practice material
+**Method:** Identify whether the task tests learned subject content or a way of processing information.
 
-Use the right source for the right purpose:
+### Example 2
 
-| Source | What it is used for |
-|---|---|
-| Current RRB CEN | Recruitment stages, shortlisting, certificate requirements, language, qualifying rules and weightage for that cycle |
-| RDSO official candidate resources | Aptitude-test guidance, test examples and explanations of the scoring system |
-| Independent books, websites and practice sets | Additional learning and practice only, unless explicitly issued or endorsed by RRB/RDSO |
+**Question:** A sequence is circle, square, circle, square. What comes next?
 
-A practice website may help you become familiar with a type of task. It does not prove that its questions are the exact official CBAT questions. Do not trust claims of leaked or guaranteed papers.
+**Answer:** Circle.
 
-![Official sources and supplementary practice](../images/cbat-official-practice.svg)
+**Explanation:** The two shapes alternate. After square, the sequence returns to circle.
 
-## Twenty worked examples
+**Method:** Find the repeating rule, then continue it once.
 
-The examples below explain the basic meaning of the rules and ideas. They are teaching illustrations, not official CBAT questions.
+### Example 3
 
-### Worked example 01 – Meaning of CBAT
+**Question:** Count A in A B A C D A B A.
 
-**Question:** What does CBAT stand for?  
-**Answer:** **Computer Based Aptitude Test.**
+**Answer:** Four.
 
-**Explanation:** CBAT is the short form of Computer Based Aptitude Test. It is an aptitude assessment delivered on a computer.
+**Explanation:** A appears at positions 1, 3, 6 and 8.
 
-**Rule to remember:** Remember the full form before studying the recruitment rules.
+**Method:** Follow one target from left to right and count each match once.
 
-### Worked example 02 – Purpose of the assessment
+### Example 4
 
-**Question:** Why does Indian Railways use an aptitude assessment for Station Master selection?  
-**Answer:** **To assess cognitive and personality attributes considered important for safe train operation.**
+**Question:** Face north, turn right, then turn right again. Which direction now?
 
-**Explanation:** RDSO explains that the assessment is intended to help select candidates with the desired attributes essential for safe train operation.
+**Answer:** South.
 
-**Rule to remember:** An aptitude test assesses relevant abilities and attributes, not only learned facts.
+**Explanation:** North turns to east; east turns to south.
 
-### Worked example 03 – Current recruitment sequence
+**Method:** Track each turn one at a time.
 
-**Question:** Under CEN 08/2026, what follows the single-stage CBT for Station Master recruitment?  
-**Answer:** **The Computer Based Aptitude Test (CBAT), followed by Document Verification and Medical Examination.**
+### Example 5
 
-**Explanation:** The current CEN 08/2026 sequence is single-stage CBT, CBAT, Document Verification and Medical Examination.
+**Question:** Order: close the book; open the book; read the page.
 
-**Rule to remember:** Use the notice for the recruitment cycle being studied.
+**Answer:** Open, read, close.
 
-### Worked example 04 – A good CBT score is not the final stage
+**Explanation:** The book must be open before the page can be read; closing follows reading.
 
-**Question:** A candidate scores well in the CBT. Does that result alone complete the Station Master selection process?  
-**Answer:** **No. A shortlisted candidate must also qualify CBAT and complete the later stages.**
+**Method:** Look for dependencies between actions.
 
-**Explanation:** The CBT is used to shortlist candidates for CBAT. The aptitude stage remains a required step.
+### Example 6
 
-**Rule to remember:** A good CBT result does not replace CBAT.
+**Question:** Remember blue-7, red-2, green-5. Which number belongs to red?
 
-### Worked example 05 – How candidates are shortlisted
+**Answer:** 2.
 
-**Question:** Are all applicants called directly for CBAT?  
-**Answer:** **No. Candidates are shortlisted on the basis of CBT merit.**
+**Explanation:** The required association is red-2.
 
-**Explanation:** CEN 08/2026 provides for shortlisting to the extent of eight times the RRB-wise vacancies, subject to increase or decrease by the Railway Administration.
+**Method:** Connect each item to its partner and retrieve only the pair asked for.
 
-**Rule to remember:** CBAT is a later stage for shortlisted candidates.
+### Example 7
 
-### Worked example 06 – Shortlisting calculation
+**Question:** Which is different: 12, 18, 24, 27, 30?
 
-**Question:** Assume an RRB has 100 vacancies and the shortlisting rate is exactly eight times the vacancies. How many candidates would that represent?  
-**Answer:** **800 candidates.**
+**Answer:** 27.
 
-**Explanation:** 100 multiplied by 8 equals 800. The actual number may vary under the notification.
+**Explanation:** The other numbers are divisible by 6; 27 is not.
 
-**Rule to remember:** This is a hypothetical calculation, not a guaranteed count.
+**Method:** Find a shared rule, then test the outlier.
 
-### Worked example 07 – Vision Certificate
+### Example 8
 
-**Question:** A shortlisted candidate arrives for CBAT without the original prescribed Vision Certificate. What does the current CEN require?  
-**Answer:** **The original prescribed Vision Certificate must be produced; otherwise the candidate will not be permitted to appear.**
+**Question:** Eight equal items take four minutes. Average time per item?
 
-**Explanation:** The CEN refers to the applicable prescribed format in Annexure VI or Annexure VIA.
+**Answer:** 30 seconds.
 
-**Rule to remember:** Read the current annexure to identify the exact certificate format.
+**Explanation:** Four minutes is 240 seconds; 240 divided by 8 is 30.
 
-### Worked example 08 – CBAT languages
+**Method:** Convert to one unit, then divide total time by item count.
 
-**Question:** Which languages does CEN 08/2026 specify for CBAT questions and answer options?  
-**Answer:** **English and Hindi only.**
+### Example 9
 
-**Explanation:** The notification specifies English and Hindi for the questions and answer options.
+**Question:** The rule says select numbers greater than 5. Is 5 included?
 
-**Rule to remember:** Check the language rule in the applicable CEN.
+**Answer:** No.
 
-### Worked example 09 – Minimum T-score
+**Explanation:** Greater than 5 excludes 5 itself.
 
-**Question:** What minimum T-score is required in each CBAT test battery under CEN 08/2026?  
-**Answer:** **At least 42 in every test battery.**
+**Method:** Read boundary words precisely.
 
-**Explanation:** The notice requires a minimum T-score of 42 in each battery, without category-based relaxation.
+### Example 10
 
-**Rule to remember:** Check each battery separately.
+**Question:** You see 4, 9, 2, 7. Which number is second?
 
-### Worked example 10 – One battery below 42
+**Answer:** 9.
 
-**Question:** A candidate gets T-scores of 55, 48, 51 and 39 in four test batteries. Has the candidate met the requirement of at least 42 in every battery?  
-**Answer:** **No.**
+**Explanation:** The second position in the displayed order contains 9.
 
-**Explanation:** The score of 39 is below 42. Higher scores in other batteries do not replace the requirement to qualify each battery.
+**Method:** Remember position as well as the items.
 
-**Rule to remember:** Do not use an overall average to hide a failed battery.
+### Example 11
 
-### Worked example 11 – Negative marking
+**Question:** Which pair matches exactly: K8M2/K8M2, K8N2/K8M2, K8MZ/K8M2?
 
-**Question:** Does the one-third deduction stated for wrong CBT answers also apply to CBAT?  
-**Answer:** **No. CEN 08/2026 states that there is no negative marking in CBAT.**
+**Answer:** K8M2 / K8M2.
 
-**Explanation:** The current notice gives a separate rule for each stage: one-third deduction in CBT, no negative marking in CBAT.
+**Explanation:** Only the first pair has every character in the same position.
 
-**Rule to remember:** Never transfer the CBT marking rule to CBAT.
+**Method:** Compare characters in order, not just overall appearance.
 
-### Worked example 12 – Combined merit calculation
+### Example 12
 
-**Question:** A candidate has a CBT score of 80/100 and a CBAT score of 90/100. Using 70% CBT and 30% CBAT, calculate the illustrative combined score.  
-**Answer:** **83 out of 100.**
+**Question:** Choose the smallest: 0.8, 0.08 or 0.18.
 
-**Explanation:** 80 × 0.70 = 56. 90 × 0.30 = 27. Add them: 56 + 27 = 83.
+**Answer:** 0.08.
 
-**Rule to remember:** The 70:30 ratio applies after the candidate qualifies in CBAT.
+**Explanation:** Written to two decimal places they are 0.80, 0.08 and 0.18.
 
-### Worked example 13 – Qualifying comes before weightage
+**Method:** Align decimal places before comparing.
 
-**Question:** A candidate has a high weighted score but failed one CBAT battery. Can the candidate enter the Station Master merit list?  
-**Answer:** **No.**
+### Example 13
 
-**Explanation:** The CEN says only candidates qualifying CBAT are included in the merit process. Each required battery must meet its threshold.
+**Question:** A shelf has red, blue, yellow and red folders. How many are red?
 
-**Rule to remember:** A weighted score cannot cancel a failed battery.
+**Answer:** Two.
 
-### Worked example 14 – Five tests and six scores
+**Explanation:** Red appears in the first and fourth positions.
 
-**Question:** RDSO's FAQ explains that the Station Master/Traffic Assistant aptitude battery has five tests but can generate six scores. Why?  
-**Answer:** **The fifth test assesses two personality dimensions and generates two separate scores.**
+**Method:** Count only items that meet the category.
 
-**Explanation:** RDSO explains that the candidate must qualify both personality dimensions.
+### Example 14
 
-**Rule to remember:** The number of tests and the number of scores are not always identical.
+**Question:** Arrange earliest to latest: 09:40, 09:05, 09:25.
 
-### Worked example 15 – Raw score and T-score
+**Answer:** 09:05, 09:25, 09:40.
 
-**Question:** A candidate says, 'I answered 70 questions correctly, so my T-score must be 70.' Is that correct?  
-**Answer:** **No.**
+**Explanation:** The hours match, so compare the minutes.
 
-**Explanation:** RDSO explains that the raw score is converted into a T-score using statistical norms based on the test group's mean and standard deviation.
+**Method:** Compare hours first, minutes second.
 
-**Rule to remember:** A raw score and a T-score are different measures.
+### Example 15
 
-### Worked example 16 – What aptitude is intended to assess
+**Question:** Add 2, subtract 1, repeat. Starting at 5, give the next three results.
 
-**Question:** Which statement best describes the purpose of the aptitude assessment: testing railway-history facts or assessing relevant cognitive and personality attributes?  
-**Answer:** **Assessing relevant cognitive and personality attributes.**
+**Answer:** 7, 6, 8.
 
-**Explanation:** RDSO links the aptitude assessment with attributes considered important for safe train operation.
+**Explanation:** 5+2=7; 7-1=6; 6+2=8.
 
-**Rule to remember:** Learn the purpose before studying individual test formats.
+**Method:** Apply operations in the given order.
 
-### Worked example 17 – Which notice should govern
+### Example 16
 
-**Question:** A coaching video explains an older NTPC cycle. Which source should a candidate use for the current Station Master CEN 08/2026 process?  
-**Answer:** **The current CEN 08/2026 and official RRB/RDSO updates.**
+**Question:** A questionnaire asks about your usual preference. Should you choose an answer just to sound impressive?
 
-**Explanation:** Recruitment rules can change between CENs. The Ministry of Railways provides the official link to the CEN 08/2026 notification.
+**Answer:** No. Answer honestly.
 
-**Rule to remember:** Do not assume an older cycle's rules still apply.
+**Explanation:** Personality questions seek genuine responses; inventing an ideal image may create inconsistency.
 
-### Worked example 18 – Unofficial practice
+**Method:** Use your real view rather than trying to game a measure.
 
-**Question:** A website calls its puzzle set 'the exact official CBAT paper'. Should a learner assume it is official?  
-**Answer:** **No.**
+### Example 17
 
-**Explanation:** Independent practice can help build familiarity, but it is not proof of official test content or sequence.
+**Question:** You do not understand a practice item. What should you do first?
 
-**Rule to remember:** Use RRB/RDSO sources for official information.
+**Answer:** Re-read the instruction and example.
 
-### Worked example 19 – Rest between tests
+**Explanation:** Guessing before understanding the rule can teach the wrong method. RDSO advises candidates to understand examples.
 
-**Question:** A learner finishes one practice battery and feels tired. What sensible habit does RDSO recommend for the rest period between aptitude tests?  
-**Answer:** **Use the rest period to relax and regain focus for the next test.**
+**Method:** Clarify the rule before practising.
 
-**Explanation:** RDSO advises candidates to stay focused, manage the allotted time and use the break to relax.
+### Example 18
 
-**Rule to remember:** Use breaks to reset your attention.
+**Question:** Five errors in 20 attempts: what is the error rate?
 
-### Worked example 20 – Where to verify patterns
+**Answer:** 25%.
 
-**Question:** Where does CEN 08/2026 direct candidates to find more information about CBAT?  
-**Answer:** **RDSO's official Traffic and Psychology / Psychology-Candidate's Corner resources.**
+**Explanation:** 5 divided by 20 is 0.25; multiplied by 100 gives 25%.
 
-**Explanation:** The notification points candidates to RDSO resources for aptitude-test guidance. RDSO's FAQ also explains T-scores and other general questions.
+**Method:** Error rate = errors / attempts x 100.
 
-**Rule to remember:** Use the RRB notice for recruitment rules and RDSO for aptitude guidance.
+### Example 19
 
-## Common mistakes and how to avoid them
+**Question:** 18 correct out of 20: what is the accuracy?
 
-- **Using an old recruitment sequence:** Check the current CEN. CEN 08/2026 uses a single-stage CBT before CBAT.
-- **Treating CBT and CBAT as the same paper:** They are different stages with different purposes.
-- **Thinking a strong CBT result guarantees selection:** Candidates must still qualify CBAT and complete later stages.
-- **Checking only an average battery score:** The minimum T-score must be met in every required battery.
-- **Confusing raw marks with T-score:** A raw score is converted using the prescribed statistical method.
-- **Assuming the CBT negative-marking rule applies to CBAT:** CEN 08/2026 states that CBAT has no negative marking.
-- **Arriving without the original Vision Certificate:** Follow the current CEN and bring the prescribed original document.
-- **Trusting unofficial claims about exact questions:** Use official RRB and RDSO sources for rules and guidance.
-- **Memorising one cycle's rules forever:** Re-check the CEN and corrigenda for the cycle you apply to.
+**Answer:** 90%.
 
-## Practice Set A – CBAT foundations
+**Explanation:** 18 divided by 20 is 0.9, or 90%.
 
-Answer in one or two sentences. Use the current CEN 08/2026 rules explained in this lesson.
+**Method:** Accuracy = correct / attempted x 100.
 
-1. Expand the abbreviation CBAT.
-2. What is the broad purpose of the Station Master aptitude assessment?
-3. What is the first examination stage for Station Master recruitment under CEN 08/2026?
-4. What stage follows the single-stage CBT for shortlisted candidates?
-5. What is the stated shortlisting extent for CBAT in CEN 08/2026?
-6. What document must shortlisted candidates produce in original for CBAT?
-7. What is the minimum T-score required in every CBAT test battery under CEN 08/2026?
-8. Does CEN 08/2026 specify negative marking in CBAT?
-9. Which languages are specified for CBAT questions and answer options?
-10. What is the weightage split for combined merit after qualifying CBAT?
+### Example 20
 
-## Practice Set B – Apply the rules
+**Question:** Your speed improves but errors rise sharply. What should you do?
 
-Show a short calculation or explanation wherever needed.
+**Answer:** Reduce speed and rebuild accuracy first.
 
-1. A candidate scores 41 in one battery and 58 in the others. Has the candidate met the requirement of 42 in every battery?
-2. An RRB has 75 vacancies. At exactly eight times, how many candidates would be shortlisted in a hypothetical calculation?
-3. A candidate has CBT marks of 70 and CBAT marks of 80, each out of 100. Calculate the 70:30 weighted total.
-4. RDSO explains why five tests can produce six scores. State the reason.
-5. Is a T-score simply the number of correct answers?
-6. A candidate has a strong CBT score but has not qualified CBAT. Can the candidate enter the Station Master merit list?
-7. What are the four main stages listed in CEN 08/2026?
-8. A learner has seen only an unofficial practice test. Can it be called the official CBAT paper?
-9. Which organisation's candidate resources are recommended for CBAT guidance in the CEN?
-10. Can raw scores be compared as T-scores without knowing the applicable statistical norms?
+**Explanation:** A faster attempt is not automatically better. Track time and errors together.
 
-## Chapter-end test – Multiple choice
+**Method:** Improve reliable performance before increasing pace.
 
-Choose one correct answer for each question.
+## Practice Set A
 
-1. **What does CBAT stand for?**  
-   A. Computer Based Aptitude Test   B. Central Board Assessment Trial   C. Computer Basic Academic Test   D. Candidate Based Application Test
+Attempt before opening the answer key. Write the method used where a question requires more than one step.
 
-2. **What is the broad purpose of the Station Master aptitude assessment described by RDSO?**  
-   A. Test railway history facts   B. Assess relevant cognitive and personality attributes   C. Test typing speed only   D. Test general mathematics only
+1. Explain one difference between a knowledge test and an aptitude test.
+2. Continue ▲ ■ ▲ ■ ▲. What comes next?
+3. Count 7 in 3 7 1 7 7 4 2 7.
+4. Face east and turn left. Which direction?
+5. Order: switch on computer; sign in; open file.
+6. In P, R, T, V which letter is third?
+7. Which is not divisible by 5: 10, 25, 32, 40?
+8. Convert 3 minutes 30 seconds to seconds.
+9. Does 'no more than 4' include 4?
+10. You are quick but make repeated counting errors. What should change first?
 
-3. **Under CEN 08/2026, what follows the single-stage CBT?**  
-   A. Two more CBTs   B. Typing test only   C. CBAT   D. Interview
+## Practice Set B
 
-4. **How are candidates shortlisted for CBAT under CEN 08/2026?**  
-   A. By lottery   B. Based on CBT merit   C. By interview marks   D. By age alone
+This second set checks whether you can apply a rule in a slightly different example.
 
-5. **What is the stated shortlisting extent for CBAT in CEN 08/2026?**  
-   A. 2 times vacancies   B. 4 times vacancies   C. 8 times vacancies RRB-wise, subject to change   D. Every applicant without shortlisting
+1. Continue 2, 4, 6, 8, __ and state the rule.
+2. Find exact match for LM-204: LM-240, LM-204, LN-204.
+3. Face south, turn left, then right. Which direction?
+4. Remember key-3, pen-8, cup-1. What belongs to cup?
+5. Arrange 0.4, 0.04, 0.14 from smallest to largest.
+6. You complete 9 of 12 items correctly. What fraction is correct?
+7. Mark every third item, starting with item 3. What are the first three positions?
+8. Five minutes for 10 equal practice items. Average time per item?
+9. Which is the outlier: Monday, Tuesday, January, Wednesday?
+10. Why not invent answers on a personality questionnaire?
 
-6. **What must a shortlisted candidate bring in original to appear for CBAT?**  
-   A. Driving licence   B. Prescribed Vision Certificate   C. Income tax return   D. School identity card
+## Chapter-end test
 
-7. **What is the minimum T-score required in each CBAT battery under CEN 08/2026?**  
-   A. 30   B. 35   C. 40   D. 42
+Choose one answer for each question. These are original revision MCQs about this chapter, not an official RRB question paper.
 
-8. **What happens if a candidate scores below 42 in one required battery?**  
-   A. Other scores replace it   B. The candidate has not qualified every battery   C. The score is rounded up   D. The CBT score cancels the rule
+1. What is the purpose of aptitude assessment in a safety-related railway role, as RDSO explains?
 
-9. **Which languages are specified for CBAT questions and answer options?**  
-   A. English and Hindi   B. English and Urdu   C. Hindi and Punjabi   D. Any language chosen by candidate
+A. To assess relevant cognitive and personality attributes for safe train operation
+B. To test only railway history
+C. To measure typing speed alone
+D. To test only general knowledge
 
-10. **What is the negative-marking rule in CBAT under CEN 08/2026?**  
-   A. One-third deducted   B. Half mark deducted   C. No negative marking   D. Two marks deducted
+2. In this context, what does CBT mean?
 
-11. **What is the combined-merit weightage after a candidate qualifies CBAT?**  
-   A. 50:50   B. 60:40   C. 70:30 in favour of CBT   D. 30:70 in favour of CBAT
+A. Central Board Training
+B. Computer Based Testing
+C. Computer Book Test
+D. Candidate Based Training
 
-12. **What does RDSO say about five tests and six scores?**  
-   A. One test is repeated   B. One test assesses two personality dimensions and gives two scores   C. One score is ignored   D. There are actually six tests
+3. Which best describes an aptitude task?
 
-13. **A T-score is best described as:**  
-   A. Raw count of correct answers   B. A score converted using statistical norms   C. Candidate's age   D. A fixed percentage
+A. It asks only for memorised dates
+B. It tests only a definition
+C. It asks a candidate to notice, compare or organise information under stated rules
+D. It requires advanced programming
 
-14. **Who should candidates consult for the CBAT guidance identified in the CEN?**  
-   A. Unverified social posts   B. RDSO official resources   C. Unrelated typing sites   D. Private WhatsApp groups
+4. What should you do when an example is provided?
 
-15. **Can a high CBT score compensate for not qualifying the CBAT?**  
-   A. Yes, always   B. Yes, for all categories   C. No, only CBAT-qualified candidates enter merit   D. The rule is optional
+A. Skip it
+B. Start the test immediately
+C. Ignore the instructions
+D. Understand the example and instruction
+
+5. If a question is difficult and time is limited, what does RDSO advise?
+
+A. Do not spend too long; move to the next question
+B. Spend all available time on it
+C. Ignore the time limit
+D. Stop the assessment
+
+6. Which pair is useful to track during practice?
+
+A. Number of pages and font size
+B. Time taken and errors made
+C. Only number of attempted items
+D. Only time taken
+
+7. How should personality questions be answered?
+
+A. Choose the most impressive answer
+B. Copy another person's response
+C. Answer honestly according to your genuine views
+D. Choose the same option every time
+
+8. Which value is greater than 8?
+
+A. 8
+B. 7
+C. 6
+D. 9
+
+9. A task asks you to remember items and their order. What matters?
+
+A. The sequence as well as the items
+B. Only the first item
+C. Only the last item
+D. Only the number of items
+
+10. Which statement about this course's practice questions is correct?
+
+A. They replace the official notice
+B. They are supplementary and are not official RRB test papers
+C. They guarantee the same questions
+D. They are official scoring tests
+
+11. What does accuracy percentage compare?
+
+A. Incorrect answers with time
+B. Time with number of pages
+C. Correct responses with attempted responses
+D. Attempted responses with time
+
+12. Speed rises but errors increase sharply. What is sensible?
+
+A. Increase speed further
+B. Ignore the errors
+C. Stop reviewing
+D. Rebuild accuracy, then increase speed gradually
+
+13. What determines exact eligibility and sequence for a recruitment cycle?
+
+A. The applicable official RRB CEN and notices
+B. An old coaching handout
+C. A social media post
+D. A general puzzle book
+
+14. What should you do with an unfamiliar instruction?
+
+A. Guess at once
+B. Read carefully and identify the action and condition
+C. Ignore it
+D. Use a rule from a different task
+
+15. Why can rest intervals between tests be useful when provided?
+
+A. They guarantee a higher official score
+B. They replace preparation
+C. They can help you regain focus for the next test
+D. They allow you to ignore instructions
+
 
 ## Quick revision
 
-| Point | Remember |
-|---|---|
-| Full form | Computer Based Aptitude Test |
-| Purpose | Assess relevant cognitive and personality attributes for safety-related selection |
-| Current Station Master reference | CEN 08/2026 |
-| Sequence | Single-stage CBT → CBAT → DV → Medical Examination |
-| CBAT shortlisting | Based on CBT merit; stated extent 8 times RRB-wise vacancies, subject to change |
-| Vision Certificate | Prescribed original certificate required at CBAT |
-| Languages | English and Hindi |
-| Minimum T-score | 42 in every required test battery |
-| Negative marking in CBAT | None |
-| Combined merit | 70% CBT + 30% CBAT, among CBAT-qualified candidates |
-| RDSO FAQ explanation | Five tests can generate six scores because one test yields two personality-dimension scores |
+- CBAT is the computer-based aptitude assessment term used in RRB Station Master recruitment material.
+- RDSO explains its purpose in terms of cognitive and personality attributes relevant to safe train operation.
+- Aptitude assessment differs from a conventional subject-knowledge paper.
+- Computer-based delivery does not make it a programming examination.
+- Course preparation categories are learning aids, not a declaration of the official test battery.
+- Read instructions, understand examples, manage time and practise accuracy.
+- Answer personality items honestly.
+- Confirm cycle-specific rules from the official CEN, RRB notices and test instructions.
 
-## Official sources and further study
+## Self-check
 
-1. **RRB – CEN 08/2026, Station Master:** [Open the official detailed notification](https://rrb.indianrailways.gov.in/-/image/1793016771817CEN_08_2026_StationMaster.pdf/examsDocuments). Read the examination-process and CBAT sections, including the current rules and any later corrigenda.
-2. **Ministry of Railways / Press Information Bureau:** [Official announcement linking CEN 08/2026](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2329071&lang=2&reg=48).
-3. **RDSO – Frequently Asked Questions on Aptitude Testing:** [Open the RDSO FAQ PDF](https://rdso.indianrailways.gov.in/uploads/File/FAQ%20.pdf). It explains the purpose of aptitude testing, T-scores and the five-test/six-score question.
-4. **RDSO – Candidate's Corner / Psychology resources:** [Open the RDSO aptitude guidance page](https://rdso.indianrailways.gov.in/view_section.jsp?lang=0&id=0,2,456,582,611).
+Before moving to Chapter 100, make sure you can explain the difference between knowledge and aptitude testing, describe why RDSO associates aptitude assessment with safe train operation, and explain why official recruitment instructions must be checked separately.
 
-## Next lessons in this subject
-
-- [Lesson 002 – CBT and CBAT: Key Differences](./002-cbt-and-cbat-key-differences.md)
-- [Lesson 003 – Official Rules and Qualification Requirements](./003-official-rules-and-qualification-requirements.md)
-- [Lesson 004 – Understanding T-Scores](./004-understanding-t-scores.md)
-- [Lesson 005 – Understanding the Official Test Structure](./005-understanding-the-official-test-structure.md)
-
-**Study advice:** First understand the purpose and selection sequence. Learn the rules from the current CEN, then use RDSO resources to understand the aptitude tests. Practise with patience, but do not mistake unofficial practice questions for official CBAT content.
+**Next:** Chapter 100 – CBT and CBAT: Key Differences.
