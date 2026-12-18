@@ -1,3 +1,20 @@
+# Chapter 109 – Decision-Making and Spatial Awareness: Image Index
+
+These original SVG diagrams are supplementary study illustrations, not official RRB / CBAT test screens.
+
+1. [Compass directions](001-compass-directions.svg) – Opposite compass bearings
+2. [Turns relative to facing direction](002-relative-turns.svg) – Update heading after a quarter-turn
+3. [Coordinate grid](003-coordinate-grid.svg) – Read x and y consistently
+4. [Route-planning method](004-route-planning.svg) – Trace connected paths
+5. [Blocked routes and shortest path](005-barriers-shortest-path.svg) – Exclude closed links
+6. [Numbered landmarks](006-numbered-landmarks.svg) – Identify landmarks on a route
+7. [Mental rotation](007-mental-rotation.svg) – Track an object's orientation
+8. [Rotation and reflection](008-mirror-orientation.svg) – Distinguish turning from mirroring
+9. [Comparing network paths](009-network-paths.svg) – Add and compare route distances
+10. [Decision criteria](010-decision-criteria.svg) – Apply required conditions
+11. [Decision tree](011-decision-tree.svg) – Eliminate invalid options
+12. [Review and accuracy](012-review-accuracy.svg) – Analyse errors and improve
+
 # Chapter 107 – Memory Practice: Image Index
 
 These original SVG diagrams are supplementary learning aids. They explain memory processes and practice methods; they are not official RRB / CBAT test screens.
