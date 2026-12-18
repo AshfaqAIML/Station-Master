@@ -1,0 +1,41 @@
+# Advanced Mathematics – Question Bank
+
+**Book:** 9 – Complete Topic-Wise Question Bank  
+**Source subject:** [Subject 06 – Advanced Mathematics and Applications](../../subjects/06-advanced-mathematics/README.md)  
+**Status:** In progress · Introduction to Algebra Set 001 published
+
+## Purpose
+
+This collection provides original topic-wise practice for the algebraic, geometric and mathematical-application topics taught in Subject 06. Each topic set contains 25 single-answer MCQs across five difficulty levels and has a separate explained answer key.
+
+## Topic sequence
+
+| Order | Topic | Source lesson | Question-bank status |
+|---:|---|---|---|
+| 001 | Introduction to Algebra | Subject 06, Lesson 001 – Chapter 42 | Set 001 published; 25 original questions and separate explained key |
+| 002 | Algebraic Operations | Subject 06, Lesson 002 – Chapter 43 | Next |
+| 003 | Linear Equations | Subject 06, Lesson 003 | Planned |
+| 004 | Arithmetic Progression | Subject 06, Lesson 004 | Planned |
+| 005 | Basic Geometry | Subject 06, Lesson 005 | Planned |
+| 006 | Triangles and Circles | Subject 06, Lesson 006 | Planned |
+| 007 | Trigonometry | Subject 06, Lesson 007 | Planned |
+| 008 | Mensuration | Subject 06, Lesson 008 | Planned |
+| 009 | Probability | Subject 06, Lesson 009 | Planned |
+| 010 | Statistics | Subject 06, Lesson 010 | Planned |
+
+## Introduction to Algebra – Set 001
+
+- [Open learner question set – 25 MCQs](./questions/introduction-to-algebra-set-001.md)
+- [Open separate explained answer key](./answer-keys/introduction-to-algebra-set-001-answer-key.md)
+
+The set covers variables, constants, coefficients, terms, expressions, word-to-expression translation, substitution, evaluation and simple formulas. It follows Chapter 42; algebraic manipulation is reserved for the next lesson.
+
+## Quality policy
+
+Attempt the learner set before opening the answer key. Every set must contain five questions at each difficulty level, unique IDs, four options per question, exactly one correct answer, detailed matching explanations, checked calculations and reciprocal links. Generated questions are original practice, not verified previous-year questions.
+
+## Collection planning
+
+See the [Book 9 course outline](../course_outline_document.md) for the complete source hierarchy, collection design, question-ID conventions and publication QA.
+
+**Next task:** Algebraic Operations – Set 001 (Subject 06, Lesson 002).
