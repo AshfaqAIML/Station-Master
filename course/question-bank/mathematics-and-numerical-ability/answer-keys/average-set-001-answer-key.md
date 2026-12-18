@@ -33,7 +33,7 @@ Attempt the questions before reading this file. These explanations are for learn
 | MNA-AVG-L4-004 | **C** | 31 |
 | MNA-AVG-L4-005 | **D** | 80 marks |
 | MNA-AVG-L5-001 | **B** | 67 |
-| MNA-AVG-L5-002 | **C** | 69.6 years |
+| MNA-AVG-L5-002 | **C** | 69.6 marks |
 | MNA-AVG-L5-003 | **A** | 29 years |
 | MNA-AVG-L5-004 | **D** | 60 |
 | MNA-AVG-L5-005 | **C** | 43 |
@@ -352,23 +352,23 @@ Corrected average = 804 ÷ 12 = 67.
 
 Therefore, the corrected average is 67.
 
-### MNA-AVG-L5-002 – Option C: 69.6 years
+### MNA-AVG-L5-002 – Option C: 69.6 marks
 
-Find the total age of the first group:
+Find the total marks of the first group:
 
-20 × 72 = 1,440 years.
+20 × 72 = 1,440 marks.
 
-Find the total age of the second group:
+Find the total marks of the second group:
 
-30 × 68 = 2,040 years.
+30 × 68 = 2,040 marks.
 
-Combined total age = 1,440 + 2,040 = 3,480 years.
+Combined total = 1,440 + 2,040 = 3,480 marks.
 
-Combined number of employees = 20 + 30 = 50.
+Combined number of students = 20 + 30 = 50.
 
-Combined average = 3,480 ÷ 50 = 69.6 years.
+Combined average = 3,480 ÷ 50 = 69.6 marks.
 
-Therefore, the combined average age is 69.6 years.
+Therefore, the combined average mark is 69.6.
 
 ### MNA-AVG-L5-003 – Option A: 29 years
 
