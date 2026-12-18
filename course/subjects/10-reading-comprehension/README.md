@@ -24,7 +24,7 @@ Build passage-reading skills from short passages to examination-level texts, wit
 |---:|---|---|---|
 | 001 | [Understanding Passages](lessons/001-understanding-passages.md) | [15-page PDF](lessons/001-understanding-passages.pdf) | Drafted |
 | 002 | [Main Idea](lessons/002-main-idea.md) | [15-page PDF](lessons/002-main-idea.pdf) | Drafted |
-| 003 | [Supporting Ideas](lessons/003-supporting-ideas.md) | [PDF](lessons/003-supporting-ideas.pdf) | Drafted |
+| 003 | [Supporting Ideas](lessons/003-supporting-ideas.md) | [15-page PDF](lessons/003-supporting-ideas.pdf) | Drafted |
 | 004 | [Finding Specific Information](lessons/004-finding-specific-information.md) | Planned | Planned |
 | 005 | [Application Questions](lessons/005-application-questions.md) | Planned | Planned |
 | 006 | [Logical Structure](lessons/006-logical-structure.md) | Planned | Planned |
