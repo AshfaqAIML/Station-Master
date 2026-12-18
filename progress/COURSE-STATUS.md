@@ -92,7 +92,7 @@ The next Book 9 content task is **Advanced Mathematics – Statistics, Set 001**
 - [x] Time, Speed and Distance – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; question IDs, units, calculations, answer mappings and source links checked.
 - [x] Power and Work – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; formulas, units, numerical results, answer mappings and source links checked.
 - [x] Mathematics and Numerical Ability question-bank collection complete: eight topic sets, 200 original questions and eight separate explained answer keys.
-- [x] Advanced Mathematics collection in progress: Introduction to Algebra, Algebraic Operations, Linear Equations, Arithmetic Progression, Basic Geometry, Triangles and Circles and Trigonometry – Set 001 published (175 original questions and seven separate explained keys). Further Subject 06 topics remain.
+- [x] Advanced Mathematics collection in progress: Introduction to Algebra, Algebraic Operations, Linear Equations, Arithmetic Progression, Basic Geometry, Triangles and Circles, Trigonometry, Mensuration and Probability – Set 001 published (225 original questions and nine separate explained keys). Statistics remains as the final Subject 06 topic.
 - [ ] Basic Science, Data Analysis and Interpretation, Logical Reasoning, Reading Comprehension and Mental Reasoning collections remain to be built.
 
 - [x] Introduction to Algebra – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; IDs, option mapping, substitutions, expressions, answer explanations and source links checked.
