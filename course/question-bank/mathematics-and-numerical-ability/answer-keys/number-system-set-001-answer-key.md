@@ -257,7 +257,7 @@ The smallest positive number satisfying both conditions is 22.
 
 ### MNA-NS-L5-003 – Option A: 945
 
-A number divisible by 5 must end in 0 or 5. A number divisible by 9 must have a digit sum divisible by 9.
+The question requires the number to end in 5 and to be divisible by 9. A number ending in 5 is automatically divisible by 5. A number is divisible by 9 when its digit sum is divisible by 9.
 
 Starting from the largest three-digit numbers ending in 5:
 
