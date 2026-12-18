@@ -386,7 +386,7 @@ These examples include both coding and decoding. Read the rule carefully before 
 
 ### Worked example 16 – Infer a phrase from coded statements
 
-**Question:** 'lo pa mi' means 'fresh fruit tastes sweet'; 'pa si nu' means 'fruit is healthy'. What is the code for 'fruit'?  
+**Question:** 'lo pa mi su' means 'fresh fruit tastes sweet'; 'pa si nu' means 'fruit is healthy'. What is the code for 'fruit'?  
 **Answer:** **pa**
 
 **Explanation:** The English word 'fruit' appears in both statements. The code 'pa' also appears in both coded groups.
