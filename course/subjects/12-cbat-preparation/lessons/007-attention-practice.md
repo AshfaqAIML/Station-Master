@@ -175,6 +175,8 @@ The correct count is **3**. Lowercase p is not uppercase P.
 
 The instruction is the filter. Do not replace it with a different rule just because another item looks similar.
 
+![Symbol attention](../images/009-symbol-attention.svg)
+
 ![Distractor control](../images/008-distractor-control.svg)
 
 ## Keep the instruction active
