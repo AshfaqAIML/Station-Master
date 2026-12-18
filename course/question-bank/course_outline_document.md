@@ -5,7 +5,7 @@
 **Stage:** Stage 4 – Practice and Question Banks  
 **Book:** Book 9 – Complete Topic-Wise Question Bank  
 **Prepared:** 18 December 2026  
-**Status:** Master planning reference; Mathematics and Numerical Ability is complete with eight verified sets (200 questions), and Advanced Mathematics has four published sets (Introduction to Algebra, Algebraic Operations, Linear Equations and Arithmetic Progression; 100 questions). Book 9 total: 300 original questions across twelve sets.
+**Status:** Master planning reference; Mathematics and Numerical Ability is complete with eight verified sets (200 questions), and Advanced Mathematics has five published sets (Introduction to Algebra, Algebraic Operations, Linear Equations, Arithmetic Progression and Basic Geometry; 125 questions). Book 9 total: 325 original questions across thirteen sets.
 
 ---
 
@@ -90,6 +90,7 @@ Use question IDs consistently:
 - AM-ALG-L1-001: Advanced Mathematics, Algebra, Level 1, question 001.
 - AM-LEQ-L1-001: Advanced Mathematics, Linear Equations, Level 1, question 001.
 - AM-AP-L1-001: Advanced Mathematics, Arithmetic Progression, Level 1, question 001.
+- AM-GEO-L1-001: Advanced Mathematics, Basic Geometry, Level 1, question 001.
 - BS-MEAS-L1-001: Basic Science, Measurement, Level 1, question 001.
 - DI-TABLE-L1-001: Data Interpretation, Tables, Level 1, question 001.
 - LR-BIN-L1-001: Logical Reasoning, Binary Logic, Level 1, question 001.
@@ -173,7 +174,7 @@ The following Set 001 learner files and separate answer keys are published:
 
 Each set contains 25 original questions across five difficulty levels. The twelve published sets contain 300 questions in total. These are original practice questions, not actual previous-year questions.
 
-**Next Book 9 task:** Advanced Mathematics – Basic Geometry, Set 001 (Subject 06, Lesson 005). Read the source lesson and separate answer key before drafting.
+**Next Book 9 task:** Advanced Mathematics – Triangles and Circles, Set 001 (Subject 06, Lesson 006). Read the source lesson and separate answer key before drafting.
 
 ## Repository layout
 
@@ -232,8 +233,9 @@ All mathematical expressions in learner-facing question sets and answer keys mus
 - `course/subjects/05-mathematics-arithmetic/answer-keys/001-number-system-answer-key.md` – Existing source-answer coverage.
 - `course/subjects/05-mathematics-arithmetic/QUALITY-AUDIT.md` – Initial mathematical answer-key review and syllabus crosswalk.
 - `course/subjects/06-advanced-mathematics/lessons/004-arithmetic-progression.md` and `answer-keys/004-arithmetic-progression-answer-key.md` – authoritative Chapter 45 teaching scope and worked answers used for Arithmetic Progression Set 001.
+- `course/subjects/06-advanced-mathematics/lessons/005-basic-geometry.md` and `answer-keys/005-basic-geometry-answer-key.md` – authoritative Chapter 46 teaching scope and worked answers used for Basic Geometry Set 001.
 - PIB announcement dated 27 October 2026 and the official RRB CEN link published in it.
 
 **Initial planning decision:** Begin the new Question Bank stage with the Mathematics and Numerical Ability collection, Number System Set 001. Keep each learner question set and its detailed answer key separate.
 
-**Current continuation point:** Arithmetic Progression – Set 001 is published and verified. Mathematics and Numerical Ability is complete (8 sets, 200 questions); Advanced Mathematics has four published sets (100 questions). Total Book 9 publication: 12 sets, 300 original questions. Continue with Basic Geometry – Set 001 (Subject 06, Lesson 005).
+**Current continuation point:** Basic Geometry – Set 001 is published and verified. Mathematics and Numerical Ability is complete (8 sets, 200 questions); Advanced Mathematics has five published sets (125 questions). Total Book 9 publication: 13 sets, 325 original questions. Continue with Triangles and Circles – Set 001 (Subject 06, Lesson 006).
