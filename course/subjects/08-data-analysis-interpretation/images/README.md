@@ -125,3 +125,17 @@
 - [Three-set inclusion–exclusion](./three-set-inclusion-exclusion.svg)
 - [Tea and coffee survey example](./survey-example-venn.svg)
 - [Venn-diagram solving method](./venn-solving-method.svg)
+
+## Data Arrangement – Lesson 011
+- [Numbered arrangement positions](./arrangement-position-slots.svg)
+- [Read a row from left to right](./left-to-right-sequence.svg)
+- [Before and after conditions](./before-and-after-conditions.svg)
+- [Place fixed positions first](./fixed-position-clues.svg)
+- [Rank from top and bottom](./rank-from-both-ends.svg)
+- [Immediate neighbour rule](./immediate-neighbour-rule.svg)
+- [Non-adjacent positions](./non-adjacent-positions.svg)
+- [Arrange events in a timetable](./timetable-arrangement.svg)
+- [Put facts into a table](./data-arrangement-table.svg)
+- [Eliminate invalid arrangements](./constraint-elimination.svg)
+- [Rank values from highest to lowest](./descending-ranking-table.svg)
+- [Verify the complete arrangement](./arrangement-verification.svg)

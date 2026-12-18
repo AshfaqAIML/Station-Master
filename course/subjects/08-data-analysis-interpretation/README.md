@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Core CBT Subject  
 **Lesson pages:** 13  
-**Current content status:** 10 drafted; 3 planned.
+**Current content status:** 11 drafted; 2 planned.
 
 ## About this subject
 
@@ -33,8 +33,8 @@ The official notification describes Data Analysis and Interpretation as part of 
 | 007 | [Scatter Plots](lessons/007-scatter-plots.md) | [Open PDF](lessons/007-scatter-plots.pdf) | Drafted |
 | 008 | [Statistical Curves and Distributions](lessons/008-statistical-curves-and-distributions.md) | [Open PDF](lessons/008-statistical-curves-and-distributions.pdf) | Drafted |
 | 009 | [Venn Diagrams](lessons/009-venn-diagrams.md) | [Open PDF](lessons/009-venn-diagrams.pdf) | Drafted |
-| 010 | [Data Sufficiency](lessons/010-data-sufficiency.md) | Build triggered | Drafted |
-| 011 | [Data Arrangement](lessons/011-data-arrangement.md) | Not generated | Planned |
+| 010 | [Data Sufficiency](lessons/010-data-sufficiency.md) | [Open PDF](lessons/010-data-sufficiency.pdf) | Drafted |
+| 011 | [Data Arrangement](lessons/011-data-arrangement.md) | Build triggered | Drafted |
 | 012 | [Multi-Source Data Analysis](lessons/012-multi-source-data-analysis.md) | Not generated | Planned |
 | 013 | [Drawing Conclusions](lessons/013-drawing-conclusions.md) | Not generated | Planned |
 
@@ -44,7 +44,9 @@ The official notification describes Data Analysis and Interpretation as part of 
 
 ## Latest lesson
 
-Lesson 010 – Data Sufficiency teaches how to test statements independently, combine information only when needed and decide whether one definite answer is guaranteed. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and eight original SVG diagrams. Its 22-page illustrated PDF is published.
+Lesson 011 – Data Arrangement teaches how to order people, objects, values and events using positions, ranks, relative-order conditions, timetables and tables. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and twelve original SVG diagrams. Its illustrated PDF build has been triggered.
+
+Lesson 010 – Data Sufficiency teaches how to test statements independently, combine information only when needed and decide whether one definite answer is guaranteed. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and two original SVG diagrams. Its 6-page illustrated PDF is published.
 
 
 Lesson 009 – Venn Diagrams introduces sets, universal sets, membership, union, intersection, complement, disjoint sets, two-set and three-set Venn diagrams, inclusion–exclusion and survey interpretation. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and twelve original SVG diagrams. Its illustrated PDF build has been triggered.
