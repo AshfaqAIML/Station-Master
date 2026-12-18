@@ -33,6 +33,8 @@ Build passage-reading skills from short passages to examination-level texts, wit
 
 ## Latest lesson
 
+Lesson 005 – Application Questions teaches how to apply a stated rule, instruction or principle to a new situation. It covers conditions, limits, multiple requirements, exceptions and passage-based evidence. It includes 20 solved examples, two 10-question practice sets, a 15-question test, a separate explained answer key, twelve original SVG diagrams and a verified 15-page illustrated PDF.
+
 Lesson 005 – Application Questions teaches how to apply a stated rule, instruction or principle to a new situation. It covers conditions, limits, multiple requirements, exceptions and passage-based evidence. It includes 20 solved examples, two 10-question practice sets, a 15-question test, a separate explained answer key, twelve original SVG diagrams and a 15-page illustrated PDF.
 
 Lesson 004 – Finding Specific Information teaches scanning, question keywords, similar wording, names, places, numbers, dates, times, timetables, notices and negative questions. It includes 20 solved examples, two 10-question practice sets, a 15-question test, a separate explained answer key, twelve original SVG diagrams and a verified 15-page illustrated PDF.
