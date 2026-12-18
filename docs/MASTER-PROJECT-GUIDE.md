@@ -98,6 +98,118 @@ The learner wants the repository to feel like the complete chapters shown in the
 
 For the Foundation Mathematics subject, the illustrated publishing guide is [here](../course/subjects/01-foundation-mathematics/images/README.md), and the final reader-edition plan is [here](../course/subjects/01-foundation-mathematics/editions/README.md). The first five chapters now have embedded diagrams. Future chapters must follow the same standard.
 
+## 0.7 Mathematical notation – mandatory readability rule
+
+Mathematical expressions must appear as readable, rendered equations to learners. Do not leave raw LaTeX commands such as `\\frac`, `\\sqrt`, `\\times` or `\\div` visible. In GitHub Markdown, use single dollar signs for inline mathematics and double dollar signs on separate lines for display mathematics. Example: `$12 / 3 = 4# RRB Station Master Examination – Complete Beginner-to-Exam-Ready Course
+
+> **This is the master project guide and continuation document. Read it first whenever you open, continue, review, or hand over this project.** It records the project's purpose, learner profile, examination-syllabus boundaries, complete textbook roadmap, teaching rules, content standards, repository structure, progress, and the exact next task. It is deliberately detailed so work can continue consistently even in a new chat or after a long gap.
+
+**Project repository:** [`AshfaqAIML/Station-Master`](https://github.com/AshfaqAIML/Station-Master)  
+**Default branch:** `main`  
+**Primary audience:** A complete beginner preparing for the Indian Railways RRB Station Master recruitment examination  
+**Teaching language:** Simple, clear English  
+**Project format:** Textbook-style Markdown course with illustrated chapter PDFs, exercises, answer keys, assessments, mock tests, CBAT preparation, and revision material  
+**Project status:** In progress; see [Current progress and exact next task](#15-current-progress-and-exact-next-task).
+
+---
+
+## 0. Read this first – instructions for a future assistant or contributor
+
+> **Canonical reader route:** `course/README.md` → `course/subjects/` → the subject's `lessons/` folder. This guide preserves project rules and continuation context. Readers should use `course/`, not the older book-grouped drafting paths, to navigate the lessons.
+
+This section is an operating handover. Follow it before creating new lessons or editing files.
+
+### 0.1 What this project is
+
+Build a **complete, beginner-friendly, textbook-quality RRB Station Master preparation programme**. The learner may have weak or incomplete foundations in Mathematics, Science, English reading, and Reasoning. Teach from the beginning; do not assume prior subject knowledge.
+
+The intended progression is:
+
+**Foundation → Basic concepts → Detailed subject learning → Solved examples → Independent practice → Examination-level practice → Chapter and subject tests → CBT mocks → CBAT preparation → Final revision.**
+
+The project is not a collection of short notes. Each topic must be taught properly and placed in a logical learning sequence.
+
+### 0.2 Current checkpoint – Book 9 Question Bank
+
+The 110 planned lesson pages are drafted. Subject 12 – CBAT Preparation is drafted through **Chapter 110 – Speed, Accuracy and Performance Review**. Its Markdown lesson, separate answer key and twelve SVG diagrams are on `main`. The associated PDF workflow reported success, but the expected Chapter 110 PDF remains absent from the remote `main` branch; keep this as a separate publication-check item. Page-by-page visual review of Chapters 99–110 remains pending.
+
+The next curriculum stage is **Book 9 – Complete Topic-Wise Question Bank** (Stage 4 – Practice and Question Banks). Read `course/question-bank/course_outline_document.md` before adding question sets. It consolidates the source hierarchy, seven repository collection categories, five difficulty levels, question IDs, answer-key requirements, and publication QA.
+
+The first Book 9 collection is Mathematics and Numerical Ability. All eight topic sets are published:
+
+- Number System (Subject 05, Lesson 001 – Chapter 34): Set 001, 25 original MCQs and a separate explained answer key.
+- LCM and HCF (Subject 05, Lesson 002 – Chapter 35): Set 001, 25 original MCQs and a separate explained answer key.
+- Ratio and Proportion (Subject 05, Lesson 003 – Chapter 36): Set 001, 25 original MCQs and a separate explained answer key.
+- Average (Subject 05, Lesson 004 – Chapter 37): Set 001, 25 original MCQs and a separate explained answer key.
+- Percentage (Subject 05, Lesson 005 – Chapter 38): Set 001, 25 original MCQs and a separate explained answer key.
+- Profit, Loss and Discount (Subject 05, Lesson 006 – Chapter 39): Set 001, 25 original MCQs and a separate explained answer key.
+- Time, Speed and Distance (Subject 05, Lesson 007 – Chapter 40): Set 001, 25 original MCQs and a separate explained answer key.
+- Power and Work (Subject 05, Lesson 008 – Chapter 41): Set 001, 25 original MCQs and a separate explained answer key.
+- Files: `course/question-bank/mathematics-and-numerical-ability/`.
+- Central entry point: `course/question-bank/README.md`.
+
+All eight sets have been checked for 25 unique IDs each, five questions at each difficulty level, four options per question, 25 matching explanations, reciprocal file links and numerical correctness. The Power and Work set covers mechanical work, force and displacement, angled forces, power, lifting, kinetic energy, electrical energy and efficiency. The Average set covers calculating averages and totals, missing values, adding/removing/replacing values, combined group averages, equally spaced numbers and practical applications. All eight sets are original practice, not actual previous-year papers.
+
+**Published Advanced Mathematics sets:** Introduction to Algebra – Set 001 and Algebraic Operations – Set 001 (Subject 06, Lessons 001–002), 50 original questions and separate explained answer keys. Book 9 total: ten sets and 250 original questions. **Exact next content task:** Linear Equations – Set 001 (Subject 06, Lesson 003 – Chapter 44). Keep the Chapter 110 PDF publication check and earlier page-by-page PDF reviews as separate pending quality tasks.
+
+### 0.3 Required restart procedure
+
+At the beginning of any new session, do the following:
+
+1. Read this `README.md` completely enough to understand the project rules, roadmap, current progress, and next task.
+2. Read `progress/COURSE-STATUS.md` to check the latest recorded work.
+3. Read `docs/PROJECT-STANDARDS.md` before writing instructional content.
+4. Read `docs/OFFICIAL-SYLLABUS-ANALYSIS.md` before creating or changing examination-specific material.
+5. Read `docs/COURSE-ARCHITECTURE.md` if the book structure, dependencies, or learning sequence needs clarification.
+6. Inspect the relevant book README, existing chapter files, answer keys, and repository status before editing. Preserve existing user work; do not replace files blindly.
+7. Continue from the exact next unchecked task. If the status file and actual files disagree, inspect the files and correct the status record rather than assuming either one is correct.
+8. After producing a chapter, verify its explanations, calculations, question wording, answer key, links, and filename. Update all progress documents.
+9. Report honestly what was written, checked, committed, or pushed. A local file is not a GitHub commit; a local commit is not a remote push.
+
+### 0.4 How to respond when the learner says “next”
+
+The learner commonly advances the course by saying **“next”** or **“nxt.”** Interpret this as a request to continue the current course sequence, not as a request to redesign the project.
+
+- Continue with the next lesson or chapter in sequence.
+- Do not repeat completed lessons.
+- Do not ask for project details already recorded here.
+- Keep the same beginner-friendly explanation style.
+- When a chapter is complete, include exercises and a chapter-end test; keep the answer key separate where practical.
+- Do not jump to the next chapter until the current chapter content is complete.
+
+### 0.5 Non-negotiable truthfulness rules
+
+- Do not invent official examination rules, test batteries, marks, cut-offs, question formats, or notification updates.
+- Distinguish **officially named topics**, **foundation prerequisites**, and **supplementary practice**.
+- Do not call generated questions actual previous-year questions.
+- Do not claim a chapter, book, audit, Git commit, or push is complete unless it has actually been completed and checked.
+- Never put access tokens, passwords, or other credentials in this repository, README, lesson files, logs, or project memory.
+
+---
+
+## 0.6 Illustrated Markdown chapters and the final subject reader
+
+The learner wants the repository to feel like the complete chapters shown in the chat, not like bare text files. Follow this publishing approach for every new lesson:
+
+- The individual Markdown lesson file is the canonical reader page and must contain the full chapter, not a short outline or a summary of the chat lesson.
+- Embed useful diagrams and images directly in that Markdown using relative paths to locally stored assets in the subject's `images/` folder.
+- Use meaningful image alternative text and a short caption where needed. Prefer accurate SVG diagrams for mathematical methods; do not depend on external image URLs.
+- Keep chapter tests in the lesson file and keep detailed answers in the matching separate answer-key file.
+- GitHub renders Markdown and embedded images together. It cannot reproduce chat-only interactive controls as live widgets, so express quizzes as readable MCQs and provide the answer key separately.
+- At the end of a subject, after all its chapters are drafted and reviewed, create a combined reader edition under that subject's `editions/` folder. Preserve chapter order, all explanations, tests and local illustrations. The edition must not be published as complete while any chapter is only a placeholder.
+
+For the Foundation Mathematics subject, the illustrated publishing guide is [here](../course/subjects/01-foundation-mathematics/images/README.md), and the final reader-edition plan is [here](../course/subjects/01-foundation-mathematics/editions/README.md). The first five chapters now have embedded diagrams. Future chapters must follow the same standard.
+
+; for a displayed fraction use:
+
+```text
+$
+\\frac{12}{3}=4
+$
+```
+
+Never use square brackets alone as math delimiters (for example, `[ \\frac{12}{3}=4 ]`) or put equations inside code formatting. Use ordinary symbols such as `12 ÷ 3 = 4` when they are clearer. Review rendered GitHub pages and PDFs for fractions, powers, roots and multi-line calculations before publishing. Apply this rule to all future lessons, question sets, options, answer keys and revision material.
+
 ## 1. Project objective and learner profile
 
 ### 1.1 Main objective
