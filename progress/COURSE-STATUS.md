@@ -74,7 +74,7 @@
 ## Immediate next task
 Chapter 110 – Speed, Accuracy and Performance Review is drafted with 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and 12 original SVG diagrams. Its expected paired PDF remains absent from the remote main branch and needs a separate publication check. Page-by-page visual review of Chapters 99–110 and earlier PDF groups remains pending.
 
-The next Book 9 content task is **Mathematics and Numerical Ability – Power and Work, Set 001** (Subject 05, Lesson 008 – Chapter 41). Read the source lesson and its separate answer key before drafting. Seven Mathematics and Numerical Ability sets (175 original questions) are published and checked.
+The next Book 9 content task is **Advanced Mathematics – Introduction to Algebra, Set 001** (Subject 06, Lesson 001). Read the source lesson and its separate answer key before drafting. All eight Mathematics and Numerical Ability topic sets are published and checked (200 original questions).
 
 
 ## Book 9 – Question Bank progress
@@ -90,10 +90,11 @@ The next Book 9 content task is **Mathematics and Numerical Ability – Power an
 - [x] Percentage – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; 25 unique IDs, option counts, answer mapping, calculations and source links checked.
 - [x] Profit, Loss and Discount – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; unique IDs, option distribution, answer mappings, calculations and source links checked.
 - [x] Time, Speed and Distance – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; question IDs, units, calculations, answer mappings and source links checked.
-- [ ] Remaining Mathematics and Numerical Ability topic: Power and Work.
+- [x] Power and Work – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; formulas, units, numerical results, answer mappings and source links checked.
+- [x] Mathematics and Numerical Ability question-bank collection complete: eight topic sets, 200 original questions and eight separate explained answer keys.
 - [ ] Advanced Mathematics, Basic Science, Data Analysis and Interpretation, Logical Reasoning, Reading Comprehension and Mental Reasoning collections remain to be built.
 
-**Next Book 9 task:** Mathematics and Numerical Ability – Power and Work, Set 001 (Subject 05, Lesson 008 – Chapter 41).
+**Next Book 9 task:** Advanced Mathematics – Introduction to Algebra, Set 001 (Subject 06, Lesson 001).
 
 ## Completion labels
 - **Planned:** The page exists as a lesson outline; full teaching content is not written.
