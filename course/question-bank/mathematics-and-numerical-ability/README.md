@@ -3,7 +3,7 @@
 **Book:** 9 – Complete Topic-Wise Question Bank  
 **Collection:** Mathematics and Numerical Ability  
 **Source subject:** [Subject 05 – Mathematics: Arithmetic and Numerical Ability](../../subjects/05-mathematics-arithmetic/README.md)  
-**Status:** Number System, LCM and HCF, and Ratio and Proportion Set 001 verified; 75 original questions published across three sets with separate explained answer keys
+**Status:** Number System, LCM and HCF, Ratio and Proportion, and Average Set 001 verified; 100 original questions published across four sets with separate explained answer keys
 
 ## Purpose
 
@@ -18,7 +18,7 @@ The questions here are original course material. They are not labelled as actual
 | 001 | Number System | Subject 05, Lesson 001 – Chapter 34 | Set 001 verified; 25 questions and separate explanations |
 | 002 | LCM and HCF | Subject 05, Lesson 002 – Chapter 35 | Set 001 verified; 25 questions and separate explanations |
 | 003 | Ratio and Proportion | Subject 05, Lesson 003 – Chapter 36 | Set 001 verified; 25 questions and separate explanations |
-| 004 | Average | Subject 05, Lesson 004 – Chapter 37 | Planned |
+| 004 | Average | Subject 05, Lesson 004 – Chapter 37 | Set 001 verified; 25 questions and separate explanations |
 | 005 | Percentage | Subject 05, Lesson 005 – Chapter 38 | Planned |
 | 006 | Profit, Loss and Discount | Subject 05, Lesson 006 – Chapter 39 | Planned |
 | 007 | Time, Speed and Distance | Subject 05, Lesson 007 – Chapter 40 | Planned |
@@ -45,6 +45,13 @@ The set contains five questions at each level: Very Easy, Easy, Moderate, Diffic
 
 The set contains five questions at each level: Very Easy, Easy, Moderate, Difficult and Examination Level. It covers simplifying and comparing ratios, unit conversion, sharing quantities, proportions, direct and inverse proportion, and the unitary method.
 
+## Average – Set 001
+
+- [Open the learner question set – 25 MCQs](./questions/average-set-001.md)
+- [Open the separate explained answer key](./answer-keys/average-set-001-answer-key.md)
+
+The set contains five questions at each level: Very Easy, Easy, Moderate, Difficult and Examination Level. It covers averages and totals, missing values, added and removed values, replacement, combined group averages, equally spaced numbers and practical applications.
+
 ## Standard difficulty levels
 
 1. **Very Easy:** Recognise or recall one basic concept.
@@ -67,4 +74,4 @@ Attempt each question before opening its answer key. Every published set must ha
 
 See the [Book 9 course outline document](../course_outline_document.md) for the full question-bank architecture, source hierarchy, difficulty progression, question IDs, assessment standards and planned subject collections.
 
-**Next topic:** Average – Set 001.
+**Next topic:** Percentage – Set 001.
