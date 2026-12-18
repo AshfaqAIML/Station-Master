@@ -13,7 +13,7 @@ This file contains answers and explanations for both practice sets and the chapt
 | 5 | Paternal aunt | T is the sister of V's father U. |
 | 6 | Maternal uncle | K is the brother of M's mother L. |
 | 7 | Paternal grandmother | A is the mother of C's father B. |
-| 8 | Father | E and F are siblings; D is E's father. The intended family-tree reading makes D F's father. |
+| 8 | Father | D is explicitly stated to be the father of both E and F. |
 | 9 | Grandparent | Z is the parent of X's parent Y; Z's gender is not stated. |
 | 10 | Father's wife | H is married to K's mother. The facts alone do not prove H is K's biological or legal father. |
 
@@ -47,14 +47,14 @@ This file contains answers and explanations for both practice sets and the chapt
 | 9 | A – Maternal grandfather | A is the father of C's mother B. |
 | 10 | B – A is female | “Sister” establishes A's gender, not B's. |
 | 11 | A – Brother-in-law | A is married to C's sibling B. |
-| 12 | B – Mother | A is B's mother and B is C's brother; the relation establishes A as C's mother under the stated sibling family link. |
+| 12 | D – The relationship cannot be determined | A is B's mother and B is C's brother, but B and C could be half-siblings who share only their father. The facts do not prove that A is also C's mother. |
 | 13 | B – Grandparent | Two parent-child links connect a grandparent and grandchild. |
 | 14 | C – Sam must be male | A name alone does not establish gender. |
 | 15 | A – Grandparent | A is the parent of C's parent B. |
 
 ## Important notes on interpretation
 
-- In family-tree reasoning, a stated sibling relationship normally places the two people in the same sibling group. Do not infer details beyond what is needed.
+- A sibling relationship alone does not identify whether the mother, father or both parents are shared. If a conclusion depends on a particular shared parent, that parent must be stated explicitly.
 - A spouse of a parent is not automatically the child's biological parent. Question 10 in Practice Set A is deliberately worded to test this distinction.
 - If gender is not supplied, use a gender-neutral relationship such as parent, child, sibling or grandparent.
 - “Aunt” and “uncle” may be used more broadly in everyday speech, but examination answers should follow the exact links stated.
