@@ -3,7 +3,7 @@
 **Book:** 9 – Complete Topic-Wise Question Bank  
 **Collection:** Mathematics and Numerical Ability  
 **Source subject:** [Subject 05 – Mathematics: Arithmetic and Numerical Ability](../../subjects/05-mathematics-arithmetic/README.md)  
-**Status:** Number System, LCM and HCF, Ratio and Proportion, Average, Percentage, and Profit, Loss and Discount Set 001 verified; 150 original questions published across six sets with separate explained answer keys
+**Status:** Seven topic sets verified; 175 original questions published across seven sets with separate explained answer keys
 
 ## Purpose
 
@@ -21,8 +21,8 @@ The questions here are original course material. They are not labelled as actual
 | 004 | Average | Subject 05, Lesson 004 – Chapter 37 | Set 001 verified; 25 questions and separate explanations |
 | 005 | Percentage | Subject 05, Lesson 005 – Chapter 38 | Set 001 verified; 25 questions and separate explanations |
 | 006 | Profit, Loss and Discount | Subject 05, Lesson 006 – Chapter 39 | Set 001 verified; 25 questions and separate explanations |
-| 007 | Time, Speed and Distance | Subject 05, Lesson 007 – Chapter 40 | Planned |
-| 008 | Power and Work | Subject 05, Lesson 008 – Chapter 41 | Planned |
+| 007 | Time, Speed and Distance | Subject 05, Lesson 007 – Chapter 40 | Set 001 verified; 25 questions and separate explanations |
+| 008 | Power and Work | Subject 05, Lesson 008 – Chapter 41 | Next topic |
 
 ## Number System – Set 001
 
@@ -88,4 +88,10 @@ Attempt each question before opening its answer key. Every published set must ha
 
 See the [Book 9 course outline document](../course_outline_document.md) for the full question-bank architecture, source hierarchy, difficulty progression, question IDs, assessment standards and planned subject collections.
 
-**Next topic:** Time, Speed and Distance – Set 001.
+**Next topic:** Power and Work – Set 001.
+## Time, Speed and Distance – Set 001
+
+- [Open the learner question set – 25 MCQs](./questions/time-speed-and-distance-set-001.md)
+- [Open the separate explained answer key](./answer-keys/time-speed-and-distance-set-001-answer-key.md)
+
+The set contains five questions at each of the five difficulty levels. It covers the distance–speed–time relationship, unit conversions, average speed, relative speed, train crossings, and boats and streams.
