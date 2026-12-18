@@ -46,4 +46,5 @@ All diagrams in this folder are original vector illustrations used in the subjec
 - [Connect two premises](./syllogism-premise-chain.svg)
 - [Do not reverse an inclusion](./syllogism-invalid-reversal.svg)
 - [Existence is not automatic](./syllogism-existence-warning.svg)
-- [undefined](./syllogism-solving-checklist.svg)
+- [Possible versus definite conclusions](./syllogism-possible-not-definite.svg)
+- [Syllogism solving checklist](./syllogism-solving-checklist.svg)

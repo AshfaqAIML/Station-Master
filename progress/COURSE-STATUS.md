@@ -81,7 +81,7 @@
 - [x] Logical Reasoning – Lesson 001 – illustrated PDF generated and confirmed on main (21 pages).
 - [x] Logical Reasoning – Lesson 002 – Binary Logic drafted with a separate explained answer key and twelve original SVG diagrams.
 - [x] Logical Reasoning – Lesson 002 – illustrated PDF generated and confirmed on main (21 pages).
-- [x] Logical Reasoning – Lesson 003 – Syllogism drafted with a separate explained answer key and twelve original SVG diagrams.
+- [x] Logical Reasoning – Lesson 003 – Syllogism drafted with a separate explained answer key and fourteen original SVG diagrams.
 - [ ] Logical Reasoning – Lesson 003 – illustrated PDF build and remote publication check pending.
 - [ ] Page-by-page visual review of all 12 Basic Science PDFs; automated generation, page counts and publication are verified, but manual page-by-page visual inspection remains pending.
 - [ ] Page-by-page visual review of Mathematics, Foundation English and Foundation Reasoning PDFs.
@@ -110,7 +110,7 @@
 
 ## Immediate next task
 
-Chapter 78 – Binary Logic has a confirmed 21-page PDF on main. Logical Reasoning – Lesson 003 – Syllogism is now drafted with a separate explained answer key and twelve original SVG diagrams; its illustrated PDF build has been triggered. Confirm that PDF is generated and visible on main before starting Lesson 004 – Clocks. Manual page-by-page visual inspection of the 12 Basic Science PDFs remains pending. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
+Chapter 78 – Binary Logic has a confirmed 21-page PDF on main. Logical Reasoning – Lesson 003 – Syllogism is now drafted with a separate explained answer key and fourteen original SVG diagrams; its illustrated PDF build has been triggered. Confirm that PDF is generated and visible on main before starting Lesson 004 – Clocks. Manual page-by-page visual inspection of the 12 Basic Science PDFs remains pending. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
 
 ## Completion labels
 

@@ -38,7 +38,7 @@ Teach formal logical topics using simple statements, diagrams, step-by-step meth
 
 ## Latest lesson
 
-Lesson 003 – Syllogism teaches the four statement forms, class relationships, middle terms, Venn diagrams, definite and possible conclusions, valid combinations and the existence rule. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and twelve original SVG diagrams. Its illustrated PDF build has been triggered.
+Lesson 003 – Syllogism teaches the four statement forms, class relationships, middle terms, Venn diagrams, definite and possible conclusions, valid combinations and the existence rule. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and fourteen original SVG diagrams. Its illustrated PDF build has been triggered.
 
 Lesson 002 – Binary Logic explains true and false values, 1 and 0, logical variables, NOT, AND, inclusive OR, XOR, conditional statements, “only if” and “if and only if”, truth tables, combined expressions and De Morgan's laws. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and twelve original SVG diagrams. Its 21-page illustrated PDF is published.
 
