@@ -74,7 +74,7 @@
 ## Immediate next task
 Chapter 110 – Speed, Accuracy and Performance Review is drafted with 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and 12 original SVG diagrams. Its expected paired PDF remains absent from the remote main branch and needs a separate publication check. Page-by-page visual review of Chapters 99–110 and earlier PDF groups remains pending.
 
-The next Book 9 content task is **Advanced Mathematics – Introduction to Algebra, Set 001** (Subject 06, Lesson 001). Read the source lesson and its separate answer key before drafting. All eight Mathematics and Numerical Ability topic sets are published and checked (200 original questions).
+The next Book 9 content task is **Advanced Mathematics – Algebraic Operations, Set 001** (Subject 06, Lesson 002). Introduction to Algebra – Set 001 is published with 25 original MCQs and a separate explained answer key. Book 9 now has nine sets and 225 original questions; Mathematics and Numerical Ability remains complete at eight sets and 200 questions.
 
 
 ## Book 9 – Question Bank progress
@@ -92,9 +92,13 @@ The next Book 9 content task is **Advanced Mathematics – Introduction to Algeb
 - [x] Time, Speed and Distance – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; question IDs, units, calculations, answer mappings and source links checked.
 - [x] Power and Work – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; formulas, units, numerical results, answer mappings and source links checked.
 - [x] Mathematics and Numerical Ability question-bank collection complete: eight topic sets, 200 original questions and eight separate explained answer keys.
-- [ ] Advanced Mathematics, Basic Science, Data Analysis and Interpretation, Logical Reasoning, Reading Comprehension and Mental Reasoning collections remain to be built.
+- [x] Advanced Mathematics collection started: Introduction to Algebra – Set 001 published (25 original questions and separate explained key). Further Subject 06 topics remain.
+- [ ] Basic Science, Data Analysis and Interpretation, Logical Reasoning, Reading Comprehension and Mental Reasoning collections remain to be built.
 
-**Next Book 9 task:** Advanced Mathematics – Introduction to Algebra, Set 001 (Subject 06, Lesson 001).
+- [x] Introduction to Algebra – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; IDs, option mapping, substitutions, expressions, answer explanations and source links checked.
+- [x] Book 9 publication total: nine sets and 225 original questions (eight Mathematics and Numerical Ability sets plus one Advanced Mathematics set).
+
+**Next Book 9 task:** Advanced Mathematics – Algebraic Operations, Set 001 (Subject 06, Lesson 002).
 
 ## Completion labels
 - **Planned:** The page exists as a lesson outline; full teaching content is not written.
