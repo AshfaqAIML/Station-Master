@@ -39,6 +39,9 @@
 - [x] Mental Reasoning – Lesson 005 – twelve original SVG diagrams published and embedded in the lesson
 - [x] Mental Reasoning – Lesson 005 illustrated PDF generated and structurally verified on main (15 pages; PDF 1.4)
 - [ ] Page-by-page visual review of all Mental Reasoning PDFs remains pending; structural publication checks are tracked separately from visual inspection
+- [x] CBAT Preparation – Lesson 001 – Introduction to CBAT drafted using current Station Master CEN 08/2026 and RDSO guidance, with 20 worked examples, two 10-question practice sets, a 15-question test and a separate explained answer key
+- [x] CBAT Preparation – Lesson 001 – twelve original SVG diagrams published and embedded in the lesson
+- [x] CBAT Preparation – Lesson 001 illustrated PDF generated and structurally verified on main (15 pages; PDF 1.4)
 
 ## Subject inventory
 | Subject | Lesson pages | Drafted | Planned |
@@ -54,14 +57,14 @@
 | Logical Reasoning | 9 | 9 | 0 |
 | English Reading Comprehension | 8 | 8 | 0 |
 | Mental Reasoning | 5 | 5 | 0 |
-| CBAT Preparation | 12 | 0 | 12 |
+| CBAT Preparation | 12 | 1 | 11 |
 
 ## Course totals
-- Drafted lesson pages: **98 of 110**
-- Planned lesson pages: **12 of 110**
+- Drafted lesson pages: **99 of 110**
+- Planned lesson pages: **11 of 110**
 
 ## Immediate next task
-Chapter 98 – Arrangements is published with a separate explained answer key, twelve original SVG diagrams and a structurally verified 15-page illustrated PDF. Mental Reasoning is now fully drafted (Lessons 001–005). Next, develop Chapter 99 – Introduction to CBAT in Subject 12, CBAT Preparation. Use current official RRB/RDSO documentation for any rules, qualification requirements, or test structure; do not present practice material as official test content. Page-by-page visual review of previously published PDF groups remains on the quality checklist.
+Chapter 99 – Introduction to CBAT is published with a separate explained answer key, twelve original SVG diagrams and a structurally verified 15-page illustrated PDF. Next, develop Chapter 100 – CBT and CBAT: Key Differences in Subject 12, CBAT Preparation. Use current official RRB/RDSO documents for any rules, qualification requirements or test structure; do not present practice material as official test content. Page-by-page visual review of previously published PDF groups remains on the quality checklist.
 
 ## Completion labels
 - **Planned:** The page exists as a lesson outline; full teaching content is not written.

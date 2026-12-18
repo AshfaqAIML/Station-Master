@@ -23,7 +23,8 @@ The course contains a course home, a subject index, numbered subject folders, le
 - **Logical Reasoning Lessons 001–009 drafted with separate explained answer keys and original diagrams. Page-by-page visual review remains pending**
 - **English Reading Comprehension Lessons 001–008 drafted with separate explained answer keys, original diagrams and individual 15-page illustrated PDFs**
 - **Mental Reasoning Lessons 001–005 drafted with separate explained answer keys, original diagrams and individual 15-page illustrated PDFs**
-- **12 lesson pages remain planned across the course**
+- **CBAT Preparation Lesson 001 – Introduction to CBAT drafted with a separate explained answer key, twelve original diagrams and an illustrated 15-page PDF**
+- **11 lesson pages remain planned across the course**
 - Illustrated Markdown chapters with locally stored diagrams and a matching PDF for each full chapter
 - Separate question-bank, mock-exam and revision areas
 
@@ -53,7 +54,7 @@ Open the [complete subject index](./subjects/README.md) to browse every subject.
 3. Study Basic Science.
 4. Study Data Analysis and Interpretation.
 5. Study Logical Reasoning, Reading Comprehension and Mental Reasoning.
-6. Prepare for CBAT alongside later CBT preparation, using official RRB/RDSO instructions.
+6. Study CBAT rules and official aptitude guidance before attempting supplementary practice.
 7. Practise with the question bank and mock examinations.
 8. Use revision resources for final preparation.
 
