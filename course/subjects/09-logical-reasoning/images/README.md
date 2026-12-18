@@ -63,3 +63,19 @@ All diagrams in this folder are original vector illustrations used in the subjec
 - [Counting elapsed time](./clock-elapsed-time.svg)
 - [Mirror-image clock time](./clock-mirror-time.svg)
 - [Clock-question solving checklist](./clock-solving-checklist.svg)
+
+## Calendars – Lesson 005
+
+- [The seven-day calendar cycle](./calendar-week-cycle.svg)
+- [Days in each month](./calendar-month-days.svg)
+- [Gregorian leap-year decision rule](./calendar-leap-year-rule.svg)
+- [Meaning of odd days](./calendar-odd-days.svg)
+- [Odd days in common and leap years](./calendar-year-odd-days.svg)
+- [Odd days in each month length](./calendar-month-odd-days.svg)
+- [Move forward or backward through weekdays](./calendar-weekday-movement.svg)
+- [Known reference date method](./calendar-reference-date.svg)
+- [Calculate a date using month odd days](./calendar-date-calculation.svg)
+- [Count days between two dates](./calendar-date-interval.svg)
+- [Weekday counts in common and leap years](./calendar-weekday-counts.svg)
+- [The 400-year Gregorian cycle](./calendar-400-year-cycle.svg)
+- [Calendar-solving checklist](./calendar-solving-checklist.svg)
