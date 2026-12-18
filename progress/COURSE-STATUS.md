@@ -120,7 +120,9 @@
 
 ## Immediate next task
 
-Chapter 81 – Calendars has a confirmed 25-page PDF on main. Logical Reasoning – Lesson 006 – Assumptions is now drafted with a separate explained answer key and thirteen original SVG diagrams; its illustrated PDF build has been triggered. Chapter 82 – Assumptions PDF is confirmed on main (26 pages), and Chapter 83 – Blood Relations PDF is confirmed on main (14 pages). Lesson 008 – Family Trees is now drafted; confirm its PDF is generated and visible on main before starting Lesson 009 – Logical Puzzles. Manual page-by-page visual inspection of the 12 Basic Science PDFs remains pending. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
+Chapter 83 – Blood Relations has a confirmed 14-page illustrated PDF on main. Chapter 84 – Family Trees is drafted with a separate explained answer key and thirteen original SVG diagrams; its PDF build is running. Confirm that the Chapter 84 PDF is generated and visible on main before starting Lesson 009 – Logical Puzzles.
+
+Manual page-by-page visual inspection of the 12 Basic Science PDFs remains pending. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
 
 ## Completion labels
 
