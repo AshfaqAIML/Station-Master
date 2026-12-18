@@ -169,11 +169,11 @@ C. 8
 D. 9
 
 ### AM-GEO-L4-004
-Each interior angle of a regular polygon is 150°. How many sides does the polygon have?
+The sum of the interior angles of a convex polygon is 1,440°. How many sides does it have?
 
-A. 8  
-B. 10  
-C. 12  
+A. 8
+B. 10
+C. 12
 D. 15
 
 ### AM-GEO-L4-005
@@ -203,12 +203,12 @@ C. 144°
 D. 160°
 
 ### AM-GEO-L5-003
-The exterior angle of a regular polygon is 30°. How many sides does the polygon have?
+Two adjacent angles of a parallelogram are in the ratio 2 : 3. Find the smaller angle.
 
-A. 10  
-B. 11  
-C. 12  
-D. 15
+A. 60°
+B. 72°
+C. 108°
+D. 120°
 
 ### AM-GEO-L5-004
 A regular polygon has 9 sides. Find the sum of its interior angles.
