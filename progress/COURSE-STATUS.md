@@ -46,8 +46,10 @@
 - [x] CBAT Preparation – Chapter 108 / Lesson 010 – Following Instructions drafted with 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and 12 original SVG diagrams
 - [x] CBAT Preparation – Chapter 108 illustrated PDF published and structurally verified on main (15 pages; PDF 1.4; includes separate answer key)
 - [x] CBAT Preparation – Chapter 109 / Lesson 011 – Decision-Making and Spatial Awareness drafted with 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and 12 original SVG diagrams
+- [x] CBAT Preparation – Chapter 110 / Lesson 012 – Speed, Accuracy and Performance Review drafted with 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and 12 original SVG diagrams
 - [x] CBAT Preparation – Chapter 109 illustrated PDF published and structurally verified on main (15 pages; PDF 1.4; includes separate answer key)
-- [ ] Page-by-page visual review of Chapters 99–109 PDFs remains pending; structural checks are not a substitute for visual inspection
+- [ ] Chapter 110 illustrated PDF publication and structural verification are pending
+- [ ] Page-by-page visual review of Chapters 99–110 PDFs remains pending; structural checks are not a substitute for visual inspection
 
 ## Subject inventory
 | Subject | Lesson pages | Drafted | Planned |
@@ -63,14 +65,14 @@
 | Logical Reasoning | 9 | 9 | 0 |
 | English Reading Comprehension | 8 | 8 | 0 |
 | Mental Reasoning | 5 | 5 | 0 |
-| CBAT Preparation | 12 | 11 | 1 |
+| CBAT Preparation | 12 | 12 | 0 |
 
 ## Course totals
-- Drafted lesson pages: **109 of 110**
-- Planned lesson pages: **1 of 110**
+- Drafted lesson pages: **110 of 110**
+- Planned lesson pages: **0 of 110**
 
 ## Immediate next task
-Chapter 109 – Decision-Making and Spatial Awareness is published with 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and 12 original SVG diagrams. It develops map reading, shortest valid routes, compass directions, coordinates, mental rotation and structured choices as supplementary spatial and decision skills. Next: Chapter 110 – Speed, Accuracy and Performance Review. Page-by-page visual review of Chapters 99–109 and earlier PDF groups remains on the quality checklist.
+Chapter 110 – Speed, Accuracy and Performance Review is drafted with 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and 12 original SVG diagrams. Its paired PDF is not yet verified. Next: verify the Chapter 110 PDF and complete CBAT subject metadata; page-by-page visual review of Chapters 99–110 and earlier PDF groups remains on the quality checklist.
 
 ## Completion labels
 - **Planned:** The page exists as a lesson outline; full teaching content is not written.
