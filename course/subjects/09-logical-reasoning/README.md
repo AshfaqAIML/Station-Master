@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Core CBT Subject  
 **Lesson pages:** 9  
-**Current content status:** 0 drafted; 9 planned.
+**Current content status:** 1 drafted; 8 planned.
 
 ## About this subject
 
@@ -20,17 +20,25 @@ Teach formal logical topics using simple statements, diagrams, step-by-step meth
 
 ## Lesson list
 
-| No. | Lesson / chapter | Status |
+| No. | Lesson / chapter | PDF | Status |
 |---:|---|---|
-| 001 | [Introduction to Logic](lessons/001-introduction-to-logic.md) | Planned |
-| 002 | [Binary Logic](lessons/002-binary-logic.md) | Planned |
-| 003 | [Syllogism](lessons/003-syllogism.md) | Planned |
-| 004 | [Clocks](lessons/004-clocks.md) | Planned |
-| 005 | [Calendars](lessons/005-calendars.md) | Planned |
-| 006 | [Assumptions](lessons/006-assumptions.md) | Planned |
-| 007 | [Blood Relations](lessons/007-blood-relations.md) | Planned |
-| 008 | [Family Trees](lessons/008-family-trees.md) | Planned |
-| 009 | [Logical Puzzles](lessons/009-logical-puzzles.md) | Planned |
+| 001 | [Introduction to Logic](lessons/001-introduction-to-logic.md) | Build triggered | Drafted |
+| 002 | [Binary Logic](lessons/002-binary-logic.md) | Not generated | Planned |
+| 003 | [Syllogism](lessons/003-syllogism.md) | Not generated | Planned |
+| 004 | [Clocks](lessons/004-clocks.md) | Not generated | Planned |
+| 005 | [Calendars](lessons/005-calendars.md) | Not generated | Planned |
+| 006 | [Assumptions](lessons/006-assumptions.md) | Not generated | Planned |
+| 007 | [Blood Relations](lessons/007-blood-relations.md) | Not generated | Planned |
+| 008 | [Family Trees](lessons/008-family-trees.md) | Not generated | Planned |
+| 009 | [Logical Puzzles](lessons/009-logical-puzzles.md) | Not generated | Planned |
+
+## Original diagrams
+
+- [View the subject's original diagrams](./images/README.md)
+
+## Latest lesson
+
+Lesson 001 – Introduction to Logic introduces statements, truth values, premises, conclusions, valid and invalid arguments, truth versus validity, deductive and inductive reasoning, and a step-by-step method for solving basic logic questions. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and twelve original SVG diagrams. Its illustrated PDF build has been triggered.
 
 ## Completion rule
 

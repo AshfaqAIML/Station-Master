@@ -21,8 +21,9 @@ The course contains a course home, a subject index, numbered subject folders, le
 - **Mathematics – Arithmetic and Numerical Ability Lessons 001–008 drafted with separate answer keys and illustrated PDFs**
 - **Advanced Mathematics and Applications Lessons 001–010 drafted with illustrated PDFs; complete reader is 230 pages**
 - **Basic Science Lessons 001–012 drafted with separate answer keys and individual illustrated PDFs**
-- **Data Analysis and Interpretation Lessons 001–013 drafted with separate answer keys and original diagrams; illustrated PDFs for Lessons 001–012 are published and Lesson 013's PDF build has been triggered**
-- **34 lesson pages remain planned across the course**
+- **Data Analysis and Interpretation Lessons 001–013 drafted with separate answer keys and original diagrams; all 13 illustrated PDFs are published**
+- **Logical Reasoning Lesson 001 – Introduction to Logic drafted with a separate explained answer key and twelve original SVG diagrams; its PDF build has been triggered**
+- **33 lesson pages remain planned across the course**
 - Illustrated Markdown chapters with locally stored diagrams and a matching PDF for each full chapter
 - Separate question-bank, mock-exam and revision areas
 
