@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Core CBT Subject  
 **Lesson pages:** 8  
-**Current content status:** 7 drafted; 1 planned.
+**Current content status:** 8 drafted; 0 planned.
 
 ## About this subject
 
@@ -29,9 +29,11 @@ Build passage-reading skills from short passages to examination-level texts, wit
 | 005 | [Application Questions](lessons/005-application-questions.md) | [15-page PDF](lessons/005-application-questions.pdf) | Drafted |
 | 006 | [Logical Structure](lessons/006-logical-structure.md) | [15-page PDF](lessons/006-logical-structure.pdf) | Drafted |
 | 007 | [Writer's Style and Purpose](lessons/007-writer-s-style-and-purpose.md) | [15-page PDF](lessons/007-writer-s-style-and-purpose.pdf) | Drafted |
-| 008 | [Drawing Conclusions and Inference](lessons/008-drawing-conclusions-and-inference.md) | Planned | Planned |
+| 008 | [Drawing Conclusions and Inference](lessons/008-drawing-conclusions-and-inference.md) | [15-page PDF](lessons/008-drawing-conclusions-and-inference.pdf) | Drafted |
 
 ## Latest lesson
+
+Lesson 008 – Drawing Conclusions and Inference teaches learners to distinguish stated facts from supported inferences, draw conclusions, make careful predictions, infer feelings, causes and settings, use context clues and avoid unsupported guesses. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key, twelve original SVG diagrams and an illustrated 15-page PDF.
 
 Lesson 007 – Writer's Style and Purpose explains a writer's purpose, style, tone and audience. It covers informative, persuasive, entertaining, instructive, warning, analytical and awareness-raising purposes; formal and informal style; fact, opinion, balance, bias, word choice and rhetorical questions. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key, twelve original SVG diagrams and an illustrated 15-page PDF.
 
@@ -50,6 +52,10 @@ Lesson 001 – Understanding Passages introduces the reading-comprehension metho
 ## Original diagrams
 
 - [View the subject's original diagrams](./images/README.md)
+
+## Subject completion
+
+All eight planned lesson chapters have full explanations, worked examples, practice sets, a chapter-end test, separate explained answer keys and illustrated PDFs. The complete lesson sequence is published. Page-by-page visual review of the subject's PDFs remains pending.
 
 ## Completion rule
 

@@ -31,7 +31,7 @@
 - [x] English Reading Comprehension – Lesson 006 – Logical Structure drafted with 20 worked examples, two 10-question practice sets, a 15-question test and a separate explained answer key
 - [x] English Reading Comprehension – Lesson 006 – twelve original SVG diagrams published and embedded in the lesson
 - [x] English Reading Comprehension – Lesson 006 illustrated PDF generated and structurally verified on main (15 pages; PDF 1.4)
-- [ ] Page-by-page visual review of all English Reading Comprehension PDFs; publication and structural checks are tracked separately from visual review
+- [ ] Page-by-page visual review of all eight English Reading Comprehension PDFs; publication and structural checks are tracked separately from visual review
 
 ## Subject inventory
 
@@ -46,18 +46,18 @@
 | Basic Science | 12 | 12 | 0 |
 | Data Analysis and Interpretation | 13 | 13 | 0 |
 | Logical Reasoning | 9 | 9 | 0 |
-| English Reading Comprehension | 8 | 7 | 1 |
+| English Reading Comprehension | 8 | 8 | 0 |
 | Mental Reasoning | 5 | 0 | 5 |
 | CBAT Preparation | 12 | 0 | 12 |
 
 ## Course totals
 
-- Drafted lesson pages: **92 of 110**
-- Planned lesson pages: **18 of 110**
+- Drafted lesson pages: **93 of 110**
+- Planned lesson pages: **17 of 110**
 
 ## Immediate next task
 
-Chapter 92 – Writer's Style and Purpose is published with its separate explained answer key, twelve original SVG diagrams and a structurally verified 15-page illustrated PDF. Next, develop Chapter 93 – Drawing Conclusions and Inference. Page-by-page visual review of previously published PDF groups remains on the quality checklist.
+Chapter 93 – Drawing Conclusions and Inference completes the English Reading Comprehension subject with its separate explained answer key, twelve original SVG diagrams and a structurally verified 15-page illustrated PDF. Next, begin Chapter 94 – Analogy in Subject 11, Mental Reasoning. Page-by-page visual review of previously published PDF groups remains on the quality checklist.
 
 ## Completion labels
 

@@ -65,4 +65,20 @@ Existing diagrams are retained: [Topic and main idea](./main-idea-vs-topic.svg),
 - [Purpose and evidence](./writer-purpose-evidence.svg)
 - [Six-step method](./writer-six-step-method.svg)
 
+
+## Lesson 008 – Drawing Conclusions and Inference
+
+- [Stated and inferred information](./inference-stated-inferred.svg)
+- [Evidence bridge](./inference-evidence-bridge.svg)
+- [Evidence strength ladder](./inference-evidence-ladder.svg)
+- [Six-step inference method](./inference-six-step-method.svg)
+- [Place clues](./inference-place-clues.svg)
+- [Character and emotion clues](./inference-character-clues.svg)
+- [Cause clues](./inference-cause-clues.svg)
+- [Prediction path](./inference-prediction-path.svg)
+- [Context clues](./inference-context-clues.svg)
+- [Conclusion from clues](./inference-conclusion-check.svg)
+- [Reference links](./inference-reference-links.svg)
+- [Supported and unsupported answers](./inference-supported-unsupported.svg)
+
 The illustrations support the written explanations. They do not replace reading the full lesson.
