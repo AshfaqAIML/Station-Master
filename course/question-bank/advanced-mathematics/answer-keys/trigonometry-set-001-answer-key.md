@@ -27,7 +27,7 @@ This is an original learning resource, not an official RRB answer key. Attempt t
 | AM-TRIG-L3-003 | C | 1/√3 |
 | AM-TRIG-L3-004 | C | cos θ |
 | AM-TRIG-L3-005 | B | 1 |
-| AM-TRIG-L4-001 | D | 13/5 |
+| AM-TRIG-L4-001 | C | 13/12 |
 | AM-TRIG-L4-002 | C | 5/4 |
 | AM-TRIG-L4-003 | B | 12 m |
 | AM-TRIG-L4-004 | B | tan θ = sin θ ÷ cos θ |
@@ -35,7 +35,7 @@ This is an original learning resource, not an official RRB answer key. Attempt t
 | AM-TRIG-L5-001 | A | 5 m |
 | AM-TRIG-L5-002 | B | 12/5 |
 | AM-TRIG-L5-003 | C | 60° |
-| AM-TRIG-L5-004 | D | 25/9 |
+| AM-TRIG-L5-004 | B | 25/16 |
 | AM-TRIG-L5-005 | A | 20√3/3 m |
 
 ## Level 1 – Very Easy
@@ -186,7 +186,7 @@ It can also be checked using the given values:
 
 ## Level 4 – Difficult
 
-### AM-TRIG-L4-001 – Option D: 13/5
+### AM-TRIG-L4-001 – Option C: 13/12
 
 The opposite side is 12 cm and the adjacent side is 5 cm. First find the hypotenuse using Pythagoras' theorem:
 
@@ -202,7 +202,7 @@ Cosecant = Hypotenuse ÷ Opposite
 
 = 13 ÷ 12 = 13/12.
 
-**Correction check:** The calculated value is 13/12, which is option C, not option D. Therefore the correct option is **C: 13/12**.
+**Answer: 13/12.**
 
 ### AM-TRIG-L4-002 – Option C: 5/4
 
@@ -294,7 +294,7 @@ Since θ is acute and tan θ = √3, θ = 60°.
 
 **Answer: 60°.**
 
-### AM-TRIG-L5-004 – Option D: 25/9
+### AM-TRIG-L5-004 – Option B: 25/16
 
 Given sin θ = 3/5 and θ is acute, use the main identity:
 
@@ -316,7 +316,7 @@ Now:
 
 = 25/16.
 
-**Correction check:** The correct result is 25/16, which is option B, not option D. Therefore the correct option is **B: 25/16**.
+**Answer: 25/16.**
 
 ### AM-TRIG-L5-005 – Option A: 20√3/3 m
 
