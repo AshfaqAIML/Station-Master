@@ -22,7 +22,7 @@ Attempt both practice sets and the chapter-end test before using this key. All q
 | 9 | 120 minutes and 100 questions. |
 | 10 | One-third of the mark allotted to that question. |
 | 11 | 40% for UR and 40% for EWS. |
-| 12 | Up to eight times the RRB-wise vacancies from each listed community, based on CBT merit; the notice allows the Railway Administration to vary this as required. |
+| 12 | Eight times the RRB-wise vacancies from each listed community as the stated extent; the CEN allows the Railway Administration to increase or decrease it. |
 | 13 | The original prescribed vision certificate – Annexure VI, or Annexure VI-A where applicable for Ex-Servicemen. |
 | 14 | English and Hindi only. |
 | 15 | At least 42 in every test battery. |
@@ -132,7 +132,7 @@ Attempt both practice sets and the chapter-end test before using this key. All q
 
 **Explanation:** 70% CBT and 30% CBAT.
 
-### B7. Up to eight times the vacancies from each specified community, subject to the notice's administrative proviso.
+### B7. Eight times the vacancies from each specified community as the stated extent, subject to the CEN's provision allowing the count to increase or decrease.
 
 **Question:** How many candidates may be called for CBAT in relation to RRB-wise vacancies?
 

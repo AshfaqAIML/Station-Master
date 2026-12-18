@@ -151,7 +151,7 @@ The notice states that the category minimums also apply to Ex-Servicemen accordi
 
 CEN 08/2026 says that candidates up to **eight times the RRB-wise vacancies** from each specified community are to be shortlisted for CBAT based on CBT performance. The notice also allows this number to increase or decrease according to Railway Administration requirements.
 
-This does not mean that every candidate who achieves the minimum CBT percentage is guaranteed a CBAT call. The qualifying percentage and the merit-based shortlisting are different checks.
+The notice states that the shortlisting extent may be increased or decreased according to Railway Administration requirements. This does not mean that every candidate who achieves the minimum CBT percentage is guaranteed a CBAT call. The qualifying percentage and the merit-based shortlisting are different checks.
 
 ![CBAT shortlisting](../images/007-cbat-shortlisting.svg)
 
