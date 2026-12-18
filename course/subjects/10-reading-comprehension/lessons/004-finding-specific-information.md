@@ -94,6 +94,8 @@ Use the same method whenever you need to find a particular detail.
 5. **Read the nearby sentence.** Check the information around the match.
 6. **Answer accurately.** Copy the required detail without changing its meaning.
 
+![Scanning eye path](../images/scan-eye-path.svg)
+
 ## 5. Keywords and similar words
 
 A question does not always repeat the exact words used in a passage. It may use a word with a similar meaning.
@@ -176,6 +178,8 @@ Find the row for **14612**, then move across to the Platform column. The answer 
 
 Do not read a number from the wrong row or column.
 
+![Check the correct table heading](../images/table-heading-check.svg)
+
 ## 9. Negative questions and exceptions
 
 Some questions ask what is **not** allowed, **not** accepted or **not** mentioned. Pay attention to words such as *not*, *except*, *unless* and *only*.
@@ -191,6 +195,8 @@ Question: Which payment method is not accepted?
 Answer: **Cheques.**
 
 Read the negative word twice in your mind. It is easy to select something that is allowed when the question asks what is not allowed.
+
+![Verify an answer before choosing it](../images/answer-verification.svg)
 
 ## 10. Common mistakes
 
