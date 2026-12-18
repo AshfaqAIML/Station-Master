@@ -1,16 +1,16 @@
-# Chapter 106 – Concentration Practice: Image Index
+# Chapter 107 – Memory Practice: Image Index
 
-These original SVG diagrams are supplementary learning aids. They illustrate sustained focus and practice methods; they are not official RRB / CBAT test screens.
+These original SVG diagrams are supplementary learning aids. They explain memory processes and practice methods; they are not official RRB / CBAT test screens.
 
-1. [Concentration as sustained focus](001-concentration-definition.svg) – Keep attention on one task for a continuous period
-2. [A clear focus window](002-focus-window.svg) – A defined task makes it easier to maintain one target
-3. [A simple concentration cycle](003-concentration-cycle.svg) – Use a repeatable cycle of instruction, focus, check and rest
-4. [Track targets with a tally](004-target-tally.svg) – Record each target once as you move across the row
-5. [Keep a continuous scan direction](005-continuous-scan.svg) – Move across each row before moving to the next row
-6. [Plan manageable focus blocks](006-focus-blocks.svg) – Choose a practice interval, then pause and review
-7. [Recognise concentration errors](007-error-types.svg) – Separate missed targets, extra targets and rule drift
-8. [Build a steady practice routine](008-progressive-practice.svg) – Begin untimed, then gradually add a chosen practice limit
-9. [Use row subtotals](009-row-subtotals.svg) – Keep a subtotal for each row, then combine them
-10. [Return after distraction](010-refocus-method.svg) – Use a short reset rather than guessing or abandoning the task
-11. [Balance pace and accuracy](011-pace-accuracy.svg) – Do not increase speed until the method is reliable
-12. [Review a concentration session](012-session-review.svg) – Use simple evidence to decide what to practise next
+1. [The memory process](001-memory-process.svg) – Encode, store and retrieve information
+2. [Three broad memory stores](002-memory-systems.svg) – Sensory, working and long-term memory
+3. [Working memory workspace](003-working-memory.svg) – Hold information while using it
+4. [Chunk information](004-chunking.svg) – Group a longer code into smaller units
+5. [Use rehearsal](005-rehearsal.svg) – Repeat important information to keep it active
+6. [Build associations](006-association.svg) – Link a label with a value
+7. [Remember positions](007-visual-memory.svg) – Connect an object with its location
+8. [Preserve sequence order](008-order-memory.svg) – Remember first, next and last
+9. [Recall before checking](009-retrieval-practice.svg) – Cover the source, recall, then review
+10. [Return over time](010-spaced-practice.svg) – Revisit material in separate sessions
+11. [Common memory errors](011-memory-errors.svg) – Identify missing, misplaced and mixed details
+12. [Review a memory session](012-memory-review.svg) – Record recall accuracy and choose what to revisit

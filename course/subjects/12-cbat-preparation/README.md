@@ -4,11 +4,11 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Separate Aptitude Stage  
 **Lesson pages:** 12  
-**Current content status:** 8 drafted; 4 planned.
+**Current content status:** 9 drafted; 3 planned.
 
 ## About this subject
 
-This subject introduces the purpose of the aptitude stage and develops supporting skills such as observation, attention, concentration, memory, spatial awareness, information ordering, decision discipline and performance review. These are learning categories, not a substitute for the official test battery. Use the applicable RRB CEN, RRB notices, e-call letter and current RDSO instructions for the exact process and rules.
+This subject introduces the purpose of the aptitude stage and develops supporting skills such as observation, attention, concentration, memory, following instructions, spatial awareness, decision discipline and performance review. These are learning categories, not a substitute for the official test battery. Use the applicable RRB CEN, RRB notices, e-call letter and current RDSO instructions for the exact process and rules.
 
 ## How to study
 
@@ -32,7 +32,7 @@ This subject introduces the purpose of the aptitude stage and develops supportin
 | 006 | [Observation Practice](lessons/006-observation-practice.md) | Drafted |
 | 007 | [Attention Practice](lessons/007-attention-practice.md) | Drafted |
 | 008 | [Concentration Practice](lessons/008-concentration-practice.md) | Drafted |
-| 009 | [Memory Practice](lessons/009-memory-practice.md) | Planned |
+| 009 | [Memory Practice](lessons/009-memory-practice.md) | Drafted |
 | 010 | [Following Instructions](lessons/010-following-instructions.md) | Planned |
 | 011 | [Decision-Making and Spatial Awareness](lessons/011-decision-making-and-spatial-awareness.md) | Planned |
 | 012 | [Speed, Accuracy and Performance Review](lessons/012-speed-accuracy-and-performance-review.md) | Planned |
@@ -47,6 +47,7 @@ This subject introduces the purpose of the aptitude stage and develops supportin
 - [Chapter 104 – Observation Practice](lessons/006-observation-practice.md) · [Answer key](answer-keys/006-observation-practice-answer-key.md) · [15-page PDF](lessons/006-observation-practice.pdf)
 - [Chapter 105 – Attention Practice](lessons/007-attention-practice.md) · [Answer key](answer-keys/007-attention-practice-answer-key.md) · [15-page PDF](lessons/007-attention-practice.pdf)
 - [Chapter 106 – Concentration Practice](lessons/008-concentration-practice.md) · [Answer key](answer-keys/008-concentration-practice-answer-key.md) · [15-page PDF](lessons/008-concentration-practice.pdf)
+- [Chapter 107 – Memory Practice](lessons/009-memory-practice.md) · [Answer key](answer-keys/009-memory-practice-answer-key.md) · [15-page PDF](lessons/009-memory-practice.pdf)
 - [Original SVG image index](images/README.md)
 
 ## Completion rule
