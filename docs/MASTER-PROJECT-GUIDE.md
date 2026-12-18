@@ -27,21 +27,22 @@ The intended progression is:
 
 The project is not a collection of short notes. Each topic must be taught properly and placed in a logical learning sequence.
 
-### 0.2 Exact next task at the last recorded update
+### 0.2 Current checkpoint – CBAT final lesson
 
-The next content task is:
+The course has reached **Chapter 110 – Speed, Accuracy and Performance Review**, the final planned lesson in Subject 12 – CBAT Preparation.
 
-> **Book 1 – Foundations for Complete Beginners, Part B – Basic Science, Lesson 006 – Work and Energy.**
+The following Chapter 110 materials have been created on the `main` branch:
 
-Create the full lesson at:
+- Consolidated planning document: `course/subjects/12-cbat-preparation/course_outline_document.md`
+- Full lesson: `course/subjects/12-cbat-preparation/lessons/012-speed-accuracy-and-performance-review.md`
+- Separate explained answer key: `course/subjects/12-cbat-preparation/answer-keys/012-speed-accuracy-and-performance-review-answer-key.md`
+- Twelve original SVG diagrams in `course/subjects/12-cbat-preparation/images/`
 
-course/subjects/02-foundation-science/lessons/006-work-and-energy.md
+The chapter includes 20 worked examples, two 10-question practice sets, a 15-question assessment and a separate answer key. Its subject classification is supplementary practice; do not present generic speed/accuracy drills as an official RDSO test or confuse self-review measures with official T-scores.
 
-Create its separate answer key at:
+**Immediate continuation:** verify the automatic PDF build, confirm the PDF file and page count, read the lesson and answer key back from remote `main`, and complete the CBAT subject/course index and progress updates. Page-by-page visual review of Chapters 99–110 remains pending unless separately completed.
 
-course/subjects/02-foundation-science/answer-keys/006-work-and-energy-answer-key.md
-
-Lesson 005 – Force is now drafted with its separate answer key and eight local diagrams. Its 29-page illustrated PDF has been generated and published by GitHub Actions. The builder confirmed the output file and page count; the PDF signature was verified. A separate page-by-page visual layout review remains pending. Continue with Work and Energy; do not repeat completed lessons.
+Do not restart old Book 1 lessons or repeat Chapters 99–109. Follow the latest progress tracker and actual repository files if a later session finds a newer update.
 
 ### 0.3 Required restart procedure
 
