@@ -236,7 +236,7 @@ D. 69
 
 ### MNA-AVG-L5-002
 
-In a company, 20 employees have an average age of 72 years and another 30 employees have an average age of 68 years. What is the combined average age of all 50 employees?
+In a school, 20 students have an average mark of 72 and another 30 students have an average mark of 68. What is the combined average mark of all 50 students?
 
 A. 68.8 years  
 B. 69 years  
