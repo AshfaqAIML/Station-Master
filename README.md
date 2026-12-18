@@ -413,12 +413,12 @@ This section is a high-level snapshot, not a replacement for the live [Course St
 - The subject folders contain separate answer-key files and locally stored diagrams.
 - 109 individual lesson PDFs and 10 combined reader PDFs are present in the checked repository inventory.
 - Subject lesson pages are at different stages of drafting, checking and visual review. Consult each subject README for its own status.
-- Book 9 has six published and checked topic sets (150 original questions) in Mathematics and Numerical Ability.
+- Book 9 has seven published and checked topic sets (175 original questions) in Mathematics and Numerical Ability.
 
 ### Explicitly recorded next work
 
 - **Next Book 9 task:** Power and Work – Set 001, following the seven completed Mathematics and Numerical Ability sets.
-- The remaining Subject 05 question-bank topics are Time, Speed and Distance; and Power and Work.
+- The remaining Subject 05 question-bank topic is Power and Work.
 - The other six Book 9 collections still need to be created and populated.
 
 ### Recorded quality and publication checks
