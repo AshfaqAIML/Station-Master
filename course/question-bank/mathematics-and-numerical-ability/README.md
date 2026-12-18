@@ -3,7 +3,7 @@
 **Book:** 9 – Complete Topic-Wise Question Bank  
 **Collection:** Mathematics and Numerical Ability  
 **Source subject:** [Subject 05 – Mathematics: Arithmetic and Numerical Ability](../../subjects/05-mathematics-arithmetic/README.md)  
-**Status:** Number System Set 001 verified for question count, option structure, answer mapping and calculations; collection in progress
+**Status:** Number System and LCM and HCF Set 001 verified for question count, option structure, answer mapping and calculations; 50 original questions published with separate explained answer keys
 
 ## Purpose
 
@@ -16,7 +16,7 @@ The questions here are original course material. They are not labelled as actual
 | Order | Topic | Source lesson | Question-bank status |
 |---:|---|---|---|
 | 001 | Number System | Subject 05, Lesson 001 – Chapter 34 | Set 001 verified; 25 questions and separate explanations |
-| 002 | LCM and HCF | Subject 05, Lesson 002 – Chapter 35 | Planned |
+| 002 | LCM and HCF | Subject 05, Lesson 002 – Chapter 35 | Set 001 verified; 25 questions and separate explanations |
 | 003 | Ratio and Proportion | Subject 05, Lesson 003 – Chapter 36 | Planned |
 | 004 | Average | Subject 05, Lesson 004 – Chapter 37 | Planned |
 | 005 | Percentage | Subject 05, Lesson 005 – Chapter 38 | Planned |
@@ -31,7 +31,7 @@ The questions here are original course material. They are not labelled as actual
 
 The set contains five questions at each level: Very Easy, Easy, Moderate, Difficult and Examination Level.
 
-## Standard difficulty levels
+## LCM and HCF – Set 001\n\n- [Open the learner question set – 25 MCQs](./questions/lcm-and-hcf-set-001.md)\n- [Open the separate explained answer key](./answer-keys/lcm-and-hcf-set-001-answer-key.md)\n\nThe set contains five questions at each level: Very Easy, Easy, Moderate, Difficult and Examination Level. It covers direct HCF/LCM calculations, prime factorisation, the division method, the two-number relationship, co-prime numbers and word problems.\n\n## Standard difficulty levels
 
 1. **Very Easy:** Recognise or recall one basic concept.
 2. **Easy:** Apply one taught rule directly.
@@ -53,4 +53,4 @@ Attempt each question before opening its answer key. Every published set must ha
 
 See the [Book 9 course outline document](../course_outline_document.md) for the full question-bank architecture, source hierarchy, difficulty progression, question IDs, assessment standards and planned subject collections.
 
-**Next topic:** LCM and HCF – Set 001.
+**Next topic:** Ratio and Proportion – Set 001.
