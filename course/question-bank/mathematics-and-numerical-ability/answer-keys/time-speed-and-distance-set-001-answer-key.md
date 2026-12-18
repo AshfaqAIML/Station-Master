@@ -187,4 +187,58 @@ Total time, including the rest = 3 + 0.5 + 2 = 5.5 hours.
 
 Average speed = 240 ÷ 5.5 = 480/11 ≈ **43.64 km/h**.
 
-**Correction to the options and quick table:** none of the originally listed options is 43.64 km/h. The correct option must therefore be fixed before publication. The learner set's Level 5 Question 002 should offer 43.64 km/h (approximately) as the answer. 
+The result is 240 ÷ 5.5 = 480/11 = 43.6363… km/h, or **approximately 43.64 km/h**. This is option C. 
+
+### MNA-TSD-L5-003 – Option C: 80 seconds
+The trains move in the same direction, so subtract their speeds.
+
+Relative speed = 72 − 54 = 18 km/h.
+
+Convert 18 km/h to m/s: 18 × 5/18 = 5 m/s.
+
+Total distance to pass completely = 150 + 250 = 400 m.
+
+Time = 400 ÷ 5 = **80 seconds**.
+
+### MNA-TSD-L5-004 – Option B: 15 km/h
+Downstream speed = 36 ÷ 2 = 18 km/h.
+
+Upstream speed = 36 ÷ 3 = 12 km/h.
+
+Boat speed in still water = (Downstream speed + Upstream speed) ÷ 2.
+
+= (18 + 12) ÷ 2 = **15 km/h**.
+
+### MNA-TSD-L5-005 – Option C: 40 seconds
+The cyclists move in opposite directions, so their relative speed is the sum:
+
+8 + 7 = 15 m/s.
+
+They meet when their combined distance around the track equals one complete lap, 600 m.
+
+Time = 600 ÷ 15 = **40 seconds**.
+
+## Quality and revision notes
+
+- 25 unique question IDs; five questions at each difficulty level.
+- Four options per question and one defensible correct answer.
+- Explanations show unit conversions and the relevant distance, time or relative-speed calculation.
+- For average speed, use total distance divided by total time, including rest periods when the question asks for the whole journey.
+- For train-crossing problems, include all lengths that must pass the reference point.
+- For boat problems, distinguish upstream and downstream speeds.
+
+## Quick revision reminders
+
+1. Speed = Distance ÷ Time.
+2. Distance = Speed × Time.
+3. Time = Distance ÷ Speed.
+4. km/h to m/s: multiply by 5/18.
+5. m/s to km/h: multiply by 18/5.
+6. Average speed = Total distance ÷ Total time.
+7. Equal distances at speeds u and v: average speed = 2uv ÷ (u + v).
+8. Opposite directions: add speeds.
+9. Same direction: subtract speeds.
+10. Train crosses a platform: use train length + platform length.
+11. Boat downstream: add stream speed; upstream: subtract stream speed.
+
+**End of Time, Speed and Distance – Set 001 answer key.**
