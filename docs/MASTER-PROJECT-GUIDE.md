@@ -1050,8 +1050,8 @@ The original 14-prompt workflow has been used as the project-generation plan:
 
 ### 12.3 Immediate next actions
 
-1. Book 9 – Topic-Wise Question Bank is in progress. Mathematics and Numerical Ability is complete with eight verified sets (200 questions); Advanced Mathematics has three published sets (Introduction to Algebra, Algebraic Operations and Linear Equations, 75 questions). Total: eleven sets and 275 original questions.
-2. Continue with **Advanced Mathematics – Arithmetic Progression, Set 001** (Subject 06, Lesson 004).
+1. Book 9 – Topic-Wise Question Bank is in progress. Mathematics and Numerical Ability is complete with eight verified sets (200 questions); Advanced Mathematics has four published sets (Introduction to Algebra, Algebraic Operations, Linear Equations and Arithmetic Progression, 100 questions). Total: twelve sets and 300 original questions.
+2. Continue with **Advanced Mathematics – Basic Geometry, Set 001** (Subject 06, Lesson 005).
 3. Read the source lesson and its separate answer key before writing the set. Follow the existing Book 9 outline and five-level question standard.
 4. Check all 25 question IDs, options, calculations, answer mappings, mathematical rendering and source links. Update the collection index, central Question Bank index, course home, progress file and this guide after publication.
 5. Keep the missing Chapter 110 PDF publication and outstanding page-by-page PDF visual reviews on the separate quality checklist.
