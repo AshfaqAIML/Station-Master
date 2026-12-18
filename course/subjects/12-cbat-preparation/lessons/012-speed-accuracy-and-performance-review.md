@@ -83,9 +83,8 @@ A useful performance review asks:
 5. How much time was used?
 6. What kind of mistakes occurred?
 
-<figure>
 ![Diagram 1: Speed and accuracy must be balanced.](../images/001-speed-and-accuracy-balance.svg)
-</figure>
+
 
 Do not treat speed as permission to guess. Do not treat accuracy as a reason to check the same answer endlessly. Build a steady method: understand, respond, check when appropriate and continue.
 
@@ -105,9 +104,8 @@ Accuracy = (18 ÷ 20) × 100 = **90%**
 
 The denominator is the number attempted, not the number available.
 
-<figure>
 ![Diagram 2: Accuracy is calculated using correct answers and attempted answers.](../images/002-accuracy-calculation.svg)
-</figure>
+
 
 ### Error rate
 
@@ -121,9 +119,8 @@ Error rate = (2 ÷ 20) × 100 = **10%**
 
 For a set in which every attempt is either correct or incorrect, accuracy and error rate add up to 100%.
 
-<figure>
 ![Diagram 3: Error rate is the incorrect share of attempted answers.](../images/003-error-rate.svg)
-</figure>
+
 
 ### Completion rate
 
@@ -137,9 +134,8 @@ Completion rate = (20 ÷ 25) × 100 = **80%**
 
 Completion rate does not tell you whether your answers were correct. Check accuracy separately.
 
-<figure>
 ![Diagram 4: Attempted questions are compared with all available questions.](../images/004-attempt-and-completion-rate.svg)
-</figure>
+
 
 ### Attempt rate
 
@@ -167,9 +163,8 @@ Average time = 360 ÷ 24 = **15 seconds per attempted item**
 
 An average does not mean that every question took exactly 15 seconds. Some questions may have taken less time and others may have taken more.
 
-<figure>
 ![Diagram 5: Average time per attempted item.](../images/005-time-per-item.svg)
-</figure>
+
 
 ### What if no question was attempted?
 
@@ -492,9 +487,8 @@ A learner should understand a task before trying to complete it quickly. Use the
 6. **Repeat:** Practise the main weakness and complete another comparable set.
 7. **Increase difficulty gradually:** Add harder tasks or a tighter practice budget only when the method remains reliable.
 
-<figure>
 ![Diagram 6: Move from untimed learning to controlled timed practice.](../images/006-untimed-to-timed-practice.svg)
-</figure>
+
 
 Do not try to improve every measure at once. For example, if accuracy is falling because you are rushing, first correct the method. Speed can then be developed gradually.
 
@@ -510,9 +504,8 @@ Before starting, understand the directions and any examples. During a timed task
 - Follow the actual instructions about whether you may return to a previous item.
 - Use any break between tests to relax and refocus.
 
-<figure>
 ![Diagram 7: A careful approach to question selection and time awareness.](../images/007-question-selection-and-time-awareness.svg)
-</figure>
+
 
 RDSO's general guidance recommends working quickly and accurately and not wasting time on difficult questions. The RDSO FAQ also recommends staying focused, watching the allotted time and relaxing during the rest period between tests. These are broad preparation principles; the exact controls and limits are provided in the actual assessment. See the official references at the end of this lesson.
 
@@ -534,9 +527,8 @@ A wrong response is a result. Your next task is to find its likely cause.
 
 Do not assume that every wrong answer is caused by carelessness. Sometimes the learner has not yet understood the concept. The solution depends on the cause.
 
-<figure>
 ![Diagram 8: Classify errors before choosing what to practise.](../images/008-error-classification.svg)
-</figure>
+
 
 ## Keeping a performance practice log
 
@@ -566,9 +558,8 @@ A blank practice record can use these fields:
 | Main error type | What caused most mistakes |
 | Next action | The one skill to practise next |
 
-<figure>
 ![Diagram 9: Record comparable practice sessions in a performance log.](../images/009-performance-practice-log.svg)
-</figure>
+
 
 ## Comparing practice sessions
 
@@ -584,9 +575,8 @@ A fair comparison requires similar conditions. When comparing two sessions, chec
 
 Do not claim improvement just because one session had more questions. A larger set, easier questions or more time can change the result.
 
-<figure>
 ![Diagram 10: Compare speed and accuracy across similar sessions.](../images/010-compare-practice-sessions.svg)
-</figure>
+
 
 ## Build an improvement cycle
 
@@ -599,9 +589,8 @@ Use this simple cycle after every few practice sessions:
 5. **Compare:** Check whether accuracy, time use or both have improved.
 6. **Adjust:** Choose the next practice target from the evidence.
 
-<figure>
 ![Diagram 11: Measure, diagnose, practise, retest and compare.](../images/011-improvement-cycle.svg)
-</figure>
+
 
 A useful improvement plan focuses on one or two issues. For example:
 
@@ -828,9 +817,8 @@ Before finishing a practice session, ask yourself:
 9. Did I select one useful improvement action?
 10. Did I allow myself to rest and refocus when needed?
 
-<figure>
 ![Diagram 12: Final performance checklist.](../images/012-final-performance-checklist.svg)
-</figure>
+
 
 ## Important reminder
 
@@ -849,4 +837,4 @@ The measures in this chapter are simple tools for reviewing your own practice. T
 
 ---
 
-**Subject completion:** Chapter 110 is the final planned lesson in CBAT Preparation. Subject completion still requires the outstanding chapter, answer-key, asset, index and publication checks to be completed and verified.
+**Subject completion:** Chapter 110 is the final lesson in CBAT Preparation. The lesson, answer key and twelve original SVG diagrams have been committed. The paired PDF build, remote read-back and final subject-index verification remain to be completed.
