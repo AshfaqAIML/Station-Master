@@ -88,10 +88,11 @@ Chapter 110 – Speed, Accuracy and Performance Review is drafted with 20 worked
 - [x] Average – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; question IDs, option counts, answer mapping and calculations checked.
 - [x] Percentage – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; 25 unique IDs, option counts, answer mapping, calculations and source links checked.
 - [x] Profit, Loss and Discount – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; unique IDs, option distribution, answer mappings, calculations and source links checked.
-- [ ] Remaining Mathematics and Numerical Ability topics: Time/Speed/Distance and Power/Work.
+- [x] Time, Speed and Distance – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; question IDs, units, calculations, answer mappings and source links checked.
+- [ ] Remaining Mathematics and Numerical Ability topic: Power and Work.
 - [ ] Advanced Mathematics, Basic Science, Data Analysis and Interpretation, Logical Reasoning, Reading Comprehension and Mental Reasoning collections remain to be built.
 
-**Next Book 9 task:** Mathematics and Numerical Ability – Time, Speed and Distance, Set 001.
+**Next Book 9 task:** Mathematics and Numerical Ability – Power and Work, Set 001 (Subject 05, Lesson 008 – Chapter 41).
 
 ## Completion labels
 - **Planned:** The page exists as a lesson outline; full teaching content is not written.
