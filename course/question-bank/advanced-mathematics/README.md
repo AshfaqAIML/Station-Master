@@ -2,7 +2,7 @@
 
 **Book:** 9 – Complete Topic-Wise Question Bank  
 **Source subject:** [Subject 06 – Advanced Mathematics and Applications](../../subjects/06-advanced-mathematics/README.md)  
-**Status:** In progress · Ten topic sets published (250 original questions)
+**Status:** Complete · Ten topic sets published (250 original questions)
 
 ## Purpose
 
