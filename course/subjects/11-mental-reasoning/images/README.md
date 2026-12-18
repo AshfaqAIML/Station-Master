@@ -32,4 +32,19 @@ Original locally stored SVG diagrams for the Mental Reasoning lessons. They are 
 - [Letter pair progression](./series-letter-pairs.svg)
 - [Word, calendar and symbol cycles](./series-word-calendar-symbols.svg)
 
+## Lesson 003 – Coding and Decoding
+
+- [From original message to code and back](./coding-basic-process.svg)
+- [One-place forward letter shift](./coding-caesar-shift.svg)
+- [Alphabet wrap-around](./coding-alphabet-wrap.svg)
+- [Reverse alphabet pairs](./coding-reverse-alphabet.svg)
+- [Alphabet position reference](./coding-letter-positions.svg)
+- [Letters become positions](./coding-number-codes.svg)
+- [Digit-by-digit number code](./coding-digit-rules.svg)
+- [Common word rearrangements](./coding-word-rearrangement.svg)
+- [Alternating letter shifts](./coding-alternating-shifts.svg)
+- [Find the shared word and shared code](./coding-language-clues.svg)
+- [Steps for decoding a message](./coding-decode-steps.svg)
+- [Check the code before answering](./coding-rule-validation.svg)
+
 The illustrations support the written explanations. They do not replace reading the full lesson.

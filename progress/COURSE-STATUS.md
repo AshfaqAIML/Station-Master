@@ -30,6 +30,9 @@
 - [x] Mental Reasoning – Lesson 002 – Series Completion drafted with 20 worked examples, two 10-question practice sets, a 15-question test and a separate explained answer key
 - [x] Mental Reasoning – Lesson 002 – twelve original SVG diagrams published and embedded in the lesson
 - [x] Mental Reasoning – Lesson 002 illustrated PDF generated and structurally verified on main (15 pages; PDF 1.4)
+- [x] Mental Reasoning – Lesson 003 – Coding and Decoding drafted with 20 worked examples, two 10-question practice sets, a 15-question test and a separate explained answer key
+- [x] Mental Reasoning – Lesson 003 – twelve original SVG diagrams published and embedded in the lesson
+- [x] Mental Reasoning – Lesson 003 illustrated PDF generated and structurally verified on main (15 pages; PDF 1.4)
 - [ ] Page-by-page visual review of all Mental Reasoning PDFs remains pending; structural publication checks are tracked separately from visual inspection
 
 ## Subject inventory
@@ -46,17 +49,17 @@
 | Data Analysis and Interpretation | 13 | 13 | 0 |
 | Logical Reasoning | 9 | 9 | 0 |
 | English Reading Comprehension | 8 | 8 | 0 |
-| Mental Reasoning | 5 | 2 | 3 |
+| Mental Reasoning | 5 | 3 | 2 |
 | CBAT Preparation | 12 | 0 | 12 |
 
 ## Course totals
 
-- Drafted lesson pages: **95 of 110**
-- Planned lesson pages: **15 of 110**
+- Drafted lesson pages: **96 of 110**
+- Planned lesson pages: **14 of 110**
 
 ## Immediate next task
 
-Chapter 95 – Series Completion is published with a separate explained answer key, twelve original SVG diagrams and a structurally verified 15-page illustrated PDF. Next, develop Chapter 96 – Coding and Decoding in Subject 11, Mental Reasoning. Page-by-page visual review of previously published PDF groups remains on the quality checklist.
+Chapter 96 – Coding and Decoding is published with a separate explained answer key, twelve original SVG diagrams and a structurally verified 15-page illustrated PDF. Next, develop Chapter 97 – Ranking in Subject 11, Mental Reasoning. Page-by-page visual review of previously published PDF groups remains on the quality checklist.
 
 ## Completion labels
 

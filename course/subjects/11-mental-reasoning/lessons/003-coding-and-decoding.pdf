@@ -1,0 +1,993 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 15 /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R 29 0 R 31 0 R 33 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4793 >>
+stream
+q
+0.96 0.97 0.98 rg 0 0 612 792 re f
+0.09 0.19 0.30 rg 36 724 540 42 re f
+BT /F2 16 Tf 1 1 1 rg 52 749 Td (Chapter 96 - Coding and Decoding) Tj ET
+BT /F1 8 Tf 0.88 0.92 0.96 rg 52 733 Td (Lesson and separate explained answer key) Tj ET
+0.09 0.20 0.31 rg 41 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 49 679 Td (SOURCE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 112 683 m 152 683 l S
+0.17 0.44 0.47 rg 155 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 163 679 Td (RULE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 226 683 m 266 683 l S
+0.77 0.49 0.17 rg 269 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 277 679 Td (CODE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 340 683 m 380 683 l S
+0.38 0.48 0.60 rg 383 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 391 679 Td (UNDO) Tj ET
+0.35 0.42 0.49 RG 1.5 w 454 683 m 494 683 l S
+0.24 0.48 0.40 rg 497 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 505 679 Td (SOURCE) Tj ET
+BT /F1 8 Tf 0.30 0.39 0.47 rg 52 650 Td (Find the key, apply it consistently and reverse the operations to decode.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 622 Td (Chapter 96 - Coding and Decoding) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 603 Td (Status: Full lesson published on main; page-by-page visual review pending.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 588 Td (Course: RRB Station Master - Complete Study Course) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 578 Td (Subject: Mental Reasoning) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 568 Td (Lesson: 003 of 005) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 558 Td (Chapter: 96) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 548 Td (Level: Core CBT Subject) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 529 Td (Learning objectives) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 510 Td (By the end of this lesson, you should be able to explain coding and decoding in simple language;) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 500 Td (identify how letters, numbers and words have been changed; use alphabet positions; apply forward,) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 490 Td (backward and reverse-alphabet rules; solve mixed and alternating codes; read simple code-language) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 480 Td (questions; and reverse an encoding rule to decode a message.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 461 Td (What are coding and decoding?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 442 Td (Coding means changing a letter, word, number or message according to a rule. Decoding means using) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 432 Td (the rule to understand the original message.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 417 Td (Think of a simple example. If every letter is replaced by the next letter in the alphabet, CAT) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 407 Td (becomes DBU:) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 392 Td (- C moves one place forward to D.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 382 Td (- A moves one place forward to B.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 372 Td (- T moves one place forward to U.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 357 Td (To decode DBU, move each letter one place backward and recover CAT.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 342 Td ([Diagram: From original message to code and back]) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 327 Td (A code is not a random guess. It has a rule, sometimes called a key. Your task is to find the key) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 317 Td (and apply it in the correct direction.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 298 Td (Important words) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 279 Td (| Term | Simple meaning |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 269 Td (| --- | --- |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 259 Td (| Code | A changed form of a message |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 249 Td (| Coding | Changing a message according to a rule |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 239 Td (| Decoding | Recovering the original message |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 229 Td (| Rule or key | The instruction used to change the message |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 219 Td (| Original message | The letters or words before coding |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 209 Td (| Coded message | The result after applying the rule |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 199 Td (| Alphabet position | A letter's place in the alphabet, such as A=1 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 189 Td (| Shift | Moving a letter forward or backward |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 179 Td (| Substitution | Replacing one letter or symbol with another |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 169 Td (| Rearrangement | Changing the order of letters or words |) Tj ET
+0.82 0.86 0.89 RG 36 42 m 576 42 l S
+BT /F1 8 Tf 0.38 0.45 0.52 rg 48 27 Td (RRB Station Master | Chapter 96 | Page 1 of 15) Tj ET
+Q
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 4094 >>
+stream
+q
+0.96 0.97 0.98 rg 0 0 612 792 re f
+0.09 0.19 0.30 rg 36 724 540 42 re f
+BT /F2 16 Tf 1 1 1 rg 52 749 Td (Chapter 96 - Coding and Decoding) Tj ET
+BT /F1 8 Tf 0.88 0.92 0.96 rg 52 733 Td (Lesson and separate explained answer key) Tj ET
+0.09 0.20 0.31 rg 41 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 49 679 Td (SOURCE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 112 683 m 152 683 l S
+0.17 0.44 0.47 rg 155 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 163 679 Td (RULE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 226 683 m 266 683 l S
+0.77 0.49 0.17 rg 269 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 277 679 Td (CODE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 340 683 m 380 683 l S
+0.38 0.48 0.60 rg 383 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 391 679 Td (UNDO) Tj ET
+0.35 0.42 0.49 RG 1.5 w 454 683 m 494 683 l S
+0.24 0.48 0.40 rg 497 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 505 679 Td (SOURCE) Tj ET
+BT /F1 8 Tf 0.30 0.39 0.47 rg 52 650 Td (Find the key, apply it consistently and reverse the operations to decode.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 622 Td (The alphabet is your main tool) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 603 Td (Many questions use the normal alphabet:) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 588 Td (| Letter | Position | Letter | Position |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 578 Td (| --- | ---: | --- | ---: |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 568 Td (| A | 1 | N | 14 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 558 Td (| B | 2 | O | 15 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 548 Td (| C | 3 | P | 16 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 538 Td (| D | 4 | Q | 17 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 528 Td (| E | 5 | R | 18 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 518 Td (| F | 6 | S | 19 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 508 Td (| G | 7 | T | 20 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 498 Td (| H | 8 | U | 21 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 488 Td (| I | 9 | V | 22 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 478 Td (| J | 10 | W | 23 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 468 Td (| K | 11 | X | 24 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 458 Td (| L | 12 | Y | 25 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 448 Td (| M | 13 | Z | 26 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 433 Td ([Diagram: Alphabet positions from A to Z]) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 418 Td (Remember two points:) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 403 Td (- Moving forward means moving from A towards Z.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 393 Td (- Moving backward means moving from Z towards A.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 374 Td (When the alphabet ends) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 355 Td (Some rules continue from the beginning after reaching Z. For example, one place forward from Z is A.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 345 Td (One place backward from A is Z.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 330 Td ([Diagram: Alphabet wrap-around rule]) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 315 Td (Do not continue to a new symbol after Z unless the question explicitly gives another rule. For) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 305 Td (ordinary alphabet-shift questions, the sequence usually cycles through the 26 letters.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 286 Td (Letter-shift codes) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 267 Td (A letter-shift code moves every letter the same number of places.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 248 Td (Forward movement) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 229 Td (Example: If each letter moves one place forward:) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 214 Td (CAT DBU) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 199 Td (Use the same movement for every letter. Do not move the first letter forward by one and the next by) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 189 Td (two unless the question says so.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 174 Td ([Diagram: One-place forward letter shift]) Tj ET
+0.82 0.86 0.89 RG 36 42 m 576 42 l S
+BT /F1 8 Tf 0.38 0.45 0.52 rg 48 27 Td (RRB Station Master | Chapter 96 | Page 2 of 15) Tj ET
+Q
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 3236 >>
+stream
+q
+0.96 0.97 0.98 rg 0 0 612 792 re f
+0.09 0.19 0.30 rg 36 724 540 42 re f
+BT /F2 16 Tf 1 1 1 rg 52 749 Td (Chapter 96 - Coding and Decoding) Tj ET
+BT /F1 8 Tf 0.88 0.92 0.96 rg 52 733 Td (Lesson and separate explained answer key) Tj ET
+0.09 0.20 0.31 rg 41 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 49 679 Td (SOURCE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 112 683 m 152 683 l S
+0.17 0.44 0.47 rg 155 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 163 679 Td (RULE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 226 683 m 266 683 l S
+0.77 0.49 0.17 rg 269 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 277 679 Td (CODE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 340 683 m 380 683 l S
+0.38 0.48 0.60 rg 383 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 391 679 Td (UNDO) Tj ET
+0.35 0.42 0.49 RG 1.5 w 454 683 m 494 683 l S
+0.24 0.48 0.40 rg 497 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 505 679 Td (SOURCE) Tj ET
+BT /F1 8 Tf 0.30 0.39 0.47 rg 52 650 Td (Find the key, apply it consistently and reverse the operations to decode.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 622 Td (Backward movement) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 603 Td (Example: Move each letter two places backward:) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 588 Td (- M becomes K.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 578 Td (- A moves back to Y because the alphabet wraps backwards.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 568 Td (- T becomes R.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 558 Td (- H becomes F.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 543 Td (So MATH KYRF.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 524 Td (Reverse-alphabet code) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 505 Td (In this method, letters are paired from opposite ends of the alphabet:) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 490 Td (| Original | Code | Original | Code |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 480 Td (| --- | --- | --- | --- |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 470 Td (| A | Z | N | M |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 460 Td (| B | Y | O | L |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 450 Td (| C | X | P | K |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 440 Td (| D | W | Q | J |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 430 Td (| E | V | R | I |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 420 Td (| F | U | S | H |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 410 Td (| G | T | T | G |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 400 Td (| H | S | U | F |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 390 Td (| I | R | V | E |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 380 Td (| J | Q | W | D |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 370 Td (| K | P | X | C |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 360 Td (| L | O | Y | B |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 350 Td (| M | N | Z | A |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 335 Td (Example: BAD YZW.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 320 Td ([Diagram: Reverse alphabet pairs]) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 305 Td (This is a different rule from moving every letter one place or two places. First identify which kind) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 295 Td (of change is being used.) Tj ET
+0.82 0.86 0.89 RG 36 42 m 576 42 l S
+BT /F1 8 Tf 0.38 0.45 0.52 rg 48 27 Td (RRB Station Master | Chapter 96 | Page 3 of 15) Tj ET
+Q
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 3580 >>
+stream
+q
+0.96 0.97 0.98 rg 0 0 612 792 re f
+0.09 0.19 0.30 rg 36 724 540 42 re f
+BT /F2 16 Tf 1 1 1 rg 52 749 Td (Chapter 96 - Coding and Decoding) Tj ET
+BT /F1 8 Tf 0.88 0.92 0.96 rg 52 733 Td (Lesson and separate explained answer key) Tj ET
+0.09 0.20 0.31 rg 41 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 49 679 Td (SOURCE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 112 683 m 152 683 l S
+0.17 0.44 0.47 rg 155 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 163 679 Td (RULE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 226 683 m 266 683 l S
+0.77 0.49 0.17 rg 269 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 277 679 Td (CODE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 340 683 m 380 683 l S
+0.38 0.48 0.60 rg 383 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 391 679 Td (UNDO) Tj ET
+0.35 0.42 0.49 RG 1.5 w 454 683 m 494 683 l S
+0.24 0.48 0.40 rg 497 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 505 679 Td (SOURCE) Tj ET
+BT /F1 8 Tf 0.30 0.39 0.47 rg 52 650 Td (Find the key, apply it consistently and reverse the operations to decode.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 622 Td (Number codes) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 603 Td (Some questions replace letters with their alphabet positions. This is often called the position) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 593 Td (code.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 578 Td (Example: DOG 4-15-7) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 563 Td (- D is the 4th letter.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 553 Td (- O is the 15th letter.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 543 Td (- G is the 7th letter.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 528 Td ([Diagram: Convert letters into number positions]) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 513 Td (A question may also ask for the total value of a word. In that case, add the letter positions.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 498 Td (Example: CAT = 3 + 1 + 20 = 24.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 483 Td (Do not confuse a list of positions with their total:) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 468 Td (- Position code for CAT: 3-1-20.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 458 Td (- Sum of positions for CAT: 24.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 443 Td (The question must tell you which operation to use.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 424 Td (Codes made by changing digits) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 405 Td (A numerical code may add, subtract or rearrange digits. Apply the operation to each digit only when) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 395 Td (the instruction says to do so.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 380 Td (Example: If 3 is added to every digit, 246 becomes 579.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 365 Td ([Diagram: Digit-by-digit number code]) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 346 Td (Rearrangement codes) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 327 Td (Not every code changes the identity of a letter. Some questions simply change the order.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 308 Td (Reversing the letters) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 289 Td (Example: TABLE ELBAT.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 274 Td (Read the word from the final letter to the first letter.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 255 Td (Reversing word order) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 236 Td (Example: BLUE SKY SKY BLUE.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 221 Td (Here the two words change places, but the spelling inside each word stays the same.) Tj ET
+0.82 0.86 0.89 RG 36 42 m 576 42 l S
+BT /F1 8 Tf 0.38 0.45 0.52 rg 48 27 Td (RRB Station Master | Chapter 96 | Page 4 of 15) Tj ET
+Q
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 3915 >>
+stream
+q
+0.96 0.97 0.98 rg 0 0 612 792 re f
+0.09 0.19 0.30 rg 36 724 540 42 re f
+BT /F2 16 Tf 1 1 1 rg 52 749 Td (Chapter 96 - Coding and Decoding) Tj ET
+BT /F1 8 Tf 0.88 0.92 0.96 rg 52 733 Td (Lesson and separate explained answer key) Tj ET
+0.09 0.20 0.31 rg 41 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 49 679 Td (SOURCE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 112 683 m 152 683 l S
+0.17 0.44 0.47 rg 155 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 163 679 Td (RULE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 226 683 m 266 683 l S
+0.77 0.49 0.17 rg 269 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 277 679 Td (CODE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 340 683 m 380 683 l S
+0.38 0.48 0.60 rg 383 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 391 679 Td (UNDO) Tj ET
+0.35 0.42 0.49 RG 1.5 w 454 683 m 494 683 l S
+0.24 0.48 0.40 rg 497 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 505 679 Td (SOURCE) Tj ET
+BT /F1 8 Tf 0.30 0.39 0.47 rg 52 650 Td (Find the key, apply it consistently and reverse the operations to decode.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 622 Td (Swapping the first and last letters) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 603 Td (Example: TRAIN NRAIT.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 588 Td (The first letter T and the last letter N exchange places. The middle letters R, A and I remain in) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 578 Td (their original positions.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 563 Td ([Diagram: Common word rearrangements]) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 544 Td (Arranging letters alphabetically) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 525 Td (Example: TRAIN AINRT.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 510 Td (Write the letters in alphabetical order: A, I, N, R, T. This is a rearrangement, not a letter-shift) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 500 Td (code.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 481 Td (Alternating and mixed rules) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 462 Td (Some questions use more than one rule. You may need to apply a different change to letters in odd) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 452 Td (and even positions.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 437 Td (Example: Use +1, -1, +1, -1 to code BAD:) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 422 Td (- First letter B moves +1 to C.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 412 Td (- Second letter A moves -1 to Z.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 402 Td (- Third letter D moves +1 to E.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 387 Td (The code is CZE.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 372 Td ([Diagram: Alternating letter shifts]) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 357 Td (A mixed rule may also ask you to do two operations in order. For example, first move every letter) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 347 Td (one place forward and then reverse the complete result. The order matters. Reversing first and) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 337 Td (shifting second may give a different result from shifting first and reversing second.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 318 Td (Code-language questions) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 299 Td (In a code-language question, a few sentences are shown in an unfamiliar language. You must match the) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 289 Td (repeated English words with the repeated code parts.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 274 Td (Example:) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 259 Td (- "mi ta ko" means "good boys play".) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 249 Td (- "ta la se" means "boys like games".) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 234 Td (The English word boys appears in both sentences. The code ta also appears in both coded groups.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 224 Td (Therefore, ta means boys.) Tj ET
+0.82 0.86 0.89 RG 36 42 m 576 42 l S
+BT /F1 8 Tf 0.38 0.45 0.52 rg 48 27 Td (RRB Station Master | Chapter 96 | Page 5 of 15) Tj ET
+Q
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 4032 >>
+stream
+q
+0.96 0.97 0.98 rg 0 0 612 792 re f
+0.09 0.19 0.30 rg 36 724 540 42 re f
+BT /F2 16 Tf 1 1 1 rg 52 749 Td (Chapter 96 - Coding and Decoding) Tj ET
+BT /F1 8 Tf 0.88 0.92 0.96 rg 52 733 Td (Lesson and separate explained answer key) Tj ET
+0.09 0.20 0.31 rg 41 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 49 679 Td (SOURCE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 112 683 m 152 683 l S
+0.17 0.44 0.47 rg 155 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 163 679 Td (RULE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 226 683 m 266 683 l S
+0.77 0.49 0.17 rg 269 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 277 679 Td (CODE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 340 683 m 380 683 l S
+0.38 0.48 0.60 rg 383 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 391 679 Td (UNDO) Tj ET
+0.35 0.42 0.49 RG 1.5 w 454 683 m 494 683 l S
+0.24 0.48 0.40 rg 497 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 505 679 Td (SOURCE) Tj ET
+BT /F1 8 Tf 0.30 0.39 0.47 rg 52 650 Td (Find the key, apply it consistently and reverse the operations to decode.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 621 Td ([Diagram: Find the shared word and shared code]) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 606 Td (Use these steps:) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 591 Td (1. Compare the English sentences and find a repeated word.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 581 Td (2. Compare their coded groups and find a repeated code.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 571 Td (3. Match the repeated word to the repeated code.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 561 Td (4. Remove that pair from both statements.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 551 Td (5. Use other statements to identify any remaining words.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 541 Td (6. Do not guess a word if the available statements do not provide enough information.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 526 Td (Important: A repeated word can identify a repeated code, but it does not always reveal the order of) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 516 Td (all the remaining words. Use the information actually given.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 497 Td (How to decode a message) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 478 Td (Decoding means undoing the coding process.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 463 Td (- If the code moved letters forward, move them backward by the same number.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 453 Td (- If the code moved letters backward, move them forward by the same number.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 443 Td (- If the code reversed a word, reverse it again.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 433 Td (- If the code swapped first and last letters, swap them back.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 423 Td (- If the code changed digits, undo that digit operation.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 413 Td (- If there were several steps, undo them in the reverse order.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 398 Td (Example: If the original word was moved one place forward and became UFTU, move each coded letter) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 388 Td (one place backward to recover TEST.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 373 Td ([Diagram: Steps for decoding a message]) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 354 Td (Worked examples) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 335 Td (These examples include both coding and decoding. Read the rule carefully before writing the answer.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 316 Td (Worked example 01 - Forward shift by one) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 297 Td (Question: CAT is coded as DBU. How is DOG coded?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 287 Td (Answer: EPH) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 272 Td (Explanation: Move each letter one place forward: D becomes E, O becomes P and G becomes H.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 257 Td (Rule: Move every letter forward by one.) Tj ET
+0.82 0.86 0.89 RG 36 42 m 576 42 l S
+BT /F1 8 Tf 0.38 0.45 0.52 rg 48 27 Td (RRB Station Master | Chapter 96 | Page 6 of 15) Tj ET
+Q
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 18 0 R >>
+endobj
+18 0 obj
+<< /Length 3708 >>
+stream
+q
+0.96 0.97 0.98 rg 0 0 612 792 re f
+0.09 0.19 0.30 rg 36 724 540 42 re f
+BT /F2 16 Tf 1 1 1 rg 52 749 Td (Chapter 96 - Coding and Decoding) Tj ET
+BT /F1 8 Tf 0.88 0.92 0.96 rg 52 733 Td (Lesson and separate explained answer key) Tj ET
+0.09 0.20 0.31 rg 41 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 49 679 Td (SOURCE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 112 683 m 152 683 l S
+0.17 0.44 0.47 rg 155 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 163 679 Td (RULE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 226 683 m 266 683 l S
+0.77 0.49 0.17 rg 269 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 277 679 Td (CODE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 340 683 m 380 683 l S
+0.38 0.48 0.60 rg 383 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 391 679 Td (UNDO) Tj ET
+0.35 0.42 0.49 RG 1.5 w 454 683 m 494 683 l S
+0.24 0.48 0.40 rg 497 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 505 679 Td (SOURCE) Tj ET
+BT /F1 8 Tf 0.30 0.39 0.47 rg 52 650 Td (Find the key, apply it consistently and reverse the operations to decode.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 622 Td (Worked example 02 - Backward shift with alphabet wrap) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 603 Td (Question: MATH is coded by moving every letter one place backwards. What is the code?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 593 Td (Answer: LZSG) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 578 Td (Explanation: M becomes L, A moves back to Z, T becomes S and H becomes G.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 563 Td (Rule: Move each letter one place backward; after A, continue from Z.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 544 Td (Worked example 03 - Reverse-alphabet code) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 525 Td (Question: Using the reverse alphabet, code BAD.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 515 Td (Answer: YZW) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 500 Td (Explanation: Pair the alphabet from opposite ends: A with Z, B with Y, C with X and so on. B becomes) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 490 Td (Y, A becomes Z and D becomes W.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 475 Td (Rule: Replace every letter with its opposite alphabet partner.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 456 Td (Worked example 04 - Letter positions) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 437 Td (Question: Write FISH using alphabet positions.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 427 Td (Answer: 6-9-19-8) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 412 Td (Explanation: F is the sixth letter, I the ninth, S the nineteenth and H the eighth.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 397 Td (Rule: Replace each letter with its position from A=1 to Z=26.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 378 Td (Worked example 05 - Sum of letter positions) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 359 Td (Question: Find the value of CAT when the value of a word is the sum of its letter positions.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 349 Td (Answer: 24) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 334 Td (Explanation: C=3, A=1 and T=20. Add them: 3 + 1 + 20 = 24.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 319 Td (Rule: Add the alphabet positions of all letters.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 300 Td (Worked example 06 - Forward shift by two) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 281 Td (Question: If every letter moves two places forward, code MIND.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 271 Td (Answer: OKPF) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 256 Td (Explanation: M becomes O, I becomes K, N becomes P and D becomes F.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 241 Td (Rule: Move every letter two places forward.) Tj ET
+0.82 0.86 0.89 RG 36 42 m 576 42 l S
+BT /F1 8 Tf 0.38 0.45 0.52 rg 48 27 Td (RRB Station Master | Chapter 96 | Page 7 of 15) Tj ET
+Q
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 20 0 R >>
+endobj
+20 0 obj
+<< /Length 3846 >>
+stream
+q
+0.96 0.97 0.98 rg 0 0 612 792 re f
+0.09 0.19 0.30 rg 36 724 540 42 re f
+BT /F2 16 Tf 1 1 1 rg 52 749 Td (Chapter 96 - Coding and Decoding) Tj ET
+BT /F1 8 Tf 0.88 0.92 0.96 rg 52 733 Td (Lesson and separate explained answer key) Tj ET
+0.09 0.20 0.31 rg 41 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 49 679 Td (SOURCE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 112 683 m 152 683 l S
+0.17 0.44 0.47 rg 155 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 163 679 Td (RULE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 226 683 m 266 683 l S
+0.77 0.49 0.17 rg 269 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 277 679 Td (CODE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 340 683 m 380 683 l S
+0.38 0.48 0.60 rg 383 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 391 679 Td (UNDO) Tj ET
+0.35 0.42 0.49 RG 1.5 w 454 683 m 494 683 l S
+0.24 0.48 0.40 rg 497 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 505 679 Td (SOURCE) Tj ET
+BT /F1 8 Tf 0.30 0.39 0.47 rg 52 650 Td (Find the key, apply it consistently and reverse the operations to decode.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 622 Td (Worked example 07 - Alternating forward and backward shifts) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 603 Td (Question: Code BAD using +1, -1, +1, beginning with the first letter.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 593 Td (Answer: CZE) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 578 Td (Explanation: B moves forward to C. A moves backward to Z. D moves forward to E.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 563 Td (Rule: Use +1, then -1, and repeat.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 544 Td (Worked example 08 - Reverse word order) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 525 Td (Question: A two-word phrase BLUE SKY is coded by reversing the order of its words. What is the code?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 515 Td (Answer: SKY BLUE) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 500 Td (Explanation: The letters within each word stay the same. Only the order of the two words changes.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 485 Td (Rule: Reverse the order of the words, not their letters.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 466 Td (Worked example 09 - Reverse the letters in a word) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 447 Td (Question: How is TABLE coded when its letters are written in reverse order?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 437 Td (Answer: ELBAT) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 422 Td (Explanation: Read the original letters from the end to the beginning: E, L, B, A, T.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 407 Td (Rule: Reverse the complete letter order.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 388 Td (Worked example 10 - Reverse, then shift forward one) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 369 Td (Question: A code is made by reversing a word and then moving every letter one place forward. Code) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 359 Td (STAR.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 349 Td (Answer: SBUT) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 334 Td (Explanation: Reverse STAR to RATS. Shift forward: R to S, A to B, T to U and S to T. The result is) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 324 Td (SBUT.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 309 Td (Rule: Reverse first; apply the forward shift second.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 290 Td (Worked example 11 - Alternating shifts by position) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 271 Td (Question: Code CODE using +2, -1, +2, -1, starting at the first letter.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 261 Td (Answer: ENFD) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 246 Td (Explanation: C moves +2 to E; O moves -1 to N; D moves +2 to F; E moves -1 to D.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 231 Td (Rule: Apply +2 and -1 alternately.) Tj ET
+0.82 0.86 0.89 RG 36 42 m 576 42 l S
+BT /F1 8 Tf 0.38 0.45 0.52 rg 48 27 Td (RRB Station Master | Chapter 96 | Page 8 of 15) Tj ET
+Q
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 22 0 R >>
+endobj
+22 0 obj
+<< /Length 4094 >>
+stream
+q
+0.96 0.97 0.98 rg 0 0 612 792 re f
+0.09 0.19 0.30 rg 36 724 540 42 re f
+BT /F2 16 Tf 1 1 1 rg 52 749 Td (Chapter 96 - Coding and Decoding) Tj ET
+BT /F1 8 Tf 0.88 0.92 0.96 rg 52 733 Td (Lesson and separate explained answer key) Tj ET
+0.09 0.20 0.31 rg 41 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 49 679 Td (SOURCE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 112 683 m 152 683 l S
+0.17 0.44 0.47 rg 155 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 163 679 Td (RULE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 226 683 m 266 683 l S
+0.77 0.49 0.17 rg 269 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 277 679 Td (CODE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 340 683 m 380 683 l S
+0.38 0.48 0.60 rg 383 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 391 679 Td (UNDO) Tj ET
+0.35 0.42 0.49 RG 1.5 w 454 683 m 494 683 l S
+0.24 0.48 0.40 rg 497 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 505 679 Td (SOURCE) Tj ET
+BT /F1 8 Tf 0.30 0.39 0.47 rg 52 650 Td (Find the key, apply it consistently and reverse the operations to decode.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 622 Td (Worked example 12 - Swap the first and last letters) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 603 Td (Question: A code swaps the first and last letters but keeps all middle letters in place. Code TRAIN.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 593 Td (Answer: NRAIT) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 578 Td (Explanation: Move the first letter T to the last position and the final letter N to the first. R, A) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 568 Td (and I stay in the middle.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 553 Td (Rule: Exchange only the first and last letters.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 534 Td (Worked example 13 - Add three to each digit) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 515 Td (Question: A number code adds 3 to every digit. Code 246.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 505 Td (Answer: 579) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 490 Td (Explanation: 2 becomes 5, 4 becomes 7 and 6 becomes 9.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 475 Td (Rule: Add 3 separately to each digit.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 456 Td (Worked example 14 - Alphabet-position number code) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 437 Td (Question: Write DOG as alphabet positions separated by hyphens.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 427 Td (Answer: 4-15-7) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 412 Td (Explanation: D is position 4, O is position 15 and G is position 7.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 397 Td (Rule: Write the position of each letter in order.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 378 Td (Worked example 15 - Find a shared word in code language) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 359 Td (Question: 'mi ta ko' means 'good boys play' and 'ta la se' means 'boys like games'. Which code means) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 349 Td ('boys'?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 339 Td (Answer: ta) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 324 Td (Explanation: The word 'boys' appears in both English phrases. The code 'ta' is the only code) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 314 Td (repeated in both coded phrases.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 299 Td (Rule: Match the one repeated word with the one repeated code.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 280 Td (Worked example 16 - Infer a phrase from coded statements) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 261 Td (Question: 'lo pa mi' means 'fresh fruit tastes sweet'; 'pa si nu' means 'fruit is healthy'. What is) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 251 Td (the code for 'fruit'?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 241 Td (Answer: pa) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 226 Td (Explanation: The English word 'fruit' appears in both statements. The code 'pa' also appears in both) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 216 Td (coded groups.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 201 Td (Rule: The shared code represents the shared word.) Tj ET
+0.82 0.86 0.89 RG 36 42 m 576 42 l S
+BT /F1 8 Tf 0.38 0.45 0.52 rg 48 27 Td (RRB Station Master | Chapter 96 | Page 9 of 15) Tj ET
+Q
+endstream
+endobj
+23 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 24 0 R >>
+endobj
+24 0 obj
+<< /Length 4256 >>
+stream
+q
+0.96 0.97 0.98 rg 0 0 612 792 re f
+0.09 0.19 0.30 rg 36 724 540 42 re f
+BT /F2 16 Tf 1 1 1 rg 52 749 Td (Chapter 96 - Coding and Decoding) Tj ET
+BT /F1 8 Tf 0.88 0.92 0.96 rg 52 733 Td (Lesson and separate explained answer key) Tj ET
+0.09 0.20 0.31 rg 41 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 49 679 Td (SOURCE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 112 683 m 152 683 l S
+0.17 0.44 0.47 rg 155 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 163 679 Td (RULE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 226 683 m 266 683 l S
+0.77 0.49 0.17 rg 269 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 277 679 Td (CODE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 340 683 m 380 683 l S
+0.38 0.48 0.60 rg 383 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 391 679 Td (UNDO) Tj ET
+0.35 0.42 0.49 RG 1.5 w 454 683 m 494 683 l S
+0.24 0.48 0.40 rg 497 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 505 679 Td (SOURCE) Tj ET
+BT /F1 8 Tf 0.30 0.39 0.47 rg 52 650 Td (Find the key, apply it consistently and reverse the operations to decode.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 622 Td (Worked example 17 - Arrange letters alphabetically) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 603 Td (Question: A word is coded by putting its letters in alphabetical order. Code TRAIN.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 593 Td (Answer: AINRT) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 578 Td (Explanation: The letters in alphabetical order are A, I, N, R and T.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 563 Td (Rule: Sort the letters from A to Z.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 544 Td (Worked example 18 - Swap adjacent pairs) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 525 Td (Question: A code swaps letters in adjacent pairs: AB becomes BA, CD becomes DC, and so on. Code) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 515 Td (ABCDEFGH.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 505 Td (Answer: BADCFEHG) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 490 Td (Explanation: Swap positions 1 and 2, then 3 and 4, then 5 and 6, then 7 and 8.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 475 Td (Rule: Exchange each neighbouring pair.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 456 Td (Worked example 19 - Shift forward then reverse) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 437 Td (Question: To code a word, first move every letter one place forward, then reverse the result. Code) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 427 Td (GAME.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 417 Td (Answer: FNBH) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 402 Td (Explanation: Move GAME forward to HBNF. Reverse HBNF to FNBH.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 387 Td (Rule: Shift first; reverse the complete result second.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 368 Td (Worked example 20 - Decode a forward-shift code) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 349 Td (Question: A word was coded by moving every letter one place forward. Decode UFTU.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 339 Td (Answer: TEST) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 324 Td (Explanation: To decode, reverse the operation: move each coded letter one place backward. U becomes) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 314 Td (T, F becomes E, T becomes S and U becomes T.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 299 Td (Rule: Undo the encoding rule in reverse.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 280 Td (A final checking method) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 261 Td (Before selecting an answer, ask yourself:) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 246 Td (- Did I identify the correct rule?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 236 Td (- Did I apply it to every letter or digit?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 226 Td (- Did I handle A/Z wrap-around correctly?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 216 Td (- Did I preserve the order of letters when the rule does not rearrange them?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 206 Td (- If two operations were used, did I apply them in the correct order?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 196 Td (- Does the same rule explain the complete example?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 181 Td ([Diagram: Check the code before answering]) Tj ET
+0.82 0.86 0.89 RG 36 42 m 576 42 l S
+BT /F1 8 Tf 0.38 0.45 0.52 rg 48 27 Td (RRB Station Master | Chapter 96 | Page 10 of 15) Tj ET
+Q
+endstream
+endobj
+25 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 26 0 R >>
+endobj
+26 0 obj
+<< /Length 4942 >>
+stream
+q
+0.96 0.97 0.98 rg 0 0 612 792 re f
+0.09 0.19 0.30 rg 36 724 540 42 re f
+BT /F2 16 Tf 1 1 1 rg 52 749 Td (Chapter 96 - Coding and Decoding) Tj ET
+BT /F1 8 Tf 0.88 0.92 0.96 rg 52 733 Td (Lesson and separate explained answer key) Tj ET
+0.09 0.20 0.31 rg 41 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 49 679 Td (SOURCE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 112 683 m 152 683 l S
+0.17 0.44 0.47 rg 155 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 163 679 Td (RULE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 226 683 m 266 683 l S
+0.77 0.49 0.17 rg 269 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 277 679 Td (CODE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 340 683 m 380 683 l S
+0.38 0.48 0.60 rg 383 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 391 679 Td (UNDO) Tj ET
+0.35 0.42 0.49 RG 1.5 w 454 683 m 494 683 l S
+0.24 0.48 0.40 rg 497 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 505 679 Td (SOURCE) Tj ET
+BT /F1 8 Tf 0.30 0.39 0.47 rg 52 650 Td (Find the key, apply it consistently and reverse the operations to decode.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 622 Td (Common mistakes) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 603 Td (- Moving letters in the wrong direction: Check whether the code moves forward or backward.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 593 Td (- Forgetting wrap-around: One place backwards from A is Z; one place forwards from Z is A.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 583 Td (- Mixing position codes and total values: 3-1-20 and 24 are two different representations of CAT.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 573 Td (- Reversing the wrong thing: Reversing the order of words is different from reversing the letters) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 563 Td (inside each word.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 553 Td (- Changing only some letters: Apply the rule to every required position.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 543 Td (- Applying mixed rules in the wrong order: Follow the exact sequence of operations.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 533 Td (- Guessing a code-language mapping: Use repeated words and repeated code parts as evidence.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 523 Td (- Using an unstated rule: Do not add an extra operation that the question has not introduced.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 504 Td (Practice Set A - Letter and number coding) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 485 Td (Solve each question. Write the operation used beside the answer.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 470 Td (1. CAT is coded as DBU by moving each letter one place forward. Code DOG.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 460 Td (2. Move every letter one place backward. Code LAMP.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 450 Td (3. Use reverse-alphabet pairs to code BAD.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 440 Td (4. Write FISH using A=1, B=2, ..., Z=26.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 430 Td (5. Find the sum of the letter positions of BAT.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 420 Td (6. Move every letter of MIND two places forward.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 410 Td (7. Use +1, -1, +1, -1 to code MATH.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 400 Td (8. Reverse the order of the words in GREEN LIGHT.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 390 Td (9. Add 3 to every digit. Code 246.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 380 Td (10. 'zo ki pa' means 'birds can fly' and 'ki mu se' means 'can sing loudly'. What is the code for) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 370 Td ('can'?) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 351 Td (Practice Set B - Mixed codes and decoding) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 332 Td (Solve each question and explain how you found the rule.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 317 Td (1. Use reverse-alphabet pairs to code SUN.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 307 Td (2. Move every letter of TRAIN two places backward.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 297 Td (3. Reverse STAR, then move each letter one place forward.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 287 Td (4. Write COLD as alphabet positions.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 277 Td (5. Find the sum of the letter positions of DOG.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 267 Td (6. 'pi na ko' means 'red tall tree'; 'na su mi' means 'tall green grass'; 'pi re fe' means 'red) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 257 Td (apples grow'. Find the code for 'tall'.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 247 Td (7. Using the three statements in Question 6, find the code for 'tall tree'.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 237 Td (8. Reverse the letters in FLOWER.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 227 Td (9. Write ACE as alphabet positions.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 217 Td (10. Code PATH using +1, +2, +3, +4 in order.) Tj ET
+0.82 0.86 0.89 RG 36 42 m 576 42 l S
+BT /F1 8 Tf 0.38 0.45 0.52 rg 48 27 Td (RRB Station Master | Chapter 96 | Page 11 of 15) Tj ET
+Q
+endstream
+endobj
+27 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 28 0 R >>
+endobj
+28 0 obj
+<< /Length 4203 >>
+stream
+q
+0.96 0.97 0.98 rg 0 0 612 792 re f
+0.09 0.19 0.30 rg 36 724 540 42 re f
+BT /F2 16 Tf 1 1 1 rg 52 749 Td (Chapter 96 - Coding and Decoding) Tj ET
+BT /F1 8 Tf 0.88 0.92 0.96 rg 52 733 Td (Lesson and separate explained answer key) Tj ET
+0.09 0.20 0.31 rg 41 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 49 679 Td (SOURCE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 112 683 m 152 683 l S
+0.17 0.44 0.47 rg 155 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 163 679 Td (RULE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 226 683 m 266 683 l S
+0.77 0.49 0.17 rg 269 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 277 679 Td (CODE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 340 683 m 380 683 l S
+0.38 0.48 0.60 rg 383 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 391 679 Td (UNDO) Tj ET
+0.35 0.42 0.49 RG 1.5 w 454 683 m 494 683 l S
+0.24 0.48 0.40 rg 497 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 505 679 Td (SOURCE) Tj ET
+BT /F1 8 Tf 0.30 0.39 0.47 rg 52 650 Td (Find the key, apply it consistently and reverse the operations to decode.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 622 Td (Chapter-end test - Multiple choice) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 603 Td (Choose one correct option for each question.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 588 Td (1. Move each letter one place forward. Code CAT.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 578 Td (A. DBU B. CBU C. ECV D. DBT) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 563 Td (2. Move every letter of BOOK two places forward.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 553 Td (A. DQQM B. DPPM C. CQQN D. DQQN) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 538 Td (3. Use reverse-alphabet pairs to code DOG.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 528 Td (A. WLT B. WLG C. VMO D. DLT) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 513 Td (4. Write FISH as alphabet positions.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 503 Td (A. 6-8-19-9 B. 6-9-19-8 C. 5-9-18-8 D. 6-10-19-8) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 488 Td (5. Find the sum of the letter positions of BAT.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 478 Td (A. 22 B. 23 C. 24 D. 25) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 463 Td (6. Use reverse-alphabet pairs to code AZ.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 453 Td (A. AZ B. ZA C. BY D. ZX) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 438 Td (7. Reverse the letters of MATH.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 428 Td (A. HTAM B. HTMA C. TAMH D. MHAT) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 413 Td (8. Move every letter of CODE one place backward.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 403 Td (A. BNCD B. BNCF C. CNDE D. BODE) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 388 Td (9. Use +1, -1, +1, -1 to code ABCD.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 378 Td (A. BADC B. BCDE C. ZBDF D. BACD) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 363 Td (10. Swap only the first and last letters of TRAIN.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 353 Td (A. NRAIT B. NRIAT C. TNIAR D. ARITN) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 338 Td (11. 'ka mi zo' means 'cats are playful' and 'mi tu re' means 'are very cute'. What is the code for) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 328 Td ('are'?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 318 Td (A. ka B. mi C. zo D. tu) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 303 Td (12. 'ka mi zo' means 'cats are playful'; 'mi tu re' means 'are very cute'; 'ka fe nu' means 'cats) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 293 Td (look calm'. What is the code for 'playful cats'?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 283 Td (A. mi ka B. zo ka C. tu re D. ka tu) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 268 Td (13. Write TRAIN as alphabet positions.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 258 Td (A. 20-18-1-9-14 B. 20-17-1-9-14 C. 19-18-1-9-14 D. 20-18-2-9-14) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 243 Td (14. Move each letter of XYZ one place forward.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 233 Td (A. YZA B. ABC C. ZAB D. XYZ) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 218 Td (15. Reverse CODE, then move every letter one place forward.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 208 Td (A. FEPQ B. FEPD C. EDPC D. DPEF) Tj ET
+0.82 0.86 0.89 RG 36 42 m 576 42 l S
+BT /F1 8 Tf 0.38 0.45 0.52 rg 48 27 Td (RRB Station Master | Chapter 96 | Page 12 of 15) Tj ET
+Q
+endstream
+endobj
+29 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 30 0 R >>
+endobj
+30 0 obj
+<< /Length 3809 >>
+stream
+q
+0.96 0.97 0.98 rg 0 0 612 792 re f
+0.09 0.19 0.30 rg 36 724 540 42 re f
+BT /F2 16 Tf 1 1 1 rg 52 749 Td (Chapter 96 - Coding and Decoding) Tj ET
+BT /F1 8 Tf 0.88 0.92 0.96 rg 52 733 Td (Lesson and separate explained answer key) Tj ET
+0.09 0.20 0.31 rg 41 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 49 679 Td (SOURCE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 112 683 m 152 683 l S
+0.17 0.44 0.47 rg 155 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 163 679 Td (RULE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 226 683 m 266 683 l S
+0.77 0.49 0.17 rg 269 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 277 679 Td (CODE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 340 683 m 380 683 l S
+0.38 0.48 0.60 rg 383 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 391 679 Td (UNDO) Tj ET
+0.35 0.42 0.49 RG 1.5 w 454 683 m 494 683 l S
+0.24 0.48 0.40 rg 497 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 505 679 Td (SOURCE) Tj ET
+BT /F1 8 Tf 0.30 0.39 0.47 rg 52 650 Td (Find the key, apply it consistently and reverse the operations to decode.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 622 Td (Quick revision) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 603 Td (| Code type | What changes? | Example |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 593 Td (| --- | --- | --- |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 583 Td (| Forward shift | Each letter moves towards Z | CAT DBU \(+1\) |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 573 Td (| Backward shift | Each letter moves towards A | CODE BNCD \(-1\) |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 563 Td (| Reverse alphabet | Opposite alphabet partners replace letters | BAD YZW |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 553 Td (| Letter positions | Letters become their A=1 to Z=26 positions | DOG 4-15-7 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 543 Td (| Sum of positions | All positions are added | CAT 24 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 533 Td (| Digit operation | Each digit is changed by a stated rule | 246 579 \(+3\) |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 523 Td (| Reversal | Letter order is reversed | TABLE ELBAT |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 513 Td (| Word order | Words exchange places | BLUE SKY SKY BLUE |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 503 Td (| Alternating code | Different shifts take turns | +1, -1, +1, -1 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 493 Td (| Code language | Repeated words match repeated codes | boys ta |) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 474 Td (Further study) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 455 Td (- Separate answer key with explained answers) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 445 Td (- Illustrated 15-page PDF) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 435 Td (- Original diagrams index) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 420 Td (Study advice: First write the rule in ordinary words. Then change one letter at a time. For) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 410 Td (decoding, undo the exact same operations in reverse order.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 390 Td (---) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 371 Td (Separate Answer Key) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 348 Td (Chapter 96 - Coding and Decoding: Separate Answer Key) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 329 Td (Course: RRB Station Master - Complete Study Course) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 319 Td (Subject: Mental Reasoning) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 309 Td (Chapter: 96) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 299 Td (Lesson: 003 of 005) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 284 Td (Use this file after attempting both practice sets and the chapter-end test. Each explanation) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 274 Td (identifies the coding or decoding rule.) Tj ET
+0.82 0.86 0.89 RG 36 42 m 576 42 l S
+BT /F1 8 Tf 0.38 0.45 0.52 rg 48 27 Td (RRB Station Master | Chapter 96 | Page 13 of 15) Tj ET
+Q
+endstream
+endobj
+31 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 32 0 R >>
+endobj
+32 0 obj
+<< /Length 5893 >>
+stream
+q
+0.96 0.97 0.98 rg 0 0 612 792 re f
+0.09 0.19 0.30 rg 36 724 540 42 re f
+BT /F2 16 Tf 1 1 1 rg 52 749 Td (Chapter 96 - Coding and Decoding) Tj ET
+BT /F1 8 Tf 0.88 0.92 0.96 rg 52 733 Td (Lesson and separate explained answer key) Tj ET
+0.09 0.20 0.31 rg 41 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 49 679 Td (SOURCE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 112 683 m 152 683 l S
+0.17 0.44 0.47 rg 155 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 163 679 Td (RULE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 226 683 m 266 683 l S
+0.77 0.49 0.17 rg 269 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 277 679 Td (CODE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 340 683 m 380 683 l S
+0.38 0.48 0.60 rg 383 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 391 679 Td (UNDO) Tj ET
+0.35 0.42 0.49 RG 1.5 w 454 683 m 494 683 l S
+0.24 0.48 0.40 rg 497 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 505 679 Td (SOURCE) Tj ET
+BT /F1 8 Tf 0.30 0.39 0.47 rg 52 650 Td (Find the key, apply it consistently and reverse the operations to decode.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 622 Td (Practice Set A - Answers and explanations) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 603 Td (| No. | Correct answer | Explanation |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 593 Td (| ---: | --- | --- |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 583 Td (| 1 | EPH | D to E, O to P and G to H. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 573 Td (| 2 | KZLO | L to K, A to Z, M to L and P to O. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 563 Td (| 3 | YZW | B pairs with Y, A with Z and D with W. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 553 Td (| 4 | 6-9-19-8 | F=6, I=9, S=19 and H=8. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 543 Td (| 5 | 23 | B=2, A=1 and T=20; 2+1+20=23. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 533 Td (| 6 | OKPF | M to O, I to K, N to P and D to F. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 523 Td (| 7 | NZUG | M+1=N; A-1=Z; T+1=U; H-1=G. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 513 Td (| 8 | LIGHT GREEN | The two words exchange places; their letters do not change. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 503 Td (| 9 | 579 | 2+3=5, 4+3=7 and 6+3=9. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 493 Td (| 10 | ki | The common word is 'can', and the common code is 'ki'. |) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 474 Td (Practice Set B - Answers and explanations) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 455 Td (| No. | Correct answer | Explanation |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 445 Td (| ---: | --- | --- |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 435 Td (| 1 | HFM | S pairs with H, U with F and N with M. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 425 Td (| 2 | RPYGL | T to R, R to P, A to Y, I to G and N to L. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 415 Td (| 3 | SBUT | STAR reversed is RATS. One place forward gives SBUT. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 405 Td (| 4 | 3-15-12-4 | C=3, O=15, L=12 and D=4. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 395 Td (| 5 | 26 | D=4, O=15 and G=7; 4+15+7=26. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 385 Td (| 6 | na | The shared word in the first two phrases is tall. The shared code is na. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 375 Td (| 7 | na ko | Tall is na. The repeated word red matches pi, so the remaining code ko in the first) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 365 Td (statement is tree. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 355 Td (| 8 | REWOLF | Read the letters from the final R back to the initial F. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 345 Td (| 9 | 1-3-5 | A=1, C=3 and E=5. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 335 Td (| 10 | QCWL | P+1=Q, A+2=C, T+3=W and H+4=L. |) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 316 Td (Chapter-end test - Correct options and explanations) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 297 Td (| No. | Correct option | Correct answer | Explanation |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 287 Td (| ---: | :---: | --- | --- |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 277 Td (| 1 | A | DBU | C becomes D, A becomes B and T becomes U. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 267 Td (| 2 | A | DQQM | B to D, O to Q, O to Q and K to M. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 257 Td (| 3 | A | WLT | D pairs with W, O with L and G with T. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 247 Td (| 4 | B | 6-9-19-8 | F=6, I=9, S=19 and H=8. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 237 Td (| 5 | B | 23 | B=2, A=1 and T=20; the sum is 23. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 227 Td (| 6 | B | ZA | A becomes Z and Z becomes A. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 217 Td (| 7 | A | HTAM | Read MATH backwards: H, T, A, M. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 207 Td (| 8 | A | BNCD | C to B, O to N, D to C and E to D. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 197 Td (| 9 | A | BADC | A+1=B, B-1=A, C+1=D and D-1=C. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 187 Td (| 10 | A | NRAIT | N moves to the start and T to the end; RAI remains in place. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 177 Td (| 11 | B | mi | The repeated English word is are; the repeated code is mi. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 167 Td (| 12 | B | zo ka | Ka is cats because it is shared by statements one and three. Mi is are because it) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 157 Td (is shared by statements one and two. The remaining code zo in the first statement is playful. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 147 Td (| 13 | A | 20-18-1-9-14 | T=20, R=18, A=1, I=9 and N=14. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 137 Td (| 14 | B | ABC | X becomes Y, Y becomes Z and Z wraps around to A. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 127 Td (| 15 | B | FEPD | CODE reversed is EDOC; shifting forward gives FEPD. |) Tj ET
+0.82 0.86 0.89 RG 36 42 m 576 42 l S
+BT /F1 8 Tf 0.38 0.45 0.52 rg 48 27 Td (RRB Station Master | Chapter 96 | Page 14 of 15) Tj ET
+Q
+endstream
+endobj
+33 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 34 0 R >>
+endobj
+34 0 obj
+<< /Length 4078 >>
+stream
+q
+0.96 0.97 0.98 rg 0 0 612 792 re f
+0.09 0.19 0.30 rg 36 724 540 42 re f
+BT /F2 16 Tf 1 1 1 rg 52 749 Td (Chapter 96 - Coding and Decoding) Tj ET
+BT /F1 8 Tf 0.88 0.92 0.96 rg 52 733 Td (Lesson and separate explained answer key) Tj ET
+0.09 0.20 0.31 rg 41 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 49 679 Td (SOURCE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 112 683 m 152 683 l S
+0.17 0.44 0.47 rg 155 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 163 679 Td (RULE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 226 683 m 266 683 l S
+0.77 0.49 0.17 rg 269 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 277 679 Td (CODE) Tj ET
+0.35 0.42 0.49 RG 1.5 w 340 683 m 380 683 l S
+0.38 0.48 0.60 rg 383 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 391 679 Td (UNDO) Tj ET
+0.35 0.42 0.49 RG 1.5 w 454 683 m 494 683 l S
+0.24 0.48 0.40 rg 497 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 505 679 Td (SOURCE) Tj ET
+BT /F1 8 Tf 0.30 0.39 0.47 rg 52 650 Td (Find the key, apply it consistently and reverse the operations to decode.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 622 Td (Worked-example answer check) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 603 Td (| Example | Coding or decoding rule | Correct answer |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 593 Td (| ---: | --- | --- |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 583 Td (| 1 | Forward shift by one | EPH |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 573 Td (| 2 | Backward shift with alphabet wrap | LZSG |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 563 Td (| 3 | Reverse-alphabet code | YZW |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 553 Td (| 4 | Letter positions | 6-9-19-8 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 543 Td (| 5 | Sum of letter positions | 24 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 533 Td (| 6 | Forward shift by two | OKPF |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 523 Td (| 7 | Alternating forward and backward shifts | CZE |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 513 Td (| 8 | Reverse word order | SKY BLUE |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 503 Td (| 9 | Reverse the letters in a word | ELBAT |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 493 Td (| 10 | Reverse, then shift forward one | SBUT |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 483 Td (| 11 | Alternating shifts by position | ENFD |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 473 Td (| 12 | Swap the first and last letters | NRAIT |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 463 Td (| 13 | Add three to each digit | 579 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 453 Td (| 14 | Alphabet-position number code | 4-15-7 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 443 Td (| 15 | Find a shared word in code language | ta |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 433 Td (| 16 | Infer a phrase from coded statements | pa |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 423 Td (| 17 | Arrange letters alphabetically | AINRT |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 413 Td (| 18 | Swap adjacent pairs | BADCFEHG |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 403 Td (| 19 | Shift forward then reverse | FNBH |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 393 Td (| 20 | Decode a forward-shift code | TEST |) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 374 Td (Self-check guide) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 355 Td (There are 35 questions across Practice Set A, Practice Set B and the chapter-end test.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 340 Td (- 30-35 correct: Strong understanding. Review any question where the rule was not clear.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 330 Td (- 24-29 correct: Good progress. Practise the code types that caused mistakes.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 320 Td (- 18-23 correct: Review letter positions, alphabet wrap-around and rearrangement rules.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 310 Td (- Below 18: Read the worked examples again, then retry both practice sets.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 295 Td (This score is only a learning guide. It is not an official examination cut-off.) Tj ET
+0.82 0.86 0.89 RG 36 42 m 576 42 l S
+BT /F1 8 Tf 0.38 0.45 0.52 rg 48 27 Td (RRB Station Master | Chapter 96 | Page 15 of 15) Tj ET
+Q
+endstream
+endobj
+xref
+0 35
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000212 00000 n 
+0000000282 00000 n 
+0000000357 00000 n 
+0000000493 00000 n 
+0000005337 00000 n 
+0000005473 00000 n 
+0000009618 00000 n 
+0000009755 00000 n 
+0000013043 00000 n 
+0000013181 00000 n 
+0000016813 00000 n 
+0000016951 00000 n 
+0000020918 00000 n 
+0000021056 00000 n 
+0000025140 00000 n 
+0000025278 00000 n 
+0000029038 00000 n 
+0000029176 00000 n 
+0000033074 00000 n 
+0000033212 00000 n 
+0000037358 00000 n 
+0000037496 00000 n 
+0000041804 00000 n 
+0000041942 00000 n 
+0000046936 00000 n 
+0000047074 00000 n 
+0000051329 00000 n 
+0000051467 00000 n 
+0000055328 00000 n 
+0000055466 00000 n 
+0000061411 00000 n 
+0000061549 00000 n 
+trailer
+<< /Size 35 /Root 1 0 R >>
+startxref
+65679
+%%EOF
