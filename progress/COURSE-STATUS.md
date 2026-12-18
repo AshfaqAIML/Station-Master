@@ -74,7 +74,7 @@
 ## Immediate next task
 Chapter 110 – Speed, Accuracy and Performance Review is drafted with 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and 12 original SVG diagrams. Its expected paired PDF remains absent from the remote main branch and needs a separate publication check. Page-by-page visual review of Chapters 99–110 and earlier PDF groups remains pending.
 
-The next Book 9 content task is **Advanced Mathematics – Mensuration, Set 001** (Subject 06, Lesson 008). Seven Advanced Mathematics sets are published through Trigonometry, each with 25 original MCQs and a separate explained answer key. Book 9 now has fifteen sets and 375 original questions; Mathematics and Numerical Ability remains complete at eight sets and 200 questions.
+The next Book 9 content task is **Advanced Mathematics – Mensuration, Set 001** (Subject 06, Lesson 008). Seven Advanced Mathematics sets are published through Trigonometry, each with 25 original MCQs and a separate explained answer key. Book 9 now has sixteen sets and 400 original questions; Mathematics and Numerical Ability remains complete at eight sets and 200 questions.
 
 
 ## Book 9 – Question Bank progress
@@ -101,10 +101,10 @@ The next Book 9 content task is **Advanced Mathematics – Mensuration, Set 001*
 - [x] Arithmetic Progression – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; AP identification, common differences, missing terms, arithmetic means, nth terms, term positions, sums and practical applications checked. Answer mappings, calculations, readable notation and source links verified.
 - [x] Basic Geometry – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; geometric basics, angle classification and relationships, parallel/perpendicular lines, polygon angle sums, regular polygons and quadrilaterals checked. Option mappings, calculations, notation and source links verified.
 - [x] Triangles and Circles – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; triangle classifications, angle rules, triangle inequality, special lines, Pythagoras, congruence, circle parts, chords, tangents, circumference and area checked.
-- [x] Trigonometry – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; six ratios, standard-angle values, reciprocal and complementary relationships, identities, and height-and-distance calculations checked.
+- [x] Trigonometry – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; six ratios, standard-angle values, reciprocal and complementary relationships, identities, and height-and-distance calculations checked.\n- [x] Mensuration – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; units, perimeter, area, circles, solids, surface area, volume, practical applications, answer mappings and calculations checked.
 - [x] Book 9 publication total: fifteen sets and 375 original questions (eight Mathematics and Numerical Ability sets plus seven Advanced Mathematics sets).
 
-**Next Book 9 task:** Advanced Mathematics – Mensuration, Set 001 (Subject 06, Lesson 008).
+**Next Book 9 task:** Advanced Mathematics – Probability, Set 001 (Subject 06, Lesson 009).
 
 ## Completion labels
 - **Planned:** The page exists as a lesson outline; full teaching content is not written.
