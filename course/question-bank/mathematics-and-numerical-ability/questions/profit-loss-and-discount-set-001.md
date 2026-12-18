@@ -54,8 +54,8 @@ D. ₹120
 
 An article is bought for ₹700 and sold for ₹840. Find the profit percentage.
 
-A. 20%  
-B. 15%  
+A. 15%  
+B. 20%  
 C. 18%  
 D. 25%
 
@@ -86,8 +86,8 @@ D. Discount amount
 An item costs ₹2,500. If it is sold at a profit of 16%, find its selling price.
 
 A. ₹2,800  
-B. ₹2,880  
-C. ₹2,900  
+B. ₹2,900  
+C. ₹2,880  
 D. ₹2,960
 
 ### MNA-PLD-L2-002
