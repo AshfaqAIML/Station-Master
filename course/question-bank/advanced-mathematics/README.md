@@ -2,7 +2,7 @@
 
 **Book:** 9 – Complete Topic-Wise Question Bank  
 **Source subject:** [Subject 06 – Advanced Mathematics and Applications](../../subjects/06-advanced-mathematics/README.md)  
-**Status:** In progress · Nine topic sets published (225 original questions)
+**Status:** In progress · Ten topic sets published (250 original questions)
 
 ## Purpose
 
@@ -21,7 +21,7 @@ This collection provides original topic-wise practice for the algebraic, geometr
 | 007 | Trigonometry | Subject 06, Lesson 007 – Chapter 48 | Set 001 published; 25 original questions and separate explained key |
 | 008 | Mensuration | Subject 06, Lesson 008 – Chapter 49 | Set 001 published; 25 original questions and separate explained key |
 | 009 | Probability | Subject 06, Lesson 009 – Chapter 50 | Set 001 published; 25 original questions and separate explained key |
-| 010 | Statistics | Subject 06, Lesson 010 | Planned |
+| 010 | Statistics | Subject 06, Lesson 010 – Chapter 51 | Set 001 published; 25 original questions and separate explained key |
 
 ## Introduction to Algebra – Set 001
 
@@ -86,6 +86,13 @@ The set covers measurement units, perimeter, area, circles, surface area, volume
 
 The set covers random experiments, outcomes, sample spaces, events, simple probability, complements, coins, dice, overlapping and mutually exclusive events, independent and dependent selections, replacement, and theoretical versus experimental probability. It follows Chapter 50 and stays within Lesson 009.
 
+## Statistics – Set 001
+
+- [Open learner question set – 25 MCQs](./questions/statistics-set-001.md)
+- [Open separate explained answer key](./answer-keys/statistics-set-001-answer-key.md)
+
+The set covers data types, populations and samples, frequency tables, mean, median, mode, range, grouped frequency tables, percentages, percentage change and interpretation of tables and graphs. It follows Chapter 51 and stays within Lesson 010.
+
 ## Quality policy
 
 Attempt the learner set before opening the answer key. Every set must contain five questions at each difficulty level, unique IDs, four options per question, exactly one correct answer, detailed matching explanations, checked calculations and reciprocal links. Generated questions are original practice, not verified previous-year questions.
@@ -94,4 +101,4 @@ Attempt the learner set before opening the answer key. Every set must contain fi
 
 See the [Book 9 course outline](../course_outline_document.md) for the complete source hierarchy, collection design, question-ID conventions and publication QA.
 
-**Next task:** Statistics – Set 001 (Subject 06, Lesson 010).
+**Next task:** Begin the Basic Science collection with Units and Measurements – Set 001 (Subject 07, Lesson 001).
