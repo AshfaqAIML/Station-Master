@@ -33,7 +33,7 @@ This is an original learning resource, not an official RRB answer key. Attempt t
 | AM-STAT-L4-004 | B | 25% |
 | AM-STAT-L4-005 | C | 100 passengers |
 | AM-STAT-L5-001 | B | 17.1 |
-| AM-STAT-L5-002 | C | 18 |
+| AM-STAT-L5-002 | A | 16 |
 | AM-STAT-L5-003 | B | 15 |
 | AM-STAT-L5-004 | D | 240 passengers |
 | AM-STAT-L5-005 | C | 62.5% |
@@ -256,7 +256,7 @@ Correct mean = 171 ÷ 10 = 17.1.
 
 **Answer: 17.1.**
 
-### AM-STAT-L5-002 – Option C: 18
+### AM-STAT-L5-002 – Option A: 16
 
 Find the class marks and multiply each by its frequency.
 
@@ -270,7 +270,7 @@ Find the class marks and multiply each by its frequency.
 
 Approximate mean = 160 ÷ 10 = 16.
 
-**Correction check:** The correct option is A, not C. The approximate mean is 16.
+**Answer: 16.**
 
 ### AM-STAT-L5-003 – Option B: 15
 
@@ -326,7 +326,7 @@ Percentage increase = (75 ÷ 120) × 100 = 62.5%.
 - Percentage increase from 240 to 300 = 25%.
 - Pie chart count = 72 ÷ 360 × 500 = 100.
 - Corrected mean after replacing 32 with 23 = 17.1.
-- Level 5 grouped mean = 160 ÷ 10 = 16.
+- Level 5 grouped mean = 160 ÷ 10 = 16 (Option A).
 - New mean after increasing one of six values by 6 = 15.
 - Second-day service passengers = 24% of 1,000 = 240.
 - Increase from 120 to 195 = 75; percentage increase = 62.5%.
