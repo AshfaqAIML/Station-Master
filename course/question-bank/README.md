@@ -11,7 +11,7 @@ This is the central entry point for Book 9 – Complete Topic-Wise Question Bank
 | Collection | Status |
 |---|---|
 | [Mathematics and Numerical Ability](./mathematics-and-numerical-ability/README.md) | Complete – eight topic sets verified (200 questions total) |
-| [Advanced Mathematics](./advanced-mathematics/README.md) | In progress – Introduction to Algebra Set 001 published (25 questions) |
+| [Advanced Mathematics](./advanced-mathematics/README.md) | In progress – two sets published (50 questions) |
 | Basic Science | Planned |
 | Data Analysis and Interpretation | Planned |
 | Logical Reasoning | Planned |
@@ -42,4 +42,4 @@ Do not publish a set as verified without checking question wording, options, uni
 
 The question bank is supplementary preparation material. It does not guarantee the distribution or content of a future RRB paper. Use the latest official RRB notification and corrigenda for syllabus and recruitment rules.
 
-The Mathematics and Numerical Ability collection is complete with eight verified sets (200 questions). Advanced Mathematics has begun: Introduction to Algebra – Set 001 is published with 25 original questions and a separate explained answer key. The combined Book 9 total is now 225 questions across nine sets. The next task is Algebraic Operations – Set 001 (Subject 06, Lesson 002).
+The Mathematics and Numerical Ability collection is complete with eight verified sets (200 questions). Advanced Mathematics now has two published sets: Introduction to Algebra and Algebraic Operations (50 original questions, each with a separate explained answer key). The combined Book 9 total is now 250 questions across ten sets. The next task is Linear Equations – Set 001 (Subject 06, Lesson 003, Chapter 44).
