@@ -93,9 +93,7 @@ For the CBAT T-score formula, use the standard deviation belonging to the partic
 
 RDSO gives the following formula:
 
-[
-T = 50 + 10left(rac{x-	ext{Mean}}{SD}ight)
-]
+`T = 50 + 10 * ((x - Mean) / SD)`
 
 Where:
 
@@ -145,11 +143,7 @@ RDSO gives this example:
 
 50 + 20 = 70
 
-<text> </text>
-
-[
-T=50+10left(rac{20-14}{3}ight)=70
-]
+`T = 50 + 10 * ((20 - 14) / 3) = 70`
 
 The T-score is **70**. This is also the worked calculation shown in the RDSO FAQ.
 
@@ -198,15 +192,11 @@ RDSO states that a candidate must secure a T-score of **at least 42 in each test
 
 Rearrange the formula:
 
-[
-rac{x-	ext{Mean}}{SD}=rac{T-50}{10}
-]
+`(x - Mean) / SD = (T - 50) / 10`
 
 For T = 42:
 
-[
-rac{x-	ext{Mean}}{SD}=rac{42-50}{10}=-0.8
-]
+`(x - Mean) / SD = (42 - 50) / 10 = -0.8`
 
 This means T = 42 is 0.8 standard deviations below the test mean.
 
@@ -279,9 +269,7 @@ RDSO provides an illustrative calculation for a five-test aptitude battery. In t
 
 The composite score out of 30 is:
 
-[
-	ext{Composite score}=rac{300}{400}	imes30=22.5
-]
+`(300 / 400) * 30 = 22.5`
 
 So the example gives **22.5 out of 30**.
 
