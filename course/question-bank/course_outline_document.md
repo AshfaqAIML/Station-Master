@@ -5,7 +5,7 @@
 **Stage:** Stage 4 – Practice and Question Banks  
 **Book:** Book 9 – Complete Topic-Wise Question Bank  
 **Prepared:** 18 December 2026  
-**Status:** Master planning reference; Mathematics and Numerical Ability is complete with eight verified sets (200 questions), and Advanced Mathematics has six published sets (Introduction to Algebra, Algebraic Operations, Linear Equations, Arithmetic Progression, Basic Geometry and Triangles and Circles; 150 questions). Book 9 total: 350 original questions across fourteen sets.
+**Status:** Master planning reference; Mathematics and Numerical Ability is complete with eight verified sets (200 questions), and Advanced Mathematics has seven published sets (Introduction to Algebra, Algebraic Operations, Linear Equations, Arithmetic Progression, Basic Geometry, Triangles and Circles and Trigonometry; 175 questions). Book 9 total: 375 original questions across fifteen sets.
 
 ---
 
@@ -174,7 +174,7 @@ The following Set 001 learner files and separate answer keys are published:
 
 Each set contains 25 original questions across five difficulty levels. The twelve published sets contain 300 questions in total. These are original practice questions, not actual previous-year questions.
 
-**Next Book 9 task:** Advanced Mathematics – Trigonometry, Set 001 (Subject 06, Lesson 007). Read the source lesson and separate answer key before drafting.
+**Next Book 9 task:** Advanced Mathematics – Mensuration, Set 001 (Subject 06, Lesson 008). Read the source lesson and separate answer key before drafting.
 
 ## Repository layout
 
@@ -238,4 +238,4 @@ All mathematical expressions in learner-facing question sets and answer keys mus
 
 **Initial planning decision:** Begin the new Question Bank stage with the Mathematics and Numerical Ability collection, Number System Set 001. Keep each learner question set and its detailed answer key separate.
 
-**Current continuation point:** Triangles and Circles – Set 001 is published and verified. Mathematics and Numerical Ability is complete (8 sets, 200 questions); Advanced Mathematics has six published sets (150 questions). Total Book 9 publication: 14 sets, 350 original questions. Continue with Trigonometry – Set 001 (Subject 06, Lesson 007).
+**Current continuation point:** Trigonometry – Set 001 is published and verified. Mathematics and Numerical Ability is complete (8 sets, 200 questions); Advanced Mathematics has seven published sets (175 questions). Total Book 9 publication: 15 sets, 375 original questions. Continue with Mensuration – Set 001 (Subject 06, Lesson 008).
