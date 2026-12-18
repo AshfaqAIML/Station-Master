@@ -171,8 +171,12 @@ The following Set 001 learner files and separate answer keys are published:
 | Introduction to Algebra | [Set 001](./advanced-mathematics/questions/introduction-to-algebra-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/introduction-to-algebra-set-001-answer-key.md) | Verified |
 | Algebraic Operations | [Set 001](./advanced-mathematics/questions/algebraic-operations-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/algebraic-operations-set-001-answer-key.md) | Verified |
 | Linear Equations | [Set 001](./advanced-mathematics/questions/linear-equations-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/linear-equations-set-001-answer-key.md) | Verified |
+| Arithmetic Progression | [Set 001](./advanced-mathematics/questions/arithmetic-progression-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/arithmetic-progression-set-001-answer-key.md) | Verified |
+| Basic Geometry | [Set 001](./advanced-mathematics/questions/basic-geometry-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/basic-geometry-set-001-answer-key.md) | Verified |
+| Triangles and Circles | [Set 001](./advanced-mathematics/questions/triangles-and-circles-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/triangles-and-circles-set-001-answer-key.md) | Verified |
+| Trigonometry | [Set 001](./advanced-mathematics/questions/trigonometry-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/trigonometry-set-001-answer-key.md) | Verified |
 
-Each set contains 25 original questions across five difficulty levels. The twelve published sets contain 300 questions in total. These are original practice questions, not actual previous-year questions.
+Each set contains 25 original questions across five difficulty levels. The fifteen published sets contain 375 questions in total. These are original practice questions, not actual previous-year questions.
 
 **Next Book 9 task:** Advanced Mathematics – Mensuration, Set 001 (Subject 06, Lesson 008). Read the source lesson and separate answer key before drafting.
 
@@ -234,6 +238,8 @@ All mathematical expressions in learner-facing question sets and answer keys mus
 - `course/subjects/05-mathematics-arithmetic/QUALITY-AUDIT.md` – Initial mathematical answer-key review and syllabus crosswalk.
 - `course/subjects/06-advanced-mathematics/lessons/004-arithmetic-progression.md` and `answer-keys/004-arithmetic-progression-answer-key.md` – authoritative Chapter 45 teaching scope and worked answers used for Arithmetic Progression Set 001.
 - `course/subjects/06-advanced-mathematics/lessons/005-basic-geometry.md` and `answer-keys/005-basic-geometry-answer-key.md` – authoritative Chapter 46 teaching scope and worked answers used for Basic Geometry Set 001.
+- `course/subjects/06-advanced-mathematics/lessons/006-triangles-and-circles.md` and `answer-keys/006-triangles-and-circles-answer-key.md` – authoritative Chapter 47 teaching scope and worked answers used for Triangles and Circles Set 001.
+- `course/subjects/06-advanced-mathematics/lessons/007-trigonometry.md` and `answer-keys/007-trigonometry-answer-key.md` – authoritative Chapter 48 teaching scope and worked answers used for Trigonometry Set 001.
 - PIB announcement dated 27 October 2026 and the official RRB CEN link published in it.
 
 **Initial planning decision:** Begin the new Question Bank stage with the Mathematics and Numerical Ability collection, Number System Set 001. Keep each learner question set and its detailed answer key separate.
