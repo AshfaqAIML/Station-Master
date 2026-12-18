@@ -32,7 +32,7 @@ This is a learning resource, not an official RRB answer key. Attempt the learner
 | MNA-TSD-L4-004 | A | 2 hours |
 | MNA-TSD-L4-005 | C | 4 hours |
 | MNA-TSD-L5-001 | B | 300 m |
-| MNA-TSD-L5-002 | C | 45 km/h |
+| MNA-TSD-L5-002 | C | 43.64 km/h (approximately) |
 | MNA-TSD-L5-003 | C | 80 seconds |
 | MNA-TSD-L5-004 | B | 15 km/h |
 | MNA-TSD-L5-005 | C | 40 seconds |
