@@ -350,7 +350,7 @@ Each topic set should use five difficulty levels: Very Easy, Easy, Moderate, Dif
 | Ratio and Proportion – Set 001 | [Questions](course/question-bank/mathematics-and-numerical-ability/questions/ratio-and-proportion-set-001.md) | [Explained answers](course/question-bank/mathematics-and-numerical-ability/answer-keys/ratio-and-proportion-set-001-answer-key.md) |
 | Average – Set 001 | [Questions](course/question-bank/mathematics-and-numerical-ability/questions/average-set-001.md) | [Explained answers](course/question-bank/mathematics-and-numerical-ability/answer-keys/average-set-001-answer-key.md) |
 
-These ten sets contain **250 original practice questions**. They are not actual previous-year questions. The Mathematics and Numerical Ability question-bank collection is complete; the Advanced Mathematics collection has published **Introduction to Algebra – Set 001** and **Algebraic Operations – Set 001**; the next task is **Linear Equations – Set 001**. Confirm the latest task in [Course Status](progress/COURSE-STATUS.md) and the collection README before continuing.
+These eleven sets contain **275 original practice questions**. They are not actual previous-year questions. The Mathematics and Numerical Ability question-bank collection is complete; the Advanced Mathematics collection has published **Introduction to Algebra – Set 001**, **Algebraic Operations – Set 001** and **Linear Equations – Set 001**; the next task is **Arithmetic Progression – Set 001**. Confirm the latest task in [Course Status](progress/COURSE-STATUS.md) and the collection README before continuing.
 
 ### Book 10 – Tests and Mock Examinations
 
@@ -413,12 +413,12 @@ This section is a high-level snapshot, not a replacement for the live [Course St
 - The subject folders contain separate answer-key files and locally stored diagrams.
 - 109 individual lesson PDFs and 10 combined reader PDFs are present in the checked repository inventory.
 - Subject lesson pages are at different stages of drafting, checking and visual review. Consult each subject README for its own status.
-- Book 9 has ten published and checked topic sets (250 original questions): eight in the completed Mathematics and Numerical Ability collection and two in Advanced Mathematics.
+- Book 9 has eleven published and checked topic sets (275 original questions): eight in the completed Mathematics and Numerical Ability collection and three in Advanced Mathematics.
 
 ### Explicitly recorded next work
 
-- **Next Book 9 task:** Advanced Mathematics – Linear Equations, Set 001 (Subject 06, Lesson 003 – Chapter 44).
-- The Mathematics and Numerical Ability question-bank collection is complete; Advanced Mathematics is in progress with Introduction to Algebra and Algebraic Operations Set 001 published.
+- **Next Book 9 task:** Advanced Mathematics – Arithmetic Progression, Set 001 (Subject 06, Lesson 004).
+- The Mathematics and Numerical Ability question-bank collection is complete; Advanced Mathematics is in progress with Introduction to Algebra, Algebraic Operations and Linear Equations Set 001 published.
 - The remaining Advanced Mathematics topics and the five other Book 9 collections still need to be completed.
 
 ### Recorded quality and publication checks
