@@ -7,6 +7,7 @@
 **Next chapter:** [Chapter 88 – Supporting Ideas](003-supporting-ideas.md)  
 **Separate answer key:** [Chapter 87 – Main Idea](../answer-keys/002-main-idea-answer-key.md)  
 **Illustrated PDF:** [Read or print this chapter](002-main-idea.pdf)
+**Status:** Lesson, separate answer key, twelve original diagrams and 15-page illustrated PDF published on main; page-by-page visual review remains pending.
 
 ## What you will learn
 
