@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Separate Aptitude Stage  
 **Lesson pages:** 12  
-**Current content status:** 11 drafted; 1 planned.
+**Current content status:** 11 drafted; 1 planned (Chapter 110 remains planned).
 
 ## About this subject
 
@@ -34,7 +34,7 @@ This subject introduces the purpose of the aptitude stage and develops supportin
 | 008 | [Concentration Practice](lessons/008-concentration-practice.md) | Drafted |
 | 009 | [Memory Practice](lessons/009-memory-practice.md) | Drafted |
 | 010 | [Following Instructions](lessons/010-following-instructions.md) | Drafted |
-| 011 | [Decision-Making and Spatial Awareness](lessons/011-decision-making-and-spatial-awareness.md) | Drafted |
+| 011 | [Decision-Making and Spatial Awareness](lessons/011-decision-making-and-spatial-awareness.md) · [Answer key](answer-keys/011-decision-making-and-spatial-awareness-answer-key.md) · [15-page PDF](lessons/011-decision-making-and-spatial-awareness.pdf) | Drafted |
 | 012 | [Speed, Accuracy and Performance Review](lessons/012-speed-accuracy-and-performance-review.md) | Planned |
 
 ## Published chapter packages
