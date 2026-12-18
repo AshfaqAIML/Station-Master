@@ -174,9 +174,10 @@ The following Set 001 learner files and separate answer keys are published:
 | Arithmetic Progression | [Set 001](./advanced-mathematics/questions/arithmetic-progression-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/arithmetic-progression-set-001-answer-key.md) | Verified |
 | Basic Geometry | [Set 001](./advanced-mathematics/questions/basic-geometry-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/basic-geometry-set-001-answer-key.md) | Verified |
 | Triangles and Circles | [Set 001](./advanced-mathematics/questions/triangles-and-circles-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/triangles-and-circles-set-001-answer-key.md) | Verified |
-| Trigonometry | [Set 001](./advanced-mathematics/questions/trigonometry-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/trigonometry-set-001-answer-key.md) | Verified |\n| Mensuration | [Set 001](./advanced-mathematics/questions/mensuration-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/mensuration-set-001-answer-key.md) | Verified |
+| Trigonometry | [Set 001](./advanced-mathematics/questions/trigonometry-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/trigonometry-set-001-answer-key.md) | Verified |
+| Mensuration | [Set 001](./advanced-mathematics/questions/mensuration-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/mensuration-set-001-answer-key.md) | Verified |
 | Probability | [Set 001](./advanced-mathematics/questions/probability-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/probability-set-001-answer-key.md) | Verified |
-| Statistics | [Set 001](./advanced-mathematics/questions/statistics-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/statistics-set-001-answer-key.md) | Verified |
+| Statistics | [Set 001](./advanced-mathematics/questions/statistics-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/statistics-set-001-answer-key.md) | Published; content checks passed; rendered visual review pending |
 
 Each set contains 25 original questions across five difficulty levels. The eighteen published sets contain 450 questions in total. These are original practice questions, not actual previous-year questions.
 
