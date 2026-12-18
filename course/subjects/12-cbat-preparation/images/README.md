@@ -1,16 +1,16 @@
-# Chapter 102 – Understanding T-Scores: Image Index
+# Chapter 103 – Understanding the Official Test Structure: Image Index
 
-These original local SVG teaching diagrams support the formula and score interpretation in the lesson. They are not official RRB test screenshots or candidate scorecards.
+These original SVG diagrams explain the test-battery concepts and sample task ideas described in RDSO material. The diagrams are educational aids, not official RRB test screens or guaranteed live formats.
 
-1. [T-score formula](001-t-score-formula.svg) – Convert a raw result into a standardised score
-2. [The mean and T = 50](002-mean-and-centre.svg) – The test mean maps to the centre of the T-score scale
-3. [What standard deviation means](003-standard-deviation.svg) – A measure of how spread out scores are
-4. [T-score reference points](004-t-score-scale.svg) – Illustrative positions in standard deviation units
-5. [A worked conversion](005-worked-calculation.svg) – Raw 20, mean 14 and SD 3
-6. [A high raw score can still be below average](006-below-mean-example.svg) – Raw 75, mean 85 and SD 10
-7. [Understanding the 42 threshold](007-threshold-42.svg) – A score of 42 is 0.8 standard deviations below the mean
-8. [Different tests, different norms](008-different-tests.svg) – The same raw score can map to different T-scores
-9. [Negative T-scores are possible](009-negative-t-score.svg) – The formula is not capped at zero
-10. [Five tests can generate six scores](010-five-tests-six-scores.svg) – RDSO says test 5 measures two personality dimensions
-11. [Composite score illustration](011-composite-score.svg) – RDSO's five-test example, scaled to 30 points
-12. [Every required score matters](012-every-test-must-pass.svg) – A high result cannot compensate for a failed test
+1. [Five tests, six scores](001-five-tests-six-scores.svg) – Why the fifth test creates a separate pair of scores
+2. [Current notice versus older guide](002-current-vs-legacy.svg) – Separate binding cycle rules from indicative sample guidance
+3. [A test battery at a glance](003-test-battery.svg) – Different tasks are grouped into one aptitude assessment
+4. [Intelligence sample concept](004-intelligence-test.svg) – Find the odd figure by identifying a shared rule
+5. [Selective attention sample](005-selective-attention.svg) – Add target digits; ignore non-target digits
+6. [Spatial scanning sample](006-spatial-scanning.svg) – Follow allowed streets and avoid barriers
+7. [Information ordering label](007-information-ordering.svg) – Use only the detail supported by the official material
+8. [Personality test produces two scores](008-personality-two-dimensions.svg) – Two separate dimensions are evaluated
+9. [Separate test time limits](009-time-per-test.svg) – Do not assume a single timer for the whole battery
+10. [CEN 08/2026 CBAT essentials](010-current-cbat-rules.svg) – The conditions explicitly listed in the current notice
+11. [Prepare for each test calmly](011-candidate-preparation.svg) – Understand, focus, pace and refocus
+12. [Candidate test-day checklist](012-test-day-checklist.svg) – Follow official directions rather than assumptions

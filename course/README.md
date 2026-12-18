@@ -23,8 +23,8 @@ The course contains a course home, a subject index, numbered subject folders, le
 - **Logical Reasoning Lessons 001–009 drafted with separate explained answer keys and original diagrams. Page-by-page visual review remains pending**
 - **English Reading Comprehension Lessons 001–008 drafted with separate explained answer keys, original diagrams and individual 15-page illustrated PDFs**
 - **Mental Reasoning Lessons 001–005 drafted with separate explained answer keys, original diagrams and individual 15-page illustrated PDFs**
-- **CBAT Preparation Lessons 001–004 drafted with separate explained answer keys, original diagrams and individual 15-page illustrated PDFs**
-- **8 lesson pages remain planned across the course**
+- **CBAT Preparation Lessons 001–005 drafted with separate explained answer keys, original diagrams and individual 15-page illustrated PDFs**
+- **7 lesson pages remain planned across the course**
 - Illustrated Markdown chapters with locally stored diagrams and a matching PDF for each full chapter
 - Separate question-bank, mock-exam and revision areas
 

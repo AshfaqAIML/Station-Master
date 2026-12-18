@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Separate Aptitude Stage  
 **Lesson pages:** 12  
-**Current content status:** 4 drafted; 8 planned.
+**Current content status:** 5 drafted; 7 planned.
 
 ## About this subject
 
@@ -18,7 +18,7 @@ This subject introduces the purpose of the aptitude stage and develops supportin
 4. Revisit a lesson when practice shows that a concept is not clear.
 5. A page marked **Planned** is only an outline, not complete study material.
 6. Treat practice questions as supplementary exercises, not official or predicted examination questions.
-7. Rules in Chapter 101 are a dated explanation of CEN 08/2026; check later CENs and corrigenda before relying on them.
+7. Rules in Chapter 101 and the CEN references in Chapter 103 are dated explanations of CEN 08/2026; check later CENs and corrigenda before relying on them.
 
 ## Lesson list
 
@@ -28,7 +28,7 @@ This subject introduces the purpose of the aptitude stage and develops supportin
 | 002 | [CBT and CBAT – Key Differences](lessons/002-cbt-and-cbat-key-differences.md) | Drafted |
 | 003 | [Official Rules and Qualification Requirements](lessons/003-official-rules-and-qualification-requirements.md) | Drafted |
 | 004 | [Understanding T-Scores](lessons/004-understanding-t-scores.md) | Drafted |
-| 005 | [Understanding the Official Test Structure](lessons/005-understanding-the-official-test-structure.md) | Planned |
+| 005 | [Understanding the Official Test Structure](lessons/005-understanding-the-official-test-structure.md) | Drafted |
 | 006 | [Observation Practice](lessons/006-observation-practice.md) | Planned |
 | 007 | [Attention Practice](lessons/007-attention-practice.md) | Planned |
 | 008 | [Concentration Practice](lessons/008-concentration-practice.md) | Planned |
@@ -43,6 +43,7 @@ This subject introduces the purpose of the aptitude stage and develops supportin
 - [Chapter 100 – CBT and CBAT: Key Differences](lessons/002-cbt-and-cbat-key-differences.md) · [Answer key](answer-keys/002-cbt-and-cbat-key-differences-answer-key.md) · [15-page PDF](lessons/002-cbt-and-cbat-key-differences.pdf)
 - [Chapter 101 – Official Rules and Qualification Requirements](lessons/003-official-rules-and-qualification-requirements.md) · [Answer key](answer-keys/003-official-rules-and-qualification-requirements-answer-key.md) · [15-page PDF](lessons/003-official-rules-and-qualification-requirements.pdf)
 - [Chapter 102 – Understanding T-Scores](lessons/004-understanding-t-scores.md) · [Answer key](answer-keys/004-understanding-t-scores-answer-key.md) · [15-page PDF](lessons/004-understanding-t-scores.pdf)
+- [Chapter 103 – Understanding the Official Test Structure](lessons/005-understanding-the-official-test-structure.md) · [Answer key](answer-keys/005-understanding-the-official-test-structure-answer-key.md) · [15-page PDF](lessons/005-understanding-the-official-test-structure.pdf)
 - [Original SVG image index](images/README.md)
 
 ## Completion rule

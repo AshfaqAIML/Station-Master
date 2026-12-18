@@ -33,7 +33,9 @@
 - [x] CBAT Preparation – Chapter 101 illustrated PDF published and structurally verified on main (15 pages; PDF 1.4; includes separate answer key)
 - [x] CBAT Preparation – Chapter 102 / Lesson 004 – Understanding T-Scores drafted with 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and 12 original SVG diagrams
 - [x] CBAT Preparation – Chapter 102 illustrated PDF published and structurally verified on main (15 pages; PDF 1.4; includes separate answer key)
-- [ ] Page-by-page visual review of Chapters 99–102 PDFs remains pending; structural checks are not a substitute for visual inspection
+- [x] CBAT Preparation – Chapter 103 / Lesson 005 – Understanding the Official Test Structure drafted with 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and 12 original SVG diagrams
+- [x] CBAT Preparation – Chapter 103 illustrated PDF published and structurally verified on main (15 pages; PDF 1.4; includes separate answer key)
+- [ ] Page-by-page visual review of Chapters 99–103 PDFs remains pending; structural checks are not a substitute for visual inspection
 
 ## Subject inventory
 | Subject | Lesson pages | Drafted | Planned |
@@ -49,14 +51,14 @@
 | Logical Reasoning | 9 | 9 | 0 |
 | English Reading Comprehension | 8 | 8 | 0 |
 | Mental Reasoning | 5 | 5 | 0 |
-| CBAT Preparation | 12 | 4 | 8 |
+| CBAT Preparation | 12 | 5 | 7 |
 
 ## Course totals
-- Drafted lesson pages: **102 of 110**
-- Planned lesson pages: **8 of 110**
+- Drafted lesson pages: **103 of 110**
+- Planned lesson pages: **7 of 110**
 
 ## Immediate next task
-Chapter 102 – Understanding T-Scores is published with the RDSO T-score formula, explanations of mean and standard deviation, worked conversions, the 42-per-test threshold, the five-tests/six-scores distinction, a composite-score illustration, 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key, twelve original SVG diagrams and a structurally verified 15-page PDF. RDSO examples are illustrative; official candidate statistics and scorecards govern actual results. Next: Chapter 103 – Understanding the Official Test Structure. Page-by-page visual review of Chapters 99–102 and earlier PDF groups remains on the quality checklist.
+Chapter 103 – Understanding the Official Test Structure is published with RDSO's five-tests/six-scores distinction, the five indicative test names in the older Assistant Station Master guide, sample task descriptions, current CEN 08/2026 rules and cautions about changing test names and per-test timings. It also includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key, twelve original SVG diagrams and a structurally verified 15-page PDF. Next: Chapter 104 – Observation Practice. Page-by-page visual review of Chapters 99–103 and earlier PDF groups remains on the quality checklist.
 
 ## Completion labels
 - **Planned:** The page exists as a lesson outline; full teaching content is not written.
