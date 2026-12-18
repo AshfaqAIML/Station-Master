@@ -33,7 +33,7 @@ This is an original learning resource, not an official RRB answer key. Attempt t
 | AM-AP-L4-004 | C | 14th |
 | AM-AP-L4-005 | A | −28 |
 | AM-AP-L5-001 | B | ₹5,100 |
-| AM-AP-L5-002 | C | 690 seats |
+| AM-AP-L5-002 | C | 690 |
 | AM-AP-L5-003 | D | 83 |
 | AM-AP-L5-004 | A | 3 |
 | AM-AP-L5-005 | B | 975 |
