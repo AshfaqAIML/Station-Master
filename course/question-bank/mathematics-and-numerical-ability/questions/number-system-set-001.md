@@ -241,7 +241,7 @@ D. 28
 
 ### MNA-NS-L5-003
 
-What is the greatest three-digit number that is divisible by both 5 and 9?
+What is the greatest three-digit number that ends in 5 and is divisible by 9?
 
 A. 945  
 B. 950  
