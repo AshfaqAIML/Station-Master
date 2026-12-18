@@ -1,0 +1,933 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 15 /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R 29 0 R 31 0 R 33 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4099 >>
+stream
+q
+0.96 0.97 0.98 rg 0 0 612 792 re f
+0.09 0.19 0.30 rg 36 724 540 42 re f
+BT /F2 16 Tf 1 1 1 rg 52 749 Td (Chapter 95 - Series Completion) Tj ET
+BT /F1 8 Tf 0.88 0.92 0.96 rg 52 733 Td (Lesson and separate explained answer key) Tj ET
+0.09 0.20 0.31 rg 41 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 51 679 Td (TERM 1) Tj ET
+0.35 0.42 0.49 RG 1.5 w 112 683 m 152 683 l S
+0.17 0.44 0.47 rg 155 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 165 679 Td (TERM 2) Tj ET
+0.35 0.42 0.49 RG 1.5 w 226 683 m 266 683 l S
+0.77 0.49 0.17 rg 269 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 279 679 Td (TERM 3) Tj ET
+0.35 0.42 0.49 RG 1.5 w 340 683 m 380 683 l S
+0.38 0.48 0.60 rg 383 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 393 679 Td (TERM 4) Tj ET
+0.35 0.42 0.49 RG 1.5 w 454 683 m 494 683 l S
+0.24 0.48 0.40 rg 497 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 507 679 Td (NEXT) Tj ET
+BT /F1 8 Tf 0.30 0.39 0.47 rg 52 650 Td (Look for a repeated change; check it against every term.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 622 Td (Chapter 95 - Series Completion) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 603 Td (Status: Full lesson published on main; page-by-page visual review pending.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 588 Td (Course: RRB Station Master - Complete Study Course) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 578 Td (Subject: Mental Reasoning) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 568 Td (Lesson: 002 of 005) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 558 Td (Chapter: 95) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 548 Td (Level: Core CBT Subject) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 529 Td (Learning objectives) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 510 Td (By the end of this lesson, you should be able to explain what a series is; find the rule connecting) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 500 Td (its terms; complete number and letter sequences; recognise common word and symbol sequences; solve) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 490 Td (alternating patterns; and check that a rule works throughout the sequence.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 471 Td (What is a series?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 452 Td (A series is an ordered group of numbers, letters, words or symbols. In a series-completion question,) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 442 Td (some terms are shown and you must find the missing term or the next term.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 427 Td (Example: 2, 4, 6, 8, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 412 Td (Each term is 2 greater than the term before it. Therefore, the next term is 10.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 397 Td ([Diagram: A simple series and its next term]) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 382 Td (The order matters. The same items in a different order may follow a different rule.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 363 Td (A safe method for solving series) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 344 Td (1. Read every term in the order shown.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 334 Td (2. Compare neighbouring terms.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 324 Td (3. Test simple addition, subtraction, multiplication or division.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 314 Td (4. Look for squares, cubes, prime numbers or changing differences.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 304 Td (5. Check whether two patterns are alternating.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 294 Td (6. For letters, use alphabet positions. For words, check a known order such as days or months.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 284 Td (7. Apply the rule to every term and then find the missing one.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 269 Td ([Diagram: Seven step series-solving method]) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 254 Td (Important: A possible rule is not enough. It should explain all the terms already given. Prefer a) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 244 Td (simple rule that fits the full sequence.) Tj ET
+0.82 0.86 0.89 RG 36 42 m 576 42 l S
+BT /F1 8 Tf 0.38 0.45 0.52 rg 48 27 Td (RRB Station Master | Chapter 95 | Page 1 of 15) Tj ET
+Q
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 3057 >>
+stream
+q
+0.96 0.97 0.98 rg 0 0 612 792 re f
+0.09 0.19 0.30 rg 36 724 540 42 re f
+BT /F2 16 Tf 1 1 1 rg 52 749 Td (Chapter 95 - Series Completion) Tj ET
+BT /F1 8 Tf 0.88 0.92 0.96 rg 52 733 Td (Lesson and separate explained answer key) Tj ET
+0.09 0.20 0.31 rg 41 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 51 679 Td (TERM 1) Tj ET
+0.35 0.42 0.49 RG 1.5 w 112 683 m 152 683 l S
+0.17 0.44 0.47 rg 155 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 165 679 Td (TERM 2) Tj ET
+0.35 0.42 0.49 RG 1.5 w 226 683 m 266 683 l S
+0.77 0.49 0.17 rg 269 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 279 679 Td (TERM 3) Tj ET
+0.35 0.42 0.49 RG 1.5 w 340 683 m 380 683 l S
+0.38 0.48 0.60 rg 383 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 393 679 Td (TERM 4) Tj ET
+0.35 0.42 0.49 RG 1.5 w 454 683 m 494 683 l S
+0.24 0.48 0.40 rg 497 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 507 679 Td (NEXT) Tj ET
+BT /F1 8 Tf 0.30 0.39 0.47 rg 52 650 Td (Look for a repeated change; check it against every term.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 622 Td (Number series) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 603 Td (Number series use numbers in a particular order. Begin by finding the difference between each pair) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 593 Td (of neighbouring terms.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 574 Td (Constant addition) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 555 Td (The same number is added each time.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 540 Td (Example: 5, 10, 15, 20, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 525 Td (The difference is +5 every time. The next term is 20 + 5 = 25.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 510 Td ([Diagram: Constant addition pattern]) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 491 Td (Constant subtraction) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 472 Td (The same number is removed each time.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 457 Td (Example: 30, 26, 22, 18, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 442 Td (The difference is -4 each time. The next term is 18 - 4 = 14.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 423 Td (Multiplication and division) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 404 Td (Each term may be multiplied or divided by the same number.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 389 Td (Example: 2, 6, 18, 54, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 374 Td (Each term is multiplied by 3. The next term is 54 x 3 = 162.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 359 Td ([Diagram: Multiplication pattern]) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 340 Td (Increasing or decreasing differences) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 321 Td (Sometimes the gaps change in a regular way.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 306 Td (Example: 1, 3, 6, 10, 15, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 291 Td (The gaps are +2, +3, +4 and +5. The next gap is +6, so the next term is 21.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 276 Td ([Diagram: Increasing differences]) Tj ET
+0.82 0.86 0.89 RG 36 42 m 576 42 l S
+BT /F1 8 Tf 0.38 0.45 0.52 rg 48 27 Td (RRB Station Master | Chapter 95 | Page 2 of 15) Tj ET
+Q
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 3357 >>
+stream
+q
+0.96 0.97 0.98 rg 0 0 612 792 re f
+0.09 0.19 0.30 rg 36 724 540 42 re f
+BT /F2 16 Tf 1 1 1 rg 52 749 Td (Chapter 95 - Series Completion) Tj ET
+BT /F1 8 Tf 0.88 0.92 0.96 rg 52 733 Td (Lesson and separate explained answer key) Tj ET
+0.09 0.20 0.31 rg 41 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 51 679 Td (TERM 1) Tj ET
+0.35 0.42 0.49 RG 1.5 w 112 683 m 152 683 l S
+0.17 0.44 0.47 rg 155 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 165 679 Td (TERM 2) Tj ET
+0.35 0.42 0.49 RG 1.5 w 226 683 m 266 683 l S
+0.77 0.49 0.17 rg 269 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 279 679 Td (TERM 3) Tj ET
+0.35 0.42 0.49 RG 1.5 w 340 683 m 380 683 l S
+0.38 0.48 0.60 rg 383 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 393 679 Td (TERM 4) Tj ET
+0.35 0.42 0.49 RG 1.5 w 454 683 m 494 683 l S
+0.24 0.48 0.40 rg 497 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 507 679 Td (NEXT) Tj ET
+BT /F1 8 Tf 0.30 0.39 0.47 rg 52 650 Td (Look for a repeated change; check it against every term.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 622 Td (Square and cube numbers) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 603 Td (A square number is a whole number multiplied by itself. A cube number is a whole number multiplied) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 593 Td (by itself three times.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 578 Td (| Position | Square | Cube |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 568 Td (| ---: | ---: | ---: |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 558 Td (| 1 | 1 | 1 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 548 Td (| 2 | 4 | 8 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 538 Td (| 3 | 9 | 27 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 528 Td (| 4 | 16 | 64 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 518 Td (| 5 | 25 | 125 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 508 Td (| 6 | 36 | 216 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 493 Td (Example: 1, 4, 9, 16, 25, ? are square numbers. The next one is 6 x 6 = 36.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 478 Td ([Diagram: Square and cube number patterns]) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 459 Td (Prime numbers) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 440 Td (A prime number is a whole number greater than 1 that has exactly two positive factors: 1 and itself.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 425 Td (The beginning of the prime-number sequence is:) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 410 Td (2, 3, 5, 7, 11, 13, 17, 19, 23, ...) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 395 Td (Example: 2, 3, 5, 7, 11, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 380 Td (The next prime number is 13. Do not choose 12 because 12 has factors other than 1 and 12.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 365 Td ([Diagram: Prime number sequence]) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 346 Td (A sequence based on the previous two terms) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 327 Td (In some series, a new term is made by adding the two terms immediately before it.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 312 Td (Example: 1, 1, 2, 3, 5, 8, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 297 Td (The rule is 1 + 1 = 2, 1 + 2 = 3, 2 + 3 = 5 and 3 + 5 = 8. The next term is 5 + 8 = 13.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 282 Td ([Diagram: Add the previous two terms]) Tj ET
+0.82 0.86 0.89 RG 36 42 m 576 42 l S
+BT /F1 8 Tf 0.38 0.45 0.52 rg 48 27 Td (RRB Station Master | Chapter 95 | Page 3 of 15) Tj ET
+Q
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 3954 >>
+stream
+q
+0.96 0.97 0.98 rg 0 0 612 792 re f
+0.09 0.19 0.30 rg 36 724 540 42 re f
+BT /F2 16 Tf 1 1 1 rg 52 749 Td (Chapter 95 - Series Completion) Tj ET
+BT /F1 8 Tf 0.88 0.92 0.96 rg 52 733 Td (Lesson and separate explained answer key) Tj ET
+0.09 0.20 0.31 rg 41 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 51 679 Td (TERM 1) Tj ET
+0.35 0.42 0.49 RG 1.5 w 112 683 m 152 683 l S
+0.17 0.44 0.47 rg 155 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 165 679 Td (TERM 2) Tj ET
+0.35 0.42 0.49 RG 1.5 w 226 683 m 266 683 l S
+0.77 0.49 0.17 rg 269 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 279 679 Td (TERM 3) Tj ET
+0.35 0.42 0.49 RG 1.5 w 340 683 m 380 683 l S
+0.38 0.48 0.60 rg 383 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 393 679 Td (TERM 4) Tj ET
+0.35 0.42 0.49 RG 1.5 w 454 683 m 494 683 l S
+0.24 0.48 0.40 rg 497 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 507 679 Td (NEXT) Tj ET
+BT /F1 8 Tf 0.30 0.39 0.47 rg 52 650 Td (Look for a repeated change; check it against every term.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 622 Td (Alternating patterns) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 603 Td (An alternating series contains two or more patterns taking turns. Separate the terms by position to) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 593 Td (make the rule easier to see.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 578 Td (Example: 2, 10, 4, 20, 6, 30, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 563 Td (- Odd positions: 2, 4, 6, so the next odd-position term is 8.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 553 Td (- Even positions: 10, 20, 30.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 543 Td (- The next position is odd, so the answer is 8.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 528 Td ([Diagram: Two alternating patterns]) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 509 Td (Letter series) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 490 Td (A letter series follows the order of the English alphabet. Write alphabet positions when the) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 480 Td (movement is not immediately clear.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 465 Td (| Letter | Position | Letter | Position |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 455 Td (| --- | ---: | --- | ---: |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 445 Td (| A | 1 | N | 14 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 435 Td (| B | 2 | O | 15 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 425 Td (| C | 3 | P | 16 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 415 Td (| D | 4 | Q | 17 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 405 Td (| E | 5 | R | 18 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 395 Td (| F | 6 | S | 19 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 385 Td (| G | 7 | T | 20 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 375 Td (| H | 8 | U | 21 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 365 Td (| I | 9 | V | 22 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 355 Td (| J | 10 | W | 23 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 345 Td (| K | 11 | X | 24 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 335 Td (| L | 12 | Y | 25 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 325 Td (| M | 13 | Z | 26 |) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 306 Td (Forward and backward movement) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 287 Td (Example: B, D, F, H, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 272 Td (The letters move forward by two places. The next letter is J.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 257 Td (Example: Z, W, T, Q, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 242 Td (The letters move backwards by three places. The next letter is N.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 227 Td ([Diagram: Forward and backward alphabet movement]) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 212 Td (When a rule moves past Z, start again at A. For example, moving three places forward from Y gives B:) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 202 Td (Z, A, B.) Tj ET
+0.82 0.86 0.89 RG 36 42 m 576 42 l S
+BT /F1 8 Tf 0.38 0.45 0.52 rg 48 27 Td (RRB Station Master | Chapter 95 | Page 4 of 15) Tj ET
+Q
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 3405 >>
+stream
+q
+0.96 0.97 0.98 rg 0 0 612 792 re f
+0.09 0.19 0.30 rg 36 724 540 42 re f
+BT /F2 16 Tf 1 1 1 rg 52 749 Td (Chapter 95 - Series Completion) Tj ET
+BT /F1 8 Tf 0.88 0.92 0.96 rg 52 733 Td (Lesson and separate explained answer key) Tj ET
+0.09 0.20 0.31 rg 41 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 51 679 Td (TERM 1) Tj ET
+0.35 0.42 0.49 RG 1.5 w 112 683 m 152 683 l S
+0.17 0.44 0.47 rg 155 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 165 679 Td (TERM 2) Tj ET
+0.35 0.42 0.49 RG 1.5 w 226 683 m 266 683 l S
+0.77 0.49 0.17 rg 269 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 279 679 Td (TERM 3) Tj ET
+0.35 0.42 0.49 RG 1.5 w 340 683 m 380 683 l S
+0.38 0.48 0.60 rg 383 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 393 679 Td (TERM 4) Tj ET
+0.35 0.42 0.49 RG 1.5 w 454 683 m 494 683 l S
+0.24 0.48 0.40 rg 497 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 507 679 Td (NEXT) Tj ET
+BT /F1 8 Tf 0.30 0.39 0.47 rg 52 650 Td (Look for a repeated change; check it against every term.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 622 Td (Letter groups and pairs) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 603 Td (Treat every position in a group separately.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 588 Td (Example: AB, DE, GH, JK, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 573 Td (The first letters move A, D, G, J, M. The second letters move B, E, H, K, N. The missing pair is MN.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 558 Td ([Diagram: Letter pair progression]) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 539 Td (Word and symbol series) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 520 Td (Not every series is numerical. Some use a known order of names, directions or symbols.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 501 Td (Days and months) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 482 Td (A word sequence may follow a calendar order.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 467 Td (- Monday, Tuesday, Wednesday, Thursday, ...) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 457 Td (- January, February, March, April, ...) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 442 Td (Example: January, March, May, July, September, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 427 Td (The sequence moves forward by two months each time. The next term is November.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 412 Td (Be careful with repeating cycles. After Sunday comes Monday. After December comes January of the) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 402 Td (next year.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 387 Td ([Diagram: Word and repeating symbol cycles]) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 368 Td (Repeating symbols and directions) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 349 Td (A symbol series can repeat a short group. For example: triangle, square, circle, triangle, square,) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 339 Td (circle, ?. The pattern repeats every three terms, so the answer is triangle.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 324 Td (A direction sequence may also repeat: North, East, South, West, North, .... The next direction after) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 314 Td (North is East.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 295 Td (Worked examples) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 276 Td (The examples begin with simple patterns and gradually combine more than one idea.) Tj ET
+0.82 0.86 0.89 RG 36 42 m 576 42 l S
+BT /F1 8 Tf 0.38 0.45 0.52 rg 48 27 Td (RRB Station Master | Chapter 95 | Page 5 of 15) Tj ET
+Q
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 3177 >>
+stream
+q
+0.96 0.97 0.98 rg 0 0 612 792 re f
+0.09 0.19 0.30 rg 36 724 540 42 re f
+BT /F2 16 Tf 1 1 1 rg 52 749 Td (Chapter 95 - Series Completion) Tj ET
+BT /F1 8 Tf 0.88 0.92 0.96 rg 52 733 Td (Lesson and separate explained answer key) Tj ET
+0.09 0.20 0.31 rg 41 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 51 679 Td (TERM 1) Tj ET
+0.35 0.42 0.49 RG 1.5 w 112 683 m 152 683 l S
+0.17 0.44 0.47 rg 155 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 165 679 Td (TERM 2) Tj ET
+0.35 0.42 0.49 RG 1.5 w 226 683 m 266 683 l S
+0.77 0.49 0.17 rg 269 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 279 679 Td (TERM 3) Tj ET
+0.35 0.42 0.49 RG 1.5 w 340 683 m 380 683 l S
+0.38 0.48 0.60 rg 383 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 393 679 Td (TERM 4) Tj ET
+0.35 0.42 0.49 RG 1.5 w 454 683 m 494 683 l S
+0.24 0.48 0.40 rg 497 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 507 679 Td (NEXT) Tj ET
+BT /F1 8 Tf 0.30 0.39 0.47 rg 52 650 Td (Look for a repeated change; check it against every term.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 622 Td (Worked example 01 - Constant addition) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 603 Td (Series: 4, 7, 10, 13, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 593 Td (Answer: 16) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 578 Td (Explanation: The gaps are +3, +3 and +3. Add 3 to 13 to get 16.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 563 Td (Rule: Add 3 each time.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 544 Td (Worked example 02 - Constant subtraction) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 525 Td (Series: 42, 36, 30, 24, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 515 Td (Answer: 18) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 500 Td (Explanation: Each term is 6 less than the term before it. 24 - 6 = 18.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 485 Td (Rule: Subtract 6 each time.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 466 Td (Worked example 03 - Constant multiplication) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 447 Td (Series: 3, 6, 12, 24, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 437 Td (Answer: 48) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 422 Td (Explanation: Each term is doubled. 24 x 2 = 48.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 407 Td (Rule: Multiply by 2 each time.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 388 Td (Worked example 04 - Constant division) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 369 Td (Series: 160, 80, 40, 20, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 359 Td (Answer: 10) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 344 Td (Explanation: Each term is divided by 2. 20 / 2 = 10.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 329 Td (Rule: Divide by 2 each time.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 310 Td (Worked example 05 - Increasing differences) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 291 Td (Series: 2, 5, 9, 14, 20, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 281 Td (Answer: 27) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 266 Td (Explanation: The gaps are +3, +4, +5 and +6. The next gap is +7, so 20 + 7 = 27.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 251 Td (Rule: Add 3, then 4, then 5, then 6, then 7.) Tj ET
+0.82 0.86 0.89 RG 36 42 m 576 42 l S
+BT /F1 8 Tf 0.38 0.45 0.52 rg 48 27 Td (RRB Station Master | Chapter 95 | Page 6 of 15) Tj ET
+Q
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 18 0 R >>
+endobj
+18 0 obj
+<< /Length 2929 >>
+stream
+q
+0.96 0.97 0.98 rg 0 0 612 792 re f
+0.09 0.19 0.30 rg 36 724 540 42 re f
+BT /F2 16 Tf 1 1 1 rg 52 749 Td (Chapter 95 - Series Completion) Tj ET
+BT /F1 8 Tf 0.88 0.92 0.96 rg 52 733 Td (Lesson and separate explained answer key) Tj ET
+0.09 0.20 0.31 rg 41 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 51 679 Td (TERM 1) Tj ET
+0.35 0.42 0.49 RG 1.5 w 112 683 m 152 683 l S
+0.17 0.44 0.47 rg 155 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 165 679 Td (TERM 2) Tj ET
+0.35 0.42 0.49 RG 1.5 w 226 683 m 266 683 l S
+0.77 0.49 0.17 rg 269 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 279 679 Td (TERM 3) Tj ET
+0.35 0.42 0.49 RG 1.5 w 340 683 m 380 683 l S
+0.38 0.48 0.60 rg 383 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 393 679 Td (TERM 4) Tj ET
+0.35 0.42 0.49 RG 1.5 w 454 683 m 494 683 l S
+0.24 0.48 0.40 rg 497 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 507 679 Td (NEXT) Tj ET
+BT /F1 8 Tf 0.30 0.39 0.47 rg 52 650 Td (Look for a repeated change; check it against every term.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 622 Td (Worked example 06 - Square numbers) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 603 Td (Series: 1, 4, 9, 16, 25, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 593 Td (Answer: 36) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 578 Td (Explanation: These are 1x1, 2x2, 3x3, 4x4 and 5x5. The next is 6x6 = 36.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 563 Td (Rule: Use the square numbers in order.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 544 Td (Worked example 07 - Cube numbers) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 525 Td (Series: 1, 8, 27, 64, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 515 Td (Answer: 125) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 500 Td (Explanation: These are 1x1x1 through 4x4x4. The next is 5x5x5 = 125.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 485 Td (Rule: Use the cube numbers in order.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 466 Td (Worked example 08 - Prime numbers) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 447 Td (Series: 2, 3, 5, 7, 11, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 437 Td (Answer: 13) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 422 Td (Explanation: These are prime numbers in order. 12 is not prime because it has factors other than 1) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 412 Td (and 12. The next prime is 13.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 397 Td (Rule: List prime numbers in increasing order.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 378 Td (Worked example 09 - Previous-two-terms rule) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 359 Td (Series: 1, 1, 2, 3, 5, 8, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 349 Td (Answer: 13) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 334 Td (Explanation: Add the two terms before the missing term: 5 + 8 = 13.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 319 Td (Rule: Each term is the sum of the previous two terms.) Tj ET
+0.82 0.86 0.89 RG 36 42 m 576 42 l S
+BT /F1 8 Tf 0.38 0.45 0.52 rg 48 27 Td (RRB Station Master | Chapter 95 | Page 7 of 15) Tj ET
+Q
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 20 0 R >>
+endobj
+20 0 obj
+<< /Length 2960 >>
+stream
+q
+0.96 0.97 0.98 rg 0 0 612 792 re f
+0.09 0.19 0.30 rg 36 724 540 42 re f
+BT /F2 16 Tf 1 1 1 rg 52 749 Td (Chapter 95 - Series Completion) Tj ET
+BT /F1 8 Tf 0.88 0.92 0.96 rg 52 733 Td (Lesson and separate explained answer key) Tj ET
+0.09 0.20 0.31 rg 41 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 51 679 Td (TERM 1) Tj ET
+0.35 0.42 0.49 RG 1.5 w 112 683 m 152 683 l S
+0.17 0.44 0.47 rg 155 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 165 679 Td (TERM 2) Tj ET
+0.35 0.42 0.49 RG 1.5 w 226 683 m 266 683 l S
+0.77 0.49 0.17 rg 269 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 279 679 Td (TERM 3) Tj ET
+0.35 0.42 0.49 RG 1.5 w 340 683 m 380 683 l S
+0.38 0.48 0.60 rg 383 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 393 679 Td (TERM 4) Tj ET
+0.35 0.42 0.49 RG 1.5 w 454 683 m 494 683 l S
+0.24 0.48 0.40 rg 497 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 507 679 Td (NEXT) Tj ET
+BT /F1 8 Tf 0.30 0.39 0.47 rg 52 650 Td (Look for a repeated change; check it against every term.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 622 Td (Worked example 10 - Alternating sequences) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 603 Td (Series: 2, 10, 4, 20, 6, 30, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 593 Td (Answer: 8) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 578 Td (Explanation: Separate odd and even positions. Odd positions are 2, 4, 6, so the next is 8. Even) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 568 Td (positions are 10, 20, 30.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 553 Td (Rule: Two patterns run side by side.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 534 Td (Worked example 11 - Decimal division) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 515 Td (Series: 100, 50, 25, 12.5, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 505 Td (Answer: 6.25) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 490 Td (Explanation: Each term is divided by 2. 12.5 / 2 = 6.25.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 475 Td (Rule: Divide by 2 each time; a decimal answer is possible.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 456 Td (Worked example 12 - Multiply, then add) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 437 Td (Series: 4, 9, 19, 39, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 427 Td (Answer: 79) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 412 Td (Explanation: 4x2+1=9; 9x2+1=19; 19x2+1=39. Apply it again: 39x2+1=79.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 397 Td (Rule: Multiply by 2 and then add 1.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 378 Td (Worked example 13 - Alternating operations) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 359 Td (Series: 7, 14, 12, 24, 22, 44, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 349 Td (Answer: 42) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 334 Td (Explanation: The changes are x2, -2, x2, -2 and x2. Continue by subtracting 2: 44 - 2 = 42.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 319 Td (Rule: Multiply by 2, then subtract 2; repeat.) Tj ET
+0.82 0.86 0.89 RG 36 42 m 576 42 l S
+BT /F1 8 Tf 0.38 0.45 0.52 rg 48 27 Td (RRB Station Master | Chapter 95 | Page 8 of 15) Tj ET
+Q
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 22 0 R >>
+endobj
+22 0 obj
+<< /Length 3103 >>
+stream
+q
+0.96 0.97 0.98 rg 0 0 612 792 re f
+0.09 0.19 0.30 rg 36 724 540 42 re f
+BT /F2 16 Tf 1 1 1 rg 52 749 Td (Chapter 95 - Series Completion) Tj ET
+BT /F1 8 Tf 0.88 0.92 0.96 rg 52 733 Td (Lesson and separate explained answer key) Tj ET
+0.09 0.20 0.31 rg 41 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 51 679 Td (TERM 1) Tj ET
+0.35 0.42 0.49 RG 1.5 w 112 683 m 152 683 l S
+0.17 0.44 0.47 rg 155 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 165 679 Td (TERM 2) Tj ET
+0.35 0.42 0.49 RG 1.5 w 226 683 m 266 683 l S
+0.77 0.49 0.17 rg 269 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 279 679 Td (TERM 3) Tj ET
+0.35 0.42 0.49 RG 1.5 w 340 683 m 380 683 l S
+0.38 0.48 0.60 rg 383 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 393 679 Td (TERM 4) Tj ET
+0.35 0.42 0.49 RG 1.5 w 454 683 m 494 683 l S
+0.24 0.48 0.40 rg 497 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 507 679 Td (NEXT) Tj ET
+BT /F1 8 Tf 0.30 0.39 0.47 rg 52 650 Td (Look for a repeated change; check it against every term.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 622 Td (Worked example 14 - Forward letter series) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 603 Td (Series: A, C, E, G, I, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 593 Td (Answer: K) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 578 Td (Explanation: The alphabet positions are 1, 3, 5, 7 and 9. The next is position 11, which is K.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 563 Td (Rule: Move forward two letters each time.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 544 Td (Worked example 15 - Backward letter series) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 525 Td (Series: Z, W, T, Q, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 515 Td (Answer: N) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 500 Td (Explanation: Move backwards three letters each time: Z, W, T, Q, N.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 485 Td (Rule: Move backwards three letters each time.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 466 Td (Worked example 16 - Letter-pair series) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 447 Td (Series: AB, CD, EF, GH, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 437 Td (Answer: IJ) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 422 Td (Explanation: The first letters A, C, E, G move forward by two. The second letters B, D, F, H also) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 412 Td (move forward by two. The next pair is IJ.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 397 Td (Rule: Move both letters forward by two places.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 378 Td (Worked example 17 - Increasing alphabet gaps) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 359 Td (Series: B, E, I, N, T, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 349 Td (Answer: A) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 334 Td (Explanation: The forward gaps are +3, +4, +5 and +6. The next gap is +7. From T, seven places) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 324 Td (forward is A after passing Z.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 309 Td (Rule: Increase the forward gap from 3 to 7; wrap around after Z.) Tj ET
+0.82 0.86 0.89 RG 36 42 m 576 42 l S
+BT /F1 8 Tf 0.38 0.45 0.52 rg 48 27 Td (RRB Station Master | Chapter 95 | Page 9 of 15) Tj ET
+Q
+endstream
+endobj
+23 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 24 0 R >>
+endobj
+24 0 obj
+<< /Length 3909 >>
+stream
+q
+0.96 0.97 0.98 rg 0 0 612 792 re f
+0.09 0.19 0.30 rg 36 724 540 42 re f
+BT /F2 16 Tf 1 1 1 rg 52 749 Td (Chapter 95 - Series Completion) Tj ET
+BT /F1 8 Tf 0.88 0.92 0.96 rg 52 733 Td (Lesson and separate explained answer key) Tj ET
+0.09 0.20 0.31 rg 41 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 51 679 Td (TERM 1) Tj ET
+0.35 0.42 0.49 RG 1.5 w 112 683 m 152 683 l S
+0.17 0.44 0.47 rg 155 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 165 679 Td (TERM 2) Tj ET
+0.35 0.42 0.49 RG 1.5 w 226 683 m 266 683 l S
+0.77 0.49 0.17 rg 269 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 279 679 Td (TERM 3) Tj ET
+0.35 0.42 0.49 RG 1.5 w 340 683 m 380 683 l S
+0.38 0.48 0.60 rg 383 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 393 679 Td (TERM 4) Tj ET
+0.35 0.42 0.49 RG 1.5 w 454 683 m 494 683 l S
+0.24 0.48 0.40 rg 497 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 507 679 Td (NEXT) Tj ET
+BT /F1 8 Tf 0.30 0.39 0.47 rg 52 650 Td (Look for a repeated change; check it against every term.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 622 Td (Worked example 18 - Month names) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 603 Td (Series: January, March, May, July, September, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 593 Td (Answer: November) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 578 Td (Explanation: The sequence selects every second month. After September, the next selected month is) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 568 Td (November.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 553 Td (Rule: Move forward two months each time.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 534 Td (Worked example 19 - Number names) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 515 Td (Series: One, Four, Nine, Sixteen, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 505 Td (Answer: Twenty-five) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 490 Td (Explanation: The words stand for 1, 4, 9 and 16. These are 1-squared through 4-squared. The next is) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 480 Td (5-squared = 25.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 465 Td (Rule: Square numbers written in words.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 446 Td (Worked example 20 - Linked number and letter) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 427 Td (Series: 1A, 2B, 3C, 4D, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 417 Td (Answer: 5E) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 402 Td (Explanation: The numbers increase by one and the letters also move forward one place. The next item) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 392 Td (is 5E.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 377 Td (Rule: Increase the number and letter position together.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 358 Td (Common mistakes and how to avoid them) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 339 Td (- Looking only at the last two terms: Check the changes across the whole series.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 329 Td (- Assuming every number series adds a fixed number: Test multiplication, division and changing) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 319 Td (differences too.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 309 Td (- Missing an alternating pattern: Separate odd and even positions.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 299 Td (- Confusing squares and cubes: A square uses two equal factors; a cube uses three.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 289 Td (- Forgetting alphabet positions: Write A=1 through Z=26 when necessary.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 279 Td (- Ignoring the cycle: Days, months and letters can return to the beginning.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 269 Td (- Choosing a complicated rule too early: Test the simplest reasonable rule first.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 259 Td (- Stopping after finding a possible rule: Apply it to each term to make sure it always works.) Tj ET
+0.82 0.86 0.89 RG 36 42 m 576 42 l S
+BT /F1 8 Tf 0.38 0.45 0.52 rg 48 27 Td (RRB Station Master | Chapter 95 | Page 10 of 15) Tj ET
+Q
+endstream
+endobj
+25 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 26 0 R >>
+endobj
+26 0 obj
+<< /Length 3546 >>
+stream
+q
+0.96 0.97 0.98 rg 0 0 612 792 re f
+0.09 0.19 0.30 rg 36 724 540 42 re f
+BT /F2 16 Tf 1 1 1 rg 52 749 Td (Chapter 95 - Series Completion) Tj ET
+BT /F1 8 Tf 0.88 0.92 0.96 rg 52 733 Td (Lesson and separate explained answer key) Tj ET
+0.09 0.20 0.31 rg 41 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 51 679 Td (TERM 1) Tj ET
+0.35 0.42 0.49 RG 1.5 w 112 683 m 152 683 l S
+0.17 0.44 0.47 rg 155 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 165 679 Td (TERM 2) Tj ET
+0.35 0.42 0.49 RG 1.5 w 226 683 m 266 683 l S
+0.77 0.49 0.17 rg 269 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 279 679 Td (TERM 3) Tj ET
+0.35 0.42 0.49 RG 1.5 w 340 683 m 380 683 l S
+0.38 0.48 0.60 rg 383 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 393 679 Td (TERM 4) Tj ET
+0.35 0.42 0.49 RG 1.5 w 454 683 m 494 683 l S
+0.24 0.48 0.40 rg 497 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 507 679 Td (NEXT) Tj ET
+BT /F1 8 Tf 0.30 0.39 0.47 rg 52 650 Td (Look for a repeated change; check it against every term.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 622 Td (Practice Set A - Number series) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 603 Td (Find the missing next term. Write the rule beside each answer.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 588 Td (1. 6, 12, 18, 24, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 578 Td (2. 81, 72, 63, 54, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 568 Td (3. 2, 4, 8, 16, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 558 Td (4. 1, 4, 7, 10, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 548 Td (5. 1, 4, 9, 16, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 538 Td (6. 3, 6, 11, 18, 27, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 528 Td (7. 2, 6, 18, 54, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 518 Td (8. 5, 10, 8, 16, 14, 28, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 508 Td (9. 4, 7, 13, 22, 34, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 498 Td (10. 13, 11, 9, 7, ?) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 479 Td (Practice Set B - Letters, words and mixed series) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 460 Td (Find the next term and write a short explanation of the pattern.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 445 Td (1. C, F, I, L, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 435 Td (2. Y, V, S, P, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 425 Td (3. AB, DE, GH, JK, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 415 Td (4. A, D, H, M, S, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 405 Td (5. Monday, Wednesday, Friday, Sunday, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 395 Td (6. April, June, August, October, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 385 Td (7. 2B, 4D, 6F, 8H, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 375 Td (8. A1, C3, E5, G7, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 365 Td (9. North, East, South, West, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 355 Td (10. 1, 2, 4, 7, 11, ?) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 336 Td (Chapter-end test - Multiple choice) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 317 Td (Choose one correct option for each question.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 302 Td (1. 7, 14, 21, 28, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 292 Td (A. 32 B. 35 C. 36 D. 42) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 277 Td (2. 50, 45, 40, 35, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 267 Td (A. 20 B. 25 C. 30 D. 32) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 252 Td (3. 3, 9, 27, 81, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 242 Td (A. 162 B. 189 C. 216 D. 243) Tj ET
+0.82 0.86 0.89 RG 36 42 m 576 42 l S
+BT /F1 8 Tf 0.38 0.45 0.52 rg 48 27 Td (RRB Station Master | Chapter 95 | Page 11 of 15) Tj ET
+Q
+endstream
+endobj
+27 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 28 0 R >>
+endobj
+28 0 obj
+<< /Length 2830 >>
+stream
+q
+0.96 0.97 0.98 rg 0 0 612 792 re f
+0.09 0.19 0.30 rg 36 724 540 42 re f
+BT /F2 16 Tf 1 1 1 rg 52 749 Td (Chapter 95 - Series Completion) Tj ET
+BT /F1 8 Tf 0.88 0.92 0.96 rg 52 733 Td (Lesson and separate explained answer key) Tj ET
+0.09 0.20 0.31 rg 41 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 51 679 Td (TERM 1) Tj ET
+0.35 0.42 0.49 RG 1.5 w 112 683 m 152 683 l S
+0.17 0.44 0.47 rg 155 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 165 679 Td (TERM 2) Tj ET
+0.35 0.42 0.49 RG 1.5 w 226 683 m 266 683 l S
+0.77 0.49 0.17 rg 269 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 279 679 Td (TERM 3) Tj ET
+0.35 0.42 0.49 RG 1.5 w 340 683 m 380 683 l S
+0.38 0.48 0.60 rg 383 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 393 679 Td (TERM 4) Tj ET
+0.35 0.42 0.49 RG 1.5 w 454 683 m 494 683 l S
+0.24 0.48 0.40 rg 497 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 507 679 Td (NEXT) Tj ET
+BT /F1 8 Tf 0.30 0.39 0.47 rg 52 650 Td (Look for a repeated change; check it against every term.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 621 Td (4. 1, 3, 6, 10, 15, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 611 Td (A. 18 B. 20 C. 21 D. 24) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 596 Td (5. 2, 6, 12, 20, 30, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 586 Td (A. 36 B. 40 C. 42 D. 44) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 571 Td (6. 1, 4, 9, 16, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 561 Td (A. 20 B. 25 C. 30 D. 36) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 546 Td (7. 2, 3, 5, 7, 11, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 536 Td (A. 12 B. 13 C. 14 D. 15) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 521 Td (8. 1, 1, 2, 3, 5, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 511 Td (A. 6 B. 7 C. 8 D. 9) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 496 Td (9. 3, 6, 5, 10, 9, 18, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 486 Td (A. 16 B. 17 C. 19 D. 20) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 471 Td (10. B, D, F, H, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 461 Td (A. I B. J C. K D. L) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 446 Td (11. X, U, R, O, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 436 Td (A. K B. L C. M D. N) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 421 Td (12. January, April, July, October, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 411 Td (A. November B. December C. January D. February) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 396 Td (13. 1A, 2B, 3C, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 386 Td (A. 4C B. 4D C. 5D D. 3D) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 371 Td (14. 64, 32, 16, 8, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 361 Td (A. 2 B. 3 C. 4 D. 6) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 346 Td (15. 5, 11, 23, 47, ?) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 336 Td (A. 89 B. 93 C. 94 D. 95) Tj ET
+0.82 0.86 0.89 RG 36 42 m 576 42 l S
+BT /F1 8 Tf 0.38 0.45 0.52 rg 48 27 Td (RRB Station Master | Chapter 95 | Page 12 of 15) Tj ET
+Q
+endstream
+endobj
+29 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 30 0 R >>
+endobj
+30 0 obj
+<< /Length 4061 >>
+stream
+q
+0.96 0.97 0.98 rg 0 0 612 792 re f
+0.09 0.19 0.30 rg 36 724 540 42 re f
+BT /F2 16 Tf 1 1 1 rg 52 749 Td (Chapter 95 - Series Completion) Tj ET
+BT /F1 8 Tf 0.88 0.92 0.96 rg 52 733 Td (Lesson and separate explained answer key) Tj ET
+0.09 0.20 0.31 rg 41 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 51 679 Td (TERM 1) Tj ET
+0.35 0.42 0.49 RG 1.5 w 112 683 m 152 683 l S
+0.17 0.44 0.47 rg 155 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 165 679 Td (TERM 2) Tj ET
+0.35 0.42 0.49 RG 1.5 w 226 683 m 266 683 l S
+0.77 0.49 0.17 rg 269 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 279 679 Td (TERM 3) Tj ET
+0.35 0.42 0.49 RG 1.5 w 340 683 m 380 683 l S
+0.38 0.48 0.60 rg 383 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 393 679 Td (TERM 4) Tj ET
+0.35 0.42 0.49 RG 1.5 w 454 683 m 494 683 l S
+0.24 0.48 0.40 rg 497 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 507 679 Td (NEXT) Tj ET
+BT /F1 8 Tf 0.30 0.39 0.47 rg 52 650 Td (Look for a repeated change; check it against every term.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 622 Td (Quick revision) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 603 Td (| Pattern | How to recognise it | What to check |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 593 Td (| --- | --- | --- |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 583 Td (| Addition | Terms increase by a fixed amount | Same positive gap |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 573 Td (| Subtraction | Terms decrease by a fixed amount | Same negative gap |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 563 Td (| Multiplication | Terms grow by repeated multiplication | Same multiplier |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 553 Td (| Division | Terms become smaller by division | Same divisor |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 543 Td (| Changing gaps | Differences form a pattern | Gaps such as +2, +3, +4 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 533 Td (| Squares | 1, 4, 9, 16, 25, ... | 1-squared, 2-squared, 3-squared, ... |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 523 Td (| Cubes | 1, 8, 27, 64, ... | 1-cubed, 2-cubed, 3-cubed, ... |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 513 Td (| Prime numbers | 2, 3, 5, 7, 11, ... | Exactly two positive factors |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 503 Td (| Alternating | Two patterns take turns | Separate odd and even positions |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 493 Td (| Letters | Alphabet order | Forward or backward steps |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 483 Td (| Words | Calendar or another known order | Repeating or skipping terms |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 473 Td (| Symbols | A group repeats | Find the size of the repeated group |) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 454 Td (Further study) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 435 Td (- Separate answer key with explained answers) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 425 Td (- Illustrated 15-page PDF) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 415 Td (- Original diagrams index) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 400 Td (Study advice: Do not guess the next term from appearance alone. Write down the rule, test it against) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 390 Td (all the terms and only then choose the answer.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 370 Td (---) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 351 Td (Separate Answer Key) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 328 Td (Chapter 95 - Series Completion: Separate Answer Key) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 309 Td (Course: RRB Station Master - Complete Study Course) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 299 Td (Subject: Mental Reasoning) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 289 Td (Chapter: 95) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 279 Td (Lesson: 002 of 005) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 264 Td (Use this file after attempting both practice sets and the chapter-end test. The explanations show) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 254 Td (the rule used for each answer.) Tj ET
+0.82 0.86 0.89 RG 36 42 m 576 42 l S
+BT /F1 8 Tf 0.38 0.45 0.52 rg 48 27 Td (RRB Station Master | Chapter 95 | Page 13 of 15) Tj ET
+Q
+endstream
+endobj
+31 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 32 0 R >>
+endobj
+32 0 obj
+<< /Length 6197 >>
+stream
+q
+0.96 0.97 0.98 rg 0 0 612 792 re f
+0.09 0.19 0.30 rg 36 724 540 42 re f
+BT /F2 16 Tf 1 1 1 rg 52 749 Td (Chapter 95 - Series Completion) Tj ET
+BT /F1 8 Tf 0.88 0.92 0.96 rg 52 733 Td (Lesson and separate explained answer key) Tj ET
+0.09 0.20 0.31 rg 41 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 51 679 Td (TERM 1) Tj ET
+0.35 0.42 0.49 RG 1.5 w 112 683 m 152 683 l S
+0.17 0.44 0.47 rg 155 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 165 679 Td (TERM 2) Tj ET
+0.35 0.42 0.49 RG 1.5 w 226 683 m 266 683 l S
+0.77 0.49 0.17 rg 269 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 279 679 Td (TERM 3) Tj ET
+0.35 0.42 0.49 RG 1.5 w 340 683 m 380 683 l S
+0.38 0.48 0.60 rg 383 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 393 679 Td (TERM 4) Tj ET
+0.35 0.42 0.49 RG 1.5 w 454 683 m 494 683 l S
+0.24 0.48 0.40 rg 497 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 507 679 Td (NEXT) Tj ET
+BT /F1 8 Tf 0.30 0.39 0.47 rg 52 650 Td (Look for a repeated change; check it against every term.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 622 Td (Practice Set A - Answers and explanations) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 603 Td (| No. | Correct answer | Explanation |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 593 Td (| ---: | ---: | --- |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 583 Td (| 1 | 30 | Add 6 each time: 24 + 6 = 30. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 573 Td (| 2 | 45 | Subtract 9 each time: 54 - 9 = 45. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 563 Td (| 3 | 32 | Multiply by 2 each time: 16 x 2 = 32. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 553 Td (| 4 | 13 | Add 3 each time: 10 + 3 = 13. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 543 Td (| 5 | 25 | These are 1-squared through 4-squared; the next is 5-squared = 25. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 533 Td (| 6 | 38 | The gaps are +3, +5, +7 and +9. The next is +11, so 27 + 11 = 38. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 523 Td (| 7 | 162 | Multiply by 3 each time: 54 x 3 = 162. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 513 Td (| 8 | 26 | Odd positions are 5, 8, 14, so the next is 26 with gaps +3, +6, +12. Even positions are) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 503 Td (10, 16, 28. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 493 Td (| 9 | 49 | The gaps are +3, +6, +9 and +12. Add +15: 34 + 15 = 49. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 483 Td (| 10 | 5 | Subtract 2 each time: 7 - 2 = 5. |) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 464 Td (Practice Set B - Answers and explanations) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 445 Td (| No. | Correct answer | Explanation |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 435 Td (| ---: | ---: | --- |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 425 Td (| 1 | O | Move forward three letters each time: C, F, I, L, O. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 415 Td (| 2 | M | Move backwards three letters each time: Y, V, S, P, M. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 405 Td (| 3 | MN | The first letters A, D, G, J, M move forward by three; the second letters do the same. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 395 Td (| 4 | Z | The gaps are +3, +4, +5 and +6. The next gap is +7; S plus seven places is Z. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 385 Td (| 5 | Tuesday | Move forward two days each time. After Sunday the cycle continues to Tuesday. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 375 Td (| 6 | December | The sequence uses every second month, so October is followed by December. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 365 Td (| 7 | 10J | The numbers increase by 2 and the letters move forward by 2 positions. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 355 Td (| 8 | I9 | The letters move forward by 2 and the numbers increase by 2. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 345 Td (| 9 | North | The four main compass directions repeat in the same order. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 335 Td (| 10 | 16 | The gaps are +1, +2, +3 and +4. The next gap is +5, giving 16. |) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 316 Td (Chapter-end test - Correct options and explanations) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 297 Td (| No. | Correct option | Correct answer | Explanation |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 287 Td (| ---: | :---: | --- | --- |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 277 Td (| 1 | B | 35 | Add 7 each time; 28 + 7 = 35. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 267 Td (| 2 | C | 30 | Subtract 5 each time; 35 - 5 = 30. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 257 Td (| 3 | D | 243 | Multiply by 3 each time; 81 x 3 = 243. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 247 Td (| 4 | C | 21 | The gaps are +2, +3, +4 and +5. The next is +6, giving 21. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 237 Td (| 5 | C | 42 | The gaps are +4, +6, +8 and +10. Add +12 to get 42. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 227 Td (| 6 | B | 25 | These are square numbers. The next is 5-squared = 25. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 217 Td (| 7 | B | 13 | These are prime numbers in order; 13 is the next prime after 11. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 207 Td (| 8 | C | 8 | Add the previous two terms: 2 + 3 = 5, so 3 + 5 = 8. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 197 Td (| 9 | B | 17 | The operations alternate: multiply by 2, subtract 1. After 18, subtract 1 to get 17.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 187 Td (|) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 177 Td (| 10 | B | J | Move forward two letters each time: B, D, F, H, J. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 167 Td (| 11 | B | L | Move backwards three letters each time; O moves back to L. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 157 Td (| 12 | C | January | Move forward three months. After October comes January of the next year. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 147 Td (| 13 | B | 4D | The number and letter both advance by one. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 137 Td (| 14 | C | 4 | Divide by 2 each time; 8 / 2 = 4. |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 127 Td (| 15 | D | 95 | Multiply by 2 and add 1: 47 x 2 + 1 = 95. |) Tj ET
+0.82 0.86 0.89 RG 36 42 m 576 42 l S
+BT /F1 8 Tf 0.38 0.45 0.52 rg 48 27 Td (RRB Station Master | Chapter 95 | Page 14 of 15) Tj ET
+Q
+endstream
+endobj
+33 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 34 0 R >>
+endobj
+34 0 obj
+<< /Length 3910 >>
+stream
+q
+0.96 0.97 0.98 rg 0 0 612 792 re f
+0.09 0.19 0.30 rg 36 724 540 42 re f
+BT /F2 16 Tf 1 1 1 rg 52 749 Td (Chapter 95 - Series Completion) Tj ET
+BT /F1 8 Tf 0.88 0.92 0.96 rg 52 733 Td (Lesson and separate explained answer key) Tj ET
+0.09 0.20 0.31 rg 41 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 51 679 Td (TERM 1) Tj ET
+0.35 0.42 0.49 RG 1.5 w 112 683 m 152 683 l S
+0.17 0.44 0.47 rg 155 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 165 679 Td (TERM 2) Tj ET
+0.35 0.42 0.49 RG 1.5 w 226 683 m 266 683 l S
+0.77 0.49 0.17 rg 269 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 279 679 Td (TERM 3) Tj ET
+0.35 0.42 0.49 RG 1.5 w 340 683 m 380 683 l S
+0.38 0.48 0.60 rg 383 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 393 679 Td (TERM 4) Tj ET
+0.35 0.42 0.49 RG 1.5 w 454 683 m 494 683 l S
+0.24 0.48 0.40 rg 497 669 70 28 re f
+BT /F2 8 Tf 1 1 1 rg 507 679 Td (NEXT) Tj ET
+BT /F1 8 Tf 0.30 0.39 0.47 rg 52 650 Td (Look for a repeated change; check it against every term.) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 622 Td (Worked-example answer check) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 603 Td (| Example | Pattern | Correct answer |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 593 Td (| ---: | --- | --- |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 583 Td (| 1 | Constant addition | 16 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 573 Td (| 2 | Constant subtraction | 18 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 563 Td (| 3 | Constant multiplication | 48 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 553 Td (| 4 | Constant division | 10 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 543 Td (| 5 | Increasing differences | 27 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 533 Td (| 6 | Square numbers | 36 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 523 Td (| 7 | Cube numbers | 125 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 513 Td (| 8 | Prime numbers | 13 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 503 Td (| 9 | Previous-two-terms rule | 13 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 493 Td (| 10 | Alternating sequences | 8 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 483 Td (| 11 | Decimal division | 6.25 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 473 Td (| 12 | Multiply, then add | 79 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 463 Td (| 13 | Alternating operations | 42 |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 453 Td (| 14 | Forward letter series | K |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 443 Td (| 15 | Backward letter series | N |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 433 Td (| 16 | Letter-pair series | IJ |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 423 Td (| 17 | Increasing alphabet gaps | A |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 413 Td (| 18 | Month names | November |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 403 Td (| 19 | Number names | Twenty-five |) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 393 Td (| 20 | Linked number and letter | 5E |) Tj ET
+BT /F2 11 Tf 0.09 0.22 0.34 rg 48 374 Td (Self-check guide) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 355 Td (There are 35 questions across Practice Set A, Practice Set B and the chapter-end test.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 340 Td (- 30-35 correct: Strong understanding. Review any question where the rule was not clear.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 330 Td (- 24-29 correct: Good progress. Practise the types that caused mistakes.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 320 Td (- 18-23 correct: Review the step-by-step method and retry both practice sets.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 310 Td (- Below 18: Read the lesson again, especially the examples on changing gaps and alternating) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 58 300 Td (patterns.) Tj ET
+BT /F1 8.1 Tf 0.14 0.20 0.27 rg 48 285 Td (This score is only a learning guide. It is not an official examination cut-off.) Tj ET
+0.82 0.86 0.89 RG 36 42 m 576 42 l S
+BT /F1 8 Tf 0.38 0.45 0.52 rg 48 27 Td (RRB Station Master | Chapter 95 | Page 15 of 15) Tj ET
+Q
+endstream
+endobj
+xref
+0 35
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000212 00000 n 
+0000000282 00000 n 
+0000000357 00000 n 
+0000000493 00000 n 
+0000004643 00000 n 
+0000004779 00000 n 
+0000007887 00000 n 
+0000008024 00000 n 
+0000011433 00000 n 
+0000011571 00000 n 
+0000015577 00000 n 
+0000015715 00000 n 
+0000019172 00000 n 
+0000019310 00000 n 
+0000022539 00000 n 
+0000022677 00000 n 
+0000025658 00000 n 
+0000025796 00000 n 
+0000028808 00000 n 
+0000028946 00000 n 
+0000032101 00000 n 
+0000032239 00000 n 
+0000036200 00000 n 
+0000036338 00000 n 
+0000039936 00000 n 
+0000040074 00000 n 
+0000042956 00000 n 
+0000043094 00000 n 
+0000047207 00000 n 
+0000047345 00000 n 
+0000053594 00000 n 
+0000053732 00000 n 
+trailer
+<< /Size 35 /Root 1 0 R >>
+startxref
+57694
+%%EOF

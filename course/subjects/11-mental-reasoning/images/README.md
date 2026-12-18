@@ -17,4 +17,19 @@ Original locally stored SVG diagrams for the Mental Reasoning lessons. They are 
 - [Alphabet letter shifts](./analogy-letter-shifts.svg)
 - [Letter analogy method](./analogy-letter-method.svg)
 
+## Lesson 002 – Series Completion
+
+- [A simple series and its next term](./series-basic-structure.svg)
+- [Seven step series-solving method](./series-solving-steps.svg)
+- [Constant addition pattern](./series-constant-addition.svg)
+- [Multiplication pattern](./series-multiplication.svg)
+- [Increasing differences](./series-increasing-differences.svg)
+- [Square and cube patterns](./series-squares-cubes.svg)
+- [Prime number sequence](./series-prime-numbers.svg)
+- [Add the previous two terms](./series-previous-two-terms.svg)
+- [Two alternating patterns](./series-alternating-patterns.svg)
+- [Forward and backward alphabet movement](./series-letter-movement.svg)
+- [Letter pair progression](./series-letter-pairs.svg)
+- [Word, calendar and symbol cycles](./series-word-calendar-symbols.svg)
+
 The illustrations support the written explanations. They do not replace reading the full lesson.
