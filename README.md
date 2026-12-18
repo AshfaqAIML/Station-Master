@@ -350,7 +350,7 @@ Each topic set should use five difficulty levels: Very Easy, Easy, Moderate, Dif
 | Ratio and Proportion – Set 001 | [Questions](course/question-bank/mathematics-and-numerical-ability/questions/ratio-and-proportion-set-001.md) | [Explained answers](course/question-bank/mathematics-and-numerical-ability/answer-keys/ratio-and-proportion-set-001-answer-key.md) |
 | Average – Set 001 | [Questions](course/question-bank/mathematics-and-numerical-ability/questions/average-set-001.md) | [Explained answers](course/question-bank/mathematics-and-numerical-ability/answer-keys/average-set-001-answer-key.md) |
 
-These seven sets contain **175 original practice questions**. They are not actual previous-year questions. The next topic in the recorded sequence is **Power and Work – Set 001**. Confirm the latest task in [Course Status](progress/COURSE-STATUS.md) and the collection README before continuing.
+These eight sets contain **200 original practice questions**. They are not actual previous-year questions. The Mathematics and Numerical Ability question-bank collection is complete; the next collection is **Advanced Mathematics – Introduction to Algebra, Set 001**. Confirm the latest task in [Course Status](progress/COURSE-STATUS.md) and the collection README before continuing.
 
 ### Book 10 – Tests and Mock Examinations
 
@@ -413,12 +413,12 @@ This section is a high-level snapshot, not a replacement for the live [Course St
 - The subject folders contain separate answer-key files and locally stored diagrams.
 - 109 individual lesson PDFs and 10 combined reader PDFs are present in the checked repository inventory.
 - Subject lesson pages are at different stages of drafting, checking and visual review. Consult each subject README for its own status.
-- Book 9 has seven published and checked topic sets (175 original questions) in Mathematics and Numerical Ability.
+- Book 9 has eight published and checked topic sets (200 original questions) in the completed Mathematics and Numerical Ability collection.
 
 ### Explicitly recorded next work
 
-- **Next Book 9 task:** Power and Work – Set 001, following the seven completed Mathematics and Numerical Ability sets.
-- The remaining Subject 05 question-bank topic is Power and Work.
+- **Next Book 9 task:** Advanced Mathematics – Introduction to Algebra, Set 001 (Subject 06, Lesson 001), beginning the second Book 9 collection.
+- The Mathematics and Numerical Ability question-bank collection is complete; Advanced Mathematics is the next collection.
 - The other six Book 9 collections still need to be created and populated.
 
 ### Recorded quality and publication checks
