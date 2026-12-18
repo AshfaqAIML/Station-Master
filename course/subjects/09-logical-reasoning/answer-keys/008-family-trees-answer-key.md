@@ -44,8 +44,8 @@ This file gives answers and short explanations for both practice sets and the ch
 | 6 | A – Cousins | Their parents are siblings. |
 | 7 | C – The people are spouses | A marriage line alone does not prove parenthood. |
 | 8 | C – Diamond | The diamond is used when gender is not stated. |
-| 9 | B – Paternal grandfather | P is the father of R's father Q. |
-| 10 | B – Maternal grandmother | A is the mother of C's mother B. |
+| 9 | A – Maternal grandfather | P is the father of R's mother Q. |
+| 10 | A – Paternal grandmother | A is the mother of C's father B. |
 | 11 | B – Cousins | U and V are children of the siblings S and T. |
 | 12 | B – Make a list of unique names | Count each person only once, even when a name appears in several clues. |
 | 13 | A – Sister | A is the father of both B and C. C is explicitly female. |
