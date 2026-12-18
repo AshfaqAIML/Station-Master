@@ -23,8 +23,8 @@ The course contains a course home, a subject index, numbered subject folders, le
 - **Basic Science Lessons 001–012 drafted with separate answer keys and individual illustrated PDFs**
 - **Data Analysis and Interpretation Lessons 001–013 drafted with separate answer keys and original diagrams; all 13 illustrated PDFs are published**
 - **Logical Reasoning Lessons 001–009 drafted with separate explained answer keys and original diagrams. All nine lesson PDF files are present on the main branch; page-by-page visual review remains pending**
-- **English Reading Comprehension Lessons 001–004 drafted with separate explained answer keys, original diagrams and individual 15-page illustrated PDFs**
-- **21 lesson pages remain planned across the course**
+- **English Reading Comprehension Lessons 001–005 drafted with separate explained answer keys, original diagrams and individual 15-page illustrated PDFs**
+- **20 lesson pages remain planned across the course**
 - Illustrated Markdown chapters with locally stored diagrams and a matching PDF for each full chapter
 - Separate question-bank, mock-exam and revision areas
 
@@ -64,7 +64,7 @@ Open the [complete subject index](./subjects/README.md) to browse every subject.
 
 - **Drafted:** A lesson has meaningful instructional content but may still need review.
 - **Planned:** The file is a structured outline; full teaching content has not yet been written.
-- **Reviewed / Verified:** Use these labels only after relevant educational, calculation, answer-key and source checks are complete.
+- **Reviewed / Verified:** Use these labels only after relevant educational, calculation, answer-key, source and visual checks are complete.
 
 Do not confuse the existence of a lesson file with completion of its teaching content.
 

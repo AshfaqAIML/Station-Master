@@ -4,11 +4,11 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Core CBT Subject  
 **Lesson pages:** 8  
-**Current content status:** 4 drafted; 4 planned.
+**Current content status:** 5 drafted; 3 planned.
 
 ## About this subject
 
-Build passage-reading skills from short passages to examination-level texts, with vocabulary, central ideas, supporting evidence and accurate information retrieval.
+Build passage-reading skills from short passages to examination-level texts, with vocabulary, central ideas, supporting evidence, accurate information retrieval and applying passage information to new situations.
 
 ## How to study
 
@@ -26,12 +26,14 @@ Build passage-reading skills from short passages to examination-level texts, wit
 | 002 | [Main Idea](lessons/002-main-idea.md) | [15-page PDF](lessons/002-main-idea.pdf) | Drafted |
 | 003 | [Supporting Ideas](lessons/003-supporting-ideas.md) | [15-page PDF](lessons/003-supporting-ideas.pdf) | Drafted |
 | 004 | [Finding Specific Information](lessons/004-finding-specific-information.md) | [15-page PDF](lessons/004-finding-specific-information.pdf) | Drafted |
-| 005 | [Application Questions](lessons/005-application-questions.md) | Planned | Planned |
+| 005 | [Application Questions](lessons/005-application-questions.md) | [15-page PDF](lessons/005-application-questions.pdf) | Drafted |
 | 006 | [Logical Structure](lessons/006-logical-structure.md) | Planned | Planned |
 | 007 | [Writer's Style and Purpose](lessons/007-writer-s-style-and-purpose.md) | Planned | Planned |
 | 008 | [Drawing Conclusions and Inference](lessons/008-drawing-conclusions-and-inference.md) | Planned | Planned |
 
 ## Latest lesson
+
+Lesson 005 – Application Questions teaches how to apply a stated rule, instruction or principle to a new situation. It covers conditions, limits, multiple requirements, exceptions and passage-based evidence. It includes 20 solved examples, two 10-question practice sets, a 15-question test, a separate explained answer key, twelve original SVG diagrams and a 15-page illustrated PDF.
 
 Lesson 004 – Finding Specific Information teaches scanning, question keywords, similar wording, names, places, numbers, dates, times, timetables, notices and negative questions. It includes 20 solved examples, two 10-question practice sets, a 15-question test, a separate explained answer key, twelve original SVG diagrams and a verified 15-page illustrated PDF.
 

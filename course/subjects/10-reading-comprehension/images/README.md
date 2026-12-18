@@ -16,17 +16,21 @@ Existing diagrams are retained: [Topic and main idea](./main-idea-vs-topic.svg),
 
 ## Lesson 004 – Finding Specific Information
 
-- [specific information types](./specific-information-types.svg)
-- [skimming vs scanning](./skimming-vs-scanning.svg)
-- [specific question words](./specific-question-words.svg)
-- [six step scanning method](./six-step-scanning-method.svg)
-- [keyword synonym match](./keyword-synonym-match.svg)
-- [similar detail traps](./similar-detail-traps.svg)
-- [number date accuracy](./number-date-accuracy.svg)
-- [timetable reading](./timetable-reading.svg)
-- [negative question check](./negative-question-check.svg)
-- [scan eye path](./scan-eye-path.svg)
-- [table heading check](./table-heading-check.svg)
-- [answer verification](./answer-verification.svg)
+[Specific information types](./specific-information-types.svg), [Skimming vs scanning](./skimming-vs-scanning.svg), [Question words](./specific-question-words.svg), [Scanning method](./six-step-scanning-method.svg), [Keyword and synonym match](./keyword-synonym-match.svg), [Similar detail traps](./similar-detail-traps.svg), [Number and date accuracy](./number-date-accuracy.svg), [Timetable reading](./timetable-reading.svg), [Negative question check](./negative-question-check.svg), [Scanning eye path](./scan-eye-path.svg), [Table heading check](./table-heading-check.svg), [Answer verification](./answer-verification.svg).
+
+## Lesson 005 – Application Questions
+
+- [application question process](./application-question-process.svg)
+- [application vs other questions](./application-vs-other-questions.svg)
+- [application five step method](./application-five-step-method.svg)
+- [application condition result](./application-condition-result.svg)
+- [application limits](./application-limits.svg)
+- [application multiple conditions](./application-multiple-conditions.svg)
+- [application exceptions](./application-exceptions.svg)
+- [application passage evidence](./application-passage-evidence.svg)
+- [application action choice](./application-action-choice.svg)
+- [application rule check](./application-rule-check.svg)
+- [application supported answer](./application-supported-answer.svg)
+- [application mistakes](./application-mistakes.svg)
 
 The illustrations support the written explanations. They do not replace reading the full lesson.
