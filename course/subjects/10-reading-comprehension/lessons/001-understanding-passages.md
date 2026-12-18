@@ -7,6 +7,7 @@
 **Next chapter:** [Chapter 87 – Main Idea](002-main-idea.md)  
 **Separate answer key:** [Chapter 86 – Understanding Passages](../answer-keys/001-understanding-passages-answer-key.md)  
 **Illustrated PDF:** [Read or print this chapter](001-understanding-passages.pdf)
+**Status:** Lesson, separate answer key, fifteen original diagrams and 15-page illustrated PDF published on main; page-by-page visual review remains pending.
 
 ## What you will learn
 
