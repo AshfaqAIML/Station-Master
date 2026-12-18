@@ -12,18 +12,18 @@ Attempt the learner set before reading these explanations. This is a learning re
 
 | Question ID | Correct option | Answer |
 |---|:---:|---|
-| MNA-PLD-L1-001 | **B** | ₹75 profit |
-| MNA-PLD-L1-002 | **C** | ₹120 loss |
+| MNA-PLD-L1-001 | **A** | ₹75 profit |
+| MNA-PLD-L1-002 | **D** | ₹120 loss |
 | MNA-PLD-L1-003 | **A** | 20% profit |
 | MNA-PLD-L1-004 | **D** | ₹240 discount |
 | MNA-PLD-L1-005 | **C** | Cost price |
 | MNA-PLD-L2-001 | **C** | ₹2,900 |
-| MNA-PLD-L2-002 | **B** | ₹1,700 |
-| MNA-PLD-L2-003 | **B** | ₹2,800 |
+| MNA-PLD-L2-002 | **A** | ₹1,700 |
+| MNA-PLD-L2-003 | **C** | ₹2,800 |
 | MNA-PLD-L2-004 | **C** | ₹2,400 |
-| MNA-PLD-L2-005 | **B** | 15% profit |
+| MNA-PLD-L2-005 | **D** | 15% profit |
 | MNA-PLD-L3-001 | **C** | 25% profit |
-| MNA-PLD-L3-002 | **B** | ₹2,070 |
+| MNA-PLD-L3-002 | **A** | ₹2,070 |
 | MNA-PLD-L3-003 | **B** | 20% profit |
 | MNA-PLD-L3-004 | **C** | ₹1,600 |
 | MNA-PLD-L3-005 | **A** | 3.5% profit |
@@ -31,10 +31,10 @@ Attempt the learner set before reading these explanations. This is a learning re
 | MNA-PLD-L4-002 | **B** | 4% loss |
 | MNA-PLD-L4-003 | **C** | 17% profit |
 | MNA-PLD-L4-004 | **B** | ₹3,672 |
-| MNA-PLD-L4-005 | **B** | 10% profit |
-| MNA-PLD-L5-001 | **C** | 10% profit |
+| MNA-PLD-L4-005 | **A** | 10% profit |
+| MNA-PLD-L5-001 | **D** | 10% profit |
 | MNA-PLD-L5-002 | **A** | 19% profit |
-| MNA-PLD-L5-003 | **C** | 15% second discount |
+| MNA-PLD-L5-003 | **D** | 15% second discount |
 | MNA-PLD-L5-004 | **B** | ₹2,500 marked price |
 | MNA-PLD-L5-005 | **D** | 10% profit |
 
