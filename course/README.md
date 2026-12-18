@@ -26,7 +26,7 @@ The course contains a course home, a subject index, numbered subject folders, le
 - **CBAT Preparation Lessons 001–012 drafted with separate explained answer keys and original diagrams; Chapter 110 illustrated PDF publication and verification pending**
 - **1 lesson page remains planned across the course**
 - Illustrated Markdown chapters with locally stored diagrams and a matching PDF for each full chapter
-- **Book 9 Question Bank in progress:** Mathematics and Numerical Ability – Number System, LCM and HCF, Ratio and Proportion, Average, Percentage, Profit, Loss and Discount, and Time, Speed and Distance Set 001 are published (175 original questions across five difficulty levels, with seven separate checked answer keys). See [Question Bank](./question-bank/README.md).
+- **Book 9 Question Bank in progress:** Mathematics and Numerical Ability – Number System, LCM and HCF, Ratio and Proportion, Average, Percentage, Profit, Loss and Discount, Time, Speed and Distance, and Power and Work Set 001 are published (200 original questions across five difficulty levels, with eight separate checked answer keys). See [Question Bank](./question-bank/README.md).
 
 The lesson count follows the actual course plan. Chapter Markdown files are the main reader version; diagrams are embedded using local image files so they display on GitHub. Subjects do not all need the same number of lessons; chapters are not added only to reach a round number.
 
