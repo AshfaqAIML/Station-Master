@@ -5,7 +5,7 @@
 **Stage:** Stage 4 – Practice and Question Banks  
 **Book:** Book 9 – Complete Topic-Wise Question Bank  
 **Prepared:** 18 December 2026  
-**Status:** Master planning reference; Mathematics and Numerical Ability has two published and verified topic sets: Number System Set 001 and LCM and HCF Set 001
+**Status:** Master planning reference; Mathematics and Numerical Ability has three published and verified topic sets: Number System, LCM and HCF, and Ratio and Proportion Set 001
 
 ---
 
