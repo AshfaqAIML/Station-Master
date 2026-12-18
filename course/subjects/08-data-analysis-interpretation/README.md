@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Core CBT Subject  
 **Lesson pages:** 13  
-**Current content status:** 12 drafted; 1 planned.
+**Current content status:** 13 drafted; 0 planned.
 
 ## About this subject
 
@@ -35,8 +35,8 @@ The official notification describes Data Analysis and Interpretation as part of 
 | 009 | [Venn Diagrams](lessons/009-venn-diagrams.md) | [Open PDF](lessons/009-venn-diagrams.pdf) | Drafted |
 | 010 | [Data Sufficiency](lessons/010-data-sufficiency.md) | [Open PDF](lessons/010-data-sufficiency.pdf) | Drafted |
 | 011 | [Data Arrangement](lessons/011-data-arrangement.md) | [Open PDF](lessons/011-data-arrangement.pdf) | Drafted |
-| 012 | [Multi-Source Data Analysis](lessons/012-multi-source-data-analysis.md) | Build triggered | Drafted |
-| 013 | [Drawing Conclusions](lessons/013-drawing-conclusions.md) | Not generated | Planned |
+| 012 | [Multi-Source Data Analysis](lessons/012-multi-source-data-analysis.md) | [Open PDF](lessons/012-multi-source-data-analysis.pdf) | Drafted |
+| 013 | [Drawing Conclusions](lessons/013-drawing-conclusions.md) | Build triggered | Drafted |
 
 ## Original diagrams
 
@@ -44,7 +44,9 @@ The official notification describes Data Analysis and Interpretation as part of 
 
 ## Latest lesson
 
-Lesson 012 – Multi-Source Data Analysis teaches how to combine passages, tables, bar charts, line graphs and pie charts while checking periods, units, totals and denominators. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and twelve original SVG diagrams. Its illustrated PDF build has been triggered.
+Lesson 013 – Drawing Conclusions teaches how to separate facts, inferences and assumptions; assess evidence; keep conclusions within scope; compare like with like; interpret trends, averages and rates; assess samples; and avoid unsupported causal claims. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and twelve original SVG diagrams. Its illustrated PDF build has been triggered.
+
+Lesson 012 – Multi-Source Data Analysis teaches how to combine passages, tables, bar charts, line graphs and pie charts while checking periods, units, totals and denominators. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and twelve original SVG diagrams. Its 23-page illustrated PDF is published.
 
 Lesson 011 – Data Arrangement teaches how to order people, objects, values and events using positions, ranks, relative-order conditions, timetables and tables. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and twelve original SVG diagrams. Its 20-page illustrated PDF is published.
 

@@ -154,3 +154,17 @@
 - [One total can have several classifications](./one-total-different-breakdowns.svg)
 - [Check related sources against the same whole](./cross-source-consistency.svg)
 - [A step-by-step multi-source method](./multi-source-solving-method.svg)
+
+## Drawing Conclusions – Lesson 013
+- [Building a conclusion from evidence](./evidence-to-conclusion.svg)
+- [Fact, inference and assumption](./facts-inferences-assumptions.svg)
+- [Strength of evidence](./strength-of-evidence.svg)
+- [Scope of a conclusion](./conclusion-scope.svg)
+- [Fair comparison check](./fair-comparison-check.svg)
+- [Trend versus a single observation](./trend-not-single-point.svg)
+- [Representative sample](./representative-sample.svg)
+- [Association versus causation](./correlation-vs-causation.svg)
+- [Careful conclusion qualifiers](./careful-qualifiers.svg)
+- [Resolving source conflicts](./resolving-source-conflicts.svg)
+- [Eliminating unsupported options](./eliminate-unsupported-options.svg)
+- [Conclusion quality checklist](./conclusion-quality-checklist.svg)
