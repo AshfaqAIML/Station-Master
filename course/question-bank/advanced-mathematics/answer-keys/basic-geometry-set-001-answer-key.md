@@ -30,11 +30,11 @@ This is an original learning resource, not an official RRB answer key. Attempt t
 | AM-GEO-L4-001 | C | 30 |
 | AM-GEO-L4-002 | B | 25 |
 | AM-GEO-L4-003 | C | 8 |
-| AM-GEO-L4-004 | C | 12 |
+| AM-GEO-L4-004 | B | 10 |
 | AM-GEO-L4-005 | A | 68° |
 | AM-GEO-L5-001 | C | 80° |
 | AM-GEO-L5-002 | C | 144° |
-| AM-GEO-L5-003 | C | 12 |
+| AM-GEO-L5-003 | B | 72° |
 | AM-GEO-L5-004 | B | 1,260° |
 | AM-GEO-L5-005 | C | Trapezium |
 
@@ -240,17 +240,23 @@ Therefore n = 8.
 
 **Answer: 8 sides.**
 
-### AM-GEO-L4-004 – Option C: 12 sides
+### AM-GEO-L4-004 – Option B: 10 sides
 
-For a regular polygon, each interior angle and its corresponding exterior angle add up to 180°.
+For a convex polygon:
 
-Exterior angle = 180° − 150° = 30°.
+Sum of interior angles = (n − 2) × 180°.
 
-The sum of one exterior angle at each vertex of a convex polygon is 360°.
+Given sum = 1,440°:
 
-Number of sides = 360° ÷ 30° = 12.
+(n − 2) × 180 = 1,440
 
-**Answer: 12 sides.**
+Divide by 180:
+
+n − 2 = 8
+
+Therefore n = 10.
+
+**Answer: 10 sides.**
 
 ### AM-GEO-L4-005 – Option A: 68°
 
@@ -290,15 +296,19 @@ The largest angle has six parts:
 
 **Answer: 144°.**
 
-### AM-GEO-L5-003 – Option C: 12 sides
+### AM-GEO-L5-003 – Option B: 72°
 
-The sum of one exterior angle at each vertex of a convex polygon is 360°.
+Adjacent angles of a parallelogram are supplementary, so they add up to 180°.
 
-For a regular polygon, all exterior angles are equal.
+The ratio is 2 : 3, giving 2 + 3 = 5 equal parts.
 
-Number of sides = 360° ÷ 30° = 12.
+One part = 180° ÷ 5 = 36°.
 
-**Answer: 12 sides.**
+The smaller angle has two parts:
+
+2 × 36° = 72°.
+
+**Answer: 72°.**
 
 ### AM-GEO-L5-004 – Option B: 1,260°
 
