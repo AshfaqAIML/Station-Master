@@ -11,7 +11,7 @@ This is the central entry point for Book 9 – Complete Topic-Wise Question Bank
 | Collection | Status |
 |---|---|
 | [Mathematics and Numerical Ability](./mathematics-and-numerical-ability/README.md) | Complete – eight topic sets verified (200 questions total) |
-| [Advanced Mathematics](./advanced-mathematics/README.md) | In progress – seven sets published (175 questions) |
+| [Advanced Mathematics](./advanced-mathematics/README.md) | In progress – eight sets published (200 questions) |
 | Basic Science | Planned |
 | Data Analysis and Interpretation | Planned |
 | Logical Reasoning | Planned |
@@ -42,4 +42,4 @@ Do not publish a set as verified without checking question wording, options, uni
 
 The question bank is supplementary preparation material. It does not guarantee the distribution or content of a future RRB paper. Use the latest official RRB notification and corrigenda for syllabus and recruitment rules.
 
-The Mathematics and Numerical Ability collection is complete with eight verified sets (200 questions). Advanced Mathematics now has seven published sets: Introduction to Algebra, Algebraic Operations, Linear Equations, Arithmetic Progression, Basic Geometry, Triangles and Circles and Trigonometry (175 original questions, each with a separate explained answer key). The combined Book 9 total is now 375 questions across fifteen sets. The next task is Mensuration – Set 001 (Subject 06, Lesson 008).
+The Mathematics and Numerical Ability collection is complete with eight verified sets (200 questions). Advanced Mathematics now has eight published sets: Introduction to Algebra, Algebraic Operations, Linear Equations, Arithmetic Progression, Basic Geometry, Triangles and Circles, Trigonometry and Mensuration (200 original questions, each with a separate explained answer key). The combined Book 9 total is now 400 questions across sixteen sets. The next task is Probability – Set 001 (Subject 06, Lesson 009).
