@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Core CBT Subject  
 **Lesson pages:** 9  
-**Current content status:** 6 drafted; 3 planned.
+**Current content status:** 7 drafted; 2 planned.
 
 ## About this subject
 
@@ -27,8 +27,8 @@ Teach formal logical topics using simple statements, diagrams, step-by-step meth
 | 003 | [Syllogism](lessons/003-syllogism.md) | [Open PDF](lessons/003-syllogism.pdf) – 23 pages | Drafted |
 | 004 | [Clocks](lessons/004-clocks.md) | [Open PDF](lessons/004-clocks.pdf) – 23 pages | Drafted |
 | 005 | [Calendars](lessons/005-calendars.md) | [Open PDF](lessons/005-calendars.pdf) – 25 pages | Drafted |
-| 006 | [Assumptions](lessons/006-assumptions.md) | Build triggered | Drafted |
-| 007 | [Blood Relations](lessons/007-blood-relations.md) | Not generated | Planned |
+| 006 | [Assumptions](lessons/006-assumptions.md) | [Open PDF](lessons/006-assumptions.pdf) – 26 pages | Drafted |
+| 007 | [Blood Relations](lessons/007-blood-relations.md) | Build triggered | Drafted |
 | 008 | [Family Trees](lessons/008-family-trees.md) | Not generated | Planned |
 | 009 | [Logical Puzzles](lessons/009-logical-puzzles.md) | Not generated | Planned |
 
@@ -38,7 +38,7 @@ Teach formal logical topics using simple statements, diagrams, step-by-step meth
 
 ## Latest lesson
 
-Lesson 006 – Assumptions explains unstated ideas, the difference between assumptions and conclusions, the denial test, and assumptions behind advice, advertisements, policies, feasibility, cause-and-effect claims and proposals. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and thirteen original SVG diagrams. Its illustrated PDF build has been triggered.
+Lesson 007 – Blood Relations explains family vocabulary, generation levels, direct and chained relations, pronouns, in-law links, coded relations and how to avoid unsupported assumptions. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and thirteen original SVG diagrams. Its illustrated PDF build has been triggered.\n\nLesson 006 – Assumptions explains unstated ideas, the difference between assumptions and conclusions, the denial test, and assumptions behind advice, advertisements, policies, feasibility, cause-and-effect claims and proposals. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and thirteen original SVG diagrams. Its illustrated PDF build has been triggered.
 
 Lesson 005 – Calendars explains the seven-day week, month lengths, Gregorian leap-year rules, odd days, weekday movement, date calculation from a reference date, elapsed-day counting, repeated weekdays in a year and the 400-year calendar cycle. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and thirteen original SVG diagrams. Its 25-page illustrated PDF is published.
 

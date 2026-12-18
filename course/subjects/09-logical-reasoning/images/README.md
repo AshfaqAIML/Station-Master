@@ -95,3 +95,20 @@ All diagrams in this folder are original vector illustrations used in the subjec
 - [Checking the scope of an option](./assumption-scope.svg)
 - [Testing two assumptions independently](./assumption-two-options.svg)
 - [Assumption solving checklist](./assumption-checklist.svg)
+
+
+## Blood Relations – Lesson 007
+
+- [Family generation levels](./blood-generation-levels.svg)
+- [A basic family tree](./blood-basic-family-tree.svg)
+- [Five-step solving method](./blood-solving-method.svg)
+- [Direction of relationships](./blood-direction-arrows.svg)
+- [Pronoun reference](./blood-pronoun-reference.svg)
+- [Direct relationship example](./blood-direct-relations.svg)
+- [Chained relationships](./blood-chain-example.svg)
+- [Marriage links and parenthood](./blood-marriage-links.svg)
+- [Coded relationship translation](./blood-coded-relations.svg)
+- [Avoiding unsupported assumptions](./blood-no-guessing.svg)
+- [Maternal and paternal revision map](./blood-relation-revision-map.svg)
+- [In-law relationships](./blood-inlaw-map.svg)
+- [Sibling branch diagram](./blood-sibling-branch.svg)
