@@ -33,7 +33,7 @@ The 110 planned lesson pages are drafted. Subject 12 – CBAT Preparation is dra
 
 The next curriculum stage is **Book 9 – Complete Topic-Wise Question Bank** (Stage 4 – Practice and Question Banks). Read `course/question-bank/course_outline_document.md` before adding question sets. It consolidates the source hierarchy, seven repository collection categories, five difficulty levels, question IDs, answer-key requirements, and publication QA.
 
-The first Book 9 collection is Mathematics and Numerical Ability. Its first six topic sets are published:
+The first Book 9 collection is Mathematics and Numerical Ability. Its first seven topic sets are published:
 
 - Number System (Subject 05, Lesson 001 – Chapter 34): Set 001, 25 original MCQs and a separate explained answer key.
 - LCM and HCF (Subject 05, Lesson 002 – Chapter 35): Set 001, 25 original MCQs and a separate explained answer key.
@@ -41,12 +41,13 @@ The first Book 9 collection is Mathematics and Numerical Ability. Its first six 
 - Average (Subject 05, Lesson 004 – Chapter 37): Set 001, 25 original MCQs and a separate explained answer key.
 - Percentage (Subject 05, Lesson 005 – Chapter 38): Set 001, 25 original MCQs and a separate explained answer key.
 - Profit, Loss and Discount (Subject 05, Lesson 006 – Chapter 39): Set 001, 25 original MCQs and a separate explained answer key.
+- Time, Speed and Distance (Subject 05, Lesson 007 – Chapter 40): Set 001, 25 original MCQs and a separate explained answer key.
 - Files: `course/question-bank/mathematics-and-numerical-ability/`.
 - Central entry point: `course/question-bank/README.md`.
 
-All six sets have been checked for 25 unique IDs each, five questions at each difficulty level, four options per question, 25 matching explanations, reciprocal file links and numerical correctness. The Average set covers calculating averages and totals, missing values, adding/removing/replacing values, combined group averages, equally spaced numbers and practical applications. All six sets are original practice, not actual previous-year papers.
+All seven sets have been checked for 25 unique IDs each, five questions at each difficulty level, four options per question, 25 matching explanations, reciprocal file links and numerical correctness. The Time, Speed and Distance set covers formulas, unit conversion, average and relative speed, train crossings, and boats and streams. The Average set covers calculating averages and totals, missing values, adding/removing/replacing values, combined group averages, equally spaced numbers and practical applications. All six sets are original practice, not actual previous-year papers.
 
-**Exact next content task:** Mathematics and Numerical Ability – Time, Speed and Distance, Set 001. Continue the existing Book 9 sequence; do not duplicate completed topic sets. Keep the Chapter 110 PDF publication check and earlier page-by-page PDF reviews as separate pending quality tasks.
+**Exact next content task:** Mathematics and Numerical Ability – Power and Work, Set 001 (Subject 05, Lesson 008 – Chapter 41). Continue the existing Book 9 sequence; do not duplicate completed topic sets. Keep the Chapter 110 PDF publication check and earlier page-by-page PDF reviews as separate pending quality tasks.
 
 ### 0.3 Required restart procedure
 
@@ -1045,8 +1046,8 @@ The original 14-prompt workflow has been used as the project-generation plan:
 ### 12.3 Immediate next actions
 
 1. Book 9 – Topic-Wise Question Bank is in progress. The Mathematics and Numerical Ability collection contains verified Number System, LCM and HCF, Ratio and Proportion, Average, Percentage and Profit, Loss and Discount Set 001; each set has 25 original MCQs and a separate explained answer key.
-2. Continue with **Mathematics and Numerical Ability – Time, Speed and Distance, Set 001**.
-3. Read Subject 05, Lesson 007 – Chapter 40 and its separate answer key before writing the set. Follow the existing Book 9 outline and five-level question standard.
+2. Continue with **Mathematics and Numerical Ability – Power and Work, Set 001**.
+3. Read Subject 05, Lesson 008 – Chapter 41 and its separate answer key before writing the set. Follow the existing Book 9 outline and five-level question standard.
 4. Check all 25 question IDs, options, calculations, answer mappings and source links. Update the collection index, central Question Bank index, course home, progress file and this guide after publication.
 5. Keep the missing Chapter 110 PDF publication and outstanding page-by-page PDF visual reviews on the separate quality checklist.
 
