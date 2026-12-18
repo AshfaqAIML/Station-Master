@@ -1,16 +1,16 @@
-# Chapter 100 – CBT and CBAT: Key Differences: Image Index
+# Chapter 101 – Official Rules and Qualification Requirements: Image Index
 
-These original SVG teaching diagrams are saved locally and embedded in the matching lesson. They are not official RRB screenshots.
+These original SVG diagrams are stored locally and embedded in the matching lesson. They explain the rule categories in CEN 08/2026 and are not official RRB forms or screenshots.
 
-1. [CBT or CBAT?](001-cbt-or-cbat-overview.svg) – A simple decision guide
-2. [Mode versus purpose](002-mode-versus-purpose.svg) – Do not confuse how a test is delivered with what it measures
-3. [How the terms relate](003-assessment-overlap.svg) – CBAT is a specialised computer-based assessment
-4. [Test purpose grid](004-test-purpose-grid.svg) – Different tasks can appear on the same device
-5. [Illustrative stage sequence](005-recruitment-stage-example.svg) – Example from CEN 05/2024 only; not a universal rule
-6. [Marking is notice-specific](006-marking-comparison.svg) – An example of different rules within one notice
-7. [Weightage example](007-score-weight-example.svg) – CEN 05/2024 Station Master merit example
-8. [Check the notice](008-source-check.svg) – A disciplined way to verify recruitment information
-9. [Words that tell you the purpose](009-keyword-clues.svg) – Look for the full stage name and description
-10. [Common confusions](010-common-confusions.svg) – Correct the most frequent misunderstandings
-11. [Match preparation to the stage](011-study-choice.svg) – Different preparation methods serve different objectives
-12. [The three-question check](012-decision-summary.svg) – Use three questions whenever you see an exam acronym
+1. [Station Master recruitment stages](001-recruitment-flow.svg) – The CEN 08/2026 selection sequence
+2. [Eligibility checklist](002-eligibility-check.svg) – Check post, qualification, age, category and medical conditions
+3. [Age is tied to a date](003-age-date-check.svg) – Use the notification's cut-off date, not today's date
+4. [Education evidence](004-education-proof.svg) – The required qualification must exist by the closing date
+5. [A-2 medical standard](005-medical-a2.svg) – CEN 08/2026 summary; read the full medical standard
+6. [CBT qualifying percentages](006-cbt-thresholds.svg) – Category thresholds stated in CEN 08/2026
+7. [CBAT shortlisting](007-cbat-shortlisting.svg) – Based on CBT merit and RRB-wise vacancies
+8. [CBAT battery qualification](008-cbat-qualification.svg) – Each test battery must meet the minimum
+9. [Vision certificate requirement](009-vision-certificate.svg) – Prepare the correct original annexure for the CBAT day
+10. [Final merit weightage](010-merit-weightage.svg) – 70:30 after qualifying all CBAT batteries
+11. [Document verification](011-document-verification.svg) – Original records must match the application
+12. [Official-source hierarchy](012-official-source-map.svg) – Use the exact CEN and subsequent official updates

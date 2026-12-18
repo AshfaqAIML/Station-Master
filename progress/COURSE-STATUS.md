@@ -29,7 +29,9 @@
 - [x] CBAT Preparation – Chapter 99 illustrated PDF published and structurally verified on main (15 pages; PDF 1.4; includes separate answer key)
 - [x] CBAT Preparation – Chapter 100 / Lesson 002 – CBT and CBAT: Key Differences drafted with 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and 12 original SVG diagrams
 - [x] CBAT Preparation – Chapter 100 illustrated PDF published and structurally verified on main (15 pages; PDF 1.4; includes separate answer key)
-- [ ] Page-by-page visual review of Chapter 99 and Chapter 100 PDFs remains pending; structural checks are not a substitute for visual inspection
+- [x] CBAT Preparation – Chapter 101 / Lesson 003 – Official Rules and Qualification Requirements drafted with 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and 12 original SVG diagrams
+- [x] CBAT Preparation – Chapter 101 illustrated PDF published and structurally verified on main (15 pages; PDF 1.4; includes separate answer key)
+- [ ] Page-by-page visual review of Chapters 99–101 PDFs remains pending; structural checks are not a substitute for visual inspection
 
 ## Subject inventory
 | Subject | Lesson pages | Drafted | Planned |
@@ -45,14 +47,14 @@
 | Logical Reasoning | 9 | 9 | 0 |
 | English Reading Comprehension | 8 | 8 | 0 |
 | Mental Reasoning | 5 | 5 | 0 |
-| CBAT Preparation | 12 | 2 | 10 |
+| CBAT Preparation | 12 | 3 | 9 |
 
 ## Course totals
-- Drafted lesson pages: **100 of 110**
-- Planned lesson pages: **10 of 110**
+- Drafted lesson pages: **101 of 110**
+- Planned lesson pages: **9 of 110**
 
 ## Immediate next task
-Chapter 100 – CBT and CBAT: Key Differences is published with 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key, twelve original SVG diagrams and a structurally verified 15-page illustrated PDF. The lesson distinguishes CBT as a computer-based delivery mode from CBAT as a specific aptitude assessment. CEN 05/2024 details are labelled as historical examples only. Next: Chapter 101 – Official Rules and Qualification Requirements. Page-by-page visual review of previously published PDF groups remains on the quality checklist.
+Chapter 101 – Official Rules and Qualification Requirements is published as a dated explanation of CEN 08/2026, the dedicated Station Master recruitment notice announced by the Ministry of Railways for 2026. It covers graduate qualification, age reckoning, CBT and CBAT thresholds, shortlisting, original vision certificate, 70:30 merit weightage, A-2 medical standard, document verification and the need to check official corrigenda. The lesson's rules must not be copied into a future recruitment cycle without checking its CEN. Next: Chapter 102 – Understanding T-Scores. Page-by-page visual review of Chapters 99–101 and earlier PDF groups remains on the quality checklist.
 
 ## Completion labels
 - **Planned:** The page exists as a lesson outline; full teaching content is not written.
