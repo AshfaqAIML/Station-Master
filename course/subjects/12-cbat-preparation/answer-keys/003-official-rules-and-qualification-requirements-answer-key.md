@@ -168,7 +168,7 @@ Attempt both practice sets and the chapter-end test before using this key. All q
 | 6 | B | 120 minutes and 100 questions |
 | 7 | A | One-third of the question's allotted mark |
 | 8 | B | 30% |
-| 9 | C | Up to 8 times RRB-wise vacancies from each specified community |
+| 9 | C | Eight times RRB-wise vacancies from each specified community, subject to the CEN adjustment provision |
 | 10 | B | Vision Certificate in Annexure VI |
 | 11 | A | 42 in every test battery |
 | 12 | B | There is no negative marking |
@@ -246,7 +246,7 @@ Attempt both practice sets and the chapter-end test before using this key. All q
 
 **Question:** What is the CBAT shortlisting ratio described in the notice?
 
-**Correct answer:** Up to 8 times RRB-wise vacancies from each specified community
+**Correct answer:** Eight times RRB-wise vacancies from each specified community, subject to the CEN adjustment provision
 
 **Explanation:** The clause says candidates equal to eight times the RRB-wise vacancies from each listed community, with an administrative proviso.
 

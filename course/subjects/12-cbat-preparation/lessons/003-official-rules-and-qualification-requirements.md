@@ -530,7 +530,7 @@ D. 40%
 
 A. Up to 2 times vacancies
 B. Up to 4 times vacancies
-C. Up to 8 times RRB-wise vacancies from each specified community
+C. Eight times RRB-wise vacancies from each specified community, subject to the CEN adjustment provision
 D. Exactly 10 times all-India vacancies
 
 10. Which original document is required at CBAT for candidates to whom the regular format applies?
