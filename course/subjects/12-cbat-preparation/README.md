@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Separate Aptitude Stage  
 **Lesson pages:** 12  
-**Current content status:** 11 drafted; 1 planned (Chapter 110 remains planned).
+**Current content status:** 12 drafted; 0 planned.
 
 ## About this subject
 
@@ -35,7 +35,7 @@ This subject introduces the purpose of the aptitude stage and develops supportin
 | 009 | [Memory Practice](lessons/009-memory-practice.md) | Drafted |
 | 010 | [Following Instructions](lessons/010-following-instructions.md) | Drafted |
 | 011 | [Decision-Making and Spatial Awareness](lessons/011-decision-making-and-spatial-awareness.md) · [Answer key](answer-keys/011-decision-making-and-spatial-awareness-answer-key.md) · [15-page PDF](lessons/011-decision-making-and-spatial-awareness.pdf) | Drafted |
-| 012 | [Speed, Accuracy and Performance Review](lessons/012-speed-accuracy-and-performance-review.md) | Planned |
+| 012 | [Speed, Accuracy and Performance Review](lessons/012-speed-accuracy-and-performance-review.md) · [Answer key](answer-keys/012-speed-accuracy-and-performance-review-answer-key.md) · [Illustrated PDF](lessons/012-speed-accuracy-and-performance-review.pdf) | Drafted |
 
 ## Published chapter packages
 
@@ -50,7 +50,12 @@ This subject introduces the purpose of the aptitude stage and develops supportin
 - [Chapter 107 – Memory Practice](lessons/009-memory-practice.md) · [Answer key](answer-keys/009-memory-practice-answer-key.md) · [15-page PDF](lessons/009-memory-practice.pdf)
 - [Chapter 108 – Following Instructions](lessons/010-following-instructions.md) · [Answer key](answer-keys/010-following-instructions-answer-key.md) · [15-page PDF](lessons/010-following-instructions.pdf)
 - [Chapter 109 – Decision-Making and Spatial Awareness](lessons/011-decision-making-and-spatial-awareness.md) · [Answer key](answer-keys/011-decision-making-and-spatial-awareness-answer-key.md) · [15-page PDF](lessons/011-decision-making-and-spatial-awareness.pdf)
+- [Chapter 110 – Speed, Accuracy and Performance Review](lessons/012-speed-accuracy-and-performance-review.md) · [Answer key](answer-keys/012-speed-accuracy-and-performance-review-answer-key.md) · [Illustrated PDF](lessons/012-speed-accuracy-and-performance-review.pdf)
 - [Original SVG image index](images/README.md)
+
+## Course planning reference
+
+- [Consolidated CBAT course outline](course_outline_document.md)
 
 ## Completion rule
 
