@@ -1,0 +1,1107 @@
+%PDF-1.4
+%StationMasterCBAT108
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R 29 0 R 31 0 R 33 0 R] /Count 15 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3289 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 108) Tj ET
+BT /F1 7 Tf 40 728 Td 8 TL
+(Chapter 108   Following Instructions) Tj T*
+() Tj T*
+(Course: RRB Station Master   Complete Study Course) Tj T*
+(Subject: 12   Computer Based Aptitude Test \(CBAT\) Preparation) Tj T*
+(Lesson: 010 of 012) Tj T*
+(Chapter: 108) Tj T*
+(Status: Supplementary learning material) Tj T*
+() Tj T*
+(Learning purpose) Tj T*
+() Tj T*
+(Following instructions means understanding what a task requires, identifying its limits and) Tj T*
+(exceptions, completing actions in the correct order, and checking the result before submission.) Tj T*
+(It is useful for study, computer-based tasks and responsible work.) Tj T*
+() Tj T*
+(This is a supplementary learning resource , not a claim that RDSO has a separate official test) Tj T*
+(named  Following Instructions . RDSO's published FAQ describes the Station Master / Traffic) Tj T*
+(Assistant aptitude assessment as a computer-based battery of five tests. Its candidate guidance) Tj T*
+(includes understanding examples, staying focused, observing the allotted time and moving on) Tj T*
+(rather than spending too long on a difficult question. The actual assessment must always be) Tj T*
+(governed by the current RRB CEN, e-call letter, on-screen directions and applicable RDSO) Tj T*
+(instructions. RDSO FAQ   RDSO guidance document) Tj T*
+() Tj T*
+(Learning outcomes) Tj T*
+() Tj T*
+(By the end of this chapter, you should be able to:) Tj T*
+(- Read a complete instruction before beginning.) Tj T*
+(- Identify action words, order words, limits, conditions and exceptions.) Tj T*
+(- Distinguish AND from OR and interpret unless, only, exactly, at least and no later than.) Tj T*
+(- Follow sequences without skipping or rearranging steps.) Tj T*
+(- Avoid guesses when information is missing or instructions conflict.) Tj T*
+(- Verify a response against every stated requirement.) Tj T*
+() Tj T*
+(The six-step instruction-reading method) Tj T*
+() Tj T*
+(1. Read the whole instruction. Do not act on the first sentence before checking the rest.) Tj T*
+(2. Find the action words. Look for select, exclude, copy, compare, count, arrange, stop, save) Tj T*
+(and submit.) Tj T*
+(3. Mark the conditions. If, only if, both, either, unless and except change what is allowed.) Tj T*
+(4. Check order and boundaries. First, next, before, after, until, exactly, at least and no later) Tj T*
+(than define limits.) Tj T*
+(5. Perform only the required actions. Do not add steps, assume missing facts or ignore) Tj T*
+(exclusions.) Tj T*
+(6. Verify before finishing. Compare the result with each instruction, especially before an) Tj T*
+(irreversible action.) Tj T*
+() Tj T*
+(Important instruction words) Tj T*
+() Tj T*
+(Word or phrase Meaning What to check) Tj T*
+(--- --- ---) Tj T*
+(Exactly No more and no less than stated Count and format) Tj T*
+(At least The stated minimum or more Minimum boundary) Tj T*
+(At most The stated maximum or less Maximum boundary) Tj T*
+(Before Earlier than the stated point Whether the boundary is excluded) Tj T*
+(After Later than the stated point Whether the boundary is excluded) Tj T*
+(No later than At or earlier than the stated time Boundary is included) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 1 of 15) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 3296 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 108) Tj ET
+BT /F1 7 Tf 40 728 Td 8 TL
+(Only Restricts what is permitted Do not add other items) Tj T*
+(Both Each condition is required AND) Tj T*
+(Either One or the other may satisfy the rule, subject to context OR) Tj T*
+(Unless An exception applies when the named condition occurs Exception) Tj T*
+(Except Removes an item or case from the general rule Exclusion) Tj T*
+(Until Continue only up to the stopping point Stop boundary) Tj T*
+(Immediately Act without an unrelated intervening step Sequence) Tj T*
+() Tj T*
+(Boundary warning:  before  and  after  are often strict in ordinary English, while a particular) Tj T*
+(task or system may define its own boundary convention. Follow the wording and examples in the) Tj T*
+(real task. Do not silently treat a strict boundary as inclusive.) Tj T*
+() Tj T*
+(Conditions and simple logic) Tj T*
+() Tj T*
+(A task that requires A and B is valid only when both conditions are true. A task that allows A) Tj T*
+(or B may be satisfied by either condition, unless the instruction says  one only  or  but not) Tj T*
+(both .) Tj T*
+() Tj T*
+(- AND: A and B must both be true.) Tj T*
+(- OR: at least one of A or B must be true, subject to any stated restriction.) Tj T*
+(- NOT: the named item or condition is excluded.) Tj T*
+(- IF / OTHERWISE: choose the branch that matches the actual condition.) Tj T*
+(- UNLESS: follow the general instruction except when the stated exception occurs.) Tj T*
+() Tj T*
+(These words determine which actions are valid; they are not decorative language.) Tj T*
+() Tj T*
+(Handling order, priority and exceptions) Tj T*
+() Tj T*
+(A numbered sequence normally defines the order. If Step 2 depends on Step 1, do not skip Step 1.) Tj T*
+( Stop before the first HOLD marker  means later entries are not processed, even if a later entry) Tj T*
+(looks acceptable.) Tj T*
+() Tj T*
+(When instructions conflict, check whether one is conditional or whether the task provides a) Tj T*
+(priority rule. If no rule resolves the conflict, pause and ask the authorised person or follow) Tj T*
+(the official escalation procedure. Never invent a priority rule for a safety-critical or) Tj T*
+(irreversible action.) Tj T*
+() Tj T*
+(Exact copying and verification) Tj T*
+() Tj T*
+(When copying a code, name, date or reference, preserve every character required by the) Tj T*
+(instruction:) Tj T*
+(- Letters and their case.) Tj T*
+(- Digits, including leading zeroes.) Tj T*
+(- Hyphens, spaces and punctuation.) Tj T*
+(- The required folder, field or destination.) Tj T*
+(- Whether the task asks for one item, every qualifying item or a fixed number.) Tj T*
+() Tj T*
+(Compare the source and copied value from left to right, one character at a time.) Tj T*
+() Tj T*
+(Managing time without rushing) Tj T*
+() Tj T*
+(Accuracy comes from understanding the task, not from acting before reading. Practise a steady) Tj T*
+(routine: read, identify constraints, act, verify. During a timed exercise, avoid repeatedly) Tj T*
+(rereading a clear instruction, but do not skip essential conditions. RDSO's FAQ advises) Tj T*
+(candidates to remain focused, keep the allotted time in mind and move to the next question when) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 2 of 15) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 2532 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 108) Tj ET
+BT /F1 7 Tf 40 728 Td 8 TL
+(one is difficult rather than wasting time on it. Follow the instructions shown in the actual) Tj T*
+(assessment. RDSO FAQ) Tj T*
+() Tj T*
+(Worked examples) Tj T*
+() Tj T*
+(Example 1) Tj T*
+(Task: Select all numbers that are even and greater than 10: 6, 12, 15, 18, 21, 24.) Tj T*
+() Tj T*
+(Answer: 12, 18 and 24.) Tj T*
+() Tj T*
+(Explanation: Both conditions must be true. Six is even but too small; 15 and 21 are odd.) Tj T*
+() Tj T*
+(Example 2) Tj T*
+(Task: Complete in the stated order: read the notice, underline the deadline, write the date in) Tj T*
+(the diary, check the entry. What is the sequence?) Tj T*
+() Tj T*
+(Answer: Read   underline   write   check.) Tj T*
+() Tj T*
+(Explanation: The listed order is a requirement. Do not enter the date before identifying the) Tj T*
+(deadline.) Tj T*
+() Tj T*
+(Example 3) Tj T*
+(Task: Instruction:  Choose one answer. Do not select the sample row. Mark only after reading all) Tj T*
+(four choices.  What should you do?) Tj T*
+() Tj T*
+(Answer: Read all four choices, exclude the sample row, choose one answer, then mark it.) Tj T*
+() Tj T*
+(Explanation: The instruction contains a choice limit, an exclusion and a timing condition.) Tj T*
+() Tj T*
+(Example 4) Tj T*
+(Task: If the signal is green, proceed. Otherwise, remain at the current station and report the) Tj T*
+(displayed code. The signal is amber. What now?) Tj T*
+() Tj T*
+(Answer: Remain at the current station and report the displayed code.) Tj T*
+() Tj T*
+(Explanation: Amber is not green, so the otherwise branch applies. Do not invent another rule.) Tj T*
+() Tj T*
+(Example 5) Tj T*
+(Task: A is a safety warning that must be read before starting; B is a form due today; C is) Tj T*
+(optional reading. What order follows the constraints?) Tj T*
+() Tj T*
+(Answer: Read A first, complete B next, and do C only if time remains.) Tj T*
+() Tj T*
+(Explanation: A is a prerequisite, B has a deadline, and C is optional.) Tj T*
+() Tj T*
+(Example 6) Tj T*
+(Task: Process from A through D, stopping before the first HOLD. Marks: A=OK, B=OK, C=HOLD, D=OK.) Tj T*
+(Which entries are processed?) Tj T*
+() Tj T*
+(Answer: A and B only.) Tj T*
+() Tj T*
+(Explanation: Stop before C. D is not reached even though it is marked OK.) Tj T*
+() Tj T*
+(Example 7) Tj T*
+(Task: Copy the code exactly, including the hyphen, without spaces. Source: R7-K2. What is) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 3 of 15) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 2258 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 108) Tj ET
+BT /F1 7 Tf 40 728 Td 8 TL
+(copied?) Tj T*
+() Tj T*
+(Answer: R7-K2) Tj T*
+() Tj T*
+(Explanation: Exact copying preserves every character and punctuation mark.) Tj T*
+() Tj T*
+(Example 8) Tj T*
+(Task: Count only blue triangles; ignore circles and red shapes. There are 2 blue triangles, 3) Tj T*
+(red triangles, 4 blue circles and 1 red circle. What count is recorded?) Tj T*
+() Tj T*
+(Answer: 2) Tj T*
+() Tj T*
+(Explanation: Both shape and colour conditions must match.) Tj T*
+() Tj T*
+(Example 9) Tj T*
+(Task: Move one square north, then two squares east, then stop. No diagonal moves. Start at) Tj T*
+(\(2,2\). Where do you finish?) Tj T*
+() Tj T*
+(Answer: \(4,3\), where x is east-west and y is north-south.) Tj T*
+() Tj T*
+(Explanation: North changes y to 3; two east moves change x to 4.) Tj T*
+() Tj T*
+(Example 10) Tj T*
+(Task: Choose the earliest appointment after 14:00 but before 16:00: 13:45, 14:00, 14:30, 15:50,) Tj T*
+(16:00.) Tj T*
+() Tj T*
+(Answer: 14:30) Tj T*
+() Tj T*
+(Explanation: The strict boundaries exclude 14:00 and 16:00. The earliest remaining time is) Tj T*
+(14:30.) Tj T*
+() Tj T*
+(Example 11) Tj T*
+(Task: A required reference number is missing. The instruction requires it. What is the safest) Tj T*
+(next step?) Tj T*
+() Tj T*
+(Answer: Do not invent it; check the source or ask the responsible person before final) Tj T*
+(submission.) Tj T*
+() Tj T*
+(Explanation: A missing value is not permission to guess.) Tj T*
+() Tj T*
+(Example 12) Tj T*
+(Task: Choose exactly two items: one from Group A and one from Group B. Is A1 and A2 valid?) Tj T*
+() Tj T*
+(Answer: No. Choose one Group A item and one Group B item.) Tj T*
+() Tj T*
+(Explanation: The total count alone is insufficient; the group condition also matters.) Tj T*
+() Tj T*
+(Example 13) Tj T*
+(Task: Complete the checklist before SUBMIT. After submission, do not edit the record. What must) Tj T*
+(happen first?) Tj T*
+() Tj T*
+(Answer: Check each required item and correct omissions before submitting.) Tj T*
+() Tj T*
+(Explanation: The checklist is a prerequisite and editing is prohibited after submission.) Tj T*
+() Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 4 of 15) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 2486 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 108) Tj ET
+BT /F1 7 Tf 40 728 Td 8 TL
+(Example 14) Tj T*
+(Task: Use the second instruction only if the first cannot be completed. First: read the) Tj T*
+(displayed value. Second: use the value in the printed note. The display is visible. Which) Tj T*
+(applies?) Tj T*
+() Tj T*
+(Answer: Read the displayed value.) Tj T*
+() Tj T*
+(Explanation: The condition for using the second instruction has not occurred.) Tj T*
+() Tj T*
+(Example 15) Tj T*
+(Task: If two records share a date, compare reference numbers alphabetically. Both are dated 18) Tj T*
+(May; references are K-14 and H-29. Which is first?) Tj T*
+() Tj T*
+(Answer: H-29) Tj T*
+() Tj T*
+(Explanation: The tie-break rule applies because the dates match; H precedes K.) Tj T*
+() Tj T*
+(Example 16) Tj T*
+(Task: Do not proceed until both the identity check and document check are complete. Identity is) Tj T*
+(complete; document check is pending. May you proceed?) Tj T*
+() Tj T*
+(Answer: No. Wait until the document check is complete.) Tj T*
+() Tj T*
+(Explanation: Both checks are required. One is not enough.) Tj T*
+() Tj T*
+(Example 17) Tj T*
+(Task: Save the file in Folder B, name it REPORT-04, then close it. It was saved as REPORT-04 in) Tj T*
+(Folder A. What is wrong?) Tj T*
+() Tj T*
+(Answer: The folder is wrong. Save or move it to Folder B, retain the required name, then close) Tj T*
+(it.) Tj T*
+() Tj T*
+(Explanation: A correct filename does not compensate for the wrong destination.) Tj T*
+() Tj T*
+(Example 18) Tj T*
+(Task: Select all true statements: \(1\) 2 is even; \(2\) 9 is even; \(3\) 11 is odd. What is selected?) Tj T*
+() Tj T*
+(Answer: Statements 1 and 3.) Tj T*
+() Tj T*
+(Explanation: Evaluate every statement independently; only 1 and 3 are true.) Tj T*
+() Tj T*
+(Example 19) Tj T*
+(Task: Unless the display shows ERROR, continue to Step 3. It shows READY. What now?) Tj T*
+() Tj T*
+(Answer: Continue to Step 3.) Tj T*
+() Tj T*
+(Explanation: Unless ERROR means continue in every case other than ERROR.) Tj T*
+() Tj T*
+(Example 20) Tj T*
+(Task: Choose the earliest code beginning with M, containing exactly three digits, and not marked) Tj T*
+(X. Options: M-204 \(OK\), N-101 \(OK\), M-27 \(OK\), M-315 \(X\), M-108 \(OK\). Copy exactly and verify.) Tj T*
+(What is chosen?) Tj T*
+() Tj T*
+(Answer: M-204; copy it exactly and compare character by character.) Tj T*
+() Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 5 of 15) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 2487 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 108) Tj ET
+BT /F1 7 Tf 40 728 Td 8 TL
+(Explanation: M-204 is the earliest valid option. M-27 has two digits; M-315 is excluded; M-108) Tj T*
+(is later.) Tj T*
+() Tj T*
+(Practice Set A) Tj T*
+() Tj T*
+(Attempt before opening the separate answer key.) Tj T*
+() Tj T*
+(1. Select letters after D from B, D, E, G, H. Do not select D.) Tj T*
+() Tj T*
+(2. Sequence: check date, check code, record result. What is second?) Tj T*
+() Tj T*
+(3. Do not include incomplete forms. Four forms are complete, incomplete, complete and complete.) Tj T*
+(How many qualify?) Tj T*
+() Tj T*
+(4. If CLOSED, archive. If OPEN, leave active. Status is OPEN. What happens?) Tj T*
+() Tj T*
+(5. Choose the greatest odd number below 20: 14, 17, 20, 21, 19.) Tj T*
+() Tj T*
+(6. Read rows 1 to 5 but skip row 3. Which rows are read?) Tj T*
+() Tj T*
+(7. Copy 4-B-09 exactly. What is the sequence?) Tj T*
+() Tj T*
+(8. Choose one item from each column A, B and C. Is A2, B1, B3 valid?) Tj T*
+() Tj T*
+(9. Schedule after 10:00 and no later than 12:00. Which are valid: 10:00, 10:30, 12:00, 12:15?) Tj T*
+() Tj T*
+(10. A required value is not shown. Use only displayed values; do not estimate. What should you) Tj T*
+(enter?) Tj T*
+() Tj T*
+(Practice Set B) Tj T*
+() Tj T*
+(Attempt before opening the separate answer key.) Tj T*
+() Tj T*
+(1. Choose numbers greater than 10 and divisible by 2 from 3, 8, 11, 14, 17, 20.) Tj T*
+() Tj T*
+(2. Sequence: start, inspect, record, finish. What follows inspect?) Tj T*
+() Tj T*
+(3. Do not press RESET unless the supervisor instructs you to. No instruction has been given.) Tj T*
+(What should you do?) Tj T*
+() Tj T*
+(4. If FRAGILE, use upper shelf; otherwise lower shelf. Label is FRAGILE. Where does it go?) Tj T*
+() Tj T*
+(5. Choose exactly three values in ascending order from 9, 4, 7, 2, excluding 4.) Tj T*
+() Tj T*
+(6. Continue through Step 4, then stop; do not perform Step 5. What is last?) Tj T*
+() Tj T*
+(7. Requested label is EAST-06. Which is exact: EAST06, EAST-6, EAST-06 or east-06?) Tj T*
+() Tj T*
+(8. An item is eligible only when both available and approved. It is available but not approved.) Tj T*
+(Is it eligible?) Tj T*
+() Tj T*
+(9. Choose latest time strictly before 09:00 from 08:15, 08:45, 09:00, 09:10.) Tj T*
+() Tj T*
+(10. Written procedure conflicts with a displayed safety warning. What is responsible?) Tj T*
+() Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 6 of 15) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 18 0 R >>
+endobj
+18 0 obj
+<< /Length 2109 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 108) Tj ET
+BT /F1 7 Tf 40 728 Td 8 TL
+(Chapter-end test) Tj T*
+() Tj T*
+(Choose one answer for each question. Each question has four options.) Tj T*
+() Tj T*
+(1. What is the best first action when a task contains several instructions?) Tj T*
+(A. Start the first visible action immediately) Tj T*
+(B. Read the complete instruction before acting) Tj T*
+(C. Look only at the final sentence) Tj T*
+(D. Guess what the task is testing) Tj T*
+() Tj T*
+(2. The word  exactly  most strongly signals that you should:) Tj T*
+(A. Make an approximation) Tj T*
+(B. Preserve the specified number, wording or format) Tj T*
+(C. Add helpful extra information) Tj T*
+(D. Ignore punctuation) Tj T*
+() Tj T*
+(3.  Select all that apply  means:) Tj T*
+(A. Choose only one option) Tj T*
+(B. Choose the first correct option) Tj T*
+(C. Evaluate every option and choose each that meets the rule) Tj T*
+(D. Choose every option) Tj T*
+() Tj T*
+(4. Which word commonly introduces an exception?) Tj T*
+(A. Unless) Tj T*
+(B. Always) Tj T*
+(C. Then) Tj T*
+(D. First) Tj T*
+() Tj T*
+(5. If A and B must both be true, which logic applies?) Tj T*
+(A. Either A or B) Tj T*
+(B. A only) Tj T*
+(C. B only) Tj T*
+(D. A AND B) Tj T*
+() Tj T*
+(6. Stop at the first HOLD marker. You see OK, OK, HOLD, OK. What is processed?) Tj T*
+(A. All four) Tj T*
+(B. The first two) Tj T*
+(C. The last two) Tj T*
+(D. Only HOLD) Tj T*
+() Tj T*
+(7. A required value is missing and estimating is prohibited. You should:) Tj T*
+(A. Invent a likely value) Tj T*
+(B. Copy another record) Tj T*
+(C. Flag it or use the authorised missing-data process) Tj T*
+(D. Enter a random number) Tj T*
+() Tj T*
+(8. What is the strongest way to verify an exact copied code?) Tj T*
+(A. Check only its first character) Tj T*
+(B. Compare source and copy character by character) Tj T*
+(C. Rely on memory) Tj T*
+(D. Check only character count) Tj T*
+() Tj T*
+(9.  After 14:00 but before 16:00  excludes which time?) Tj T*
+(A. 14:30) Tj T*
+(B. 15:00) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 7 of 15) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 20 0 R >>
+endobj
+20 0 obj
+<< /Length 2052 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 108) Tj ET
+BT /F1 7 Tf 40 728 Td 8 TL
+(C. 15:59) Tj T*
+(D. 16:00) Tj T*
+() Tj T*
+(10. Choose one item from each of Groups A, B and C. Which is valid?) Tj T*
+(A. A1, A2, B1) Tj T*
+(B. A1, B1, C1) Tj T*
+(C. A1, B1, B2) Tj T*
+(D. C1, C2, C3) Tj T*
+() Tj T*
+(11. Two instructions conflict and no priority rule is given. You should:) Tj T*
+(A. Choose the easier one) Tj T*
+(B. Ignore both) Tj T*
+(C. Make an assumption) Tj T*
+(D. Pause and seek authorised clarification) Tj T*
+() Tj T*
+(12. How should a conditional instruction be handled?) Tj T*
+(A. Apply both branches) Tj T*
+(B. Check the condition and follow the matching branch) Tj T*
+(C. Always follow the first branch) Tj T*
+(D. Ignore the condition) Tj T*
+() Tj T*
+(13. Why is a final checklist useful before submission?) Tj T*
+(A. It replaces reading) Tj T*
+(B. It guarantees a perfect score) Tj T*
+(C. It helps detect omissions and rule violations) Tj T*
+(D. It allows extra fields) Tj T*
+() Tj T*
+(14. Which practice best improves instruction accuracy?) Tj T*
+(A. Work fast without checking) Tj T*
+(B. Identify action words, conditions, exclusions and order) Tj T*
+(C. Skip examples) Tj T*
+(D. Memorise without understanding) Tj T*
+() Tj T*
+(15. RDSO's published CBAT FAQ advises candidates to:) Tj T*
+(A. Spend unlimited time on one difficult item) Tj T*
+(B. Ignore examples) Tj T*
+(C. Stay focused, observe allotted time and move on from a difficult question) Tj T*
+(D. Treat supplementary exercises as official screens) Tj T*
+() Tj T*
+(Visual learning guides) Tj T*
+() Tj T*
+(These original diagrams summarise the reading process, action words, conditions, sequence,) Tj T*
+(exclusions, exact copying and checking routine. They are supplementary illustrations, not) Tj T*
+(official RRB / RDSO test screens.) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 8 of 15) Tj ET
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 22 0 R >>
+endobj
+22 0 obj
+<< /Length 2176 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 108) Tj ET
+BT /F1 7 Tf 40 728 Td 8 TL
+([Diagram]) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+(Personal review routine) Tj T*
+() Tj T*
+(After a practice task, ask:) Tj T*
+(1. Did I read the whole instruction?) Tj T*
+(2. Did I notice every condition, exclusion and boundary?) Tj T*
+(3. Did I follow the required order?) Tj T*
+(4. Did I avoid unsupported assumptions?) Tj T*
+(5. Did I compare my result with the original requirements?) Tj T*
+() Tj T*
+(Classify errors as misread , missed condition , wrong order , incorrect boundary , copying error) Tj T*
+(or unchecked result . Practise the error type you actually made.) Tj T*
+() Tj T*
+(Important reminder) Tj T*
+() Tj T*
+(This chapter develops general instruction-reading habits. It is not an official RDSO test, a) Tj T*
+(prediction of the live test format or a guarantee of CBAT performance. Actual instructions and) Tj T*
+(current official notices take priority.) Tj T*
+() Tj T*
+(References) Tj T*
+() Tj T*
+(- Research Designs and Standards Organisation \(RDSO\), Frequently Asked Questions \(FAQ\) :) Tj T*
+(https://rdso.indianrailways.gov.in/uploads/File/FAQ%20.pdf) Tj T*
+(- RDSO, Assistant Station Master   Guidelines :) Tj T*
+(https://rdso.indianrailways.gov.in/works/uploads/File/ASM guidline.pdf) Tj T*
+() Tj T*
+(---) Tj T*
+() Tj T*
+(Next lesson: Chapter 109   Decision-Making and Spatial Awareness \(Lesson 011 of 012\).) Tj T*
+() Tj T*
+(Chapter 108   Following Instructions: Separate Answer Key) Tj T*
+() Tj T*
+(Course: RRB Station Master   Complete Study Course) Tj T*
+(Subject: 12   Computer Based Aptitude Test \(CBAT\) Preparation) Tj T*
+(Lesson: 010 of 012) Tj T*
+(Chapter: 108) Tj T*
+() Tj T*
+(Use this key after attempting the lesson. Explanations identify the instruction rule being) Tj T*
+(applied. In a real task, follow its actual instructions and any defined conventions.) Tj T*
+() Tj T*
+(Worked-example answer check) Tj T*
+() Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 9 of 15) Tj ET
+endstream
+endobj
+23 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 24 0 R >>
+endobj
+24 0 obj
+<< /Length 2044 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 108) Tj ET
+BT /F1 7 Tf 40 728 Td 8 TL
+(Example 1) Tj T*
+(Answer: 12, 18 and 24.) Tj T*
+() Tj T*
+(Why: Both conditions must be true. Six is even but too small; 15 and 21 are odd.) Tj T*
+() Tj T*
+(Example 2) Tj T*
+(Answer: Read   underline   write   check.) Tj T*
+() Tj T*
+(Why: The listed order is a requirement. Do not enter the date before identifying the deadline.) Tj T*
+() Tj T*
+(Example 3) Tj T*
+(Answer: Read all four choices, exclude the sample row, choose one answer, then mark it.) Tj T*
+() Tj T*
+(Why: The instruction contains a choice limit, an exclusion and a timing condition.) Tj T*
+() Tj T*
+(Example 4) Tj T*
+(Answer: Remain at the current station and report the displayed code.) Tj T*
+() Tj T*
+(Why: Amber is not green, so the otherwise branch applies. Do not invent another rule.) Tj T*
+() Tj T*
+(Example 5) Tj T*
+(Answer: Read A first, complete B next, and do C only if time remains.) Tj T*
+() Tj T*
+(Why: A is a prerequisite, B has a deadline, and C is optional.) Tj T*
+() Tj T*
+(Example 6) Tj T*
+(Answer: A and B only.) Tj T*
+() Tj T*
+(Why: Stop before C. D is not reached even though it is marked OK.) Tj T*
+() Tj T*
+(Example 7) Tj T*
+(Answer: R7-K2) Tj T*
+() Tj T*
+(Why: Exact copying preserves every character and punctuation mark.) Tj T*
+() Tj T*
+(Example 8) Tj T*
+(Answer: 2) Tj T*
+() Tj T*
+(Why: Both shape and colour conditions must match.) Tj T*
+() Tj T*
+(Example 9) Tj T*
+(Answer: \(4,3\), where x is east-west and y is north-south.) Tj T*
+() Tj T*
+(Why: North changes y to 3; two east moves change x to 4.) Tj T*
+() Tj T*
+(Example 10) Tj T*
+(Answer: 14:30) Tj T*
+() Tj T*
+(Why: The strict boundaries exclude 14:00 and 16:00. The earliest remaining time is 14:30.) Tj T*
+() Tj T*
+(Example 11) Tj T*
+(Answer: Do not invent it; check the source or ask the responsible person before final) Tj T*
+(submission.) Tj T*
+() Tj T*
+(Why: A missing value is not permission to guess.) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 10 of 15) Tj ET
+endstream
+endobj
+25 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 26 0 R >>
+endobj
+26 0 obj
+<< /Length 1968 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 108) Tj ET
+BT /F1 7 Tf 40 728 Td 8 TL
+() Tj T*
+(Example 12) Tj T*
+(Answer: No. Choose one Group A item and one Group B item.) Tj T*
+() Tj T*
+(Why: The total count alone is insufficient; the group condition also matters.) Tj T*
+() Tj T*
+(Example 13) Tj T*
+(Answer: Check each required item and correct omissions before submitting.) Tj T*
+() Tj T*
+(Why: The checklist is a prerequisite and editing is prohibited after submission.) Tj T*
+() Tj T*
+(Example 14) Tj T*
+(Answer: Read the displayed value.) Tj T*
+() Tj T*
+(Why: The condition for using the second instruction has not occurred.) Tj T*
+() Tj T*
+(Example 15) Tj T*
+(Answer: H-29) Tj T*
+() Tj T*
+(Why: The tie-break rule applies because the dates match; H precedes K.) Tj T*
+() Tj T*
+(Example 16) Tj T*
+(Answer: No. Wait until the document check is complete.) Tj T*
+() Tj T*
+(Why: Both checks are required. One is not enough.) Tj T*
+() Tj T*
+(Example 17) Tj T*
+(Answer: The folder is wrong. Save or move it to Folder B, retain the required name, then close) Tj T*
+(it.) Tj T*
+() Tj T*
+(Why: A correct filename does not compensate for the wrong destination.) Tj T*
+() Tj T*
+(Example 18) Tj T*
+(Answer: Statements 1 and 3.) Tj T*
+() Tj T*
+(Why: Evaluate every statement independently; only 1 and 3 are true.) Tj T*
+() Tj T*
+(Example 19) Tj T*
+(Answer: Continue to Step 3.) Tj T*
+() Tj T*
+(Why: Unless ERROR means continue in every case other than ERROR.) Tj T*
+() Tj T*
+(Example 20) Tj T*
+(Answer: M-204; copy it exactly and compare character by character.) Tj T*
+() Tj T*
+(Why: M-204 is the earliest valid option. M-27 has two digits; M-315 is excluded; M-108 is later.) Tj T*
+() Tj T*
+(Practice Set A   Answers and explanations) Tj T*
+() Tj T*
+(Question 1) Tj T*
+(Answer: E, G and H.) Tj T*
+() Tj T*
+(Explanation:  After D  excludes D itself.) Tj T*
+() Tj T*
+(Question 2) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 11 of 15) Tj ET
+endstream
+endobj
+27 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 28 0 R >>
+endobj
+28 0 obj
+<< /Length 1744 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 108) Tj ET
+BT /F1 7 Tf 40 728 Td 8 TL
+(Answer: Check the code.) Tj T*
+() Tj T*
+(Explanation: It is the second listed action.) Tj T*
+() Tj T*
+(Question 3) Tj T*
+(Answer: 3 forms.) Tj T*
+() Tj T*
+(Explanation: Exclude the single incomplete form.) Tj T*
+() Tj T*
+(Question 4) Tj T*
+(Answer: Leave the file active.) Tj T*
+() Tj T*
+(Explanation: Apply the matching conditional branch.) Tj T*
+() Tj T*
+(Question 5) Tj T*
+(Answer: 19.) Tj T*
+() Tj T*
+(Explanation: Both oddness and below-20 conditions apply; 19 is greatest.) Tj T*
+() Tj T*
+(Question 6) Tj T*
+(Answer: Rows 1, 2, 4 and 5.) Tj T*
+() Tj T*
+(Explanation: The range includes 1 5; the explicit exception removes row 3.) Tj T*
+() Tj T*
+(Question 7) Tj T*
+(Answer: 4-B-09) Tj T*
+() Tj T*
+(Explanation: Retain the hyphens and leading zero.) Tj T*
+() Tj T*
+(Question 8) Tj T*
+(Answer: No. It has two items from B and none from C.) Tj T*
+() Tj T*
+(Explanation: Each of the three columns must contribute one item.) Tj T*
+() Tj T*
+(Question 9) Tj T*
+(Answer: 10:30 and 12:00.) Tj T*
+() Tj T*
+(Explanation: After excludes 10:00; no later than includes 12:00.) Tj T*
+() Tj T*
+(Question 10) Tj T*
+(Answer: Do not estimate; flag the missing value or follow the authorised missing-data process.) Tj T*
+() Tj T*
+(Explanation: The instruction explicitly prohibits estimation.) Tj T*
+() Tj T*
+(Practice Set B   Answers and explanations) Tj T*
+() Tj T*
+(Question 1) Tj T*
+(Answer: 14 and 20.) Tj T*
+() Tj T*
+(Explanation: Both conditions must be true.) Tj T*
+() Tj T*
+(Question 2) Tj T*
+(Answer: Record.) Tj T*
+() Tj T*
+(Explanation: Follow the stated sequence.) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 12 of 15) Tj ET
+endstream
+endobj
+29 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 30 0 R >>
+endobj
+30 0 obj
+<< /Length 1794 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 108) Tj ET
+BT /F1 7 Tf 40 728 Td 8 TL
+() Tj T*
+(Question 3) Tj T*
+(Answer: Do not press RESET.) Tj T*
+() Tj T*
+(Explanation: The exception condition is not met.) Tj T*
+() Tj T*
+(Question 4) Tj T*
+(Answer: Upper shelf.) Tj T*
+() Tj T*
+(Explanation: The condition is true; apply that branch.) Tj T*
+() Tj T*
+(Question 5) Tj T*
+(Answer: 2, 7, 9.) Tj T*
+() Tj T*
+(Explanation: Remove 4, choose the remaining three, then sort ascending.) Tj T*
+() Tj T*
+(Question 6) Tj T*
+(Answer: Step 4.) Tj T*
+() Tj T*
+(Explanation: Stop after completing Step 4.) Tj T*
+() Tj T*
+(Question 7) Tj T*
+(Answer: EAST-06.) Tj T*
+() Tj T*
+(Explanation: Hyphen, zero and uppercase letters must match.) Tj T*
+() Tj T*
+(Question 8) Tj T*
+(Answer: No.) Tj T*
+() Tj T*
+(Explanation: Both conditions are required.) Tj T*
+() Tj T*
+(Question 9) Tj T*
+(Answer: 08:45.) Tj T*
+() Tj T*
+(Explanation: 09:00 is not strictly before 09:00.) Tj T*
+() Tj T*
+(Question 10) Tj T*
+(Answer: Pause and seek clarification through the authorised safety procedure; do not guess or) Tj T*
+(bypass the warning.) Tj T*
+() Tj T*
+(Explanation: Do not invent a priority rule for a safety conflict.) Tj T*
+() Tj T*
+(Chapter-end test   Answer key) Tj T*
+() Tj T*
+(Question Correct option Answer) Tj T*
+(---: :---: ---) Tj T*
+(1 B Read the complete instruction before acting) Tj T*
+(2 B Preserve the specified number, wording or format) Tj T*
+(3 C Evaluate every option and choose each that meets the rule) Tj T*
+(4 A Unless) Tj T*
+(5 D A AND B) Tj T*
+(6 B The first two) Tj T*
+(7 C Flag it or use the authorised missing-data process) Tj T*
+(8 B Compare source and copy character by character) Tj T*
+(9 D 16:00) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 13 of 15) Tj ET
+endstream
+endobj
+31 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 32 0 R >>
+endobj
+32 0 obj
+<< /Length 2202 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 108) Tj ET
+BT /F1 7 Tf 40 728 Td 8 TL
+(10 B A1, B1, C1) Tj T*
+(11 D Pause and seek authorised clarification) Tj T*
+(12 B Check the condition and follow the matching branch) Tj T*
+(13 C It helps detect omissions and rule violations) Tj T*
+(14 B Identify action words, conditions, exclusions and order) Tj T*
+(15 C Stay focused, observe allotted time and move on from a difficult question) Tj T*
+() Tj T*
+(Chapter-end test   Explanations) Tj T*
+() Tj T*
+(Question 1   B) Tj T*
+(Correct answer: Read the complete instruction before acting) Tj T*
+() Tj T*
+(Explanation: Reading the whole instruction reveals conditions, exceptions and order.) Tj T*
+() Tj T*
+(Question 2   B) Tj T*
+(Correct answer: Preserve the specified number, wording or format) Tj T*
+() Tj T*
+(Explanation: Exactly means follow the stated requirement without unrequested changes.) Tj T*
+() Tj T*
+(Question 3   C) Tj T*
+(Correct answer: Evaluate every option and choose each that meets the rule) Tj T*
+() Tj T*
+(Explanation: Each option must be evaluated; some, all or none may qualify.) Tj T*
+() Tj T*
+(Question 4   A) Tj T*
+(Correct answer: Unless) Tj T*
+() Tj T*
+(Explanation: Unless introduces an exception to the general instruction.) Tj T*
+() Tj T*
+(Question 5   D) Tj T*
+(Correct answer: A AND B) Tj T*
+() Tj T*
+(Explanation: Both conditions are required.) Tj T*
+() Tj T*
+(Question 6   B) Tj T*
+(Correct answer: The first two) Tj T*
+() Tj T*
+(Explanation: Stop before the first HOLD; later entries are not reached.) Tj T*
+() Tj T*
+(Question 7   C) Tj T*
+(Correct answer: Flag it or use the authorised missing-data process) Tj T*
+() Tj T*
+(Explanation: Do not invent data; follow the specified process.) Tj T*
+() Tj T*
+(Question 8   B) Tj T*
+(Correct answer: Compare source and copy character by character) Tj T*
+() Tj T*
+(Explanation: A character-by-character comparison detects substitutions and omissions.) Tj T*
+() Tj T*
+(Question 9   D) Tj T*
+(Correct answer: 16:00) Tj T*
+() Tj T*
+(Explanation: Before 16:00 is a strict boundary; 16:00 is excluded.) Tj T*
+() Tj T*
+(Question 10   B) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 14 of 15) Tj ET
+endstream
+endobj
+33 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 34 0 R >>
+endobj
+34 0 obj
+<< /Length 1906 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 108) Tj ET
+BT /F1 7 Tf 40 728 Td 8 TL
+(Correct answer: A1, B1, C1) Tj T*
+() Tj T*
+(Explanation: It contains exactly one item from each named group.) Tj T*
+() Tj T*
+(Question 11   D) Tj T*
+(Correct answer: Pause and seek authorised clarification) Tj T*
+() Tj T*
+(Explanation: Do not invent a hierarchy, especially for safety or irreversible actions.) Tj T*
+() Tj T*
+(Question 12   B) Tj T*
+(Correct answer: Check the condition and follow the matching branch) Tj T*
+() Tj T*
+(Explanation: Evaluate the condition before choosing the action.) Tj T*
+() Tj T*
+(Question 13   C) Tj T*
+(Correct answer: It helps detect omissions and rule violations) Tj T*
+() Tj T*
+(Explanation: It checks required fields, order, format and exclusions before finalisation.) Tj T*
+() Tj T*
+(Question 14   B) Tj T*
+(Correct answer: Identify action words, conditions, exclusions and order) Tj T*
+() Tj T*
+(Explanation: Breaking down the instruction makes the requirements explicit.) Tj T*
+() Tj T*
+(Question 15   C) Tj T*
+(Correct answer: Stay focused, observe allotted time and move on from a difficult question) Tj T*
+() Tj T*
+(Explanation: RDSO advises focus and time awareness and says not to waste time on a difficult) Tj T*
+(question.) Tj T*
+() Tj T*
+(Self-assessment) Tj T*
+() Tj T*
+(- Strong: You followed conditions, sequence and exclusions consistently.) Tj T*
+(- Needs practice: You understood the task but missed one or two conditions or boundaries.) Tj T*
+(- Review carefully: You acted before reading the full instruction, guessed missing information,) Tj T*
+(or skipped the final check.) Tj T*
+() Tj T*
+(A score on this supplementary exercise is not an official CBAT score and does not predict) Tj T*
+(selection or suitability.) Tj T*
+() Tj T*
+(End of Chapter 108 answer key.) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 15 of 15) Tj ET
+endstream
+endobj
+xref
+0 35
+0000000000 65535 f 
+0000000031 00000 n 
+0000000080 00000 n 
+0000000234 00000 n 
+0000000304 00000 n 
+0000000379 00000 n 
+0000000515 00000 n 
+0000003855 00000 n 
+0000003991 00000 n 
+0000007338 00000 n 
+0000007475 00000 n 
+0000010059 00000 n 
+0000010197 00000 n 
+0000012507 00000 n 
+0000012645 00000 n 
+0000015183 00000 n 
+0000015321 00000 n 
+0000017860 00000 n 
+0000017998 00000 n 
+0000020159 00000 n 
+0000020297 00000 n 
+0000022401 00000 n 
+0000022539 00000 n 
+0000024767 00000 n 
+0000024905 00000 n 
+0000027001 00000 n 
+0000027139 00000 n 
+0000029159 00000 n 
+0000029297 00000 n 
+0000031093 00000 n 
+0000031231 00000 n 
+0000033077 00000 n 
+0000033215 00000 n 
+0000035469 00000 n 
+0000035607 00000 n 
+trailer
+<< /Size 35 /Root 1 0 R >>
+startxref
+37565
+%%EOF

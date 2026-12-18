@@ -59,14 +59,14 @@
 | Logical Reasoning | 9 | 9 | 0 |
 | English Reading Comprehension | 8 | 8 | 0 |
 | Mental Reasoning | 5 | 5 | 0 |
-| CBAT Preparation | 12 | 9 | 3 |
+| CBAT Preparation | 12 | 10 | 2 |
 
 ## Course totals
-- Drafted lesson pages: **107 of 110**
-- Planned lesson pages: **3 of 110**
+- Drafted lesson pages: **108 of 110**
+- Planned lesson pages: **2 of 110**
 
 ## Immediate next task
-Chapter 107 – Memory Practice is published with 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and 12 original SVG diagrams. It teaches encoding, storage, retrieval, working memory, chunking, association, rehearsal, retrieval practice and spaced practice as supplementary learning skills. Next: Chapter 108 – Following Instructions. Page-by-page visual review of Chapters 99–107 and earlier PDF groups remains on the quality checklist.
+Chapter 108 – Following Instructions is published with 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and 12 original SVG diagrams. It teaches action words, conditions, exceptions, order, exact copying and verification as supplementary instruction-reading skills. Next: Chapter 109 – Decision-Making and Spatial Awareness. Page-by-page visual review of Chapters 99–108 and earlier PDF groups remains on the quality checklist.
 
 ## Completion labels
 - **Planned:** The page exists as a lesson outline; full teaching content is not written.
