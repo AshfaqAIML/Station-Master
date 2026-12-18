@@ -27,22 +27,24 @@ The intended progression is:
 
 The project is not a collection of short notes. Each topic must be taught properly and placed in a logical learning sequence.
 
-### 0.2 Current checkpoint – CBAT final lesson
+### 0.2 Current checkpoint – Book 9 Question Bank
 
-The course has reached **Chapter 110 – Speed, Accuracy and Performance Review**, the final planned lesson in Subject 12 – CBAT Preparation.
+The 110 planned lesson pages are drafted. Subject 12 – CBAT Preparation is drafted through **Chapter 110 – Speed, Accuracy and Performance Review**. Its Markdown lesson, separate answer key and twelve SVG diagrams are on `main`. The associated PDF workflow reported success, but the expected Chapter 110 PDF remains absent from the remote `main` branch; keep this as a separate publication-check item. Page-by-page visual review of Chapters 99–110 remains pending.
 
-The following Chapter 110 materials have been created on the `main` branch:
+The next curriculum stage is **Book 9 – Complete Topic-Wise Question Bank** (Stage 4 – Practice and Question Banks). Read `course/question-bank/course_outline_document.md` before adding question sets. It consolidates the source hierarchy, seven repository collection categories, five difficulty levels, question IDs, answer-key requirements, and publication QA.
 
-- Consolidated planning document: `course/subjects/12-cbat-preparation/course_outline_document.md`
-- Full lesson: `course/subjects/12-cbat-preparation/lessons/012-speed-accuracy-and-performance-review.md`
-- Separate explained answer key: `course/subjects/12-cbat-preparation/answer-keys/012-speed-accuracy-and-performance-review-answer-key.md`
-- Twelve original SVG diagrams in `course/subjects/12-cbat-preparation/images/`
+The first Book 9 collection is:
 
-The chapter includes 20 worked examples, two 10-question practice sets, a 15-question assessment and a separate answer key. Its subject classification is supplementary practice; do not present generic speed/accuracy drills as an official RDSO test or confuse self-review measures with official T-scores.
+- Collection: Mathematics and Numerical Ability.
+- Topic: Number System (Subject 05, Lesson 001 – Chapter 34).
+- Set 001: 25 original MCQs, five at each of five difficulty levels.
+- Separate answer key: 25 checked explanations.
+- Files: `course/question-bank/mathematics-and-numerical-ability/`.
+- Central entry point: `course/question-bank/README.md`.
 
-**Immediate continuation:** verify the automatic PDF build, confirm the PDF file and page count, read the lesson and answer key back from remote `main`, and complete the CBAT subject/course index and progress updates. Page-by-page visual review of Chapters 99–110 remains pending unless separately completed.
+The Number System set has been checked for 25 unique question IDs, five questions at every level, four options per question, 25 matching answer explanations and numerical correctness. It is original practice, not an actual previous-year paper.
 
-Do not restart old Book 1 lessons or repeat Chapters 99–109. Follow the latest progress tracker and actual repository files if a later session finds a newer update.
+**Exact next content task:** Mathematics and Numerical Ability – LCM and HCF, Set 001. Continue the existing Book 9 sequence; do not restart the CBAT lessons or duplicate Number System Set 001.
 
 ### 0.3 Required restart procedure
 
