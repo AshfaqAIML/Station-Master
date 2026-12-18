@@ -10,7 +10,7 @@ This is the central entry point for Book 9 – Complete Topic-Wise Question Bank
 
 | Collection | Status |
 |---|---|
-| [Mathematics and Numerical Ability](./mathematics-and-numerical-ability/README.md) | In progress – first six topic sets verified (150 questions total) |
+| [Mathematics and Numerical Ability](./mathematics-and-numerical-ability/README.md) | In progress – first seven topic sets verified (175 questions total) |
 | Advanced Mathematics | Planned |
 | Basic Science | Planned |
 | Data Analysis and Interpretation | Planned |
@@ -41,3 +41,5 @@ Each major topic should receive graduated practice at five levels:
 Do not publish a set as verified without checking question wording, options, unique correct answers, calculations, answer-key explanations, syllabus mapping and the file links. Keep the answer key separate so learners can attempt the questions first.
 
 The question bank is supplementary preparation material. It does not guarantee the distribution or content of a future RRB paper. Use the latest official RRB notification and corrigenda for syllabus and recruitment rules.
+
+The Mathematics and Numerical Ability collection now has seven verified Set 001 files (175 original questions) with separate explained answer keys. The next topic is Power and Work – Set 001.
