@@ -10,7 +10,7 @@ This is the central entry point for Book 9 – Complete Topic-Wise Question Bank
 
 | Collection | Status |
 |---|---|
-| [Mathematics and Numerical Ability](./mathematics-and-numerical-ability/README.md) | Started – Number System Set 001 verified (25 questions) |
+| [Mathematics and Numerical Ability](./mathematics-and-numerical-ability/README.md) | In progress – Number System and LCM and HCF Set 001 verified (50 questions total) |
 | Advanced Mathematics | Planned |
 | Basic Science | Planned |
 | Data Analysis and Interpretation | Planned |
