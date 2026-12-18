@@ -36,8 +36,8 @@ The topic is included in the Mathematics topic map recorded in the repository's 
 
 A shopkeeper buys a bag for ₹450 and sells it for ₹525. Find the profit.
 
-A. ₹65  
-B. ₹75  
+A. ₹75  
+B. ₹65  
 C. ₹80  
 D. ₹85
 
@@ -47,8 +47,8 @@ An item is bought for ₹960 and sold for ₹840. Find the loss.
 
 A. ₹100  
 B. ₹110  
-C. ₹120  
-D. ₹140
+C. ₹140  
+D. ₹120
 
 ### MNA-PLD-L1-003
 
@@ -94,8 +94,8 @@ D. ₹2,960
 
 An article is sold for ₹1,530 at a loss of 10%. Find its cost price.
 
-A. ₹1,650  
-B. ₹1,700  
+A. ₹1,700  
+B. ₹1,650  
 C. ₹1,750  
 D. ₹1,800
 
@@ -104,8 +104,8 @@ D. ₹1,800
 A shop gives a discount of 12.5% on an item marked at ₹3,200. Find the selling price.
 
 A. ₹2,720  
-B. ₹2,800  
-C. ₹2,880  
+B. ₹2,880  
+C. ₹2,800  
 D. ₹3,000
 
 ### MNA-PLD-L2-004
@@ -122,9 +122,9 @@ D. ₹2,500
 A trader buys an item for ₹1,800 and pays ₹200 for transport. The item is sold for ₹2,300. Find the profit percentage.
 
 A. 12%  
-B. 15%  
-C. 16⅔%  
-D. 20%
+B. 16⅔%  
+C. 20%  
+D. 15%
 
 ---
 
@@ -143,8 +143,8 @@ D. 30%
 
 A bag marked at ₹2,500 receives two successive discounts of 10% and 8%. Find the final selling price.
 
-A. ₹2,050  
-B. ₹2,070  
+A. ₹2,070  
+B. ₹2,050  
 C. ₹2,100  
 D. ₹2,125
 
@@ -219,8 +219,8 @@ D. ₹3,840
 
 A dealer buys 40 chairs for ₹750 each and pays total delivery expenses of ₹6,000. All the chairs are sold for ₹39,600. Find the overall profit percentage.
 
-A. 8%  
-B. 10%  
+A. 10%  
+B. 8%  
 C. 9%  
 D. 12%
 
@@ -234,8 +234,8 @@ A retailer buys 60 articles at ₹250 each and pays ₹1,500 for transport. The 
 
 A. 8%  
 B. 9%  
-C. 10%  
-D. 12%
+C. 12%  
+D. 10%
 
 ### MNA-PLD-L5-002
 
@@ -252,8 +252,8 @@ A store marks a product at ₹5,000. It gives a discount of 20%, followed by ano
 
 A. 10%  
 B. 12%  
-C. 15%  
-D. 20%
+C. 20%  
+D. 15%
 
 ### MNA-PLD-L5-004
 
