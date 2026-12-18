@@ -6,6 +6,9 @@
 **Chapter:** 109  
 **Status:** Supplementary learning material
 
+**PDF:** [Download the illustrated 15-page PDF](011-decision-making-and-spatial-awareness.pdf)  
+**Answer key:** [Open the separate explained answer key](../answer-keys/011-decision-making-and-spatial-awareness-answer-key.md)
+
 ## Learning purpose
 
 Spatial awareness is the ability to understand positions, directions, distances, routes and the way objects are arranged. It includes reading a map, tracking your own movement, comparing routes and imagining how a shape changes when rotated. Decision-making is the disciplined process of selecting an action that meets the stated rules and constraints.
