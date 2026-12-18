@@ -139,3 +139,18 @@
 - [Eliminate invalid arrangements](./constraint-elimination.svg)
 - [Rank values from highest to lowest](./descending-ranking-table.svg)
 - [Verify the complete arrangement](./arrangement-verification.svg)
+
+
+## Multi-Source Data Analysis – Lesson 012
+- [Common sources of information](./multiple-source-types.svg)
+- [Start with the question](./question-to-source-selection.svg)
+- [Check labels, units and periods](./labels-units-periods.svg)
+- [One Station X report, five different views](./station-report-source-map.svg)
+- [Compare monthly passenger entries](./monthly-comparison.svg)
+- [June ticket counter comparison](./counter-comparison-bars.svg)
+- [June entries by arrival method](./arrival-method-pie.svg)
+- [Weekly passenger entries in June](./weekly-entries-line.svg)
+- [A percentage depends on its total](./denominator-choice.svg)
+- [One total can have several classifications](./one-total-different-breakdowns.svg)
+- [Check related sources against the same whole](./cross-source-consistency.svg)
+- [A step-by-step multi-source method](./multi-source-solving-method.svg)
