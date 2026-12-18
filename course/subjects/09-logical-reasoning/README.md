@@ -30,7 +30,7 @@ Teach formal logical topics using simple statements, diagrams, step-by-step meth
 | 006 | [Assumptions](lessons/006-assumptions.md) | [Open PDF](lessons/006-assumptions.pdf) – 26 pages | Drafted |
 | 007 | [Blood Relations](lessons/007-blood-relations.md) | [Open PDF](lessons/007-blood-relations.pdf) – 14 pages | Drafted |
 | 008 | [Family Trees](lessons/008-family-trees.md) | [Open PDF](lessons/008-family-trees.pdf) – 17 pages | Drafted |
-| 009 | [Logical Puzzles](lessons/009-logical-puzzles.md) | Build triggered | Drafted |
+| 009 | [Logical Puzzles](lessons/009-logical-puzzles.md) | [Open PDF](lessons/009-logical-puzzles.pdf) – file verified on main | Drafted |
 
 ## Original diagrams
 
@@ -38,7 +38,7 @@ Teach formal logical topics using simple statements, diagrams, step-by-step meth
 
 ## Latest lesson
 
-Lesson 009 – Logical Puzzles covers clue reading, linear and circular arrangements, ordering, scheduling, floor puzzles, matching grids, team selection, ranking, truth-and-lie statements and systematic elimination. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and thirteen original SVG diagrams. Its illustrated PDF build has been triggered.
+Lesson 009 – Logical Puzzles covers clue reading, linear and circular arrangements, ordering, scheduling, floor puzzles, matching grids, team selection, ranking, truth-and-lie statements and systematic elimination. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and thirteen original SVG diagrams. Its illustrated PDF is present on the main branch and its PDF signature has been verified. Page-count confirmation and page-by-page visual review remain pending.
 
 Lesson 008 – Family Trees teaches family-tree symbols, generation levels, parent-child and sibling branches, maternal and paternal sides, cousins, special family links, relationship tracing and counting family members. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and thirteen original SVG diagrams. Its 17-page illustrated PDF is published.
 
