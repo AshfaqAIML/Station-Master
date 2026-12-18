@@ -56,7 +56,7 @@ Devon County Council's educational psychology guidance describes concentration a
 
 RDSO's FAQ gives practical advice for candidates taking computer-based aptitude tests: understand the examples, stay focused on every question throughout each test, observe the allotted time, move on from a difficult question rather than wasting too much time, and relax during the rest period between tests so that focus can return for the next test. [RDSO – Frequently Asked Questions on Aptitude Tests](https://rdso.indianrailways.gov.in/uploads/File/FAQ%20.pdf).
 
-A separate RDSO document titled *Guidelines for candidates appearing for psychological aptitude test organized by Metro Rail* lists a **Concentration Test** in the Metro Rail test battery. It also describes six Metro tests and says their details are indicative. This is a Metro Rail guide, not the Station Master / Traffic Assistant battery. Do not transfer its test list, sample screens, answer method or timings to the RRB Station Master CBAT. [RDSO – Metro Rail psychological aptitude test guidelines](https://rdso.indianrailways.gov.in/works/uploads/File/hindi%20Eng%20Metro%20Testing%20%281%29.pdf).
+A separate RDSO document titled *Guidelines for candidates appearing for psychological aptitude test organized by Metro Rail* lists a **Concentration Test** in the Metro Rail test battery. It also describes six Metro tests and says their details are indicative. This is a Metro Rail guide, not the Station Master / Traffic Assistant battery. The Concentration Test listed for Metro Rail must not be assumed to be a component of the RRB Station Master / Traffic Assistant CBAT. Do not transfer its test list, sample screens, answer method or timings to the RRB Station Master CBAT. [RDSO – Metro Rail psychological aptitude test guidelines](https://rdso.indianrailways.gov.in/works/uploads/File/hindi%20Eng%20Metro%20Testing%20%281%29.pdf).
 
 This chapter therefore teaches concentration as a **supporting learning skill**. It is not a claim that the Station Master CBAT has a separately named Concentration Test or that these original exercises reproduce the live examination.
 
@@ -189,6 +189,8 @@ Record three things after each practice set:
 Change only one practice factor at a time. For example, keep the same target and sequence length while slightly changing the interval. This makes it easier to see whether accuracy improved.
 
 ![Balance pace and accuracy](../images/011-pace-accuracy.svg)
+
+![Review a concentration session](../images/012-session-review.svg)
 
 ## Worked examples
 
