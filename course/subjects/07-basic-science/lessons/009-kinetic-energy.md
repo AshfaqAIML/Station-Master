@@ -6,7 +6,8 @@
 **Subject:** [Basic Science](../README.md)  
 **Lesson:** 009 of 012  
 **Level:** Core CBT Subject  
-**Status:** Drafted – illustrated PDF generation pending.
+**Illustrated PDF:** [Read or print this chapter](009-kinetic-energy.pdf)  
+**Status:** Lesson and separate answer key published; illustrated PDF is present on the main branch. Page-by-page visual review remains pending.
 
 ## What you will learn
 
