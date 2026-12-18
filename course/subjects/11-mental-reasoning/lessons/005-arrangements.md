@@ -376,7 +376,7 @@ Solve each question. Draw the row or diagram before writing the answer.
 Solve each question. For circular questions, mark the clockwise direction before placing people.
 
 1. F is first, A second, B immediately right of A, C fourth, D fifth and E last. Give the six-person row.
-2. Five people P, Q, R, S and T live on floors 1 to 5. X is on floor 5, Z on floor 1, Y on floor 3, A immediately below Y and B on the remaining floor. Give the order bottom to top.
+2. Five people X, Y, Z, A and B live on floors 1 to 5. X is on floor 5, Z on floor 1, Y on floor 3, A immediately below Y and B on the remaining floor. Give the order bottom to top.
 3. Registration before Test, Test before Interview, Interview before Medical, Medical before Document Check, and Document Check before Joining. Give the sequence.
 4. Four people sit in a circle. A is north, B immediately clockwise from A, C opposite A and D takes the remaining seat. Give the clockwise order.
 5. Arrange five people from oldest to youngest: A older than B; B older than C; D younger than C; E older than A.
