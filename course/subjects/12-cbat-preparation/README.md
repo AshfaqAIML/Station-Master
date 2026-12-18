@@ -4,11 +4,11 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Separate Aptitude Stage  
 **Lesson pages:** 12  
-**Current content status:** 7 drafted; 5 planned.
+**Current content status:** 8 drafted; 4 planned.
 
 ## About this subject
 
-This subject introduces the purpose of the aptitude stage and develops supporting skills such as observation, attention, memory, spatial awareness, information ordering, decision discipline and performance review. These are learning categories, not a substitute for the official test battery. Use the applicable RRB CEN, RRB notices, e-call letter and current RDSO instructions for the exact process and rules.
+This subject introduces the purpose of the aptitude stage and develops supporting skills such as observation, attention, concentration, memory, spatial awareness, information ordering, decision discipline and performance review. These are learning categories, not a substitute for the official test battery. Use the applicable RRB CEN, RRB notices, e-call letter and current RDSO instructions for the exact process and rules.
 
 ## How to study
 
@@ -31,7 +31,7 @@ This subject introduces the purpose of the aptitude stage and develops supportin
 | 005 | [Understanding the Official Test Structure](lessons/005-understanding-the-official-test-structure.md) | Drafted |
 | 006 | [Observation Practice](lessons/006-observation-practice.md) | Drafted |
 | 007 | [Attention Practice](lessons/007-attention-practice.md) | Drafted |
-| 008 | [Concentration Practice](lessons/008-concentration-practice.md) | Planned |
+| 008 | [Concentration Practice](lessons/008-concentration-practice.md) | Drafted |
 | 009 | [Memory Practice](lessons/009-memory-practice.md) | Planned |
 | 010 | [Following Instructions](lessons/010-following-instructions.md) | Planned |
 | 011 | [Decision-Making and Spatial Awareness](lessons/011-decision-making-and-spatial-awareness.md) | Planned |
@@ -46,6 +46,7 @@ This subject introduces the purpose of the aptitude stage and develops supportin
 - [Chapter 103 – Understanding the Official Test Structure](lessons/005-understanding-the-official-test-structure.md) · [Answer key](answer-keys/005-understanding-the-official-test-structure-answer-key.md) · [15-page PDF](lessons/005-understanding-the-official-test-structure.pdf)
 - [Chapter 104 – Observation Practice](lessons/006-observation-practice.md) · [Answer key](answer-keys/006-observation-practice-answer-key.md) · [15-page PDF](lessons/006-observation-practice.pdf)
 - [Chapter 105 – Attention Practice](lessons/007-attention-practice.md) · [Answer key](answer-keys/007-attention-practice-answer-key.md) · [15-page PDF](lessons/007-attention-practice.pdf)
+- [Chapter 106 – Concentration Practice](lessons/008-concentration-practice.md) · [Answer key](answer-keys/008-concentration-practice-answer-key.md) · [15-page PDF](lessons/008-concentration-practice.pdf)
 - [Original SVG image index](images/README.md)
 
 ## Completion rule

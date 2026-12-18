@@ -23,8 +23,8 @@ The course contains a course home, a subject index, numbered subject folders, le
 - **Logical Reasoning Lessons 001–009 drafted with separate explained answer keys and original diagrams. Page-by-page visual review remains pending**
 - **English Reading Comprehension Lessons 001–008 drafted with separate explained answer keys, original diagrams and individual 15-page illustrated PDFs**
 - **Mental Reasoning Lessons 001–005 drafted with separate explained answer keys, original diagrams and individual 15-page illustrated PDFs**
-- **CBAT Preparation Lessons 001–007 drafted with separate explained answer keys, original diagrams and individual 15-page illustrated PDFs**
-- **5 lesson pages remain planned across the course**
+- **CBAT Preparation Lessons 001–008 drafted with separate explained answer keys, original diagrams and individual 15-page PDFs**
+- **4 lesson pages remain planned across the course**
 - Illustrated Markdown chapters with locally stored diagrams and a matching PDF for each full chapter
 - Separate question-bank, mock-exam and revision areas
 
@@ -34,7 +34,7 @@ The lesson count follows the actual course plan. Chapter Markdown files are the 
 | No. | Subject | Lessons | Type |
 |---:|---|---:|---|
 | 01 | [Foundation Mathematics](./subjects/01-foundation-mathematics/README.md) | 13 | Foundation |
-| 02 | [Foundation Science](./subjects/02-foundation-science/README.md) | 9 | Foundation |
+| 02 | [Foundation Science](./subjects/02-basic-science/README.md) | 9 | Foundation |
 | 03 | [Foundation English](./subjects/03-foundation-english/README.md) | 6 | Foundation |
 | 04 | [Foundation Reasoning](./subjects/04-foundation-reasoning/README.md) | 5 | Foundation |
 | 05 | [Mathematics – Arithmetic and Numerical Ability](./subjects/05-mathematics-arithmetic/README.md) | 8 | Core CBT Subject |

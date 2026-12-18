@@ -1,16 +1,16 @@
-# Chapter 105 – Attention Practice: Image Index
+# Chapter 106 – Concentration Practice: Image Index
 
-These original SVG diagrams are supplementary learning aids. They are not official RRB / CBAT test screens and do not guarantee the format or content of any live test.
+These original SVG diagrams are supplementary learning aids. They illustrate sustained focus and practice methods; they are not official RRB / CBAT test screens.
 
-1. [The attention filter](001-attention-filter.svg) – Use the instruction to separate target information from distractors
-2. [Odd digits only](002-odd-even-filter.svg) – In the older RDSO sample, odd digits count and even digits are ignored
-3. [Maintain a running total](003-running-total.svg) – Add a target digit when it appears; keep the running sum visible in your working
-4. [Scan a long stream in chunks](004-chunking-stream.svg) – Small groups make it easier to check progress without changing the rule
-5. [Sustained attention](005-sustained-attention.svg) – Maintain the same target rule throughout a task
-6. [Divided attention](006-divided-attention.svg) – Multiple simultaneous tasks can compete for limited attention
-7. [Alternating attention](007-alternating-attention.svg) – Switch from one defined task to another when instructed
-8. [Ignore distractors](008-distractor-control.svg) – A distractor is visible but does not meet the target rule
-9. [Focus on the target symbol](009-symbol-attention.svg) – Count only the shape named by the instruction
-10. [Keep the instruction active](010-instruction-rehearsal.svg) – A short mental reminder helps prevent the rule from drifting
-11. [Balance accuracy and time](011-accuracy-time.svg) – Practise accuracy first, then add time awareness without inventing official limits
-12. [Classify attention errors](012-attention-error-log.svg) – Identify why an item was missed and choose a targeted correction
+1. [Concentration as sustained focus](001-concentration-definition.svg) – Keep attention on one task for a continuous period
+2. [A clear focus window](002-focus-window.svg) – A defined task makes it easier to maintain one target
+3. [A simple concentration cycle](003-concentration-cycle.svg) – Use a repeatable cycle of instruction, focus, check and rest
+4. [Track targets with a tally](004-target-tally.svg) – Record each target once as you move across the row
+5. [Keep a continuous scan direction](005-continuous-scan.svg) – Move across each row before moving to the next row
+6. [Plan manageable focus blocks](006-focus-blocks.svg) – Choose a practice interval, then pause and review
+7. [Recognise concentration errors](007-error-types.svg) – Separate missed targets, extra targets and rule drift
+8. [Build a steady practice routine](008-progressive-practice.svg) – Begin untimed, then gradually add a chosen practice limit
+9. [Use row subtotals](009-row-subtotals.svg) – Keep a subtotal for each row, then combine them
+10. [Return after distraction](010-refocus-method.svg) – Use a short reset rather than guessing or abandoning the task
+11. [Balance pace and accuracy](011-pace-accuracy.svg) – Do not increase speed until the method is reliable
+12. [Review a concentration session](012-session-review.svg) – Use simple evidence to decide what to practise next

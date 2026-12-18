@@ -39,7 +39,9 @@
 - [x] CBAT Preparation – Chapter 104 illustrated PDF published and structurally verified on main (15 pages; PDF 1.4; includes separate answer key)
 - [x] CBAT Preparation – Chapter 105 / Lesson 007 – Attention Practice drafted with 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and 12 original SVG diagrams
 - [x] CBAT Preparation – Chapter 105 illustrated PDF published and structurally verified on main (15 pages; PDF 1.4; includes separate answer key)
-- [ ] Page-by-page visual review of Chapters 99–105 PDFs remains pending; structural checks are not a substitute for visual inspection
+- [x] CBAT Preparation – Chapter 106 / Lesson 008 – Concentration Practice drafted with 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and 12 original SVG diagrams
+- [x] CBAT Preparation – Chapter 106 illustrated PDF published and structurally verified on main (15 pages; PDF 1.4; includes separate answer key)
+- [ ] Page-by-page visual review of Chapters 99–106 PDFs remains pending; structural checks are not a substitute for visual inspection
 
 ## Subject inventory
 | Subject | Lesson pages | Drafted | Planned |
@@ -55,14 +57,14 @@
 | Logical Reasoning | 9 | 9 | 0 |
 | English Reading Comprehension | 8 | 8 | 0 |
 | Mental Reasoning | 5 | 5 | 0 |
-| CBAT Preparation | 12 | 7 | 5 |
+| CBAT Preparation | 12 | 8 | 4 |
 
 ## Course totals
-- Drafted lesson pages: **105 of 110**
-- Planned lesson pages: **5 of 110**
+- Drafted lesson pages: **106 of 110**
+- Planned lesson pages: **4 of 110**
 
 ## Immediate next task
-Chapter 105 – Attention Practice is published with 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and 12 original SVG diagrams. It covers selective, sustained, alternating and divided attention, including the older RDSO odd-digit filtering sample as a supplementary practice model. Next: Chapter 106 – Concentration Practice. Page-by-page visual review of Chapters 99–105 and earlier PDF groups remains on the quality checklist.
+Chapter 106 – Concentration Practice is published with 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and 12 original SVG diagrams. It teaches concentration as sustained focus and explicitly distinguishes the RDSO Metro Rail Concentration Test guide from the Station Master / Traffic Assistant CBAT battery. Next: Chapter 107 – Memory Practice. Page-by-page visual review of Chapters 99–106 and earlier PDF groups remains on the quality checklist.
 
 ## Completion labels
 - **Planned:** The page exists as a lesson outline; full teaching content is not written.
