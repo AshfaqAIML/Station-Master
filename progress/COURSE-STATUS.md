@@ -74,7 +74,7 @@
 ## Immediate next task
 Chapter 110 – Speed, Accuracy and Performance Review is drafted with 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and 12 original SVG diagrams. Its expected paired PDF remains absent from the remote main branch and needs a separate publication check. Page-by-page visual review of Chapters 99–110 and earlier PDF groups remains pending.
 
-The next Book 9 content task is **Advanced Mathematics – Statistics, Set 001** (Subject 06, Lesson 010). Nine Advanced Mathematics sets are published through Probability, each with 25 original MCQs and a separate explained answer key. Book 9 now has seventeen sets and 425 original questions; Mathematics and Numerical Ability remains complete at eight sets and 200 questions.
+The next Book 9 content task is **Basic Science – Units and Measurements, Set 001** (Subject 07, Lesson 001). Statistics – Set 001 completes the Advanced Mathematics collection: ten sets, 250 original MCQs and ten separate explained answer keys. Book 9 now has eighteen sets and 450 original questions; Mathematics and Numerical Ability remains complete at eight sets and 200 questions.
 
 
 ## Book 9 – Question Bank progress
@@ -92,7 +92,7 @@ The next Book 9 content task is **Advanced Mathematics – Statistics, Set 001**
 - [x] Time, Speed and Distance – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; question IDs, units, calculations, answer mappings and source links checked.
 - [x] Power and Work – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; formulas, units, numerical results, answer mappings and source links checked.
 - [x] Mathematics and Numerical Ability question-bank collection complete: eight topic sets, 200 original questions and eight separate explained answer keys.
-- [x] Advanced Mathematics collection in progress: Introduction to Algebra, Algebraic Operations, Linear Equations, Arithmetic Progression, Basic Geometry, Triangles and Circles, Trigonometry, Mensuration and Probability – Set 001 published (225 original questions and nine separate explained keys). Statistics remains as the final Subject 06 topic.
+- [x] Advanced Mathematics collection complete: ten topic sets, 250 original questions and ten separate explained answer keys, including Statistics – Set 001 (Subject 06, Lesson 010 – Chapter 51).
 - [ ] Basic Science, Data Analysis and Interpretation, Logical Reasoning, Reading Comprehension and Mental Reasoning collections remain to be built.
 
 - [x] Introduction to Algebra – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; IDs, option mapping, substitutions, expressions, answer explanations and source links checked.
@@ -104,9 +104,11 @@ The next Book 9 content task is **Advanced Mathematics – Statistics, Set 001**
 - [x] Trigonometry – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; six ratios, standard-angle values, reciprocal and complementary relationships, identities, and height-and-distance calculations checked.
 - [x] Mensuration – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; units, perimeter, area, circles, solids, surface area, volume, practical applications, answer mappings and calculations checked.
 - [x] Probability – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; sample spaces, events, complements, coins, dice, overlapping and mutually exclusive events, independent and dependent selections, replacement, and experimental probability checked.
-- [x] Book 9 publication total: seventeen sets and 425 original questions (eight Mathematics and Numerical Ability sets plus nine Advanced Mathematics sets).
+- [x] Statistics – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; data types, populations and samples, frequency tables, central tendency, range, grouped means, percentages and graph interpretation checked.
+- [x] Advanced Mathematics question-bank collection complete: ten sets, 250 original questions and ten separate explained answer keys.
+- [x] Book 9 publication total: eighteen sets and 450 original questions (eight Mathematics and Numerical Ability sets plus ten Advanced Mathematics sets).
 
-**Next Book 9 task:** Advanced Mathematics – Statistics, Set 001 (Subject 06, Lesson 010).
+**Next Book 9 task:** Basic Science – Units and Measurements, Set 001 (Subject 07, Lesson 001).
 
 ## Completion labels
 - **Planned:** The page exists as a lesson outline; full teaching content is not written.
