@@ -30,7 +30,7 @@ This is an original learning resource, not an official RRB answer key. Attempt t
 | AM-GEO-L4-001 | C | 30 |
 | AM-GEO-L4-002 | B | 25 |
 | AM-GEO-L4-003 | C | 8 sides |
-| AM-GEO-L4-004 | B | 10 sides |
+| AM-GEO-L4-004 | C | 12 sides |
 | AM-GEO-L4-005 | A | 68° |
 | AM-GEO-L5-001 | C | 80° |
 | AM-GEO-L5-002 | C | 144° |
@@ -240,7 +240,7 @@ Therefore n = 8.
 
 **Answer: 8 sides.**
 
-### AM-GEO-L4-004 – Option B: 10 sides
+### AM-GEO-L4-004 – Option C: 12 sides
 
 For a regular polygon, each interior angle and its corresponding exterior angle add up to 180°.
 
@@ -250,9 +250,7 @@ The sum of one exterior angle at each vertex of a convex polygon is 360°.
 
 Number of sides = 360° ÷ 30° = 12.
 
-Correction check: 12 sides is option C.
-
-**Answer: 12 sides (Option C).**
+**Answer: 12 sides.**
 
 ### AM-GEO-L4-005 – Option A: 68°
 
