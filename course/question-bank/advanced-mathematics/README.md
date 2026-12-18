@@ -2,7 +2,7 @@
 
 **Book:** 9 – Complete Topic-Wise Question Bank  
 **Source subject:** [Subject 06 – Advanced Mathematics and Applications](../../subjects/06-advanced-mathematics/README.md)  
-**Status:** In progress · Introduction to Algebra Set 001 published
+**Status:** In progress · Two topic sets published (50 original questions)
 
 ## Purpose
 
@@ -13,8 +13,8 @@ This collection provides original topic-wise practice for the algebraic, geometr
 | Order | Topic | Source lesson | Question-bank status |
 |---:|---|---|---|
 | 001 | Introduction to Algebra | Subject 06, Lesson 001 – Chapter 42 | Set 001 published; 25 original questions and separate explained key |
-| 002 | Algebraic Operations | Subject 06, Lesson 002 – Chapter 43 | Next |
-| 003 | Linear Equations | Subject 06, Lesson 003 | Planned |
+| 002 | Algebraic Operations | Subject 06, Lesson 002 – Chapter 43 | Set 001 published; 25 original questions and separate explained key |
+| 003 | Linear Equations | Subject 06, Lesson 003 – Chapter 44 | Next |
 | 004 | Arithmetic Progression | Subject 06, Lesson 004 | Planned |
 | 005 | Basic Geometry | Subject 06, Lesson 005 | Planned |
 | 006 | Triangles and Circles | Subject 06, Lesson 006 | Planned |
@@ -30,6 +30,13 @@ This collection provides original topic-wise practice for the algebraic, geometr
 
 The set covers variables, constants, coefficients, terms, expressions, word-to-expression translation, substitution, evaluation and simple formulas. It follows Chapter 42; algebraic manipulation is reserved for the next lesson.
 
+## Algebraic Operations – Set 001
+
+- [Open learner question set – 25 MCQs](./questions/algebraic-operations-set-001.md)
+- [Open separate explained answer key](./answer-keys/algebraic-operations-set-001-answer-key.md)
+
+The set covers like and unlike terms, addition and subtraction, sign changes in brackets, multiplication, division, distributive property, products of two brackets and mixed simplification. It follows Chapter 43.
+
 ## Quality policy
 
 Attempt the learner set before opening the answer key. Every set must contain five questions at each difficulty level, unique IDs, four options per question, exactly one correct answer, detailed matching explanations, checked calculations and reciprocal links. Generated questions are original practice, not verified previous-year questions.
@@ -38,4 +45,4 @@ Attempt the learner set before opening the answer key. Every set must contain fi
 
 See the [Book 9 course outline](../course_outline_document.md) for the complete source hierarchy, collection design, question-ID conventions and publication QA.
 
-**Next task:** Algebraic Operations – Set 001 (Subject 06, Lesson 002).
+**Next task:** Linear Equations – Set 001 (Subject 06, Lesson 003, Chapter 44).
