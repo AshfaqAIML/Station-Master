@@ -92,6 +92,8 @@
 - [x] Logical Reasoning – Lesson 007 – Blood Relations drafted with a separate explained answer key and thirteen original SVG diagrams.
 - [x] Logical Reasoning – Lesson 007 – illustrated PDF generated and confirmed on main (14 pages).
 - [x] Logical Reasoning – Lesson 008 – Family Trees drafted with a separate explained answer key and thirteen original SVG diagrams.
+- [x] Logical Reasoning – Lesson 008 – illustrated PDF generated and confirmed on main (17 pages).
+- [x] Logical Reasoning – Lesson 009 – Logical Puzzles drafted with a separate explained answer key and thirteen original SVG diagrams.
 - [x] Logical Reasoning – Lesson 005 – illustrated PDF generated and confirmed on main (25 pages).
 - [ ] Page-by-page visual review of all 12 Basic Science PDFs; automated generation, page counts and publication are verified, but manual page-by-page visual inspection remains pending.
 - [ ] Page-by-page visual review of Mathematics, Foundation English and Foundation Reasoning PDFs.
@@ -108,19 +110,19 @@
 | Advanced Mathematics and Applications | 10 | 10 | 0 |
 | Basic Science | 12 | 12 | 0 |
 | Data Analysis and Interpretation | 13 | 13 | 0 |
-| Logical Reasoning | 9 | 8 | 1 |
+| Logical Reasoning | 9 | 9 | 0 |
 | English Reading Comprehension | 8 | 0 | 8 |
 | Mental Reasoning | 5 | 0 | 5 |
 | CBAT Preparation | 12 | 0 | 12 |
 
 ## Course totals
 
-- Drafted lesson pages: **84 of 110**
-- Planned lesson pages: **26 of 110**
+- Drafted lesson pages: **85 of 110**
+- Planned lesson pages: **25 of 110**
 
 ## Immediate next task
 
-Chapter 83 – Blood Relations has a confirmed 14-page illustrated PDF on main. Chapter 84 – Family Trees is drafted with a separate explained answer key and thirteen original SVG diagrams; its PDF build is running. Confirm that the Chapter 84 PDF is generated and visible on main before starting Lesson 009 – Logical Puzzles.
+Chapter 83 – Blood Relations has a confirmed 14-page illustrated PDF on main, and Chapter 84 – Family Trees has a confirmed 17-page illustrated PDF. Lesson 009 – Logical Puzzles is now drafted with a separate explained answer key and thirteen original SVG diagrams; confirm its PDF is generated and visible on main, then perform a subject-level review of all nine Logical Reasoning lessons and their answer keys.
 
 Manual page-by-page visual inspection of the 12 Basic Science PDFs remains pending. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
 

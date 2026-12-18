@@ -128,3 +128,19 @@ All diagrams in this folder are original vector illustrations used in the subjec
 - [Trace a family relationship](./family-tree-trace-path.svg)
 - [Count unique family members](./family-tree-counting-members.svg)
 - [Multi-branch family tree](./family-tree-multi-branch.svg)
+
+## Logical Puzzles – Lesson 009
+
+- [Logical puzzle solving flow](./puzzle-solving-flow.svg)
+- [Puzzle-solving checklist](./puzzle-checklist.svg)
+- [Linear seating row](./puzzle-linear-row.svg)
+- [Immediate versus non-immediate order](./puzzle-immediate-before.svg)
+- [Circular seating arrangement](./puzzle-circular-seating.svg)
+- [Sequence and ordering chain](./puzzle-sequence-chain.svg)
+- [Weekly scheduling grid](./puzzle-weekly-schedule.svg)
+- [Floor arrangement](./puzzle-floor-arrangement.svg)
+- [Matching grid](./puzzle-matching-grid.svg)
+- [Group selection](./puzzle-group-selection.svg)
+- [Ranking comparison](./puzzle-ranking.svg)
+- [Truth and lie puzzle](./puzzle-truth-lie.svg)
+- [Combine multiple constraints](./puzzle-multi-constraint.svg)

@@ -22,8 +22,8 @@ The course contains a course home, a subject index, numbered subject folders, le
 - **Advanced Mathematics and Applications Lessons 001–010 drafted with illustrated PDFs; complete reader is 230 pages**
 - **Basic Science Lessons 001–012 drafted with separate answer keys and individual illustrated PDFs**
 - **Data Analysis and Interpretation Lessons 001–013 drafted with separate answer keys and original diagrams; all 13 illustrated PDFs are published**
-- **Logical Reasoning Lessons 001–008 drafted with separate explained answer keys and original diagrams. Lessons 001–007 have published PDFs (21, 21, 23, 23, 25, 26 and 14 pages); Lesson 008 – Family Trees has thirteen original SVG diagrams and its PDF build has been triggered**
-- **26 lesson pages remain planned across the course**
+- **Logical Reasoning Lessons 001–009 drafted with separate explained answer keys and original diagrams. Lessons 001–008 have published PDFs (21, 21, 23, 23, 25, 26, 14 and 17 pages); Lesson 009 – Logical Puzzles has thirteen original SVG diagrams and its PDF build has been triggered**
+- **25 lesson pages remain planned across the course**
 - Illustrated Markdown chapters with locally stored diagrams and a matching PDF for each full chapter
 - Separate question-bank, mock-exam and revision areas
 
