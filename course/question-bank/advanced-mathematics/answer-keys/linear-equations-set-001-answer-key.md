@@ -16,7 +16,7 @@ This is an original learning resource, not an official RRB answer key. Attempt t
 | AM-LEQ-L1-002 | B | 12 |
 | AM-LEQ-L1-003 | A | 7 |
 | AM-LEQ-L1-004 | D | 24 |
-| AM-LEQ-L1-005 | A | A value that makes both sides equal |
+| AM-LEQ-L1-005 | A | Find a value that makes both sides equal |
 | AM-LEQ-L2-001 | C | 6 |
 | AM-LEQ-L2-002 | B | 6 |
 | AM-LEQ-L2-003 | B | 4 |
@@ -88,7 +88,7 @@ x = 6 × 4
 
 Check: 24 ÷ 4 = 6.
 
-### AM-LEQ-L1-005 – Option A: A value that makes both sides equal
+### AM-LEQ-L1-005 – Option A: Find a value that makes both sides equal
 
 Solving an equation means finding the value of its variable that makes the left-hand side and right-hand side equal. For example, x = 5 solves x + 3 = 8 because both sides become 8.
 
