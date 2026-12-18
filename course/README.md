@@ -23,8 +23,8 @@ The course contains a course home, a subject index, numbered subject folders, le
 - **Basic Science Lessons 001–012 drafted with separate answer keys and individual illustrated PDFs**
 - **Data Analysis and Interpretation Lessons 001–013 drafted with separate answer keys and original diagrams; all 13 illustrated PDFs are published**
 - **Logical Reasoning Lessons 001–009 drafted with separate explained answer keys and original diagrams. All nine lesson PDF files are present on the main branch; page-by-page visual review remains pending**
-- **English Reading Comprehension Lessons 001–003 drafted with separate explained answer keys, original diagrams and individual illustrated PDFs**
-- **22 lesson pages remain planned across the course**
+- **English Reading Comprehension Lessons 001–004 drafted with separate explained answer keys, original diagrams and individual 15-page illustrated PDFs**
+- **21 lesson pages remain planned across the course**
 - Illustrated Markdown chapters with locally stored diagrams and a matching PDF for each full chapter
 - Separate question-bank, mock-exam and revision areas
 

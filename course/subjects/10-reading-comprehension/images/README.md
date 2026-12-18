@@ -12,17 +12,21 @@ Existing diagrams are retained: [Topic and main idea](./main-idea-vs-topic.svg),
 
 ## Lesson 003 – Supporting Ideas
 
-- [supporting ideas structure](./supporting-ideas-structure.svg)
-- [supporting detail types](./supporting-detail-types.svg)
-- [main support unrelated](./main-support-unrelated.svg)
-- [supporting detail method](./supporting-detail-method.svg)
-- [supporting question clues](./supporting-question-clues.svg)
-- [supporting relevance test](./supporting-relevance-test.svg)
-- [direct detail inference](./direct-detail-inference.svg)
-- [evidence strength](./evidence-strength.svg)
-- [supporting passage map](./supporting-passage-map.svg)
-- [supporting cause effect](./supporting-cause-effect.svg)
-- [supporting example map](./supporting-example-map.svg)
-- [supporting option check](./supporting-option-check.svg)
+[Supporting ideas structure](./supporting-ideas-structure.svg), [Supporting detail types](./supporting-detail-types.svg), [Main idea and supporting details](./main-support-unrelated.svg), [Five-step method](./supporting-detail-method.svg), [Question clues](./supporting-question-clues.svg), [Relevance test](./supporting-relevance-test.svg), [Direct detail and inference](./direct-detail-inference.svg), [Evidence strength](./evidence-strength.svg), [Passage map](./supporting-passage-map.svg), [Cause and effect](./supporting-cause-effect.svg), [Examples](./supporting-example-map.svg), [Option check](./supporting-option-check.svg).
+
+## Lesson 004 – Finding Specific Information
+
+- [specific information types](./specific-information-types.svg)
+- [skimming vs scanning](./skimming-vs-scanning.svg)
+- [specific question words](./specific-question-words.svg)
+- [six step scanning method](./six-step-scanning-method.svg)
+- [keyword synonym match](./keyword-synonym-match.svg)
+- [similar detail traps](./similar-detail-traps.svg)
+- [number date accuracy](./number-date-accuracy.svg)
+- [timetable reading](./timetable-reading.svg)
+- [negative question check](./negative-question-check.svg)
+- [scan eye path](./scan-eye-path.svg)
+- [table heading check](./table-heading-check.svg)
+- [answer verification](./answer-verification.svg)
 
 The illustrations support the written explanations. They do not replace reading the full lesson.

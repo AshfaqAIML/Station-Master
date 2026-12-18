@@ -4,11 +4,11 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Core CBT Subject  
 **Lesson pages:** 8  
-**Current content status:** 3 drafted; 5 planned.
+**Current content status:** 4 drafted; 4 planned.
 
 ## About this subject
 
-Build passage-reading skills from short passages to examination-level texts, with vocabulary, central ideas, supporting evidence and evidence-based answers.
+Build passage-reading skills from short passages to examination-level texts, with vocabulary, central ideas, supporting evidence and accurate information retrieval.
 
 ## How to study
 
@@ -25,7 +25,7 @@ Build passage-reading skills from short passages to examination-level texts, wit
 | 001 | [Understanding Passages](lessons/001-understanding-passages.md) | [15-page PDF](lessons/001-understanding-passages.pdf) | Drafted |
 | 002 | [Main Idea](lessons/002-main-idea.md) | [15-page PDF](lessons/002-main-idea.pdf) | Drafted |
 | 003 | [Supporting Ideas](lessons/003-supporting-ideas.md) | [15-page PDF](lessons/003-supporting-ideas.pdf) | Drafted |
-| 004 | [Finding Specific Information](lessons/004-finding-specific-information.md) | Planned | Planned |
+| 004 | [Finding Specific Information](lessons/004-finding-specific-information.md) | [15-page PDF](lessons/004-finding-specific-information.pdf) | Drafted |
 | 005 | [Application Questions](lessons/005-application-questions.md) | Planned | Planned |
 | 006 | [Logical Structure](lessons/006-logical-structure.md) | Planned | Planned |
 | 007 | [Writer's Style and Purpose](lessons/007-writer-s-style-and-purpose.md) | Planned | Planned |
@@ -33,7 +33,9 @@ Build passage-reading skills from short passages to examination-level texts, wit
 
 ## Latest lesson
 
-Lesson 003 – Supporting Ideas explains how reasons, examples, facts, explanations, descriptions and other relevant details develop a main point. It includes 20 solved examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key, twelve original SVG diagrams and an illustrated PDF.
+Lesson 004 – Finding Specific Information teaches scanning, question keywords, similar wording, names, places, numbers, dates, times, timetables, notices and negative questions. It includes 20 solved examples, two 10-question practice sets, a 15-question test, a separate explained answer key, twelve original SVG diagrams and a 15-page illustrated PDF.
+
+Lesson 003 – Supporting Ideas explains how reasons, examples, facts, explanations, descriptions and other relevant details develop a main point. It includes 20 solved examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key, twelve original SVG diagrams and a 15-page illustrated PDF.
 
 Lesson 002 – Main Idea teaches learners to distinguish a topic from its central message, connect supporting details, locate stated or implied main ideas, avoid answers that are too broad or too narrow, choose suitable titles and write short summaries. It includes 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key, twelve original SVG diagrams and a 15-page illustrated PDF.
 
