@@ -35,7 +35,7 @@ This is an original learning resource, not an official RRB answer key. Attempt t
 | AM-ALG-L5-001 | A | 3x + 3 |
 | AM-ALG-L5-002 | D | 13 |
 | AM-ALG-L5-003 | B | 12k + 40 |
-| AM-ALG-L5-004 | C | 14 |
+| AM-ALG-L5-004 | B | 10 |
 | AM-ALG-L5-005 | D | 30 cm |
 
 ## Level 1 – Very Easy
