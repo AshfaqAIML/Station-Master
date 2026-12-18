@@ -28,7 +28,7 @@ Teach formal logical topics using simple statements, diagrams, step-by-step meth
 | 004 | [Clocks](lessons/004-clocks.md) | [Open PDF](lessons/004-clocks.pdf) – 23 pages | Drafted |
 | 005 | [Calendars](lessons/005-calendars.md) | [Open PDF](lessons/005-calendars.pdf) – 25 pages | Drafted |
 | 006 | [Assumptions](lessons/006-assumptions.md) | [Open PDF](lessons/006-assumptions.pdf) – 26 pages | Drafted |
-| 007 | [Blood Relations](lessons/007-blood-relations.md) | [Open PDF](lessons/007-blood-relations.pdf) – 14 pages | Drafted |
+| 007 | [Blood Relations](lessons/007-blood-relations.md) | [Open PDF](lessons/007-blood-relations.pdf) – 8 pages | Drafted |
 | 008 | [Family Trees](lessons/008-family-trees.md) | [Open PDF](lessons/008-family-trees.pdf) – 17 pages | Drafted |
 | 009 | [Logical Puzzles](lessons/009-logical-puzzles.md) | [Open PDF](lessons/009-logical-puzzles.pdf) – file verified on main | Drafted |
 
