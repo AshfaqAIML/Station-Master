@@ -72,8 +72,9 @@
 - Planned lesson pages: **0 of 110**
 
 ## Immediate next task
-Chapter 110 – Speed, Accuracy and Performance Review is drafted with 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and 12 original SVG diagrams. Its GitHub Actions build run reported success, but the expected paired PDF is still absent from the remote main branch and needs a separate publication check. The next content stage is Book 9 – Topic-Wise Question Bank; Number System, LCM and HCF, Ratio and Proportion, and Average Set 001 are published and checked. Continue with Percentage Set 001. Page-by-page visual review of Chapters 99–110 and earlier PDF groups remains on the quality checklist.
+Chapter 110 – Speed, Accuracy and Performance Review is drafted with 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and 12 original SVG diagrams. Its expected paired PDF remains absent from the remote main branch and needs a separate publication check. Page-by-page visual review of Chapters 99–110 and earlier PDF groups remains pending.
 
+The next Book 9 content task is **Mathematics and Numerical Ability – Power and Work, Set 001** (Subject 05, Lesson 008 – Chapter 41). Read the source lesson and its separate answer key before drafting. Seven Mathematics and Numerical Ability sets (175 original questions) are published and checked.
 
 
 ## Book 9 – Question Bank progress
