@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Core CBT Subject  
 **Lesson pages:** 9  
-**Current content status:** 1 drafted; 8 planned.
+**Current content status:** 2 drafted; 7 planned.
 
 ## About this subject
 
@@ -21,9 +21,9 @@ Teach formal logical topics using simple statements, diagrams, step-by-step meth
 ## Lesson list
 
 | No. | Lesson / chapter | PDF | Status |
-|---:|---|---|
-| 001 | [Introduction to Logic](lessons/001-introduction-to-logic.md) | Build triggered | Drafted |
-| 002 | [Binary Logic](lessons/002-binary-logic.md) | Not generated | Planned |
+|---:|---|---|---|
+| 001 | [Introduction to Logic](lessons/001-introduction-to-logic.md) | [Open PDF](lessons/001-introduction-to-logic.pdf) | Drafted |
+| 002 | [Binary Logic](lessons/002-binary-logic.md) | Build triggered | Drafted |
 | 003 | [Syllogism](lessons/003-syllogism.md) | Not generated | Planned |
 | 004 | [Clocks](lessons/004-clocks.md) | Not generated | Planned |
 | 005 | [Calendars](lessons/005-calendars.md) | Not generated | Planned |
@@ -38,7 +38,9 @@ Teach formal logical topics using simple statements, diagrams, step-by-step meth
 
 ## Latest lesson
 
-Lesson 001 – Introduction to Logic introduces statements, truth values, premises, conclusions, valid and invalid arguments, truth versus validity, deductive and inductive reasoning, and a step-by-step method for solving basic logic questions. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and twelve original SVG diagrams. Its illustrated PDF build has been triggered.
+Lesson 002 – Binary Logic explains true and false values, 1 and 0, logical variables, NOT, AND, inclusive OR, XOR, conditional statements, “only if” and “if and only if”, truth tables, combined expressions and De Morgan's laws. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and twelve original SVG diagrams. Its illustrated PDF build has been triggered.
+
+Lesson 001 – Introduction to Logic introduces statements, truth values, premises, conclusions, valid and invalid arguments, truth versus validity, deductive and inductive reasoning, and a step-by-step method for solving basic logic questions. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and twelve original SVG diagrams. Its 21-page illustrated PDF is published.
 
 ## Completion rule
 

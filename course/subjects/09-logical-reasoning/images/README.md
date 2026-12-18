@@ -16,3 +16,18 @@ All diagrams in this folder are original vector illustrations used in the subjec
 - [Checking an unsupported extra step](./unsupported-extra-step.svg)
 - [A simple logic-solving method](./logic-solving-method.svg)
 - [Eliminating answer options](./logic-option-elimination.svg)
+
+## Binary Logic – Lesson 002
+
+- [Binary logic has two values](./binary-two-values.svg)
+- [Logical variables](./logical-variables.svg)
+- [NOT operation](./binary-not-operation.svg)
+- [AND operation](./binary-and-operation.svg)
+- [Inclusive OR operation](./binary-or-operation.svg)
+- [Exclusive OR operation](./binary-xor-operation.svg)
+- [Conditional operation](./binary-conditional-operation.svg)
+- [If, only if, and if and only if](./binary-if-only-if.svg)
+- [Two-variable truth-table combinations](./binary-truth-table-rows.svg)
+- [Order of logical operations](./binary-operation-order.svg)
+- [De Morgan's laws](./binary-de-morgan.svg)
+- [Common binary logic symbols](./binary-logic-symbols.svg)
