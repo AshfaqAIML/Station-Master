@@ -33,7 +33,7 @@ Build passage-reading skills from short passages to examination-level texts, wit
 
 ## Latest lesson
 
-Lesson 004 – Finding Specific Information teaches scanning, question keywords, similar wording, names, places, numbers, dates, times, timetables, notices and negative questions. It includes 20 solved examples, two 10-question practice sets, a 15-question test, a separate explained answer key, twelve original SVG diagrams and a 15-page illustrated PDF.
+Lesson 004 – Finding Specific Information teaches scanning, question keywords, similar wording, names, places, numbers, dates, times, timetables, notices and negative questions. It includes 20 solved examples, two 10-question practice sets, a 15-question test, a separate explained answer key, twelve original SVG diagrams and a verified 15-page illustrated PDF.
 
 Lesson 003 – Supporting Ideas explains how reasons, examples, facts, explanations, descriptions and other relevant details develop a main point. It includes 20 solved examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key, twelve original SVG diagrams and a 15-page illustrated PDF.
 
