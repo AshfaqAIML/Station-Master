@@ -31,3 +31,19 @@ All diagrams in this folder are original vector illustrations used in the subjec
 - [Order of logical operations](./binary-operation-order.svg)
 - [De Morgan's laws](./binary-de-morgan.svg)
 - [Common binary logic symbols](./binary-logic-symbols.svg)
+
+## Syllogism – Lesson 003
+
+- [Parts of a syllogism](./syllogism-three-parts.svg)
+- [The middle term](./syllogism-middle-term.svg)
+- [Four common statement forms](./syllogism-four-forms.svg)
+- [All A are B](./syllogism-all-a-b.svg)
+- [No A are B](./syllogism-no-a-b.svg)
+- [Some A are B](./syllogism-some-a-b.svg)
+- [Some A are not B](./syllogism-some-a-not-b.svg)
+- [Two-class Venn diagram](./syllogism-two-set-venn.svg)
+- [Three-class Venn diagram](./syllogism-three-set-venn.svg)
+- [Connect two premises](./syllogism-premise-chain.svg)
+- [Do not reverse an inclusion](./syllogism-invalid-reversal.svg)
+- [Existence is not automatic](./syllogism-existence-warning.svg)
+- [undefined](./syllogism-solving-checklist.svg)
