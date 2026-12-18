@@ -90,7 +90,7 @@
 - [x] Logical Reasoning – Lesson 006 – Assumptions drafted with a separate explained answer key and thirteen original SVG diagrams.
 - [x] Logical Reasoning – Lesson 006 – illustrated PDF generated and confirmed on main (26 pages).
 - [x] Logical Reasoning – Lesson 007 – Blood Relations drafted with a separate explained answer key and thirteen original SVG diagrams.
-- [x] Logical Reasoning – Lesson 007 – illustrated PDF generated and confirmed on main (14 pages).
+- [x] Logical Reasoning – Lesson 007 – illustrated PDF refreshed after the shared-parent correction and confirmed on main (8 pages).
 - [x] Logical Reasoning – Lesson 008 – Family Trees drafted with a separate explained answer key and thirteen original SVG diagrams.
 - [x] Logical Reasoning – Lesson 008 – illustrated PDF generated and confirmed on main (17 pages).
 - [x] Logical Reasoning – Lesson 009 – Logical Puzzles drafted with a separate explained answer key and thirteen original SVG diagrams.
