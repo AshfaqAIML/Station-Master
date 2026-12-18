@@ -10,31 +10,31 @@ Use the passage to support each answer. In the test, choose the option that matc
 
 | No. | Answer | Explanation |
 |---:|---|---|
-| 1 | Friday. | The passage directly states this detail. Match the question to the exact sentence. |
-| 2 | ₹75. | The passage directly states this detail. Match the question to the exact sentence. |
-| 3 | In the school auditorium. | The passage directly states this detail. Match the question to the exact sentence. |
-| 4 | jobs@example.org. | The passage directly states this detail. Match the question to the exact sentence. |
-| 5 | 8:10 a.m. | The passage directly states this detail. Match the question to the exact sentence. |
-| 6 | Amina Khan. | The passage directly states this detail. Match the question to the exact sentence. |
-| 7 | On the second floor. | The passage directly states this detail. Match the question to the exact sentence. |
-| 8 | 112. | The passage directly states this detail. Match the question to the exact sentence. |
-| 9 | 3.5 kilograms. | The passage directly states this detail. Match the question to the exact sentence. |
-| 10 | 90 minutes. | The passage directly states this detail. Match the question to the exact sentence. |
+| 1 | Friday. | The clinic hours are given first, and the final sentence names Friday as the closed day. |
+| 2 | ₹75. | The passage directly pairs the child ticket with the amount of INR 75. |
+| 3 | In the school auditorium. | The location is stated as the school auditorium. |
+| 4 | jobs@example.org. | The notice gives this exact email address for sending the form. |
+| 5 | 8:10 a.m. | The arrival time in Srinagar is different from the departure time in Sopore. |
+| 6 | Amina Khan. | The first sentence identifies Amina Khan as the writer. |
+| 7 | On the second floor. | The location clue says the office is on the second floor. |
+| 8 | 112. | The notice prints 112 as the emergency number. |
+| 9 | 3.5 kilograms. | The passage gives the parcel's weight as 3.5 kilograms. |
+| 10 | 90 minutes. | The duration is stated directly as 90 minutes. |
 
 ## Practice Set B – Answers and explanations
 
 | No. | Answer | Explanation |
 |---:|---|---|
-| 1 | Stand 6. | The question asks for this exact fact; do not confuse it with the nearby information. |
-| 2 | 30 November. | The question asks for this exact fact; do not confuse it with the nearby information. |
-| 3 | The post office. | The question asks for this exact fact; do not confuse it with the nearby information. |
-| 4 | Ages 14–16. | The question asks for this exact fact; do not confuse it with the nearby information. |
-| 5 | 11 a.m. | The question asks for this exact fact; do not confuse it with the nearby information. |
-| 6 | Page 18. | The question asks for this exact fact; do not confuse it with the nearby information. |
-| 7 | 10 p.m. | The question asks for this exact fact; do not confuse it with the nearby information. |
-| 8 | Sopore. | The question asks for this exact fact; do not confuse it with the nearby information. |
-| 9 | Cheques. | The question asks for this exact fact; do not confuse it with the nearby information. |
-| 10 | The station manager. | The question asks for this exact fact; do not confuse it with the nearby information. |
+| 1 | Stand 6. | The passage assigns the Gulmarg bus to Stand 6, not Stand 4. |
+| 2 | 30 November. | The date by which the form must reach the office is 30 November. |
+| 3 | The post office. | The visitor centre is stated to be opposite the post office. |
+| 4 | Ages 14–16. | The middle group is defined as ages 14 to 16. |
+| 5 | 11 a.m. | The Sunday opening time is 11 a.m.; weekdays have a different time. |
+| 6 | Page 18. | The map is listed on page 18, not the summary page. |
+| 7 | 10 p.m. | The evening shift starts at 2 p.m. and ends at 10 p.m. |
+| 8 | Sopore. | Sopore is the place named immediately after Baramulla in the route. |
+| 9 | Cheques. | The passage explicitly says cheques are not accepted. |
+| 10 | The station manager. | The wallet was handed to the station manager at the station office. |
 
 ## Chapter-end test – Answer key
 
