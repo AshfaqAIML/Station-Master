@@ -1109,11 +1109,11 @@ A large number of pages does not by itself mean the course is complete. Complete
 
 Use these files alongside this README:
 
-- [Project standards](docs/PROJECT-STANDARDS.md) – detailed teaching, writing, and completion rules.
-- [Official syllabus analysis](docs/OFFICIAL-SYLLABUS-ANALYSIS.md) – the recorded syllabus map and distinctions between official, foundation, and supplementary areas.
-- [Complete course architecture](docs/COURSE-ARCHITECTURE.md) – book-by-book structure and dependencies.
-- [Book 1 – Foundations](course/subjects/01-foundation-mathematics/README.md) – foundation parts and chapter links.
-- [Course status](progress/COURSE-STATUS.md) – live progress and next task.
+- [Project standards](PROJECT-STANDARDS.md) – detailed teaching, writing, and completion rules.
+- [Official syllabus analysis](OFFICIAL-SYLLABUS-ANALYSIS.md) – the recorded syllabus map and distinctions between official, foundation, and supplementary areas.
+- [Complete course architecture](COURSE-ARCHITECTURE.md) – book-by-book structure and dependencies.
+- [Book 1 – Foundations](../course/subjects/01-foundation-mathematics/README.md) – foundation parts and chapter links.
+- [Course status](../progress/COURSE-STATUS.md) – live progress and next task.
 
 ---
 
