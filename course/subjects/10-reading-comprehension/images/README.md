@@ -33,4 +33,20 @@ Existing diagrams are retained: [Topic and main idea](./main-idea-vs-topic.svg),
 - [application supported answer](./application-supported-answer.svg)
 - [application mistakes](./application-mistakes.svg)
 
+
+## Lesson 006 – Logical Structure
+
+- [Sequence path](./logical-sequence-path.svg)
+- [Cause and effect](./logical-cause-effect.svg)
+- [Compare and contrast](./logical-compare-contrast.svg)
+- [Problem and solution](./logical-problem-solution.svg)
+- [General and specific](./logical-general-specific.svg)
+- [Process stages](./logical-process-steps.svg)
+- [Claim and evidence](./logical-claim-evidence.svg)
+- [Example and illustration](./logical-example-illustration.svg)
+- [Condition and result](./logical-condition-result.svg)
+- [Order of importance](./logical-order-importance.svg)
+- [Mixed structure](./logical-mixed-structure.svg)
+- [Six-step method](./logical-six-step-method.svg)
+
 The illustrations support the written explanations. They do not replace reading the full lesson.
