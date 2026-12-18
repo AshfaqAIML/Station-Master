@@ -86,7 +86,7 @@
 - [x] Logical Reasoning – Lesson 004 – Clocks drafted with a separate explained answer key and twelve original SVG diagrams.
 - [x] Logical Reasoning – Lesson 004 – illustrated PDF generated and confirmed on main (23 pages).
 - [x] Logical Reasoning – Lesson 005 – Calendars drafted with a separate explained answer key and thirteen original SVG diagrams.
-- [x] Logical Reasoning – Lesson 005 – illustrated PDF generated and confirmed on main (25 pages).
+- [x] Logical Reasoning – Lesson 009 – illustrated PDF file confirmed on main (PDF 1.7 signature); page count and page-by-page visual inspection remain pending.
 - [x] Logical Reasoning – Lesson 006 – Assumptions drafted with a separate explained answer key and thirteen original SVG diagrams.
 - [x] Logical Reasoning – Lesson 006 – illustrated PDF generated and confirmed on main (26 pages).
 - [x] Logical Reasoning – Lesson 007 – Blood Relations drafted with a separate explained answer key and thirteen original SVG diagrams.
@@ -94,8 +94,11 @@
 - [x] Logical Reasoning – Lesson 008 – Family Trees drafted with a separate explained answer key and thirteen original SVG diagrams.
 - [x] Logical Reasoning – Lesson 008 – illustrated PDF generated and confirmed on main (17 pages).
 - [x] Logical Reasoning – Lesson 009 – Logical Puzzles drafted with a separate explained answer key and thirteen original SVG diagrams.
+- [x] Logical Reasoning structural audit: all nine lesson files, nine separate answer keys, nine PDF files and all referenced SVGs are present; each lesson has 20 worked examples, two 10-question practice sets and a 15-question test with 15 answer-key entries.
+- [x] Chapter 83 – Blood Relations content correction: clarified explicit shared-parent conditions and corrected the ambiguous coded-relation test answer; source commit `8e129a05f61ec9c0c0abb84dc4d1f6e09401d359`, key commit `605f0b57ac9647f13aaa4d8c59c92974eea13a22`.
 - [x] Logical Reasoning – Lesson 005 – illustrated PDF generated and confirmed on main (25 pages).
 - [ ] Page-by-page visual review of all 12 Basic Science PDFs; automated generation, page counts and publication are verified, but manual page-by-page visual inspection remains pending.
+- [ ] Page-by-page visual review of all nine Logical Reasoning PDFs; file presence is verified, but page-by-page visual inspection remains pending.
 - [ ] Page-by-page visual review of Mathematics, Foundation English and Foundation Reasoning PDFs.
 
 ## Subject inventory
@@ -122,7 +125,7 @@
 
 ## Immediate next task
 
-Chapter 83 – Blood Relations has a confirmed 14-page illustrated PDF on main, and Chapter 84 – Family Trees has a confirmed 17-page illustrated PDF. Lesson 009 – Logical Puzzles is now drafted with a separate explained answer key and thirteen original SVG diagrams; confirm its PDF is generated and visible on main, then perform a subject-level review of all nine Logical Reasoning lessons and their answer keys.
+The Logical Reasoning subject-level structural audit is complete: all nine lesson files, answer keys, PDFs and referenced diagrams are present on main. Chapter 83 – Blood Relations received a content correction to prevent unsupported shared-parent assumptions. Next, complete page-by-page visual review of the nine Logical Reasoning PDFs (the Lesson 009 file is present, but its page count is not yet recorded), then begin Subject 10 – English Reading Comprehension with Chapter 86 – Understanding Passages.
 
 Manual page-by-page visual inspection of the 12 Basic Science PDFs remains pending. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
 
