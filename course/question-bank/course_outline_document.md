@@ -170,9 +170,9 @@ The following Set 001 learner files and separate answer keys are published:
 | Algebraic Operations | [Set 001](./advanced-mathematics/questions/algebraic-operations-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/algebraic-operations-set-001-answer-key.md) | Verified |
 | Linear Equations | [Set 001](./advanced-mathematics/questions/linear-equations-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/linear-equations-set-001-answer-key.md) | Verified |
 
-Each set contains 25 original questions across five difficulty levels. The eleven published sets contain 275 questions in total. These are original practice questions, not actual previous-year questions.
+Each set contains 25 original questions across five difficulty levels. The twelve published sets contain 300 questions in total. These are original practice questions, not actual previous-year questions.
 
-**Next Book 9 task:** Advanced Mathematics – Arithmetic Progression, Set 001 (Subject 06, Lesson 004). Read the source lesson and separate answer key before drafting.
+**Next Book 9 task:** Advanced Mathematics – Basic Geometry, Set 001 (Subject 06, Lesson 005). Read the source lesson and separate answer key before drafting.
 
 ## Repository layout
 
