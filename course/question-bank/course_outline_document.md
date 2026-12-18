@@ -5,7 +5,7 @@
 **Stage:** Stage 4 – Practice and Question Banks  
 **Book:** Book 9 – Complete Topic-Wise Question Bank  
 **Prepared:** 18 December 2026  
-**Status:** Master planning reference; Mathematics and Numerical Ability is complete with eight verified sets (200 questions), and Advanced Mathematics has three published sets (Introduction to Algebra, Algebraic Operations and Linear Equations; 75 questions). Book 9 total: 275 original questions across eleven sets.
+**Status:** Master planning reference; Mathematics and Numerical Ability is complete with eight verified sets (200 questions), and Advanced Mathematics has four published sets (Introduction to Algebra, Algebraic Operations, Linear Equations and Arithmetic Progression; 100 questions). Book 9 total: 300 original questions across twelve sets.
 
 ---
 
@@ -234,4 +234,4 @@ All mathematical expressions in learner-facing question sets and answer keys mus
 
 **Initial planning decision:** Begin the new Question Bank stage with the Mathematics and Numerical Ability collection, Number System Set 001. Keep each learner question set and its detailed answer key separate.
 
-**Current continuation point:** Linear Equations – Set 001 is published and verified. Mathematics and Numerical Ability is complete (8 sets, 200 questions); Advanced Mathematics has three published sets (75 questions). Total Book 9 publication: 11 sets, 275 original questions. Continue with Arithmetic Progression – Set 001 (Subject 06, Lesson 004).
+**Current continuation point:** Arithmetic Progression – Set 001 is published and verified. Mathematics and Numerical Ability is complete (8 sets, 200 questions); Advanced Mathematics has four published sets (100 questions). Total Book 9 publication: 12 sets, 300 original questions. Continue with Basic Geometry – Set 001 (Subject 06, Lesson 005).
