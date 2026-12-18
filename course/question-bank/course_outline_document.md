@@ -88,6 +88,7 @@ Where a topic requires a non-MCQ form (for example, a reading passage or a multi
 Use question IDs consistently:
 - MNA-NS-L1-001: Mathematics & Numerical Ability, Number System, Level 1, question 001.
 - AM-ALG-L1-001: Advanced Mathematics, Algebra, Level 1, question 001.
+- AM-LEQ-L1-001: Advanced Mathematics, Linear Equations, Level 1, question 001.
 - BS-MEAS-L1-001: Basic Science, Measurement, Level 1, question 001.
 - DI-TABLE-L1-001: Data Interpretation, Tables, Level 1, question 001.
 - LR-BIN-L1-001: Logical Reasoning, Binary Logic, Level 1, question 001.
