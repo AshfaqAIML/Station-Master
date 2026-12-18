@@ -301,11 +301,11 @@ R is the son of P and Q. S is the daughter of T and U. R and S are married. How 
 
 Q is a parent of S's spouse. Q's gender is not stated. **Answer: parent-in-law.**
 
-### Example 19 – Read a multi-branch tree
+### Example 19 – Find an aunt from the family tree
 
-R is the father of S and T. S is the mother of U. T is the father of V. How are U and V related?
+A is the mother of B and C. B is the mother of D. C is the father of E. How is B related to E?
 
-S and T are children of R. Their children U and V are cousins. **Answer: cousins.**
+B and C are siblings because both are children of A. E is the child of C, so B is the sister of E's father. **Answer: paternal aunt.**
 
 ### Example 20 – Keep the answer gender-neutral
 
