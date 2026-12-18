@@ -11,7 +11,7 @@ This is the central entry point for Book 9 – Complete Topic-Wise Question Bank
 | Collection | Status |
 |---|---|
 | [Mathematics and Numerical Ability](./mathematics-and-numerical-ability/README.md) | Complete – eight topic sets verified (200 questions total) |
-| [Advanced Mathematics](./advanced-mathematics/README.md) | In progress – eight sets published (200 questions) |
+| [Advanced Mathematics](./advanced-mathematics/README.md) | Complete – ten topic sets verified (250 questions total) |
 | Basic Science | Planned |
 | Data Analysis and Interpretation | Planned |
 | Logical Reasoning | Planned |
@@ -42,4 +42,4 @@ Do not publish a set as verified without checking question wording, options, uni
 
 The question bank is supplementary preparation material. It does not guarantee the distribution or content of a future RRB paper. Use the latest official RRB notification and corrigenda for syllabus and recruitment rules.
 
-The Mathematics and Numerical Ability collection is complete with eight verified sets (200 questions). Advanced Mathematics now has nine published sets: Introduction to Algebra, Algebraic Operations, Linear Equations, Arithmetic Progression, Basic Geometry, Triangles and Circles, Trigonometry, Mensuration and Probability (225 original questions, each with a separate explained answer key). The combined Book 9 total is now 425 questions across seventeen sets. The next task is Statistics – Set 001 (Subject 06, Lesson 010).
+The Mathematics and Numerical Ability collection is complete with eight verified sets (200 questions). Advanced Mathematics is complete with ten published sets: Introduction to Algebra, Algebraic Operations, Linear Equations, Arithmetic Progression, Basic Geometry, Triangles and Circles, Trigonometry, Mensuration, Probability and Statistics (250 original questions, each with a separate explained answer key). The combined Book 9 total is now 450 questions across eighteen sets. The next task is to begin the Basic Science collection with Units and Measurements – Set 001 (Subject 07, Lesson 001).
