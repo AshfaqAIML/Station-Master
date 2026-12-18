@@ -103,6 +103,8 @@ For a grid, inspect one row fully before moving to the next.
 
 This prevents you from accidentally counting the same cell twice or skipping a row.
 
+![Symbol matrix practice](../images/008-symbol-matrix.svg)
+
 ![Count by rows](../images/005-count-by-rows.svg)
 
 ## Compare similar letters, digits and codes
