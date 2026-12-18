@@ -1,16 +1,32 @@
 # Question Bank
 
-This is the central entry point for extra practice. Questions will be grouped by subject and topic, with separate answer keys and explanations.
+This is the central entry point for Book 9 – Complete Topic-Wise Question Bank. Questions are grouped by subject and topic, with separate answer keys and explanations.
 
-## Planned collections
+## Book 9 planning reference
 
-- Mathematics and Numerical Ability
-- Advanced Mathematics
-- Basic Science
-- Data Analysis and Interpretation
-- Logical Reasoning
-- Reading Comprehension
-- Mental Reasoning
+- [Open the consolidated course outline document](./course_outline_document.md)
+
+## Collections
+
+| Collection | Status |
+|---|---|
+| [Mathematics and Numerical Ability](./mathematics-and-numerical-ability/README.md) | Started – Number System Set 001 (25 questions) |
+| Advanced Mathematics | Planned |
+| Basic Science | Planned |
+| Data Analysis and Interpretation | Planned |
+| Logical Reasoning | Planned |
+| Reading Comprehension | Planned |
+| Mental Reasoning | Planned |
+
+## Difficulty levels
+
+Each major topic should receive graduated practice at five levels:
+
+1. **Very Easy** – recognise a basic concept.
+2. **Easy** – apply one taught rule.
+3. **Moderate** – solve a multi-step or method-selection question.
+4. **Difficult** – combine ideas and handle common traps.
+5. **Examination Level** – solve multi-step original examination-style questions; never represent them as actual previous-year questions without a verified source.
 
 ## Question labels
 
@@ -18,6 +34,10 @@ This is the central entry point for extra practice. Questions will be grouped by
 - **Topic practice:** Covers one lesson or topic.
 - **Mixed practice:** Combines completed lessons.
 - **Examination-style:** Original questions designed to practise relevant skills and difficulty.
-- **Previous-year question:** Use this label only when the actual paper, year and source have been verified.
+- **Previous-year question:** Use this label only when the actual paper, year, examination and source have been verified.
 
-Do not publish a set without checking question wording, options, correct answers and explanations.
+## Publication checks
+
+Do not publish a set as verified without checking question wording, options, unique correct answers, calculations, answer-key explanations, syllabus mapping and the file links. Keep the answer key separate so learners can attempt the questions first.
+
+The question bank is supplementary preparation material. It does not guarantee the distribution or content of a future RRB paper. Use the latest official RRB notification and corrigenda for syllabus and recruitment rules.
