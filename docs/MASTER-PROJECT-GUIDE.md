@@ -33,16 +33,17 @@ The 110 planned lesson pages are drafted. Subject 12 – CBAT Preparation is dra
 
 The next curriculum stage is **Book 9 – Complete Topic-Wise Question Bank** (Stage 4 – Practice and Question Banks). Read `course/question-bank/course_outline_document.md` before adding question sets. It consolidates the source hierarchy, seven repository collection categories, five difficulty levels, question IDs, answer-key requirements, and publication QA.
 
-The first Book 9 collection is Mathematics and Numerical Ability. Its first two topic sets are published:
+The first Book 9 collection is Mathematics and Numerical Ability. Its first three topic sets are published:
 
 - Number System (Subject 05, Lesson 001 – Chapter 34): Set 001, 25 original MCQs and a separate explained answer key.
 - LCM and HCF (Subject 05, Lesson 002 – Chapter 35): Set 001, 25 original MCQs and a separate explained answer key.
+- Ratio and Proportion (Subject 05, Lesson 003 – Chapter 36): Set 001, 25 original MCQs and a separate explained answer key.
 - Files: `course/question-bank/mathematics-and-numerical-ability/`.
 - Central entry point: `course/question-bank/README.md`.
 
-The Number System set was checked for 25 unique IDs, five questions at each level, four options per question, 25 matching explanations and numerical correctness. The LCM and HCF set has also been checked for 25 unique IDs, five questions at each level, four options per question, 25 matching explanations, correct file links and independently recalculated numerical results. Both sets are original practice, not actual previous-year papers.
+All three sets have been checked for 25 unique IDs each, five questions at each difficulty level, four options per question, 25 matching explanations, reciprocal file links and numerical correctness. The Ratio and Proportion set includes unit conversions, equivalent and combined ratios, sharing quantities, missing terms, direct and inverse proportion, and unitary-method applications. All three sets are original practice, not actual previous-year papers.
 
-**Exact next content task:** Mathematics and Numerical Ability – Ratio and Proportion, Set 001. Continue the existing Book 9 sequence; do not duplicate completed topic sets. Keep the Chapter 110 PDF publication check and earlier page-by-page PDF reviews as separate pending quality tasks.
+**Exact next content task:** Mathematics and Numerical Ability – Average, Set 001. Continue the existing Book 9 sequence; do not duplicate completed topic sets. Keep the Chapter 110 PDF publication check and earlier page-by-page PDF reviews as separate pending quality tasks.
 
 ### 0.3 Required restart procedure
 
@@ -1040,9 +1041,9 @@ The original 14-prompt workflow has been used as the project-generation plan:
 
 ### 12.3 Immediate next actions
 
-1. Book 9 – Topic-Wise Question Bank is now in progress. The Mathematics and Numerical Ability collection contains verified Number System Set 001 and LCM and HCF Set 001, each with 25 original MCQs and a separate explained answer key.
-2. Continue with **Mathematics and Numerical Ability – Ratio and Proportion, Set 001**.
-3. Read Subject 05, Lesson 003 – Chapter 36 and its separate answer key before writing the set. Follow the existing Book 9 outline and five-level question standard.
+1. Book 9 – Topic-Wise Question Bank is in progress. The Mathematics and Numerical Ability collection contains verified Number System, LCM and HCF, and Ratio and Proportion Set 001; each set has 25 original MCQs and a separate explained answer key.
+2. Continue with **Mathematics and Numerical Ability – Average, Set 001**.
+3. Read Subject 05, Lesson 004 – Chapter 37 and its separate answer key before writing the set. Follow the existing Book 9 outline and five-level question standard.
 4. Check all 25 question IDs, options, calculations, answer mappings and source links. Update the collection index, central Question Bank index, course home, progress file and this guide after publication.
 5. Keep the missing Chapter 110 PDF publication and outstanding page-by-page PDF visual reviews on the separate quality checklist.
 
@@ -1115,7 +1116,7 @@ Use these files alongside this README:
 
 ## Final instruction
 
-**Continue the course; do not restart the planning process.** The project setup, syllabus map, and 11-book architecture have already been drafted. The next content deliverable is **Book 9 – Mathematics and Numerical Ability, Ratio and Proportion – Set 001**, with 25 original questions, a separate explained answer key, independent checks and progress updates. Keep explanations very simple, start from zero, show every step, use enough solved examples and exercises, and verify the answers before moving on.
+**Continue the course; do not restart the planning process.** The project setup, syllabus map, and 11-book architecture have already been drafted. The next content deliverable is **Book 9 – Mathematics and Numerical Ability, Average – Set 001**, with 25 original questions, a separate explained answer key, independent checks and progress updates. Keep explanations very simple, start from zero, show every step, use enough solved examples and exercises, and verify the answers before moving on.
 
 ## PDF publishing requirement
 
