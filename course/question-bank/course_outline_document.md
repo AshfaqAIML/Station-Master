@@ -5,7 +5,7 @@
 **Stage:** Stage 4 – Practice and Question Banks  
 **Book:** Book 9 – Complete Topic-Wise Question Bank  
 **Prepared:** 18 December 2026  
-**Status:** Master planning reference; Mathematics and Numerical Ability has four published and verified topic sets: Number System, LCM and HCF, Ratio and Proportion, and Average Set 001
+**Status:** Master planning reference; Mathematics and Numerical Ability has five published and verified topic sets: Number System, LCM and HCF, Ratio and Proportion, Average, and Percentage Set 001 (125 original questions total)
 
 ---
 
@@ -151,6 +151,22 @@ Continue in the subject's lesson order:
 
 Then move to Advanced Mathematics in Subject 06's lesson order.
 
+### Current publication checkpoint – Mathematics and Numerical Ability
+
+The following Set 001 learner files and separate answer keys are published:
+
+| Topic | Learner question set | Separate explained answer key | Status |
+|---|---|---|---|
+| Number System | [Set 001](./mathematics-and-numerical-ability/questions/number-system-set-001.md) | [Answer key](./mathematics-and-numerical-ability/answer-keys/number-system-set-001-answer-key.md) | Verified |
+| LCM and HCF | [Set 001](./mathematics-and-numerical-ability/questions/lcm-and-hcf-set-001.md) | [Answer key](./mathematics-and-numerical-ability/answer-keys/lcm-and-hcf-set-001-answer-key.md) | Verified |
+| Ratio and Proportion | [Set 001](./mathematics-and-numerical-ability/questions/ratio-and-proportion-set-001.md) | [Answer key](./mathematics-and-numerical-ability/answer-keys/ratio-and-proportion-set-001-answer-key.md) | Verified |
+| Average | [Set 001](./mathematics-and-numerical-ability/questions/average-set-001.md) | [Answer key](./mathematics-and-numerical-ability/answer-keys/average-set-001-answer-key.md) | Verified |
+| Percentage | [Set 001](./mathematics-and-numerical-ability/questions/percentage-set-001.md) | [Answer key](./mathematics-and-numerical-ability/answer-keys/percentage-set-001-answer-key.md) | Verified |
+
+Each set contains 25 original questions across five difficulty levels. The five published sets contain 125 questions in total. These are original practice questions, not actual previous-year questions.
+
+**Next Book 9 task:** Profit, Loss and Discount – Set 001 (Subject 05, Lesson 006 – Chapter 39). Read that lesson and its separate answer key before drafting the next set.
+
 ## Repository layout
 
 Use the central entry point:
@@ -205,4 +221,6 @@ Create comparable subject folders for the other planned collections. Retain the 
 - `course/subjects/05-mathematics-arithmetic/QUALITY-AUDIT.md` – Initial mathematical answer-key review and syllabus crosswalk.
 - PIB announcement dated 27 October 2026 and the official RRB CEN link published in it.
 
-**Planning decision:** Begin the new Question Bank stage with the Mathematics and Numerical Ability collection, Number System Set 001. Keep the question set and detailed answer key separate.
+**Initial planning decision:** Begin the new Question Bank stage with the Mathematics and Numerical Ability collection, Number System Set 001. Keep each learner question set and its detailed answer key separate.
+
+**Current continuation point:** Percentage – Set 001 is now published and verified. Continue next with Profit, Loss and Discount – Set 001.
