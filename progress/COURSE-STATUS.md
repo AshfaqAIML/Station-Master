@@ -29,7 +29,7 @@
 - [x] English Reading Comprehension – Lesson 004 – Finding Specific Information drafted with 20 worked examples, two 10-question practice sets, a 15-question test and a separate explained answer key; twelve original SVG diagrams and 15-page PDF published
 - [x] English Reading Comprehension – Lesson 005 – Application Questions drafted with 20 worked examples, two 10-question practice sets, a 15-question test and a separate explained answer key
 - [x] English Reading Comprehension – Lesson 005 – twelve original SVG diagrams published and embedded in the lesson
-- [ ] English Reading Comprehension – Lesson 005 illustrated PDF must be generated and verified on main
+- [x] English Reading Comprehension – Lesson 005 illustrated PDF generated and verified on main (15 pages; PDF 1.4)
 - [ ] Page-by-page visual review of all English Reading Comprehension PDFs; structural checks and publication are tracked separately from visual review
 
 ## Subject inventory
@@ -56,7 +56,7 @@
 
 ## Immediate next task
 
-Chapter 90 – Application Questions is published with its separate answer key and twelve original SVG diagrams. Generate and verify its 15-page illustrated PDF, then continue to Chapter 91 – Logical Structure. Page-by-page visual review of previously published PDF groups remains on the quality checklist.
+Chapter 90 – Application Questions is published with its separate answer key, twelve original SVG diagrams and a verified 15-page illustrated PDF. Next, develop Chapter 91 – Logical Structure. Page-by-page visual review of previously published PDF groups remains on the quality checklist.
 
 ## Completion labels
 
