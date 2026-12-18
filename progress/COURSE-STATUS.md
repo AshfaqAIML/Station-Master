@@ -72,7 +72,7 @@
 - Planned lesson pages: **0 of 110**
 
 ## Immediate next task
-Chapter 110 – Speed, Accuracy and Performance Review is drafted with 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and 12 original SVG diagrams. Its GitHub Actions build run reported success, but the expected paired PDF is still absent from the remote main branch and needs a separate publication check. The next content stage is Book 9 – Topic-Wise Question Bank; Number System Set 001 is published and checked. Continue with LCM and HCF Set 001. Page-by-page visual review of Chapters 99–110 and earlier PDF groups remains on the quality checklist.
+Chapter 110 – Speed, Accuracy and Performance Review is drafted with 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and 12 original SVG diagrams. Its GitHub Actions build run reported success, but the expected paired PDF is still absent from the remote main branch and needs a separate publication check. The next content stage is Book 9 – Topic-Wise Question Bank; Number System and LCM and HCF Set 001 are published and checked. Continue with Ratio and Proportion Set 001. Page-by-page visual review of Chapters 99–110 and earlier PDF groups remains on the quality checklist.
 
 
 
@@ -86,7 +86,7 @@ Chapter 110 – Speed, Accuracy and Performance Review is drafted with 20 worked
 - [ ] Remaining Mathematics and Numerical Ability topics: LCM and HCF, Ratio and Proportion, Average, Percentage, Profit/Loss/Discount, Time/Speed/Distance, and Power/Work.
 - [ ] Advanced Mathematics, Basic Science, Data Analysis and Interpretation, Logical Reasoning, Reading Comprehension and Mental Reasoning collections remain to be built.
 
-**Next Book 9 task:** Mathematics and Numerical Ability – LCM and HCF, Set 001.
+**Next Book 9 task:** Mathematics and Numerical Ability – Ratio and Proportion, Set 001.
 
 ## Completion labels
 - **Planned:** The page exists as a lesson outline; full teaching content is not written.
