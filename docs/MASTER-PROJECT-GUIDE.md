@@ -48,7 +48,7 @@ The first Book 9 collection is Mathematics and Numerical Ability. All eight topi
 
 All eight sets have been checked for 25 unique IDs each, five questions at each difficulty level, four options per question, 25 matching explanations, reciprocal file links and numerical correctness. The Power and Work set covers mechanical work, force and displacement, angled forces, power, lifting, kinetic energy, electrical energy and efficiency. The Average set covers calculating averages and totals, missing values, adding/removing/replacing values, combined group averages, equally spaced numbers and practical applications. All eight sets are original practice, not actual previous-year papers.
 
-**Published Advanced Mathematics sets:** Introduction to Algebra – Set 001, Algebraic Operations – Set 001, Linear Equations – Set 001 and Arithmetic Progression – Set 001 (Subject 06, Lessons 001–004), 100 original questions and separate explained answer keys. Book 9 total: twelve sets and 300 original questions. **Exact next content task:** Basic Geometry – Set 001 (Subject 06, Lesson 005). Keep the Chapter 110 PDF publication check and earlier page-by-page PDF reviews as separate pending quality tasks.
+**Published Advanced Mathematics sets:** Introduction to Algebra – Set 001, Algebraic Operations – Set 001, Linear Equations – Set 001, Arithmetic Progression – Set 001 and Basic Geometry – Set 001 (Subject 06, Lessons 001–005), 125 original questions and separate explained answer keys. Book 9 total: thirteen sets and 325 original questions. **Exact next content task:** Triangles and Circles – Set 001 (Subject 06, Lesson 006). Keep the Chapter 110 PDF publication check and earlier page-by-page PDF reviews as separate pending quality tasks.
 
 ### 0.3 Required restart procedure
 
@@ -1050,8 +1050,8 @@ The original 14-prompt workflow has been used as the project-generation plan:
 
 ### 12.3 Immediate next actions
 
-1. Book 9 – Topic-Wise Question Bank is in progress. Mathematics and Numerical Ability is complete with eight verified sets (200 questions); Advanced Mathematics has four published sets (Introduction to Algebra, Algebraic Operations, Linear Equations and Arithmetic Progression, 100 questions). Total: twelve sets and 300 original questions.
-2. Continue with **Advanced Mathematics – Basic Geometry, Set 001** (Subject 06, Lesson 005).
+1. Book 9 – Topic-Wise Question Bank is in progress. Mathematics and Numerical Ability is complete with eight verified sets (200 questions); Advanced Mathematics has five published sets (Introduction to Algebra, Algebraic Operations, Linear Equations, Arithmetic Progression and Basic Geometry, 125 questions). Total: thirteen sets and 325 original questions.
+2. Continue with **Advanced Mathematics – Triangles and Circles, Set 001** (Subject 06, Lesson 006).
 3. Read the source lesson and its separate answer key before writing the set. Follow the existing Book 9 outline and five-level question standard.
 4. Check all 25 question IDs, options, calculations, answer mappings, mathematical rendering and source links. Update the collection index, central Question Bank index, course home, progress file and this guide after publication.
 5. Keep the missing Chapter 110 PDF publication and outstanding page-by-page PDF visual reviews on the separate quality checklist.
@@ -1125,7 +1125,7 @@ Use these files alongside this README:
 
 ## Final instruction
 
-**Continue the course; do not restart the planning process.** The project setup, syllabus map, and 11-book architecture have already been drafted. The Book 9 Mathematics and Numerical Ability collection is complete (eight sets, 200 questions). Advanced Mathematics has four published sets (100 questions). The next content deliverable is **Basic Geometry – Set 001** (Subject 06, Lesson 005), with 25 original questions, a separate explained answer key, independent checks and progress updates. Keep explanations very simple, start from zero, show every step, use enough solved examples and exercises, and verify the answers before moving on.
+**Continue the course; do not restart the planning process.** The project setup, syllabus map, and 11-book architecture have already been drafted. The Book 9 Mathematics and Numerical Ability collection is complete (eight sets, 200 questions). Advanced Mathematics has four published sets (100 questions). The next content deliverable is **Triangles and Circles – Set 001** (Subject 06, Lesson 006), with 25 original questions, a separate explained answer key, independent checks and progress updates. Keep explanations very simple, start from zero, show every step, use enough solved examples and exercises, and verify the answers before moving on.
 
 ## PDF publishing requirement
 
