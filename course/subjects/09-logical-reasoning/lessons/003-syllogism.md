@@ -286,7 +286,7 @@ A and C may overlap inside B, or they may be separate parts of B. The premises d
 
 So “Some A are C” is possible, and “No A are C” is also possible. Neither is definite from the premises alone.
 
-![Definite and possible conclusions](../images/syllogism-definite-possible.svg)
+![Definite and possible conclusions](../images/syllogism-possible-not-definite.svg)
 
 *Figure 13. When several diagrams satisfy the premises, do not claim one optional arrangement is certain.*
 
