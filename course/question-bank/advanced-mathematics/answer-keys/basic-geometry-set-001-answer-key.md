@@ -21,7 +21,7 @@ This is an original learning resource, not an official RRB answer key. Attempt t
 | AM-GEO-L2-002 | C | 65° |
 | AM-GEO-L2-003 | B | Perpendicular |
 | AM-GEO-L2-004 | B | 68° |
-| AM-GEO-L2-005 | C | 10 sides |
+| AM-GEO-L2-005 | C | 10 |
 | AM-GEO-L3-001 | B | 107° |
 | AM-GEO-L3-002 | B | 36° |
 | AM-GEO-L3-003 | C | 540° |
@@ -29,12 +29,12 @@ This is an original learning resource, not an official RRB answer key. Attempt t
 | AM-GEO-L3-005 | C | 80° |
 | AM-GEO-L4-001 | C | 30 |
 | AM-GEO-L4-002 | B | 25 |
-| AM-GEO-L4-003 | C | 8 sides |
-| AM-GEO-L4-004 | C | 12 sides |
+| AM-GEO-L4-003 | C | 8 |
+| AM-GEO-L4-004 | C | 12 |
 | AM-GEO-L4-005 | A | 68° |
 | AM-GEO-L5-001 | C | 80° |
 | AM-GEO-L5-002 | C | 144° |
-| AM-GEO-L5-003 | C | 12 sides |
+| AM-GEO-L5-003 | C | 12 |
 | AM-GEO-L5-004 | B | 1,260° |
 | AM-GEO-L5-005 | C | Trapezium |
 
