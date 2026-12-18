@@ -5,7 +5,7 @@
 **Stage:** Stage 4 – Practice and Question Banks  
 **Book:** Book 9 – Complete Topic-Wise Question Bank  
 **Prepared:** 18 December 2026  
-**Status:** Master planning reference; Mathematics and Numerical Ability has six published and verified topic sets: Number System, LCM and HCF, Ratio and Proportion, Average, Percentage, and Profit, Loss and Discount Set 001 (150 original questions total)
+**Status:** Master planning reference; Mathematics and Numerical Ability has seven published and verified topic sets: Number System, LCM and HCF, Ratio and Proportion, Average, Percentage, Profit, Loss and Discount, and Time, Speed and Distance Set 001 (175 original questions total)
 
 ---
 
@@ -163,10 +163,11 @@ The following Set 001 learner files and separate answer keys are published:
 | Average | [Set 001](./mathematics-and-numerical-ability/questions/average-set-001.md) | [Answer key](./mathematics-and-numerical-ability/answer-keys/average-set-001-answer-key.md) | Verified |
 | Percentage | [Set 001](./mathematics-and-numerical-ability/questions/percentage-set-001.md) | [Answer key](./mathematics-and-numerical-ability/answer-keys/percentage-set-001-answer-key.md) | Verified |
 | Profit, Loss and Discount | [Set 001](./mathematics-and-numerical-ability/questions/profit-loss-and-discount-set-001.md) | [Answer key](./mathematics-and-numerical-ability/answer-keys/profit-loss-and-discount-set-001-answer-key.md) | Verified |
+| Time, Speed and Distance | [Set 001](./mathematics-and-numerical-ability/questions/time-speed-and-distance-set-001.md) | [Answer key](./mathematics-and-numerical-ability/answer-keys/time-speed-and-distance-set-001-answer-key.md) | Verified |
 
-Each set contains 25 original questions across five difficulty levels. The six published sets contain 150 questions in total. These are original practice questions, not actual previous-year questions.
+Each set contains 25 original questions across five difficulty levels. The seven published sets contain 175 questions in total. These are original practice questions, not actual previous-year questions.
 
-**Next Book 9 task:** Time, Speed and Distance – Set 001 (Subject 05, Lesson 007 – Chapter 40). Read that lesson and its separate answer key before drafting the next set.
+**Next Book 9 task:** Power and Work – Set 001 (Subject 05, Lesson 008 – Chapter 41). Read that lesson and its separate answer key before drafting the next set.
 
 ## Repository layout
 
