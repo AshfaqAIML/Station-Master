@@ -102,6 +102,9 @@ Do not use a small practice score as a prediction of an official CBAT score. The
 
 ![Speed and accuracy](../images/006-speed-accuracy.svg)
 
+
+![Honest self-reporting](../images/011-honest-response.svg)
+
 ## Common mistakes to avoid
 
 - Starting before reading the whole instruction.
@@ -116,6 +119,11 @@ Do not use a small practice score as a prediction of an official CBAT score. The
 - Relying on an old guide or coaching summary instead of the applicable official notice.
 
 ![Error prevention checklist](../images/007-error-check.svg)
+
+
+![Official-source hierarchy](../images/008-official-source.svg)
+
+![Observation comparison](../images/009-sample-observation.svg)
 
 ## Which official details must you check?
 
@@ -341,6 +349,9 @@ These are original learning examples for this course. They are not copied from a
 
 **Method:** Improve reliable performance before increasing pace.
 
+
+![A simple practice plan](../images/010-time-plan.svg)
+
 ## Practice Set A
 
 Attempt before opening the answer key. Write the method used where a question requires more than one step.
@@ -491,6 +502,9 @@ D. They allow you to ignore instructions
 - Read instructions, understand examples, manage time and practise accuracy.
 - Answer personality items honestly.
 - Confirm cycle-specific rules from the official CEN, RRB notices and test instructions.
+
+
+![Progress review](../images/012-progress-review.svg)
 
 ## Self-check
 
