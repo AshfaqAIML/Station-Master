@@ -120,7 +120,7 @@ Use these steps for a passage-based question.
 4. **Match the detail to the question.** Ask whether it directly explains or proves the point being asked about.
 5. **Reject unrelated options.** An option can be true but still fail to answer the question.
 
-### Watch the question words
+## 5. Watch the question words
 
 | Question wording | Look for |
 |---|---|
@@ -133,7 +133,7 @@ Use these steps for a passage-based question.
 
 ![Question words and evidence](../images/supporting-question-clues.svg)
 
-## 5. Relevant does not mean merely true
+## 6. Relevant does not mean merely true
 
 A frequent examination trap is an option that sounds correct but is not connected to the question.
 
@@ -147,7 +147,7 @@ If the answer is no, do not select it.
 
 ![Relevance test](../images/supporting-relevance-test.svg)
 
-## 6. Direct evidence and simple inference
+## 7. Direct evidence and simple inference
 
 A **direct detail** is clearly stated in the passage.
 
@@ -164,7 +164,7 @@ An inference must be supported by the passage. Do not add a guess that the passa
 
 ![Direct detail and inference](../images/direct-detail-inference.svg)
 
-## 7. Check the strength of the evidence
+## 8. Check the strength of the evidence
 
 When two options seem possible, prefer the one that is more direct and specific.
 
@@ -175,7 +175,7 @@ When two options seem possible, prefer the one that is more direct and specific.
 
 ![Evidence strength ladder](../images/evidence-strength.svg)
 
-## 8. Common mistakes
+## 9. Common mistakes
 
 | Mistake | Better method |
 |---|---|
@@ -186,7 +186,24 @@ When two options seem possible, prefer the one that is more direct and specific.
 | Selecting a dramatic or very long option | Choose the option that matches the evidence |
 | Reading only one sentence | Read nearby sentences to understand the context |
 
-## 9. Worked examples
+### Guided paragraph check
+
+Read this short paragraph:
+
+> The new timetable is easier to use. Route names are printed in bold letters. Platform changes are marked with a star. The station canteen sells snacks.
+
+- **Main idea:** The new timetable is easier to use.
+- **Supporting detail 1:** Bold route names make the information easier to scan.
+- **Supporting detail 2:** A star highlights platform changes.
+- **Unrelated detail:** The canteen sells snacks. It does not explain how the timetable works.
+
+**Question:** Which detail shows how platform changes are highlighted?
+
+**Answer:** Platform changes are marked with a star.
+
+This example shows why you must check the connection between the question and the supporting sentence.
+
+## 11. Worked examples
 
 Each example shows how to connect a question with the sentence that supports the answer.
 
@@ -409,13 +426,13 @@ Each example shows how to connect a question with the sentence that supports the
 
 **Why:** It gives two clear rules that reduce disturbance.
 
-## 10. Quick passage map
+## 12. Quick passage map
 
 When a paragraph is difficult, write its central point in the middle and place the useful details around it. This makes the relationship easier to see.
 
 ![Passage evidence map](../images/supporting-passage-map.svg)
 
-## 11. Practice Set A – Find the supporting detail
+## 13. Practice Set A – Find the supporting detail
 
 Read each short passage and answer the question in your own words. Use only the information given.
 
@@ -468,11 +485,11 @@ Which detail gives an example of reducing printing?
 
 Which detail explains what readers should note?
 
-## 12. Practice Set B – Match the evidence to the question
+## 14. Practice Set B – Match the evidence to the question
 
-**1.** A station made announcements easier to understand. Speakers were repaired. Important messages are now repeated in simple language.
+**1.** The station's announcement system became clearer. Technicians replaced a damaged speaker. The noticeboard still displays the same train schedule.
 
-Which detail is a reason announcements became clearer?
+Which detail supports the improvement in sound clarity?
 
 
 **2.** A healthy routine includes enough sleep. A regular bedtime helps the body follow a pattern. Students may find it easier to concentrate after proper rest.
@@ -519,7 +536,7 @@ Which detail helps users identify required fields?
 
 Which detail describes the checking method?
 
-## 13. Chapter-end test
+## 15. Chapter-end test
 
 Choose the best answer. There is only one correct option for each question.
 
@@ -547,7 +564,7 @@ Choose the best answer. There is only one correct option for each question.
 - D. Fitness matters.
 
 
-**4.** What should you do first when asked to find a supporting detail?
+**4.** After reading the question, what should you do next?
 
 - A. Choose the longest sentence.
 - B. Find the main point and read the related sentences.
@@ -642,7 +659,7 @@ Choose the best answer. There is only one correct option for each question.
 - C. It does not support the question's exact point.
 - D. It sounds positive.
 
-## 14. Chapter summary
+## 16. Chapter summary
 
 - The main idea gives the central message.
 - Supporting ideas explain, prove or make the main idea clearer.
@@ -652,7 +669,7 @@ Choose the best answer. There is only one correct option for each question.
 - A direct detail is stated; an inference is concluded from evidence.
 - A statement can be true but still be unrelated to the question.
 
-## 15. Self-check
+## 17. Self-check
 
 Before moving to the next lesson, make sure you can:
 
