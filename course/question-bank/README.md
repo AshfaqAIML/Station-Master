@@ -10,7 +10,7 @@ This is the central entry point for Book 9 – Complete Topic-Wise Question Bank
 
 | Collection | Status |
 |---|---|
-| [Mathematics and Numerical Ability](./mathematics-and-numerical-ability/README.md) | In progress – first five topic sets verified (125 questions total) |
+| [Mathematics and Numerical Ability](./mathematics-and-numerical-ability/README.md) | In progress – first six topic sets verified (150 questions total) |
 | Advanced Mathematics | Planned |
 | Basic Science | Planned |
 | Data Analysis and Interpretation | Planned |
