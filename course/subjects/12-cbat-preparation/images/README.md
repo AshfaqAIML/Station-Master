@@ -1,16 +1,16 @@
-# Chapter 103 – Understanding the Official Test Structure: Image Index
+# Chapter 104 – Observation Practice: Image Index
 
-These original SVG diagrams explain the test-battery concepts and sample task ideas described in RDSO material. The diagrams are educational aids, not official RRB test screens or guaranteed live formats.
+These original SVG diagrams are supplementary learning aids. They are not official RRB / CBAT test screens and do not imply a separately named official Observation Test.
 
-1. [Five tests, six scores](001-five-tests-six-scores.svg) – Why the fifth test creates a separate pair of scores
-2. [Current notice versus older guide](002-current-vs-legacy.svg) – Separate binding cycle rules from indicative sample guidance
-3. [A test battery at a glance](003-test-battery.svg) – Different tasks are grouped into one aptitude assessment
-4. [Intelligence sample concept](004-intelligence-test.svg) – Find the odd figure by identifying a shared rule
-5. [Selective attention sample](005-selective-attention.svg) – Add target digits; ignore non-target digits
-6. [Spatial scanning sample](006-spatial-scanning.svg) – Follow allowed streets and avoid barriers
-7. [Information ordering label](007-information-ordering.svg) – Use only the detail supported by the official material
-8. [Personality test produces two scores](008-personality-two-dimensions.svg) – Two separate dimensions are evaluated
-9. [Separate test time limits](009-time-per-test.svg) – Do not assume a single timer for the whole battery
-10. [CEN 08/2026 CBAT essentials](010-current-cbat-rules.svg) – The conditions explicitly listed in the current notice
-11. [Prepare for each test calmly](011-candidate-preparation.svg) – Understand, focus, pace and refocus
-12. [Candidate test-day checklist](012-test-day-checklist.svg) – Follow official directions rather than assumptions
+1. [A systematic observation scan](001-observation-scan.svg) – Use one direction and scan one row at a time
+2. [Compare similar codes](002-character-by-character.svg) – Check corresponding positions to find one changed character
+3. [Target shape counting](003-target-shape.svg) – Count the required symbol and ignore other shapes
+4. [Read grid coordinates](004-grid-coordinates.svg) – Row letter first, column number second
+5. [Count a target in a grid](005-count-by-rows.svg) – Count each row before moving to the next
+6. [Detect the changed field](006-change-detection.svg) – Compare field labels and values across two boards
+7. [Respect position and order](007-position-order.svg) – Similar values can differ when order changes
+8. [Observe a small symbol matrix](008-symbol-matrix.svg) – Look for exact target symbols in a repeated arrangement
+9. [Separate labels from values](009-field-reading.svg) – A display contains multiple numbers for different fields
+10. [A comparison checklist](010-comparison-checklist.svg) – Reduce mistakes when two lines look similar
+11. [Observation is not the same as memory](011-observation-vs-memory.svg) – This lesson focuses on details visible at the same time
+12. [Improve through error review](012-practice-progress.svg) – Record observation errors and practise the weak skill

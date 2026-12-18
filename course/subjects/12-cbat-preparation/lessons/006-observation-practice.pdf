@@ -1,0 +1,1258 @@
+%PDF-1.4
+%StationMasterCBAT104
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R 29 0 R 31 0 R 33 0 R] /Count 15 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3651 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 104) Tj ET
+BT /F1 7.0 Tf 40 728 Td 8 TL
+(Chapter 104   Observation Practice) Tj T*
+() Tj T*
+(Course: RRB Station Master   Complete Study Course) Tj T*
+(Subject: Computer Based Aptitude Test \(CBAT\) Preparation) Tj T*
+(Lesson: 006 of 012) Tj T*
+(Level: Supplementary aptitude-skill practice) Tj T*
+(Official-status note: Observation is a useful preparation skill in this course; this chapter) Tj T*
+(does not claim it is a separately named official CBAT test.) Tj T*
+(Status: Drafted   full teaching content published; visual quality review remains separate.) Tj T*
+() Tj T*
+(Learning objectives) Tj T*
+() Tj T*
+(By the end of this lesson, you should be able to:) Tj T*
+() Tj T*
+(- Identify the exact target in an observation instruction.) Tj T*
+(- Scan a row or grid systematically without skipping or double-counting.) Tj T*
+(- Compare similar codes character by character.) Tj T*
+(- Notice changes in numbers, times, labels and positions.) Tj T*
+(- Read grid coordinates and simple spatial information.) Tj T*
+(- Extract the correct value from a multi-field display.) Tj T*
+(- Distinguish present-display observation from memory recall.) Tj T*
+(- Review errors and practise the weak observation skill.) Tj T*
+() Tj T*
+(Important words) Tj T*
+() Tj T*
+(Term Simple meaning) Tj T*
+(--- ---) Tj T*
+(Observation Looking carefully at visible information and noticing relevant details.) Tj T*
+(Target The exact item or feature the instruction asks you to find.) Tj T*
+(Scan Move attention through a display in a planned direction.) Tj T*
+(Match Two items that are exactly the same under the stated rule.) Tj T*
+(Difference A feature or position that is not the same.) Tj T*
+(Position The place an item occupies in a row, list or grid.) Tj T*
+(Coordinate A label used to identify a cell, such as B2.) Tj T*
+(Distractor An item that looks relevant but does not meet the target rule.) Tj T*
+(Field A labelled part of a display, such as Platform, Train or Time.) Tj T*
+(Visual detail A visible feature such as a shape, digit, letter, symbol or location.) Tj T*
+(Accuracy Correct responses divided by attempted responses, expressed as a percentage.) Tj T*
+(Memory Retaining information to use after the original display is no longer visible.) Tj T*
+() Tj T*
+(What is observation practice?) Tj T*
+() Tj T*
+(Observation means noticing what is visible and selecting the detail that answers the) Tj T*
+(instruction. It is not the same as guessing what a display probably means.) Tj T*
+() Tj T*
+(For example, a departure board might show a platform number, train number and departure time. If) Tj T*
+(the question asks for the platform, the correct response is the platform field not the train) Tj T*
+(number or the time.) Tj T*
+() Tj T*
+(Good observation requires two things:) Tj T*
+() Tj T*
+(1. A clear target: Understand exactly what the question asks you to notice.) Tj T*
+(2. A consistent scan: Inspect the information in an orderly way so you do not miss or count an) Tj T*
+(item twice.) Tj T*
+() Tj T*
+(RDSO's aptitude-test guidance advises candidates to understand the examples, stay focused on) Tj T*
+(every question, keep the allotted time in mind, and move on rather than spending too long on a) Tj T*
+(difficult question. This chapter uses those general preparation principles to build observation) Tj T*
+(habits. It does not present these practice sets as an official test component. RDSO   Aptitude) Tj T*
+(Test FAQ.) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+(Observation is not the same as memory) Tj T*
+() Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 1 of 15) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 2657 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 104) Tj ET
+BT /F1 7.0 Tf 40 728 Td 8 TL
+(These skills are related, but not identical.) Tj T*
+() Tj T*
+(- Observation: Inspect a display while it is visible. The task may ask you to find a changed) Tj T*
+(digit, count a symbol or read a field.) Tj T*
+(- Memory: Retain information and recall it after it has disappeared or after another task has) Tj T*
+(intervened.) Tj T*
+() Tj T*
+(This chapter focuses mainly on information that remains visible while you inspect it. Memory) Tj T*
+(practice is covered separately later in this subject.) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+(A reliable four-step method) Tj T*
+() Tj T*
+(1. Read the instruction. Identify the exact target: a letter, shape, number, position, field or) Tj T*
+(change.) Tj T*
+(2. Choose a scan direction. For a row, move left to right. For a grid, move from the top row to) Tj T*
+(the bottom row.) Tj T*
+(3. Compare or count once. Check each position in order. Avoid jumping around the display.) Tj T*
+(4. Confirm the response. Re-check the position or field that supports your answer.) Tj T*
+() Tj T*
+(Do not spend time studying details that the question does not ask for. The instruction is the) Tj T*
+(filter.) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+(Count one target at a time) Tj T*
+() Tj T*
+(When a question asks you to count a symbol, letter or digit, first identify the exact target.) Tj T*
+(Similar items should not be included.) Tj T*
+() Tj T*
+(Example) Tj T*
+() Tj T*
+(Count triangles in:) Tj T*
+() Tj T*
+(             ) Tj T*
+() Tj T*
+(The triangles occur in positions 1, 3, 5 and 7. The answer is 4 .) Tj T*
+() Tj T*
+(A useful method is to scan from left to right and mentally mark each target after counting it.) Tj T*
+(Do not count circles or squares simply because they are close to the target.) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+(Count grid items row by row) Tj T*
+() Tj T*
+(For a grid, inspect one row fully before moving to the next.) Tj T*
+() Tj T*
+(Row Display Number of 4s) Tj T*
+(--- --- ---:) Tj T*
+(1 4 1 4 2) Tj T*
+(2 2 4 3 1) Tj T*
+(3 4 5 4 2) Tj T*
+(Total 5) Tj T*
+() Tj T*
+(This prevents you from accidentally counting the same cell twice or skipping a row.) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+(Compare similar letters, digits and codes) Tj T*
+() Tj T*
+(Codes can look almost identical while differing at one position. Examples include K and X, 2 and) Tj T*
+(Z, 5 and S, 0 and O, and 1 and I.) Tj T*
+() Tj T*
+(Do not rely only on the overall appearance. Compare each character in the same position.) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 2 of 15) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 2134 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 104) Tj ET
+BT /F1 7.0 Tf 40 728 Td 8 TL
+() Tj T*
+(Example) Tj T*
+() Tj T*
+(Reference: R8K4) Tj T*
+(Candidate: R8X4) Tj T*
+() Tj T*
+(Position Reference Candidate Result) Tj T*
+(---: :---: :---: ---) Tj T*
+(1 R R Same) Tj T*
+(2 8 8 Same) Tj T*
+(3 K X Different) Tj T*
+(4 4 4 Same) Tj T*
+() Tj T*
+(The difference is at position 3 .) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+(Exact-match rule) Tj T*
+() Tj T*
+(When a question asks for an exact match, all characters and their order must be the same. Do not) Tj T*
+(ignore hyphens, spaces or punctuation when the reference includes them.) Tj T*
+() Tj T*
+(Reference: AB-4079) Tj T*
+() Tj T*
+(- AB-4709 is different because two digits change position.) Tj T*
+(- AB-4079 is an exact match.) Tj T*
+(- A8-4079 is different because the second character changes.) Tj T*
+() Tj T*
+(Notice position and order) Tj T*
+() Tj T*
+(Two displays may contain the same items but arrange them differently. If the question asks for) Tj T*
+(the second, fourth or last item, position matters.) Tj T*
+() Tj T*
+(Example:) Tj T*
+() Tj T*
+(Red, Blue, Green, Yellow, White) Tj T*
+() Tj T*
+(The fourth item is Yellow .) Tj T*
+() Tj T*
+(A sequence comparison should also be done position by position:) Tj T*
+() Tj T*
+(- First sequence: 3-8-1-6-2) Tj T*
+(- Second sequence: 3-8-1-5-2) Tj T*
+() Tj T*
+(The first three positions match, position four differs, and the last position matches.) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+(Read grid coordinates) Tj T*
+() Tj T*
+(A coordinate identifies a cell in a grid. In this course, a coordinate is written as:) Tj T*
+() Tj T*
+(Row letter first, column number second.) Tj T*
+() Tj T*
+(Column 1 Column 2 Column 3) Tj T*
+(--- --- --- ---) Tj T*
+(Row A A1 A2 A3) Tj T*
+(Row B B1 B2 B3) Tj T*
+(Row C C1 C2 C3) Tj T*
+() Tj T*
+(If a marker is in row B, column 2, its coordinate is B2 .) Tj T*
+() Tj T*
+(Always follow the order stated by the question. A coordinate in a different system could use a) Tj T*
+(different convention.) Tj T*
+() Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 3 of 15) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 2587 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 104) Tj ET
+BT /F1 7.0 Tf 40 728 Td 8 TL
+([Diagram]) Tj T*
+() Tj T*
+(Compare information boards field by field) Tj T*
+() Tj T*
+(A board may contain several kinds of information:) Tj T*
+() Tj T*
+(Field Display value) Tj T*
+(--- ---) Tj T*
+(Train 22105) Tj T*
+(Platform 3) Tj T*
+(Time 09:20) Tj T*
+() Tj T*
+(If a second board shows Train 22105, Platform 8, Time 09:20, the platform is the only changed) Tj T*
+(field.) Tj T*
+() Tj T*
+(Do not compare the text as one large string. Compare each labelled field against the same field) Tj T*
+(on the other board.) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+(Compare times and number order) Tj T*
+() Tj T*
+(Similar digits can be easy to confuse, especially when the same digits appear in a different) Tj T*
+(order.) Tj T*
+() Tj T*
+(Compare 07:35 and 07:53.) Tj T*
+() Tj T*
+(Both show hour 07. The minutes are different: 35 and 53.) Tj T*
+() Tj T*
+(Do not read a time only from its general shape. Check the digits in their exact positions.) Tj T*
+() Tj T*
+(Separate labels from values) Tj T*
+() Tj T*
+(A sign or screen may show several numbers. The label tells you what each number represents.) Tj T*
+() Tj T*
+(Example:) Tj T*
+() Tj T*
+(Gate 4 / Rack B / Slot 19) Tj T*
+() Tj T*
+(- Gate = 4) Tj T*
+(- Rack = B) Tj T*
+(- Slot = 19) Tj T*
+() Tj T*
+(If asked for the slot, answer 19 . Do not choose the first number just because it appears first.) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+(Common observation errors) Tj T*
+() Tj T*
+(Error What happens Better method) Tj T*
+(--- --- ---) Tj T*
+(Guessing from overall appearance A small change is missed Compare corresponding positions) Tj T*
+(Counting while jumping around A target is skipped or counted twice Scan in a fixed direction) Tj T*
+(Including distractors Non-target symbols are counted Repeat the exact target rule) Tj T*
+(Ignoring separators Codes are treated as equal when they are not Compare punctuation and spaces) Tj T*
+(too) Tj T*
+(Reversing coordinates The wrong cell is selected Check row-then-column order) Tj T*
+(Mixing up fields Train number is mistaken for platform Read the field label first) Tj T*
+(Rushing Similar digits are confused Use a quick, orderly re-check) Tj T*
+(Overchecking every detail Time is wasted Check only the relevant target) Tj T*
+() Tj T*
+(Practice approach and timing) Tj T*
+() Tj T*
+(Start with untimed practice until the method is accurate. Then use short timed sets and record) Tj T*
+(both time and errors.) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 4 of 15) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 2406 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 104) Tj ET
+BT /F1 7.0 Tf 40 728 Td 8 TL
+() Tj T*
+(A useful practice record is:) Tj T*
+() Tj T*
+(Date Skill Items attempted Correct Errors Next action) Tj T*
+(--- --- ---: ---: ---: ---) Tj T*
+(Example Code comparison 10 8 2 Practise similar letters) Tj T*
+(Example Grid counting 10 9 1 Slow down on final row) Tj T*
+() Tj T*
+(Do not treat a practice time or score as an official CBAT result. Actual test timing and) Tj T*
+(interface instructions are provided by the responsible authority.) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+(Worked examples) Tj T*
+() Tj T*
+(These are original observation exercises created for learning. They are supplementary practice ,) Tj T*
+(not official CBAT questions and not a claim that a separate official Observation Test exists.) Tj T*
+() Tj T*
+(Example 1) Tj T*
+() Tj T*
+(Question: Count the digit 7 in 2 7 4 7 1 7 8 7 3.) Tj T*
+() Tj T*
+(Answer: Four.) Tj T*
+() Tj T*
+(Explanation: The digit appears in positions 2, 4, 6 and 8.) Tj T*
+() Tj T*
+(Method: Scan left to right and count only exact matches.) Tj T*
+() Tj T*
+(Example 2) Tj T*
+() Tj T*
+(Question: Compare R8K4 and R8X4. Which character differs?) Tj T*
+() Tj T*
+(Answer: The third character: K versus X.) Tj T*
+() Tj T*
+(Explanation: The first, second and fourth positions match.) Tj T*
+() Tj T*
+(Method: Compare corresponding positions, not overall appearance.) Tj T*
+() Tj T*
+(Example 3) Tj T*
+() Tj T*
+(Question: A board reads Platform 2   Train 14632   Departure 18:45. Which platform is stated?) Tj T*
+() Tj T*
+(Answer: Platform 2.) Tj T*
+() Tj T*
+(Explanation: The platform field is the first detail in the notice line.) Tj T*
+() Tj T*
+(Method: Read the requested field; do not confuse platform, train number and time.) Tj T*
+() Tj T*
+(Example 4) Tj T*
+() Tj T*
+(Question: How many triangles appear in              ?) Tj T*
+() Tj T*
+(Answer: Four.) Tj T*
+() Tj T*
+(Explanation: Triangles appear in positions 1, 3, 5 and 7.) Tj T*
+() Tj T*
+(Method: Identify the target shape, then scan consistently.) Tj T*
+() Tj T*
+(Example 5) Tj T*
+() Tj T*
+(Question: Which code exactly matches AB-4079: AB-4709, AB-4079, A8-4079?) Tj T*
+() Tj T*
+(Answer: AB-4079, the second option.) Tj T*
+() Tj T*
+(Explanation: Only the second option has the same letters, digits and order.) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 5 of 15) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 2130 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 104) Tj ET
+BT /F1 7.0 Tf 40 728 Td 8 TL
+() Tj T*
+(Method: Check every character, including punctuation.) Tj T*
+() Tj T*
+(Example 6) Tj T*
+() Tj T*
+(Question: In red, blue, green, yellow, white, which colour is fourth?) Tj T*
+() Tj T*
+(Answer: Yellow.) Tj T*
+() Tj T*
+(Explanation: The fourth position is yellow.) Tj T*
+() Tj T*
+(Method: Use position numbers rather than familiarity.) Tj T*
+() Tj T*
+(Example 7) Tj T*
+() Tj T*
+(Question: A grid has rows A C and columns 1 3. A star is at B2. Which row contains it?) Tj T*
+() Tj T*
+(Answer: Row B.) Tj T*
+() Tj T*
+(Explanation: B2 means row B, column 2.) Tj T*
+() Tj T*
+(Method: Read coordinates in row-then-column order.) Tj T*
+() Tj T*
+(Example 8) Tj T*
+() Tj T*
+(Question: Count the number 4 in 4 1 4 / 2 4 3 / 4 5 4.) Tj T*
+() Tj T*
+(Answer: Five.) Tj T*
+() Tj T*
+(Explanation: There are two 4s in row one, one in row two and two in row three.) Tj T*
+() Tj T*
+(Method: Count row by row and mark each target once.) Tj T*
+() Tj T*
+(Example 9) Tj T*
+() Tj T*
+(Question: Compare 3-8-1-6-2 and 3-8-1-5-2. At what position is the difference?) Tj T*
+() Tj T*
+(Answer: Position 4.) Tj T*
+() Tj T*
+(Explanation: The first three positions match; position four is 6 in one sequence and 5 in the) Tj T*
+(other.) Tj T*
+() Tj T*
+(Method: Compare pairs of positions in order.) Tj T*
+() Tj T*
+(Example 10) Tj T*
+() Tj T*
+(Question: A board shows Gate C, Coach D4, Seat 28. Which coach is listed?) Tj T*
+() Tj T*
+(Answer: D4.) Tj T*
+() Tj T*
+(Explanation: The coach field is D4; Gate and Seat are different fields.) Tj T*
+() Tj T*
+(Method: Separate labels and values before extracting a detail.) Tj T*
+() Tj T*
+(Example 11) Tj T*
+() Tj T*
+(Question: A map says the library is east of the station and the clinic is west of the station.) Tj T*
+(Which place is west?) Tj T*
+() Tj T*
+(Answer: The clinic.) Tj T*
+() Tj T*
+(Explanation: The statement explicitly places the clinic to the west.) Tj T*
+() Tj T*
+(Method: Use the stated reference point.) Tj T*
+() Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 6 of 15) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 18 0 R >>
+endobj
+18 0 obj
+<< /Length 2212 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 104) Tj ET
+BT /F1 7.0 Tf 40 728 Td 8 TL
+(Example 12) Tj T*
+() Tj T*
+(Question: One board shows 07:35 and another 07:53. What differs?) Tj T*
+() Tj T*
+(Answer: The minute digits: 35 versus 53.) Tj T*
+() Tj T*
+(Explanation: Both hours are 07. The minute pair is different.) Tj T*
+() Tj T*
+(Method: Check hours first, then compare the minutes.) Tj T*
+() Tj T*
+(Example 13) Tj T*
+() Tj T*
+(Question: How many non-overlapping pairs of consecutive 5s appear in 5 5 2 5 3 5 5 5 1?) Tj T*
+() Tj T*
+(Answer: Two pairs.) Tj T*
+() Tj T*
+(Explanation: The first two 5s form one pair. In the later group of three 5s, the first two form) Tj T*
+(another non-overlapping pair; one 5 remains.) Tj T*
+() Tj T*
+(Method: Use the stated non-overlapping counting rule.) Tj T*
+() Tj T*
+(Example 14) Tj T*
+() Tj T*
+(Question: Which line differs from reference 9Q2M: 9Q2M, 9QZM, 9Q2M, 9Q2M?) Tj T*
+() Tj T*
+(Answer: The second line, 9QZM.) Tj T*
+() Tj T*
+(Explanation: It has Z instead of 2 in the third position.) Tj T*
+() Tj T*
+(Method: Check similar-looking letters and digits.) Tj T*
+() Tj T*
+(Example 15) Tj T*
+() Tj T*
+(Question: In                , what symbol comes after the last circle?) Tj T*
+() Tj T*
+(Answer: Triangle.) Tj T*
+() Tj T*
+(Explanation: The repeating group is diamond, circle, triangle.) Tj T*
+() Tj T*
+(Method: Recognise the repeating unit and continue one step.) Tj T*
+() Tj T*
+(Example 16) Tj T*
+() Tj T*
+(Question: A label reads Bay 4 / Rack B / Slot 19. Which slot is specified?) Tj T*
+() Tj T*
+(Answer: Slot 19.) Tj T*
+() Tj T*
+(Explanation: The label assigns 19 to the slot field.) Tj T*
+() Tj T*
+(Method: Use the field label to avoid mixing up numbers.) Tj T*
+() Tj T*
+(Example 17) Tj T*
+() Tj T*
+(Question: In a 3 by 3 grid, a dot is at row C, column 1. What is its coordinate?) Tj T*
+() Tj T*
+(Answer: C1.) Tj T*
+() Tj T*
+(Explanation: The row letter comes first, followed by the column number.) Tj T*
+() Tj T*
+(Method: State coordinates in the order requested.) Tj T*
+() Tj T*
+(Example 18) Tj T*
+() Tj T*
+(Question: Count A in M A N A G E M E N T A.) Tj T*
+() Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 7 of 15) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 20 0 R >>
+endobj
+20 0 obj
+<< /Length 2938 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 104) Tj ET
+BT /F1 7.0 Tf 40 728 Td 8 TL
+(Answer: Three.) Tj T*
+() Tj T*
+(Explanation: A appears at positions 2, 4 and 11.) Tj T*
+() Tj T*
+(Method: Scan once and count the exact target letter.) Tj T*
+() Tj T*
+(Example 19) Tj T*
+() Tj T*
+(Question: Two boards show Train 22105   Platform 3   09:20 and Train 22105   Platform 8   09:20.) Tj T*
+(What changed?) Tj T*
+() Tj T*
+(Answer: The platform changed from 3 to 8.) Tj T*
+() Tj T*
+(Explanation: Train number and time are the same; only the platform differs.) Tj T*
+() Tj T*
+(Method: Compare matching fields, not entire lines at once.) Tj T*
+() Tj T*
+(Example 20) Tj T*
+() Tj T*
+(Question: You notice a possible difference but are unsure whether it matters. What should you) Tj T*
+(do?) Tj T*
+() Tj T*
+(Answer: Re-check the relevant position against the exact instruction, then respond.) Tj T*
+() Tj T*
+(Explanation: A detail matters only if it matches the task's target rule.) Tj T*
+() Tj T*
+(Method: Use the instruction as a filter; avoid guessing.) Tj T*
+() Tj T*
+(Practice Set A) Tj T*
+() Tj T*
+(Attempt each question before opening the answer key.) Tj T*
+() Tj T*
+(1. Count 6 in 1 6 3 6 8 6 2.) Tj T*
+(2. Which character differs between H5T8 and H5F8?) Tj T*
+(3. A board reads Hall A   Desk 17   Time 10:30. What is the desk number?) Tj T*
+(4. How many squares appear in              ?) Tj T*
+(5. Which code exactly matches XY-2301: XY-2031, XY-2301, Xy-2301?) Tj T*
+(6. In north, east, south, west, which direction is third?) Tj T*
+(7. A marker is at row B, column 3. Write the coordinate.) Tj T*
+(8. Count the digit 2 in 2 4 2 / 5 2 7 / 2 8 2.) Tj T*
+(9. Compare 1-A-7-C with 1-A-7-G. Which position differs?) Tj T*
+(10. A sign says Exit 4   Staircase 2   Level 1. Which staircase is listed?) Tj T*
+() Tj T*
+(Practice Set B) Tj T*
+() Tj T*
+(Apply the same careful observation method to these new items.) Tj T*
+() Tj T*
+(1. Count R in R A R T R E R.) Tj T*
+(2. Which code differs from LM-5812: LM-5812, LM-5182, LM-5812?) Tj T*
+(3. A screen says Coach C6, Seat 41, Gate 2. What is the seat number?) Tj T*
+(4. How many circles appear in              ?) Tj T*
+(5. Which sequence exactly matches 8-3-6-1: 8-3-6-1, 8-6-3-1, 8-3-6-I?) Tj T*
+(6. In a grid, a square is at row A, column 2. State its coordinate.) Tj T*
+(7. Count 9 in 9 1 9 / 2 9 4 / 9 5 9.) Tj T*
+(8. Compare 07:48 and 07:84. What is visibly different?) Tj T*
+(9. A route board reads North Gate   Bay 5   Lane 3. Which lane is shown?) Tj T*
+(10. Why compare corresponding positions instead of relying on a quick overall glance?) Tj T*
+() Tj T*
+(Chapter-end test) Tj T*
+() Tj T*
+(Choose one correct option for each question. These are original revision MCQs, not official RRB) Tj T*
+(questions.) Tj T*
+() Tj T*
+(1. What is the best first step in a visual observation task?) Tj T*
+() Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 8 of 15) Tj ET
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 22 0 R >>
+endobj
+22 0 obj
+<< /Length 1938 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 104) Tj ET
+BT /F1 7.0 Tf 40 728 Td 8 TL
+(A. Guess the answer from overall appearance) Tj T*
+(B. Identify the exact target or rule in the instruction) Tj T*
+(C. Look only at the largest symbol) Tj T*
+(D. Ignore the example) Tj T*
+() Tj T*
+(2. How should two similar codes be compared accurately?) Tj T*
+() Tj T*
+(A. Compare corresponding characters from left to right) Tj T*
+(B. Read only the first character) Tj T*
+(C. Compare overall length only) Tj T*
+(D. Assume the last characters match) Tj T*
+() Tj T*
+(3. Count 3 in 3 8 3 1 3 5 2 3.) Tj T*
+() Tj T*
+(A. Three) Tj T*
+(B. Four) Tj T*
+(C. Five) Tj T*
+(D. Two) Tj T*
+() Tj T*
+(4. Which item exactly matches MN-2064?) Tj T*
+() Tj T*
+(A. MN-2604) Tj T*
+(B. MN-2064) Tj T*
+(C. NM-2064) Tj T*
+(D. MN-206A) Tj T*
+() Tj T*
+(5. A marker is at row C and column 2. What is its coordinate?) Tj T*
+() Tj T*
+(A. 2C) Tj T*
+(B. C2) Tj T*
+(C. B2) Tj T*
+(D. C3) Tj T*
+() Tj T*
+(6. A display shows Gate 5, Train 12640, Time 16:20. Which is the train number?) Tj T*
+() Tj T*
+(A. 5) Tj T*
+(B. 16:20) Tj T*
+(C. 12640) Tj T*
+(D. Gate) Tj T*
+() Tj T*
+(7. What does a systematic row-by-row scan help prevent?) Tj T*
+() Tj T*
+(A. Learning the wrong formula) Tj T*
+(B. Skipping or counting an item twice) Tj T*
+(C. Changing the instruction) Tj T*
+(D. Making the display larger) Tj T*
+() Tj T*
+(8. A reference code is A7K2. Which option differs at the third position?) Tj T*
+() Tj T*
+(A. A7K2) Tj T*
+(B. A7X2) Tj T*
+(C. A7K2) Tj T*
+(D. A7K2) Tj T*
+() Tj T*
+(9. The pattern is            . What comes next?) Tj T*
+() Tj T*
+(A. Circle) Tj T*
+(B. Triangle) Tj T*
+(C. Diamond) Tj T*
+(D. Square) Tj T*
+() Tj T*
+(10. What should you do when asked for an exact match?) Tj T*
+() Tj T*
+(A. Accept a similar-looking character) Tj T*
+(B. Check every character, order and separator) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 9 of 15) Tj ET
+endstream
+endobj
+23 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 24 0 R >>
+endobj
+24 0 obj
+<< /Length 2924 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 104) Tj ET
+BT /F1 7.0 Tf 40 728 Td 8 TL
+(C. Ignore punctuation) Tj T*
+(D. Compare only first and last characters) Tj T*
+() Tj T*
+(11. A task says count only triangles. Should circles be included?) Tj T*
+() Tj T*
+(A. Yes, if next to triangles) Tj T*
+(B. No, only the stated target shape counts) Tj T*
+(C. Only circles at the end count) Tj T*
+(D. Count all shapes) Tj T*
+() Tj T*
+(12. Which approach is best for comparing two information boards?) Tj T*
+() Tj T*
+(A. Compare each matching field, such as train, platform and time) Tj T*
+(B. Read one board and guess the other) Tj T*
+(C. Compare board colours only) Tj T*
+(D. Check only the first line) Tj T*
+() Tj T*
+(13. What is useful when uncertain about a small difference?) Tj T*
+() Tj T*
+(A. Select the first option immediately) Tj T*
+(B. Re-check the relevant position against the instruction) Tj T*
+(C. Change the target rule) Tj T*
+(D. Ignore all small details) Tj T*
+() Tj T*
+(14. Does this chapter's observation practice represent a separately named official CBAT test?) Tj T*
+() Tj T*
+(A. Yes, exactly as written) Tj T*
+(B. No; these are supplementary observation exercises) Tj T*
+(C. Yes; every example is an official item) Tj T*
+(D. It replaces the RDSO test battery) Tj T*
+() Tj T*
+(15. What takes priority if a practice method conflicts with live test instructions?) Tj T*
+() Tj T*
+(A. The practice method) Tj T*
+(B. An old coaching handout) Tj T*
+(C. The current official test instructions) Tj T*
+(D. A guess based on previous years) Tj T*
+() Tj T*
+(Quick revision) Tj T*
+() Tj T*
+(- Read the instruction and identify the exact target.) Tj T*
+(- Scan rows and grids in a consistent direction.) Tj T*
+(- Count each target once and ignore non-target symbols.) Tj T*
+(- Compare codes character by character.) Tj T*
+(- Check every position when two sequences look similar.) Tj T*
+(- Read coordinates in the order stated.) Tj T*
+(- Separate field labels from their values.) Tj T*
+(- Compare information boards one field at a time.) Tj T*
+(- Observation means inspecting visible detail; memory means recalling information after it is no) Tj T*
+(longer visible.) Tj T*
+(- These exercises build a useful skill but are not presented as a separately named official CBAT) Tj T*
+(test.) Tj T*
+() Tj T*
+(Self-check) Tj T*
+() Tj T*
+(Before proceeding to Chapter 105, make sure you can count target symbols in a grid, find a) Tj T*
+(one-character code difference, read a coordinate, and identify a changed field across two) Tj T*
+(information boards without guessing.) Tj T*
+() Tj T*
+(Next: Chapter 105   Attention Practice.) Tj T*
+() Tj T*
+(Chapter 104   Observation Practice: Separate Answer Key) Tj T*
+() Tj T*
+(Course: RRB Station Master   Complete Study Course) Tj T*
+(Subject: Computer Based Aptitude Test \(CBAT\) Preparation) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 10 of 15) Tj ET
+endstream
+endobj
+25 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 26 0 R >>
+endobj
+26 0 obj
+<< /Length 2096 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 104) Tj ET
+BT /F1 7.0 Tf 40 728 Td 8 TL
+(Lesson: 006 of 012) Tj T*
+() Tj T*
+(Attempt both practice sets and the chapter-end test before checking this key. All questions are) Tj T*
+(original supplementary learning exercises, not official RRB / CBAT test questions.) Tj T*
+() Tj T*
+(Worked-example answer check) Tj T*
+() Tj T*
+(Example Answer) Tj T*
+(---: ---) Tj T*
+(1 Four.) Tj T*
+(2 The third character: K versus X.) Tj T*
+(3 Platform 2.) Tj T*
+(4 Four.) Tj T*
+(5 AB-4079, the second option.) Tj T*
+(6 Yellow.) Tj T*
+(7 Row B.) Tj T*
+(8 Five.) Tj T*
+(9 Position 4.) Tj T*
+(10 D4.) Tj T*
+(11 The clinic.) Tj T*
+(12 The minute digits: 35 versus 53.) Tj T*
+(13 Two pairs.) Tj T*
+(14 The second line, 9QZM.) Tj T*
+(15 Triangle.) Tj T*
+(16 Slot 19.) Tj T*
+(17 C1.) Tj T*
+(18 Three.) Tj T*
+(19 The platform changed from 3 to 8.) Tj T*
+(20 Re-check the relevant position against the exact instruction, then respond.) Tj T*
+() Tj T*
+(Practice Set A   Answers and explanations) Tj T*
+() Tj T*
+(A1. Three. There are three occurrences of 6.) Tj T*
+() Tj T*
+(Question: Count 6 in 1 6 3 6 8 6 2.) Tj T*
+() Tj T*
+(Explanation: Three. There are three occurrences of 6.) Tj T*
+() Tj T*
+(A2. The third character: T versus F.) Tj T*
+() Tj T*
+(Question: Which character differs between H5T8 and H5F8?) Tj T*
+() Tj T*
+(Explanation: The third character: T versus F.) Tj T*
+() Tj T*
+(A3. 17.) Tj T*
+() Tj T*
+(Question: A board reads Hall A   Desk 17   Time 10:30. What is the desk number?) Tj T*
+() Tj T*
+(Explanation: 17.) Tj T*
+() Tj T*
+(A4. Four squares.) Tj T*
+() Tj T*
+(Question: How many squares appear in              ?) Tj T*
+() Tj T*
+(Explanation: Four squares.) Tj T*
+() Tj T*
+(A5. XY-2301, the second code.) Tj T*
+() Tj T*
+(Question: Which code exactly matches XY-2301: XY-2031, XY-2301, Xy-2301?) Tj T*
+() Tj T*
+(Explanation: XY-2301, the second code.) Tj T*
+() Tj T*
+(A6. South.) Tj T*
+() Tj T*
+(Question: In north, east, south, west, which direction is third?) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 11 of 15) Tj ET
+endstream
+endobj
+27 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 28 0 R >>
+endobj
+28 0 obj
+<< /Length 1871 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 104) Tj ET
+BT /F1 7.0 Tf 40 728 Td 8 TL
+() Tj T*
+(Explanation: South.) Tj T*
+() Tj T*
+(A7. B3.) Tj T*
+() Tj T*
+(Question: A marker is at row B, column 3. Write the coordinate.) Tj T*
+() Tj T*
+(Explanation: B3.) Tj T*
+() Tj T*
+(A8. Five.) Tj T*
+() Tj T*
+(Question: Count the digit 2 in 2 4 2 / 5 2 7 / 2 8 2.) Tj T*
+() Tj T*
+(Explanation: Five.) Tj T*
+() Tj T*
+(A9. The fourth position, C versus G.) Tj T*
+() Tj T*
+(Question: Compare 1-A-7-C with 1-A-7-G. Which position differs?) Tj T*
+() Tj T*
+(Explanation: The fourth position, C versus G.) Tj T*
+() Tj T*
+(A10. Staircase 2.) Tj T*
+() Tj T*
+(Question: A sign says Exit 4   Staircase 2   Level 1. Which staircase is listed?) Tj T*
+() Tj T*
+(Explanation: Staircase 2.) Tj T*
+() Tj T*
+(Practice Set B   Answers and explanations) Tj T*
+() Tj T*
+(B1. Four.) Tj T*
+() Tj T*
+(Question: Count R in R A R T R E R.) Tj T*
+() Tj T*
+(Explanation: Four.) Tj T*
+() Tj T*
+(B2. The second code, LM-5182.) Tj T*
+() Tj T*
+(Question: Which code differs from LM-5812: LM-5812, LM-5182, LM-5812?) Tj T*
+() Tj T*
+(Explanation: The second code, LM-5182.) Tj T*
+() Tj T*
+(B3. 41.) Tj T*
+() Tj T*
+(Question: A screen says Coach C6, Seat 41, Gate 2. What is the seat number?) Tj T*
+() Tj T*
+(Explanation: 41.) Tj T*
+() Tj T*
+(B4. Four circles.) Tj T*
+() Tj T*
+(Question: How many circles appear in              ?) Tj T*
+() Tj T*
+(Explanation: Four circles.) Tj T*
+() Tj T*
+(B5. The first sequence.) Tj T*
+() Tj T*
+(Question: Which sequence exactly matches 8-3-6-1: 8-3-6-1, 8-6-3-1, 8-3-6-I?) Tj T*
+() Tj T*
+(Explanation: The first sequence.) Tj T*
+() Tj T*
+(B6. A2.) Tj T*
+() Tj T*
+(Question: In a grid, a square is at row A, column 2. State its coordinate.) Tj T*
+() Tj T*
+(Explanation: A2.) Tj T*
+() Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 12 of 15) Tj ET
+endstream
+endobj
+29 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 30 0 R >>
+endobj
+30 0 obj
+<< /Length 2595 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 104) Tj ET
+BT /F1 7.0 Tf 40 728 Td 8 TL
+(B7. Five.) Tj T*
+() Tj T*
+(Question: Count 9 in 9 1 9 / 2 9 4 / 9 5 9.) Tj T*
+() Tj T*
+(Explanation: Five.) Tj T*
+() Tj T*
+(B8. The minute digits are in a different order: 48 and 84.) Tj T*
+() Tj T*
+(Question: Compare 07:48 and 07:84. What is visibly different?) Tj T*
+() Tj T*
+(Explanation: The minute digits are in a different order: 48 and 84.) Tj T*
+() Tj T*
+(B9. Lane 3.) Tj T*
+() Tj T*
+(Question: A route board reads North Gate   Bay 5   Lane 3. Which lane is shown?) Tj T*
+() Tj T*
+(Explanation: Lane 3.) Tj T*
+() Tj T*
+(B10. Small changes can be hidden among similar details; position-by-position comparison) Tj T*
+(identifies the exact difference.) Tj T*
+() Tj T*
+(Question: Why compare corresponding positions instead of relying on a quick overall glance?) Tj T*
+() Tj T*
+(Explanation: Small changes can be hidden among similar details; position-by-position comparison) Tj T*
+(identifies the exact difference.) Tj T*
+() Tj T*
+(Chapter-end test   Answer key) Tj T*
+() Tj T*
+(Question Correct option Correct answer) Tj T*
+(---: :---: ---) Tj T*
+(1 B Identify the exact target or rule in the instruction) Tj T*
+(2 A Compare corresponding characters from left to right) Tj T*
+(3 B Four) Tj T*
+(4 B MN-2064) Tj T*
+(5 B C2) Tj T*
+(6 C 12640) Tj T*
+(7 B Skipping or counting an item twice) Tj T*
+(8 B A7X2) Tj T*
+(9 C Diamond) Tj T*
+(10 B Check every character, order and separator) Tj T*
+(11 B No, only the stated target shape counts) Tj T*
+(12 A Compare each matching field, such as train, platform and time) Tj T*
+(13 B Re-check the relevant position against the instruction) Tj T*
+(14 B No; these are supplementary observation exercises) Tj T*
+(15 C The current official test instructions) Tj T*
+() Tj T*
+(Chapter-end test   Explanations) Tj T*
+() Tj T*
+(Question 1   Option B) Tj T*
+() Tj T*
+(Question: What is the best first step in a visual observation task?) Tj T*
+() Tj T*
+(Correct answer: Identify the exact target or rule in the instruction) Tj T*
+() Tj T*
+(Explanation: The instruction defines which detail matters. Identify the target before scanning.) Tj T*
+() Tj T*
+(Question 2   Option A) Tj T*
+() Tj T*
+(Question: How should two similar codes be compared accurately?) Tj T*
+() Tj T*
+(Correct answer: Compare corresponding characters from left to right) Tj T*
+() Tj T*
+(Explanation: Position-by-position comparison makes small changes easier to detect.) Tj T*
+() Tj T*
+(Question 3   Option B) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 13 of 15) Tj ET
+endstream
+endobj
+31 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 32 0 R >>
+endobj
+32 0 obj
+<< /Length 2238 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 104) Tj ET
+BT /F1 7.0 Tf 40 728 Td 8 TL
+() Tj T*
+(Question: Count 3 in 3 8 3 1 3 5 2 3.) Tj T*
+() Tj T*
+(Correct answer: Four) Tj T*
+() Tj T*
+(Explanation: There are four occurrences of the digit 3.) Tj T*
+() Tj T*
+(Question 4   Option B) Tj T*
+() Tj T*
+(Question: Which item exactly matches MN-2064?) Tj T*
+() Tj T*
+(Correct answer: MN-2064) Tj T*
+() Tj T*
+(Explanation: Only the second option matches every character in the same order.) Tj T*
+() Tj T*
+(Question 5   Option B) Tj T*
+() Tj T*
+(Question: A marker is at row C and column 2. What is its coordinate?) Tj T*
+() Tj T*
+(Correct answer: C2) Tj T*
+() Tj T*
+(Explanation: The coordinate is written row first, then column.) Tj T*
+() Tj T*
+(Question 6   Option C) Tj T*
+() Tj T*
+(Question: A display shows Gate 5, Train 12640, Time 16:20. Which is the train number?) Tj T*
+() Tj T*
+(Correct answer: 12640) Tj T*
+() Tj T*
+(Explanation: The train-number field is 12640.) Tj T*
+() Tj T*
+(Question 7   Option B) Tj T*
+() Tj T*
+(Question: What does a systematic row-by-row scan help prevent?) Tj T*
+() Tj T*
+(Correct answer: Skipping or counting an item twice) Tj T*
+() Tj T*
+(Explanation: A consistent direction and row-by-row method reduces missed or repeated counts.) Tj T*
+() Tj T*
+(Question 8   Option B) Tj T*
+() Tj T*
+(Question: A reference code is A7K2. Which option differs at the third position?) Tj T*
+() Tj T*
+(Correct answer: A7X2) Tj T*
+() Tj T*
+(Explanation: The third character changes from K to X.) Tj T*
+() Tj T*
+(Question 9   Option C) Tj T*
+() Tj T*
+(Question: The pattern is            . What comes next?) Tj T*
+() Tj T*
+(Correct answer: Diamond) Tj T*
+() Tj T*
+(Explanation: The repeating group is diamond, circle, triangle; after the last triangle, the) Tj T*
+(group restarts with diamond.) Tj T*
+() Tj T*
+(Question 10   Option B) Tj T*
+() Tj T*
+(Question: What should you do when asked for an exact match?) Tj T*
+() Tj T*
+(Correct answer: Check every character, order and separator) Tj T*
+() Tj T*
+(Explanation: An exact match requires all characters and their positions to match.) Tj T*
+() Tj T*
+(Question 11   Option B) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 14 of 15) Tj ET
+endstream
+endobj
+33 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 34 0 R >>
+endobj
+34 0 obj
+<< /Length 2416 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 104) Tj ET
+BT /F1 7.0 Tf 40 728 Td 8 TL
+() Tj T*
+(Question: A task says count only triangles. Should circles be included?) Tj T*
+() Tj T*
+(Correct answer: No, only the stated target shape counts) Tj T*
+() Tj T*
+(Explanation: The instruction is the filter; non-target shapes are ignored.) Tj T*
+() Tj T*
+(Question 12   Option A) Tj T*
+() Tj T*
+(Question: Which approach is best for comparing two information boards?) Tj T*
+() Tj T*
+(Correct answer: Compare each matching field, such as train, platform and time) Tj T*
+() Tj T*
+(Explanation: Field-by-field comparison isolates the changed detail.) Tj T*
+() Tj T*
+(Question 13   Option B) Tj T*
+() Tj T*
+(Question: What is useful when uncertain about a small difference?) Tj T*
+() Tj T*
+(Correct answer: Re-check the relevant position against the instruction) Tj T*
+() Tj T*
+(Explanation: A focused re-check is more reliable than an ungrounded guess.) Tj T*
+() Tj T*
+(Question 14   Option B) Tj T*
+() Tj T*
+(Question: Does this chapter's observation practice represent a separately named official CBAT) Tj T*
+(test?) Tj T*
+() Tj T*
+(Correct answer: No; these are supplementary observation exercises) Tj T*
+() Tj T*
+(Explanation: Observation is useful preparation here, but this chapter does not define a separate) Tj T*
+(official component.) Tj T*
+() Tj T*
+(Question 15   Option C) Tj T*
+() Tj T*
+(Question: What takes priority if a practice method conflicts with live test instructions?) Tj T*
+() Tj T*
+(Correct answer: The current official test instructions) Tj T*
+() Tj T*
+(Explanation: Current official instructions govern the actual test session.) Tj T*
+() Tj T*
+(Review your mistakes) Tj T*
+() Tj T*
+(- Target error: I counted or selected an item that did not meet the instruction.) Tj T*
+(- Scan error: I skipped a position or counted the same item twice.) Tj T*
+(- Comparison error: I compared overall appearance rather than matching positions.) Tj T*
+(- Coordinate error: I reversed the row and column.) Tj T*
+(- Field error: I confused two labelled values.) Tj T*
+(- Time error: I rushed without a consistent method or spent too long on one detail.) Tj T*
+() Tj T*
+(Repeat the relevant exercise type and use a clear scan direction. Do not use this practice score) Tj T*
+(as an estimate of official CBAT suitability.) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 15 of 15) Tj ET
+endstream
+endobj
+xref
+0 35
+0000000000 65535 f 
+0000000031 00000 n 
+0000000080 00000 n 
+0000000234 00000 n 
+0000000304 00000 n 
+0000000379 00000 n 
+0000000515 00000 n 
+0000004217 00000 n 
+0000004353 00000 n 
+0000007061 00000 n 
+0000007198 00000 n 
+0000009384 00000 n 
+0000009522 00000 n 
+0000012161 00000 n 
+0000012299 00000 n 
+0000014757 00000 n 
+0000014895 00000 n 
+0000017077 00000 n 
+0000017215 00000 n 
+0000019479 00000 n 
+0000019617 00000 n 
+0000022607 00000 n 
+0000022745 00000 n 
+0000024735 00000 n 
+0000024873 00000 n 
+0000027849 00000 n 
+0000027987 00000 n 
+0000030135 00000 n 
+0000030273 00000 n 
+0000032196 00000 n 
+0000032334 00000 n 
+0000034981 00000 n 
+0000035119 00000 n 
+0000037409 00000 n 
+0000037547 00000 n 
+trailer
+<< /Size 35 /Root 1 0 R >>
+startxref
+40015
+%%EOF
