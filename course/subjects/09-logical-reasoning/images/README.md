@@ -112,3 +112,19 @@ All diagrams in this folder are original vector illustrations used in the subjec
 - [Maternal and paternal revision map](./blood-relation-revision-map.svg)
 - [In-law relationships](./blood-inlaw-map.svg)
 - [Sibling branch diagram](./blood-sibling-branch.svg)
+
+## Family Trees – Lesson 008
+
+- [Family tree symbol key](./family-tree-symbol-key.svg)
+- [Parent and child connection](./family-tree-parent-child.svg)
+- [Siblings on one level](./family-tree-siblings.svg)
+- [Two parents and two children](./family-tree-two-children.svg)
+- [Generation levels](./family-tree-generation-levels.svg)
+- [Family tree construction steps](./family-tree-construction-steps.svg)
+- [Maternal and paternal sides](./family-tree-maternal-paternal.svg)
+- [Cousin relationship](./family-tree-cousins.svg)
+- [Marriage and parent links](./family-tree-marriage-parent-links.svg)
+- [Adoption, step and guardian links](./family-tree-special-links.svg)
+- [Trace a family relationship](./family-tree-trace-path.svg)
+- [Count unique family members](./family-tree-counting-members.svg)
+- [Multi-branch family tree](./family-tree-multi-branch.svg)

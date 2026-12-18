@@ -88,7 +88,10 @@
 - [x] Logical Reasoning – Lesson 005 – Calendars drafted with a separate explained answer key and thirteen original SVG diagrams.
 - [x] Logical Reasoning – Lesson 005 – illustrated PDF generated and confirmed on main (25 pages).
 - [x] Logical Reasoning – Lesson 006 – Assumptions drafted with a separate explained answer key and thirteen original SVG diagrams.
-- [x] Logical Reasoning – Lesson 006 – illustrated PDF generated and confirmed on main (26 pages).\n- [x] Logical Reasoning – Lesson 007 – Blood Relations drafted with a separate explained answer key and thirteen original SVG diagrams.
+- [x] Logical Reasoning – Lesson 006 – illustrated PDF generated and confirmed on main (26 pages).
+- [x] Logical Reasoning – Lesson 007 – Blood Relations drafted with a separate explained answer key and thirteen original SVG diagrams.
+- [x] Logical Reasoning – Lesson 007 – illustrated PDF generated and confirmed on main (14 pages).
+- [x] Logical Reasoning – Lesson 008 – Family Trees drafted with a separate explained answer key and thirteen original SVG diagrams.
 - [x] Logical Reasoning – Lesson 005 – illustrated PDF generated and confirmed on main (25 pages).
 - [ ] Page-by-page visual review of all 12 Basic Science PDFs; automated generation, page counts and publication are verified, but manual page-by-page visual inspection remains pending.
 - [ ] Page-by-page visual review of Mathematics, Foundation English and Foundation Reasoning PDFs.
@@ -105,19 +108,19 @@
 | Advanced Mathematics and Applications | 10 | 10 | 0 |
 | Basic Science | 12 | 12 | 0 |
 | Data Analysis and Interpretation | 13 | 13 | 0 |
-| Logical Reasoning | 9 | 7 | 2 |
+| Logical Reasoning | 9 | 8 | 1 |
 | English Reading Comprehension | 8 | 0 | 8 |
 | Mental Reasoning | 5 | 0 | 5 |
 | CBAT Preparation | 12 | 0 | 12 |
 
 ## Course totals
 
-- Drafted lesson pages: **83 of 110**
-- Planned lesson pages: **27 of 110**
+- Drafted lesson pages: **84 of 110**
+- Planned lesson pages: **26 of 110**
 
 ## Immediate next task
 
-Chapter 81 – Calendars has a confirmed 25-page PDF on main. Logical Reasoning – Lesson 006 – Assumptions is now drafted with a separate explained answer key and thirteen original SVG diagrams; its illustrated PDF build has been triggered. Chapter 82 – Assumptions PDF is confirmed on main (26 pages). Lesson 007 – Blood Relations is now drafted; confirm its PDF is generated and visible on main before starting Lesson 008 – Family Trees. Manual page-by-page visual inspection of the 12 Basic Science PDFs remains pending. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
+Chapter 81 – Calendars has a confirmed 25-page PDF on main. Logical Reasoning – Lesson 006 – Assumptions is now drafted with a separate explained answer key and thirteen original SVG diagrams; its illustrated PDF build has been triggered. Chapter 82 – Assumptions PDF is confirmed on main (26 pages), and Chapter 83 – Blood Relations PDF is confirmed on main (14 pages). Lesson 008 – Family Trees is now drafted; confirm its PDF is generated and visible on main before starting Lesson 009 – Logical Puzzles. Manual page-by-page visual inspection of the 12 Basic Science PDFs remains pending. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
 
 ## Completion labels
 

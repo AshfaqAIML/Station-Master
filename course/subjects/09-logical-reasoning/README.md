@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Core CBT Subject  
 **Lesson pages:** 9  
-**Current content status:** 7 drafted; 2 planned.
+**Current content status:** 8 drafted; 1 planned.
 
 ## About this subject
 
@@ -28,8 +28,8 @@ Teach formal logical topics using simple statements, diagrams, step-by-step meth
 | 004 | [Clocks](lessons/004-clocks.md) | [Open PDF](lessons/004-clocks.pdf) – 23 pages | Drafted |
 | 005 | [Calendars](lessons/005-calendars.md) | [Open PDF](lessons/005-calendars.pdf) – 25 pages | Drafted |
 | 006 | [Assumptions](lessons/006-assumptions.md) | [Open PDF](lessons/006-assumptions.pdf) – 26 pages | Drafted |
-| 007 | [Blood Relations](lessons/007-blood-relations.md) | Build triggered | Drafted |
-| 008 | [Family Trees](lessons/008-family-trees.md) | Not generated | Planned |
+| 007 | [Blood Relations](lessons/007-blood-relations.md) | [Open PDF](lessons/007-blood-relations.pdf) – 14 pages | Drafted |
+| 008 | [Family Trees](lessons/008-family-trees.md) | Build triggered | Drafted |
 | 009 | [Logical Puzzles](lessons/009-logical-puzzles.md) | Not generated | Planned |
 
 ## Original diagrams
@@ -38,17 +38,13 @@ Teach formal logical topics using simple statements, diagrams, step-by-step meth
 
 ## Latest lesson
 
-Lesson 007 – Blood Relations explains family vocabulary, generation levels, direct and chained relations, pronouns, in-law links, coded relations and how to avoid unsupported assumptions. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and thirteen original SVG diagrams. Its illustrated PDF build has been triggered.\n\nLesson 006 – Assumptions explains unstated ideas, the difference between assumptions and conclusions, the denial test, and assumptions behind advice, advertisements, policies, feasibility, cause-and-effect claims and proposals. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and thirteen original SVG diagrams. Its illustrated PDF build has been triggered.
+Lesson 008 – Family Trees teaches the family-tree symbol key, parent-child and sibling branches, generation levels, maternal and paternal sides, cousins, marriage and special family links, relationship tracing and counting unique people. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and thirteen original SVG diagrams. Its illustrated PDF build has been triggered.
 
-Lesson 005 – Calendars explains the seven-day week, month lengths, Gregorian leap-year rules, odd days, weekday movement, date calculation from a reference date, elapsed-day counting, repeated weekdays in a year and the 400-year calendar cycle. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and thirteen original SVG diagrams. Its 25-page illustrated PDF is published.
+Lesson 007 – Blood Relations covers family vocabulary, direct and chained relations, pronouns, in-law links and coded relations. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and thirteen original SVG diagrams. Its 14-page illustrated PDF is published.
 
-Lesson 004 – Clocks starts with the parts of an analogue clock and explains the 30-degree gap between neighbouring numbers, minute-hand and hour-hand movement, the angle formula, the smaller angle, overlapping hands, right angles, opposite hands, elapsed time and standard mirror-image questions. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and twelve original SVG diagrams. Its 23-page illustrated PDF is published.
+Lesson 006 – Assumptions explains unstated ideas, the difference between assumptions and conclusions, the denial test, and assumptions behind advice, advertisements, policies, feasibility, cause-and-effect claims and proposals. Its 26-page illustrated PDF is published.
 
-Lesson 003 – Syllogism teaches the four statement forms, class relationships, middle terms, Venn diagrams, definite and possible conclusions, valid combinations and the existence rule. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and fourteen original SVG diagrams. Its 23-page illustrated PDF is published.
-
-Lesson 002 – Binary Logic explains true and false values, 1 and 0, logical variables, NOT, AND, inclusive OR, XOR, conditional statements, “only if” and “if and only if”, truth tables, combined expressions and De Morgan's laws. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and twelve original SVG diagrams. Its 21-page illustrated PDF is published.
-
-Lesson 001 – Introduction to Logic introduces statements, truth values, premises, conclusions, valid and invalid arguments, truth versus validity, deductive and inductive reasoning, and a step-by-step method for solving basic logic questions. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and twelve original SVG diagrams. Its 21-page illustrated PDF is published.
+Earlier lessons cover introductory logic, binary logic, syllogisms, clocks and calendars. Their individual PDFs are listed in the lesson table above.
 
 ## Completion rule
 
