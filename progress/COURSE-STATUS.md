@@ -37,7 +37,9 @@
 - [x] CBAT Preparation – Chapter 103 illustrated PDF published and structurally verified on main (15 pages; PDF 1.4; includes separate answer key)
 - [x] CBAT Preparation – Chapter 104 / Lesson 006 – Observation Practice drafted with 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and 12 original SVG diagrams
 - [x] CBAT Preparation – Chapter 104 illustrated PDF published and structurally verified on main (15 pages; PDF 1.4; includes separate answer key)
-- [ ] Page-by-page visual review of Chapters 99–104 PDFs remains pending; structural checks are not a substitute for visual inspection
+- [x] CBAT Preparation – Chapter 105 / Lesson 007 – Attention Practice drafted with 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key and 12 original SVG diagrams
+- [x] CBAT Preparation – Chapter 105 illustrated PDF published and structurally verified on main (15 pages; PDF 1.4; includes separate answer key)
+- [ ] Page-by-page visual review of Chapters 99–105 PDFs remains pending; structural checks are not a substitute for visual inspection
 
 ## Subject inventory
 | Subject | Lesson pages | Drafted | Planned |
@@ -53,14 +55,14 @@
 | Logical Reasoning | 9 | 9 | 0 |
 | English Reading Comprehension | 8 | 8 | 0 |
 | Mental Reasoning | 5 | 5 | 0 |
-| CBAT Preparation | 12 | 6 | 6 |
+| CBAT Preparation | 12 | 7 | 5 |
 
 ## Course totals
-- Drafted lesson pages: **104 of 110**
-- Planned lesson pages: **6 of 110**
+- Drafted lesson pages: **105 of 110**
+- Planned lesson pages: **5 of 110**
 
 ## Immediate next task
-Chapter 104 – Observation Practice is published with 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and 12 original SVG diagrams. It teaches careful scanning, counting, code comparison, grid coordinates, field reading and change detection as supplementary preparation skills, not as a separately named official CBAT component. Next: Chapter 105 – Attention Practice. Page-by-page visual review of Chapters 99–104 and earlier PDF groups remains on the quality checklist.
+Chapter 105 – Attention Practice is published with 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and 12 original SVG diagrams. It covers selective, sustained, alternating and divided attention, including the older RDSO odd-digit filtering sample as a supplementary practice model. Next: Chapter 106 – Concentration Practice. Page-by-page visual review of Chapters 99–105 and earlier PDF groups remains on the quality checklist.
 
 ## Completion labels
 - **Planned:** The page exists as a lesson outline; full teaching content is not written.

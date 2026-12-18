@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Separate Aptitude Stage  
 **Lesson pages:** 12  
-**Current content status:** 6 drafted; 6 planned.
+**Current content status:** 7 drafted; 5 planned.
 
 ## About this subject
 
@@ -18,7 +18,7 @@ This subject introduces the purpose of the aptitude stage and develops supportin
 4. Revisit a lesson when practice shows that a concept is not clear.
 5. A page marked **Planned** is only an outline, not complete study material.
 6. Treat practice questions as supplementary exercises, not official or predicted examination questions.
-7. Rules in Chapter 101 and the CEN references in Chapters 103–104 are dated explanations; check later CENs and corrigenda before relying on them.
+7. Rules and examples in earlier chapters are dated guidance; check later CENs and corrigenda before relying on them.
 
 ## Lesson list
 
@@ -30,7 +30,7 @@ This subject introduces the purpose of the aptitude stage and develops supportin
 | 004 | [Understanding T-Scores](lessons/004-understanding-t-scores.md) | Drafted |
 | 005 | [Understanding the Official Test Structure](lessons/005-understanding-the-official-test-structure.md) | Drafted |
 | 006 | [Observation Practice](lessons/006-observation-practice.md) | Drafted |
-| 007 | [Attention Practice](lessons/007-attention-practice.md) | Planned |
+| 007 | [Attention Practice](lessons/007-attention-practice.md) | Drafted |
 | 008 | [Concentration Practice](lessons/008-concentration-practice.md) | Planned |
 | 009 | [Memory Practice](lessons/009-memory-practice.md) | Planned |
 | 010 | [Following Instructions](lessons/010-following-instructions.md) | Planned |
@@ -45,6 +45,7 @@ This subject introduces the purpose of the aptitude stage and develops supportin
 - [Chapter 102 – Understanding T-Scores](lessons/004-understanding-t-scores.md) · [Answer key](answer-keys/004-understanding-t-scores-answer-key.md) · [15-page PDF](lessons/004-understanding-t-scores.pdf)
 - [Chapter 103 – Understanding the Official Test Structure](lessons/005-understanding-the-official-test-structure.md) · [Answer key](answer-keys/005-understanding-the-official-test-structure-answer-key.md) · [15-page PDF](lessons/005-understanding-the-official-test-structure.pdf)
 - [Chapter 104 – Observation Practice](lessons/006-observation-practice.md) · [Answer key](answer-keys/006-observation-practice-answer-key.md) · [15-page PDF](lessons/006-observation-practice.pdf)
+- [Chapter 105 – Attention Practice](lessons/007-attention-practice.md) · [Answer key](answer-keys/007-attention-practice-answer-key.md) · [15-page PDF](lessons/007-attention-practice.pdf)
 - [Original SVG image index](images/README.md)
 
 ## Completion rule
