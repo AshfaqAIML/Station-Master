@@ -352,9 +352,8 @@ Some countries and textbooks use different names or definitions. Follow the conv
 6. Perpendicular lines meet at 90°; parallel lines in the same plane never meet when extended.
 7. The interior angle sum of a convex n-sided polygon is (n − 2) × 180°.
 8. Each interior angle of a regular polygon is its interior-angle sum divided by its number of sides.
-9. The exterior angles of a convex polygon add up to 360°.
-10. The interior angles of a quadrilateral add up to 360°.
-11. A square has four equal sides and four right angles; a rectangle has four right angles and opposite sides equal.
-12. A parallelogram has opposite sides parallel and equal; its opposite angles are equal.
+9. The interior angles of a quadrilateral add up to 360°.
+10. A square has four equal sides and four right angles; a rectangle has four right angles and opposite sides equal.
+11. A parallelogram has opposite sides parallel and equal; its opposite angles are equal.
 
 **End of Basic Geometry – Set 001 answer key.**
