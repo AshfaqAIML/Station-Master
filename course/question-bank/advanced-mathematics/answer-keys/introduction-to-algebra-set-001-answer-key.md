@@ -152,7 +152,6 @@ Substitute x = 4:
 = 18 − 8  
 = **10**.
 
-**Correction:** The calculation gives 10, so the correct option is **B**, not C. The learner set's options therefore require correction before publication.
 
 ### AM-ALG-L5-005 – Option D: 30 cm
 The perimeter of a square is four times its side:
