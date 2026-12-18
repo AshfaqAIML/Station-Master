@@ -1125,7 +1125,7 @@ Use these files alongside this README:
 
 ## Final instruction
 
-**Continue the course; do not restart the planning process.** The project setup, syllabus map, and 11-book architecture have already been drafted. The Book 9 Mathematics and Numerical Ability collection is complete (eight sets, 200 questions). Advanced Mathematics has four published sets (100 questions). The next content deliverable is **Triangles and Circles – Set 001** (Subject 06, Lesson 006), with 25 original questions, a separate explained answer key, independent checks and progress updates. Keep explanations very simple, start from zero, show every step, use enough solved examples and exercises, and verify the answers before moving on.
+**Continue the course; do not restart the planning process.** The project setup, syllabus map, and 11-book architecture have already been drafted. The Book 9 Mathematics and Numerical Ability collection is complete (eight sets, 200 questions). Advanced Mathematics has five published sets (125 questions). The next content deliverable is **Triangles and Circles – Set 001** (Subject 06, Lesson 006), with 25 original questions, a separate explained answer key, independent checks and progress updates. Keep explanations very simple, start from zero, show every step, use enough solved examples and exercises, and verify the answers before moving on.
 
 ## PDF publishing requirement
 
