@@ -94,6 +94,9 @@
 - [x] Logical Reasoning – Lesson 008 – Family Trees drafted with a separate explained answer key and thirteen original SVG diagrams.
 - [x] Logical Reasoning – Lesson 008 – illustrated PDF generated and confirmed on main (17 pages).
 - [x] Logical Reasoning – Lesson 009 – Logical Puzzles drafted with a separate explained answer key and thirteen original SVG diagrams.
+- [x] English Reading Comprehension – Lesson 001 – Understanding Passages drafted with 20 worked examples, two 10-question practice sets, a 15-question test and a separate explained answer key.
+- [x] English Reading Comprehension – Lesson 001 – fifteen original SVG diagrams published and embedded in the lesson.
+- [x] English Reading Comprehension – Lesson 001 – illustrated PDF generated and confirmed on main (15 pages; PDF 1.4 signature).
 - [x] Logical Reasoning structural audit: all nine lesson files, nine separate answer keys, nine PDF files and all referenced SVGs are present; each lesson has 20 worked examples, two 10-question practice sets and a 15-question test with 15 answer-key entries.
 - [x] Chapter 83 – Blood Relations content correction: clarified explicit shared-parent conditions and corrected the ambiguous coded-relation test answer; source commit `8e129a05f61ec9c0c0abb84dc4d1f6e09401d359`, key commit `605f0b57ac9647f13aaa4d8c59c92974eea13a22`.
 - [x] Logical Reasoning – Lesson 005 – illustrated PDF generated and confirmed on main (25 pages).
@@ -114,18 +117,18 @@
 | Basic Science | 12 | 12 | 0 |
 | Data Analysis and Interpretation | 13 | 13 | 0 |
 | Logical Reasoning | 9 | 9 | 0 |
-| English Reading Comprehension | 8 | 0 | 8 |
+| English Reading Comprehension | 8 | 1 | 7 |
 | Mental Reasoning | 5 | 0 | 5 |
 | CBAT Preparation | 12 | 0 | 12 |
 
 ## Course totals
 
-- Drafted lesson pages: **85 of 110**
-- Planned lesson pages: **25 of 110**
+- Drafted lesson pages: **86 of 110**
+- Planned lesson pages: **24 of 110**
 
 ## Immediate next task
 
-The Logical Reasoning subject-level structural audit is complete: all nine lesson files, answer keys, PDFs and referenced diagrams are present on main. Chapter 83 – Blood Relations received a content correction to prevent unsupported shared-parent assumptions. Next, complete page-by-page visual review of the nine Logical Reasoning PDFs (the Lesson 009 file is present, but its page count is not yet recorded), then begin Subject 10 – English Reading Comprehension with Chapter 86 – Understanding Passages.
+Chapter 86 – Understanding Passages is published with its separate answer key, fifteen original SVG diagrams and a 15-page illustrated PDF. Next, develop Chapter 87 – Main Idea. Page-by-page visual review of the Logical Reasoning, Basic Science and other previously listed PDF groups remains on the quality checklist.
 
 Manual page-by-page visual inspection of the 12 Basic Science PDFs remains pending. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
 
