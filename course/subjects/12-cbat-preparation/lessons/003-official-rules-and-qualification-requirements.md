@@ -68,6 +68,9 @@ The notice also reserves the RRB's right to conduct additional CBTs if considere
 
 ![Recruitment stage flow](../images/001-recruitment-flow.svg)
 
+
+![Eligibility checklist](../images/002-eligibility-check.svg)
+
 ## Educational qualification
 
 CEN 08/2026, Annexure A, lists the minimum educational qualification for Station Master as:
