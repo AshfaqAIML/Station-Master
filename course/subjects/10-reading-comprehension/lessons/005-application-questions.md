@@ -155,6 +155,14 @@ Do not add a new condition such as a particular number of days. The passage does
 
 ![Use passage evidence](../images/application-passage-evidence.svg)
 
+![Choose the action required by the rule](../images/application-action-choice.svg)
+
+![Check the rule before applying it](../images/application-rule-check.svg)
+
+![Build an answer from passage evidence](../images/application-supported-answer.svg)
+
+![Avoid application mistakes](../images/application-mistakes.svg)
+
 ## 9. Common mistakes
 
 | Mistake | Better approach |
