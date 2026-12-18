@@ -5,7 +5,7 @@
 **Stage:** Stage 4 – Practice and Question Banks  
 **Book:** Book 9 – Complete Topic-Wise Question Bank  
 **Prepared:** 18 December 2026  
-**Status:** Master planning reference; Mathematics and Numerical Ability is complete with eight verified sets (200 questions), and Advanced Mathematics has seven published sets (Introduction to Algebra, Algebraic Operations, Linear Equations, Arithmetic Progression, Basic Geometry, Triangles and Circles and Trigonometry; 175 questions). Book 9 total: 375 original questions across fifteen sets.
+**Status:** Master planning reference; Mathematics and Numerical Ability is complete with eight verified sets (200 questions), and Advanced Mathematics has eight published sets (Introduction to Algebra, Algebraic Operations, Linear Equations, Arithmetic Progression, Basic Geometry, Triangles and Circles, Trigonometry and Mensuration; 200 questions). Book 9 total: 400 original questions across sixteen sets.
 
 ---
 
@@ -174,11 +174,11 @@ The following Set 001 learner files and separate answer keys are published:
 | Arithmetic Progression | [Set 001](./advanced-mathematics/questions/arithmetic-progression-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/arithmetic-progression-set-001-answer-key.md) | Verified |
 | Basic Geometry | [Set 001](./advanced-mathematics/questions/basic-geometry-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/basic-geometry-set-001-answer-key.md) | Verified |
 | Triangles and Circles | [Set 001](./advanced-mathematics/questions/triangles-and-circles-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/triangles-and-circles-set-001-answer-key.md) | Verified |
-| Trigonometry | [Set 001](./advanced-mathematics/questions/trigonometry-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/trigonometry-set-001-answer-key.md) | Verified |
+| Trigonometry | [Set 001](./advanced-mathematics/questions/trigonometry-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/trigonometry-set-001-answer-key.md) | Verified |\n| Mensuration | [Set 001](./advanced-mathematics/questions/mensuration-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/mensuration-set-001-answer-key.md) | Verified |
 
-Each set contains 25 original questions across five difficulty levels. The fifteen published sets contain 375 questions in total. These are original practice questions, not actual previous-year questions.
+Each set contains 25 original questions across five difficulty levels. The sixteen published sets contain 400 questions in total. These are original practice questions, not actual previous-year questions.
 
-**Next Book 9 task:** Advanced Mathematics – Mensuration, Set 001 (Subject 06, Lesson 008). Read the source lesson and separate answer key before drafting.
+**Next Book 9 task:** Advanced Mathematics – Probability, Set 001 (Subject 06, Lesson 009). Read the source lesson and separate answer key before drafting.
 
 ## Repository layout
 
