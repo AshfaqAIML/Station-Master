@@ -14,10 +14,10 @@ Attempt the learner set before reading these explanations. This is a learning re
 |---|:---:|---|
 | MNA-PLD-L1-001 | **A** | ₹75 profit |
 | MNA-PLD-L1-002 | **D** | ₹120 loss |
-| MNA-PLD-L1-003 | **A** | 20% profit |
+| MNA-PLD-L1-003 | **B** | 20% profit |
 | MNA-PLD-L1-004 | **D** | ₹240 discount |
 | MNA-PLD-L1-005 | **C** | Cost price |
-| MNA-PLD-L2-001 | **C** | ₹2,900 |
+| MNA-PLD-L2-001 | **B** | ₹2,900 |
 | MNA-PLD-L2-002 | **A** | ₹1,700 |
 | MNA-PLD-L2-003 | **C** | ₹2,800 |
 | MNA-PLD-L2-004 | **C** | ₹2,400 |
@@ -42,7 +42,7 @@ Attempt the learner set before reading these explanations. This is a learning re
 
 ## Level 1 – Very Easy
 
-### MNA-PLD-L1-001 – Option B: ₹75 profit
+### MNA-PLD-L1-001 – Option A: ₹75 profit
 
 Cost Price (CP) = ₹450.  
 Selling Price (SP) = ₹525.
@@ -55,7 +55,7 @@ Profit = SP − CP.
 
 Therefore, the shopkeeper makes a **₹75 profit**.
 
-### MNA-PLD-L1-002 – Option C: ₹120 loss
+### MNA-PLD-L1-002 – Option D: ₹120 loss
 
 CP = ₹960.  
 SP = ₹840.
@@ -72,7 +72,7 @@ Because the selling price is lower than the cost price, there is a loss.
 
 Therefore, the loss is **₹120**.
 
-### MNA-PLD-L1-003 – Option A: 20% profit
+### MNA-PLD-L1-003 – Option B: 20% profit
 
 CP = ₹700 and SP = ₹840.
 
@@ -122,7 +122,7 @@ Remember:
 
 ## Level 2 – Easy
 
-### MNA-PLD-L2-001 – Option C: ₹2,900
+### MNA-PLD-L2-001 – Option B: ₹2,900
 
 CP = ₹2,500.  
 Profit = 16%.
@@ -139,7 +139,7 @@ SP=25\times116=₹2,900
 
 Therefore, the selling price is **₹2,900**.
 
-### MNA-PLD-L2-002 – Option B: ₹1,700
+### MNA-PLD-L2-002 – Option A: ₹1,700
 
 SP = ₹1,530.  
 Loss = 10%.
@@ -158,7 +158,7 @@ Check: 10% of ₹1,700 is ₹170. The selling price is ₹1,700 − ₹170 = ₹
 
 Therefore, the cost price is **₹1,700**.
 
-### MNA-PLD-L2-003 – Option B: ₹2,800
+### MNA-PLD-L2-003 – Option C: ₹2,800
 
 MP = ₹3,200.  
 Discount = 12.5%.
@@ -199,7 +199,7 @@ MP=24\times100=₹2,400
 
 Therefore, the marked price is **₹2,400**.
 
-### MNA-PLD-L2-005 – Option B: 15% profit
+### MNA-PLD-L2-005 – Option D: 15% profit
 
 Purchase price = ₹1,800.  
 Transport expense = ₹200.
@@ -257,7 +257,7 @@ Profit percentage:
 
 Therefore, the profit percentage is **25%**.
 
-### MNA-PLD-L3-002 – Option B: ₹2,070
+### MNA-PLD-L3-002 – Option A: ₹2,070
 
 MP = ₹2,500.
 
@@ -494,7 +494,7 @@ Therefore, the final selling price is **₹3,672**.
 
 The combined discount is 23.5%, not 25%, because the second discount is applied to the reduced price.
 
-### MNA-PLD-L4-005 – Option B: 10% profit
+### MNA-PLD-L4-005 – Option A: 10% profit
 
 Number of chairs = 40.  
 Cost per chair = ₹750.
@@ -533,7 +533,7 @@ Therefore, the dealer makes a **10% profit**.
 
 ## Level 5 – Examination Level
 
-### MNA-PLD-L5-001 – Option C: 10% profit
+### MNA-PLD-L5-001 – Option D: 10% profit
 
 Number of articles = 60.  
 Cost per article = ₹250.  
@@ -615,7 +615,7 @@ Profit percentage:
 
 Therefore, the shopkeeper makes a **19% profit**.
 
-### MNA-PLD-L5-003 – Option C: 15% second discount
+### MNA-PLD-L5-003 – Option D: 15% second discount
 
 Original marked price = ₹5,000.
 
