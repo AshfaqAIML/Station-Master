@@ -238,4 +238,4 @@ All mathematical expressions in learner-facing question sets and answer keys mus
 
 **Initial planning decision:** Begin the new Question Bank stage with the Mathematics and Numerical Ability collection, Number System Set 001. Keep each learner question set and its detailed answer key separate.
 
-**Current continuation point:** Basic Geometry – Set 001 is published and verified. Mathematics and Numerical Ability is complete (8 sets, 200 questions); Advanced Mathematics has five published sets (125 questions). Total Book 9 publication: 13 sets, 325 original questions. Continue with Triangles and Circles – Set 001 (Subject 06, Lesson 006).
+**Current continuation point:** Triangles and Circles – Set 001 is published and verified. Mathematics and Numerical Ability is complete (8 sets, 200 questions); Advanced Mathematics has six published sets (150 questions). Total Book 9 publication: 14 sets, 350 original questions. Continue with Trigonometry – Set 001 (Subject 06, Lesson 007).
