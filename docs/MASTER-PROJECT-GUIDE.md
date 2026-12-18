@@ -48,7 +48,7 @@ The first Book 9 collection is Mathematics and Numerical Ability. All eight topi
 
 All eight sets have been checked for 25 unique IDs each, five questions at each difficulty level, four options per question, 25 matching explanations, reciprocal file links and numerical correctness. The Power and Work set covers mechanical work, force and displacement, angled forces, power, lifting, kinetic energy, electrical energy and efficiency. The Average set covers calculating averages and totals, missing values, adding/removing/replacing values, combined group averages, equally spaced numbers and practical applications. All eight sets are original practice, not actual previous-year papers.
 
-**Exact next content task:** Advanced Mathematics – Introduction to Algebra, Set 001 (Subject 06, Lesson 001). Begin the second Book 9 collection in the source lesson order; do not duplicate completed topics. Keep the Chapter 110 PDF publication check and earlier page-by-page PDF reviews as separate pending quality tasks.
+**Published next collection starter:** Advanced Mathematics – Introduction to Algebra, Set 001 (Subject 06, Lesson 001), 25 original questions and a separate explained answer key. The Book 9 total is now nine sets and 225 original questions. **Exact next content task:** Algebraic Operations – Set 001 (Subject 06, Lesson 002). Keep the Chapter 110 PDF publication check and earlier page-by-page PDF reviews as separate pending quality tasks.
 
 ### 0.3 Required restart procedure
 
@@ -1046,8 +1046,8 @@ The original 14-prompt workflow has been used as the project-generation plan:
 
 ### 12.3 Immediate next actions
 
-1. Book 9 – Topic-Wise Question Bank is in progress. The Mathematics and Numerical Ability collection is complete with eight verified topic sets (200 original questions), each with a separate explained answer key.
-2. Begin **Advanced Mathematics – Introduction to Algebra, Set 001** (Subject 06, Lesson 001).
+1. Book 9 – Topic-Wise Question Bank is in progress. Mathematics and Numerical Ability is complete with eight verified sets (200 questions); Advanced Mathematics has one published set (Introduction to Algebra, 25 questions). Total: nine sets and 225 original questions.
+2. Continue with **Advanced Mathematics – Algebraic Operations, Set 001** (Subject 06, Lesson 002).
 3. Read the source lesson and its separate answer key before writing the set. Follow the existing Book 9 outline and five-level question standard.
 4. Check all 25 question IDs, options, calculations, answer mappings and source links. Update the collection index, central Question Bank index, course home, progress file and this guide after publication.
 5. Keep the missing Chapter 110 PDF publication and outstanding page-by-page PDF visual reviews on the separate quality checklist.
