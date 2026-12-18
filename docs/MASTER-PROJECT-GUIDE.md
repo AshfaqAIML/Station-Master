@@ -48,7 +48,7 @@ The first Book 9 collection is Mathematics and Numerical Ability. All eight topi
 
 All eight sets have been checked for 25 unique IDs each, five questions at each difficulty level, four options per question, 25 matching explanations, reciprocal file links and numerical correctness. The Power and Work set covers mechanical work, force and displacement, angled forces, power, lifting, kinetic energy, electrical energy and efficiency. The Average set covers calculating averages and totals, missing values, adding/removing/replacing values, combined group averages, equally spaced numbers and practical applications. All eight sets are original practice, not actual previous-year papers.
 
-**Published Advanced Mathematics sets:** Introduction to Algebra – Set 001, Algebraic Operations – Set 001 and Linear Equations – Set 001 (Subject 06, Lessons 001–003), 75 original questions and separate explained answer keys. Book 9 total: eleven sets and 275 original questions. **Exact next content task:** Arithmetic Progression – Set 001 (Subject 06, Lesson 004). Keep the Chapter 110 PDF publication check and earlier page-by-page PDF reviews as separate pending quality tasks.
+**Published Advanced Mathematics sets:** Introduction to Algebra – Set 001, Algebraic Operations – Set 001, Linear Equations – Set 001 and Arithmetic Progression – Set 001 (Subject 06, Lessons 001–004), 100 original questions and separate explained answer keys. Book 9 total: twelve sets and 300 original questions. **Exact next content task:** Basic Geometry – Set 001 (Subject 06, Lesson 005). Keep the Chapter 110 PDF publication check and earlier page-by-page PDF reviews as separate pending quality tasks.
 
 ### 0.3 Required restart procedure
 
@@ -1125,7 +1125,7 @@ Use these files alongside this README:
 
 ## Final instruction
 
-**Continue the course; do not restart the planning process.** The project setup, syllabus map, and 11-book architecture have already been drafted. The next content deliverable is **Book 9 – Mathematics and Numerical Ability, Percentage – Set 001**, with 25 original questions, a separate explained answer key, independent checks and progress updates. Keep explanations very simple, start from zero, show every step, use enough solved examples and exercises, and verify the answers before moving on.
+**Continue the course; do not restart the planning process.** The project setup, syllabus map, and 11-book architecture have already been drafted. The Book 9 Mathematics and Numerical Ability collection is complete (eight sets, 200 questions). Advanced Mathematics has four published sets (100 questions). The next content deliverable is **Basic Geometry – Set 001** (Subject 06, Lesson 005), with 25 original questions, a separate explained answer key, independent checks and progress updates. Keep explanations very simple, start from zero, show every step, use enough solved examples and exercises, and verify the answers before moving on.
 
 ## PDF publishing requirement
 
