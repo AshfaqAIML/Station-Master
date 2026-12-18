@@ -5,7 +5,7 @@
 **Navigation model:** Course → Subjects → Lessons/Chapters  
 **Subjects:** 12  
 **Planned lesson pages:** 110  
-**Last updated:** 2026-12-17
+**Last updated:** 2026-12-18
 
 ## Current published lesson content
 
@@ -72,7 +72,7 @@
 - [x] Data Analysis and Interpretation – Chapter 71 – Statistical Curves and Distributions PDF generated and published (28 pages).
 - [x] Chapter 71 lesson and separate answer key include sixteen original SVG diagrams; build log and remote PDF presence checked.
 - [x] Data Analysis and Interpretation – Chapter 72 – Venn Diagrams drafted with a separate explained answer key and twelve original SVG diagrams.
-- [ ] Chapter 72 – Venn Diagrams illustrated PDF build and remote publication check pending.
+- [x] Chapter 72 – Venn Diagrams illustrated PDF generated and confirmed on main (22 pages).\n- [x] Data Analysis and Interpretation – Chapter 73 – Data Sufficiency drafted with separate answer key and eight original SVG diagrams.
 - [ ] Page-by-page visual review of all 12 Basic Science PDFs; automated generation, page counts and publication are verified, but manual page-by-page visual inspection remains pending.
 - [ ] Page-by-page visual review of Mathematics, Foundation English and Foundation Reasoning PDFs.
 
@@ -87,7 +87,7 @@
 | Mathematics – Arithmetic and Numerical Ability | 8 | 8 | 0 |
 | Advanced Mathematics and Applications | 10 | 10 | 0 |
 | Basic Science | 12 | 12 | 0 |
-| Data Analysis and Interpretation | 13 | 9 | 4 |
+| Data Analysis and Interpretation | 13 | 10 | 3 |
 | Logical Reasoning | 9 | 0 | 9 |
 | English Reading Comprehension | 8 | 0 | 8 |
 | Mental Reasoning | 5 | 0 | 5 |
@@ -95,12 +95,12 @@
 
 ## Course totals
 
-- Drafted lesson pages: **72 of 110**
-- Planned lesson pages: **38 of 110**
+- Drafted lesson pages: **73 of 110**
+- Planned lesson pages: **37 of 110**
 
 ## Immediate next task
 
-Data Analysis and Interpretation – Lesson 008 (Chapter 71), Statistical Curves and Distributions, has a separate answer key, sixteen original SVG diagrams and a confirmed 28-page PDF on the main branch. Lesson 009 (Chapter 72), Venn Diagrams, has now been drafted with a separate answer key and twelve original SVG diagrams; its illustrated PDF build has been triggered. Confirm the Chapter 72 PDF is generated and visible on main before starting Lesson 010 – Data Sufficiency. Manual page-by-page visual inspection of the 12 Basic Science PDFs remains pending. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
+Data Analysis and Interpretation – Lesson 008 (Chapter 71), Statistical Curves and Distributions, has a separate answer key, sixteen original SVG diagrams and a confirmed 28-page PDF on the main branch. Lesson 009 (Chapter 72), Venn Diagrams, has a separate answer key, twelve original SVG diagrams and a confirmed 22-page PDF on main. Lesson 010 (Chapter 73), Data Sufficiency, has now been drafted with a separate answer key and eight original SVG diagrams; its PDF build is triggered. Confirm the PDF is generated and visible on main before starting Lesson 011 – Data Arrangement. Manual page-by-page visual inspection of the 12 Basic Science PDFs remains pending. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
 
 ## Completion labels
 
