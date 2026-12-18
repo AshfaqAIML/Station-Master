@@ -99,10 +99,10 @@ The next Book 9 content task is **Advanced Mathematics – Triangles and Circles
 - [x] Algebraic Operations – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; like-term classification, bracket signs, multiplication, division, distributive operations, products of brackets and answer mappings checked.
 - [x] Linear Equations – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; one-step and multi-step equations, variables on both sides, brackets, fractions, decimals, checking and word-problem calculations and answer mappings checked. Mathematical notation checked for raw LaTeX commands and square-bracket delimiters.
 - [x] Arithmetic Progression – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; AP identification, common differences, missing terms, arithmetic means, nth terms, term positions, sums and practical applications checked. Answer mappings, calculations, readable notation and source links verified.
-- [x] Basic Geometry – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; geometric basics, angle classification and relationships, parallel/perpendicular lines, polygon angle sums, regular polygons and quadrilaterals checked. Option mappings, calculations, notation and source links verified.
-- [x] Book 9 publication total: thirteen sets and 325 original questions (eight Mathematics and Numerical Ability sets plus five Advanced Mathematics sets).
+- [x] Basic Geometry – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; geometric basics, angle classification and relationships, parallel/perpendicular lines, polygon angle sums, regular polygons and quadrilaterals checked. Option mappings, calculations, notation and source links verified.\n- [x] Triangles and Circles – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; triangle classifications, angle rules, triangle inequality, special lines, Pythagoras, congruence, circle parts, chords, tangents, circumference and area checked.
+- [x] Book 9 publication total: fourteen sets and 350 original questions (eight Mathematics and Numerical Ability sets plus six Advanced Mathematics sets).
 
-**Next Book 9 task:** Advanced Mathematics – Triangles and Circles, Set 001 (Subject 06, Lesson 006).
+**Next Book 9 task:** Advanced Mathematics – Trigonometry, Set 001 (Subject 06, Lesson 007).
 
 ## Completion labels
 - **Planned:** The page exists as a lesson outline; full teaching content is not written.
