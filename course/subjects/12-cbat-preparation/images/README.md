@@ -32,3 +32,21 @@ These original SVG diagrams are supplementary learning aids, not official RRB / 
 10. [Verify before submission](010-verification-checklist.svg) – List each required field; Review what was entered; Compare item by item; Submit when complete
 11. [Use a steady timed routine](011-timed-routine.svg) – Read accurately first; Choose a sensible next step; Work without rushing; Avoid getting stuck
 12. [Review instruction accuracy](012-accuracy-review.svg) – Name the error type; Find the missed instruction; Practise the weakness; Measure improvement
+
+
+# Chapter 109 – Decision-Making and Spatial Awareness: Image Index
+
+These original SVG diagrams are supplementary study illustrations, not official RRB / CBAT test screens.
+
+1. [Compass directions](001-compass-directions.svg) – Opposite: south; Opposite: west; Opposite: north; Opposite: east
+2. [Turns relative to facing direction](002-relative-turns.svg) – Know the direction you face; A clockwise quarter-turn; A counter-clockwise quarter-turn; Track the new heading
+3. [Coordinate grid](003-coordinate-grid.svg) – East increases x; North increases y; Mark the point; Read x first, y second
+4. [Route-planning method](004-route-planning.svg) – Identify the exact origin; Use only connected streets; Sum every segment; Confirm the destination
+5. [Blocked routes and shortest path](005-barriers-shortest-path.svg) – Mark closed intersections; Do not cross blocked links; Compare available detours; Choose the shortest allowed path
+6. [Numbered landmarks](006-numbered-landmarks.svg) – Find the labelled start; Follow connected streets; Notice the marked house; Record the requested label
+7. [Mental rotation](007-mental-rotation.svg) – Keep one corner in view; Rotate the whole object; Do not lose the marker; Identify the final orientation
+8. [Rotation and reflection](008-mirror-orientation.svg) – A turn changes orientation; Every corner moves opposite; Reflection reverses handedness; Do not confuse the operations
+9. [Comparing network paths](009-network-paths.svg) – Record each connected option; Add every link distance; Compare valid routes only; Use stated tie-break rules
+10. [Decision criteria](010-decision-criteria.svg) – Check mandatory constraints; Remove disallowed choices; Compare remaining choices; Apply a defined tie-break
+11. [Decision tree](011-decision-tree.svg) – State the question clearly; Discard invalid options; Apply the stated criterion; Check the result fits all rules
+12. [Review and accuracy](012-review-accuracy.svg) – Name the type of mistake; Find the step that failed; Practise the weak skill; Track accuracy and speed

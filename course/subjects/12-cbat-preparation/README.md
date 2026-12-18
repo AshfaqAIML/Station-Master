@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Separate Aptitude Stage  
 **Lesson pages:** 12  
-**Current content status:** 10 drafted; 2 planned.
+**Current content status:** 11 drafted; 1 planned.
 
 ## About this subject
 
@@ -34,7 +34,7 @@ This subject introduces the purpose of the aptitude stage and develops supportin
 | 008 | [Concentration Practice](lessons/008-concentration-practice.md) | Drafted |
 | 009 | [Memory Practice](lessons/009-memory-practice.md) | Drafted |
 | 010 | [Following Instructions](lessons/010-following-instructions.md) | Drafted |
-| 011 | [Decision-Making and Spatial Awareness](lessons/011-decision-making-and-spatial-awareness.md) | Planned |
+| 011 | [Decision-Making and Spatial Awareness](lessons/011-decision-making-and-spatial-awareness.md) | Drafted |
 | 012 | [Speed, Accuracy and Performance Review](lessons/012-speed-accuracy-and-performance-review.md) | Planned |
 
 ## Published chapter packages
@@ -49,6 +49,7 @@ This subject introduces the purpose of the aptitude stage and develops supportin
 - [Chapter 106 – Concentration Practice](lessons/008-concentration-practice.md) · [Answer key](answer-keys/008-concentration-practice-answer-key.md) · [15-page PDF](lessons/008-concentration-practice.pdf)
 - [Chapter 107 – Memory Practice](lessons/009-memory-practice.md) · [Answer key](answer-keys/009-memory-practice-answer-key.md) · [15-page PDF](lessons/009-memory-practice.pdf)
 - [Chapter 108 – Following Instructions](lessons/010-following-instructions.md) · [Answer key](answer-keys/010-following-instructions-answer-key.md) · [15-page PDF](lessons/010-following-instructions.pdf)
+- [Chapter 109 – Decision-Making and Spatial Awareness](lessons/011-decision-making-and-spatial-awareness.md) · [Answer key](answer-keys/011-decision-making-and-spatial-awareness-answer-key.md) · [15-page PDF](lessons/011-decision-making-and-spatial-awareness.pdf)
 - [Original SVG image index](images/README.md)
 
 ## Completion rule

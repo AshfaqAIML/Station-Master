@@ -1,0 +1,1206 @@
+%PDF-1.4
+%StationMasterCBAT109
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R 29 0 R 31 0 R 33 0 R] /Count 15 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3833 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 109) Tj ET
+BT /F1 7 Tf 40 728 Td 8 TL
+(Chapter 109 ? Decision-Making and Spatial Awareness) Tj T*
+() Tj T*
+(Course: RRB Station Master ? Complete Study Course) Tj T*
+(Subject: 12 ? Computer Based Aptitude Test \(CBAT\) Preparation) Tj T*
+(Lesson: 011 of 012) Tj T*
+(Chapter: 109) Tj T*
+(Status: Supplementary learning material) Tj T*
+() Tj T*
+(Learning purpose) Tj T*
+() Tj T*
+(Spatial awareness is the ability to understand positions, directions, distances, routes and the) Tj T*
+(way objects are arranged. It includes reading a map, tracking your own movement, comparing) Tj T*
+(routes and imagining how a shape changes when rotated. Decision-making is the disciplined) Tj T*
+(process of selecting an action that meets the stated rules and constraints.) Tj T*
+() Tj T*
+(This chapter includes original map, route, direction, rotation and decision exercises. The) Tj T*
+(exercises are supplementary practice , not a claim that RDSO has a separately named official) Tj T*
+(?Decision-Making and Spatial Awareness? test.) Tj T*
+() Tj T*
+(What the official reference says) Tj T*
+() Tj T*
+(RDSO's published Assistant Station Master guidance illustrates a five-test battery that includes) Tj T*
+(a Spatial Scanning Test and an Information Ordering Test . In its spatial-scanning sample,) Tj T*
+(candidates find the shortest route between letter-labelled stations on a map. The guide) Tj T*
+(describes dark lines as streets, circles as barriers that cannot be crossed, and numbered) Tj T*
+(squares as houses; the house number passed on the shortest route is the response. RDSO also) Tj T*
+(cautions that the displayed test names are indicative and may change, and says each test has its) Tj T*
+(own time limit. Use the current RRB notice, e-call letter and on-screen instructions for the) Tj T*
+(actual assessment. RDSO Assistant Station Master Guidelines) Tj T*
+() Tj T*
+(The current Station Master recruitment communication for CEN 08/2026 is published through the) Tj T*
+(Ministry of Railways' Press Information Bureau. Candidates should rely on official RRB) Tj T*
+(communications for current recruitment details and instructions. PIB: Indian Railways Station) Tj T*
+(Master recruitment, 27 October 2026) Tj T*
+() Tj T*
+(Learning outcomes) Tj T*
+() Tj T*
+(By the end of this chapter, you should be able to:) Tj T*
+(- Read compass directions and interpret left and right relative to a person's facing direction.) Tj T*
+(- Plot simple positions using rows, columns and coordinates.) Tj T*
+(- Calculate grid distance and compare possible routes.) Tj T*
+(- Identify a shortest valid route while respecting barriers and closed links.) Tj T*
+(- Recognise route markers and numbered landmarks.) Tj T*
+(- Mentally rotate simple arrows and shapes while preserving a reference point.) Tj T*
+(- Make a reasoned choice using explicit constraints, priority rules and reliable information.) Tj T*
+() Tj T*
+(Spatial awareness: the basic ideas) Tj T*
+() Tj T*
+(Spatial thinking can involve navigation through an environment or mentally transforming an) Tj T*
+(object. The MIT Press Open Encyclopedia of Cognitive Science describes spatial cognition as) Tj T*
+(thinking about positions in an environment and shapes of objects; it distinguishes) Tj T*
+(navigation-relevant thinking from object-focused thinking such as mental rotation. This chapter) Tj T*
+(gives practice in both. Newcombe, ?Spatial Cognition? \(2024\)) Tj T*
+() Tj T*
+(Compass directions) Tj T*
+() Tj T*
+(The four main compass directions are north, east, south and west. The four intermediate) Tj T*
+(directions are north-east, south-east, south-west and north-west.) Tj T*
+() Tj T*
+(- North is opposite south.) Tj T*
+(- East is opposite west.) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 1 of 15) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 3030 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 109) Tj ET
+BT /F1 7 Tf 40 728 Td 8 TL
+(- North-east is opposite south-west.) Tj T*
+(- North-west is opposite south-east.) Tj T*
+() Tj T*
+(A person?s left and right depend on the direction they are facing. When facing north, right is) Tj T*
+(east. When facing south, right is west. Do not use the page edge as a compass unless the map) Tj T*
+(explicitly defines that orientation.) Tj T*
+() Tj T*
+(Turns and facing direction) Tj T*
+() Tj T*
+(A quarter-turn is 90 degrees. A half-turn is 180 degrees. A full turn is 360 degrees.) Tj T*
+() Tj T*
+(Starting direction Turn right 90? Turn left 90?) Tj T*
+(--- --- ---) Tj T*
+(North East West) Tj T*
+(East South North) Tj T*
+(South West East) Tj T*
+(West North South) Tj T*
+() Tj T*
+(For a sequence of turns, update the facing direction after every turn. Avoid trying to remember) Tj T*
+(the whole sequence without tracking the intermediate direction.) Tj T*
+() Tj T*
+(Coordinates and grid movement) Tj T*
+() Tj T*
+(In this chapter, use this convention:) Tj T*
+(- East increases the x-coordinate.) Tj T*
+(- West decreases the x-coordinate.) Tj T*
+(- North increases the y-coordinate.) Tj T*
+(- South decreases the y-coordinate.) Tj T*
+() Tj T*
+(A point written as \(3,2\) means 3 units east and 2 units north of the origin \(0,0\). Always read) Tj T*
+(the order as x first, y second.) Tj T*
+() Tj T*
+(For movement restricted to horizontal and vertical grid lines, the distance between \(x?,y?\) and) Tj T*
+(\(x?,y?\) is:) Tj T*
+() Tj T*
+(Grid distance = x? ? x? + y? ? y?) Tj T*
+() Tj T*
+(This is sometimes called Manhattan distance. It gives the shortest grid distance when there are) Tj T*
+(no barriers and diagonal movement is not allowed. If a barrier blocks a route, the actual) Tj T*
+(shortest valid path may be longer.) Tj T*
+() Tj T*
+(Routes, barriers and numbered landmarks) Tj T*
+() Tj T*
+(A route problem can be represented as a network:) Tj T*
+(- Lettered points are stations or intersections.) Tj T*
+(- Lines are available links or streets.) Tj T*
+(- A number may identify a building or landmark.) Tj T*
+(- A barrier or CLOSED label means that the route cannot use that link or point.) Tj T*
+(- A route's length may be measured in steps, grid squares, or stated link distances.) Tj T*
+() Tj T*
+(First identify the start and destination. Then mark unavailable links, compare valid) Tj T*
+(alternatives, and add the distance of each route. Only after finding the shortest valid route) Tj T*
+(should you identify the number of a landmark passed along it.) Tj T*
+() Tj T*
+(Important: A path that looks shorter is not acceptable when it crosses a stated barrier. A) Tj T*
+(route's validity comes before its speed or distance.) Tj T*
+() Tj T*
+(Mental rotation) Tj T*
+() Tj T*
+(Mental rotation means imagining an object turned without physically moving it. Track one) Tj T*
+(reference feature, such as an arrowhead, dot or coloured corner.) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 2 of 15) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 3188 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 109) Tj ET
+BT /F1 7 Tf 40 728 Td 8 TL
+() Tj T*
+(- A 90-degree clockwise turn moves an upward arrow to the right.) Tj T*
+(- A 90-degree counter-clockwise turn moves an upward arrow to the left.) Tj T*
+(- A 180-degree turn moves each corner to its opposite corner.) Tj T*
+(- Rotation is not the same as reflection. A mirror image reverses left and right rather than) Tj T*
+(turning the object.) Tj T*
+() Tj T*
+(Decision-making with constraints) Tj T*
+() Tj T*
+(A good decision is not simply the fastest or most convenient choice. It must satisfy the) Tj T*
+(conditions in the task.) Tj T*
+() Tj T*
+(Use this sequence:) Tj T*
+() Tj T*
+(1. Define the decision. What must be chosen or completed?) Tj T*
+(2. List the rules. Identify mandatory conditions, restrictions and exceptions.) Tj T*
+(3. Remove invalid options. Exclude blocked, closed, unsafe or disallowed choices.) Tj T*
+(4. Compare valid options. Use the stated criteria such as shortest distance, fewest turns,) Tj T*
+(earliest time or lowest cost.) Tj T*
+(5. Apply a tie-break rule. If options are equal, use only a tie-breaker that the task provides.) Tj T*
+(6. Check the result. Confirm that the selected option satisfies every requirement.) Tj T*
+() Tj T*
+(In safety-related situations, follow the authorised operating and reporting procedure. These) Tj T*
+(educational examples do not provide real railway operating instructions.) Tj T*
+() Tj T*
+(A careful route-solving method) Tj T*
+() Tj T*
+(For each map question:) Tj T*
+() Tj T*
+(- Read the legend and compass symbol first.) Tj T*
+(- Locate the exact start and destination.) Tj T*
+(- Mark barriers and closed paths before tracing a route.) Tj T*
+(- Use a consistent method: count grid steps, add link distances, or compare route lengths.) Tj T*
+(- Check whether a shorter path is actually available.) Tj T*
+(- Check any tie-break instruction.) Tj T*
+(- Only then read the required landmark, building or answer label.) Tj T*
+() Tj T*
+(If the route is a network rather than a grid, write each possible route as a sequence of) Tj T*
+(connected points. Do not jump between points unless the map shows a link.) Tj T*
+() Tj T*
+(Worked examples) Tj T*
+() Tj T*
+(Example 1) Tj T*
+(Problem: You start at point \(0,0\), facing north. Move north 3 units, east 2 units, then south 1) Tj T*
+(unit. Where do you finish and what is your net direction from the start?) Tj T*
+() Tj T*
+(Answer: At \(2,2\), which is 2 units east and 2 units north of the start.) Tj T*
+() Tj T*
+(Explanation: North raises y from 0 to 3; east raises x to 2; south lowers y to 2. Net) Tj T*
+(displacement is 2 east and 2 north.) Tj T*
+() Tj T*
+(Example 2) Tj T*
+(Problem: You are facing west. You turn right once. Which direction are you facing?) Tj T*
+() Tj T*
+(Answer: North.) Tj T*
+() Tj T*
+(Explanation: When facing west, your right-hand side points north. A right turn changes the) Tj T*
+(facing direction by 90 degrees clockwise.) Tj T*
+() Tj T*
+(Example 3) Tj T*
+(Problem: You face south. A building is on your left. In which compass direction is the building?) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 3 of 15) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 2645 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 109) Tj ET
+BT /F1 7 Tf 40 728 Td 8 TL
+() Tj T*
+(Answer: East.) Tj T*
+() Tj T*
+(Explanation: When a person faces south, left is east. Left and right depend on the direction the) Tj T*
+(person faces.) Tj T*
+() Tj T*
+(Example 4) Tj T*
+(Problem: What is the opposite compass direction of north-east?) Tj T*
+() Tj T*
+(Answer: South-west.) Tj T*
+() Tj T*
+(Explanation: Opposite directions are 180 degrees apart. Reverse both parts of north-east to get) Tj T*
+(south-west.) Tj T*
+() Tj T*
+(Example 5) Tj T*
+(Problem: On a coordinate map, A is at \(1,1\) and B is at \(4,3\). If east increases x and north) Tj T*
+(increases y, describe the displacement from A to B.) Tj T*
+() Tj T*
+(Answer: 3 units east and 2 units north.) Tj T*
+() Tj T*
+(Explanation: Subtract coordinates: x change = 4?1=3; y change = 3?1=2.) Tj T*
+() Tj T*
+(Example 6) Tj T*
+(Problem: On a square street grid, start S=\(0,0\) and finish T=\(3,2\). You may move only north or) Tj T*
+(east. Intersections \(1,0\) and \(1,1\) are blocked. What is the shortest route length? Give one) Tj T*
+(valid route.) Tj T*
+() Tj T*
+(Answer: 5 steps: north, north, east, east, east.) Tj T*
+() Tj T*
+(Explanation: The Manhattan lower bound is 3 east + 2 north = 5. N,N,E,E,E avoids both blocked) Tj T*
+(intersections and reaches T.) Tj T*
+() Tj T*
+(Example 7) Tj T*
+(Problem: A route network has links P-Q=2, Q-R=2, R-T=3, P-S=4, S-T=4, Q-S=3 and P-T=10. Find the) Tj T*
+(shortest route from P to T.) Tj T*
+() Tj T*
+(Answer: P-Q-R-T, total distance 7.) Tj T*
+() Tj T*
+(Explanation: Add route segments: 2+2+3=7. P-S-T is 8, P-Q-S-T is 9, and the direct link is 10.) Tj T*
+() Tj T*
+(Example 8) Tj T*
+(Problem: In the network from the previous example, a numbered house 8 stands at R. Which house) Tj T*
+(number is passed on the shortest route P to T?) Tj T*
+() Tj T*
+(Answer: House 8.) Tj T*
+() Tj T*
+(Explanation: The shortest route is P-Q-R-T, and it passes through R, where house 8 is located.) Tj T*
+() Tj T*
+(Example 9) Tj T*
+(Problem: Two routes from A to B are available. Route 1 is 6 units and Route 2 is 9 units. Both) Tj T*
+(are open and have no other restrictions. Which route is shorter, and by how much?) Tj T*
+() Tj T*
+(Answer: Route 1, by 3 units.) Tj T*
+() Tj T*
+(Explanation: Subtract 6 from 9. When all other conditions are equal, the shorter valid route is) Tj T*
+(preferred.) Tj T*
+() Tj T*
+(Example 10) Tj T*
+(Problem: Point M is 2 blocks north of N. Point P is 3 blocks east of M. From N, in what general) Tj T*
+(direction is P?) Tj T*
+() Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 4 of 15) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 2762 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 109) Tj ET
+BT /F1 7 Tf 40 728 Td 8 TL
+(Answer: North-east.) Tj T*
+() Tj T*
+(Explanation: From N to P, the combined displacement is 3 east and 2 north.) Tj T*
+() Tj T*
+(Example 11) Tj T*
+(Problem: An arrow points up. It is rotated 90 degrees clockwise. Which way does it point?) Tj T*
+() Tj T*
+(Answer: Right.) Tj T*
+() Tj T*
+(Explanation: A clockwise quarter-turn moves up to right. Track the arrow itself rather than) Tj T*
+(changing your viewpoint.) Tj T*
+() Tj T*
+(Example 12) Tj T*
+(Problem: A square has a dot in its top-left corner. The square is rotated 180 degrees. Where) Tj T*
+(does the dot move?) Tj T*
+() Tj T*
+(Answer: Bottom-right corner.) Tj T*
+() Tj T*
+(Explanation: A half-turn moves every corner to its opposite corner: top-left becomes) Tj T*
+(bottom-right.) Tj T*
+() Tj T*
+(Example 13) Tj T*
+(Problem: A map scale says 1 grid square represents 200 metres. A route covers 7 grid squares.) Tj T*
+(What is the real distance?) Tj T*
+() Tj T*
+(Answer: 1,400 metres, or 1.4 kilometres.) Tj T*
+() Tj T*
+(Explanation: Multiply 7 squares by 200 metres per square: 7?200=1,400 metres.) Tj T*
+() Tj T*
+(Example 14) Tj T*
+(Problem: A route planner shows Route A as 5 minutes but one segment is marked CLOSED. Route B is) Tj T*
+(7 minutes and every segment is open. Which route is valid?) Tj T*
+() Tj T*
+(Answer: Route B.) Tj T*
+() Tj T*
+(Explanation: A route marked closed is not valid. Choose the shortest route among routes that) Tj T*
+(satisfy all constraints.) Tj T*
+() Tj T*
+(Example 15) Tj T*
+(Problem: You have to choose between a routine report due tomorrow and an unresolved safety) Tj T*
+(warning that must be reported immediately under the stated procedure. What takes priority?) Tj T*
+() Tj T*
+(Answer: Follow the authorised procedure for the safety warning first, then complete the report) Tj T*
+(as soon as possible.) Tj T*
+() Tj T*
+(Explanation: The instruction makes the warning immediate and safety-related. Do not improvise) Tj T*
+(operational actions; use the authorised reporting process.) Tj T*
+() Tj T*
+(Example 16) Tj T*
+(Problem: A decision depends on a missing measurement. The rule says not to estimate. What is the) Tj T*
+(best action?) Tj T*
+() Tj T*
+(Answer: Do not guess. Obtain the measurement from an authorised source or use the defined) Tj T*
+(missing-information process.) Tj T*
+() Tj T*
+(Explanation: A decision cannot be made reliably from a value that is absent when estimation is) Tj T*
+(prohibited.) Tj T*
+() Tj T*
+(Example 17) Tj T*
+(Problem: Three tasks are available: A is required before B; B has a deadline today; C is) Tj T*
+(optional. What order should you choose?) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 5 of 15) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 2887 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 109) Tj ET
+BT /F1 7 Tf 40 728 Td 8 TL
+() Tj T*
+(Answer: Complete A, then B, and do C only if time remains.) Tj T*
+() Tj T*
+(Explanation: A is a prerequisite for B. B is required and time-bound. C is optional.) Tj T*
+() Tj T*
+(Example 18) Tj T*
+(Problem: Two valid routes have equal distance. The task says to choose the route with fewer) Tj T*
+(turns. Route X has 4 turns; Route Y has 2 turns. Which route is selected?) Tj T*
+() Tj T*
+(Answer: Route Y.) Tj T*
+() Tj T*
+(Explanation: The stated tie-break rule decides between equal-distance routes. Y has fewer turns.) Tj T*
+() Tj T*
+(Example 19) Tj T*
+(Problem: You read a map with north at the top. The page is physically rotated on your desk, but) Tj T*
+(the compass symbol remains part of the map. How should you interpret north?) Tj T*
+() Tj T*
+(Answer: Use the compass symbol, not the physical top edge of the rotated page.) Tj T*
+() Tj T*
+(Explanation: The map's own orientation reference controls direction. Do not assume page-up is) Tj T*
+(north after rotation.) Tj T*
+() Tj T*
+(Example 20) Tj T*
+(Problem: Integrated task: Start at A. The network has A-B=2, B-C=2, C-D=2, A-E=3, E-D=4, and) Tj T*
+(B-D=7. Link B-C is blocked. Find the shortest valid route from A to D.) Tj T*
+() Tj T*
+(Answer: A-E-D, total distance 7.) Tj T*
+() Tj T*
+(Explanation: A-B-C-D is unavailable because B-C is blocked. A-E-D totals 3+4=7; A-B-D totals) Tj T*
+(2+7=9.) Tj T*
+() Tj T*
+(Practice Set A) Tj T*
+() Tj T*
+(Attempt each question before checking the separate answer key.) Tj T*
+() Tj T*
+(1. You face east and turn left. Which direction are you facing?) Tj T*
+() Tj T*
+(2. Start at \(2,1\). Move west 1 unit and south 2 units. What is the final coordinate?) Tj T*
+() Tj T*
+(3. A route is 4 blocks north and 3 blocks east, with no barriers. What is its grid distance?) Tj T*
+() Tj T*
+(4. A is west of B. C is north of B. In which direction is C from A?) Tj T*
+() Tj T*
+(5. An arrow points right. Rotate it 90 degrees counter-clockwise. Which way does it point?) Tj T*
+() Tj T*
+(6. A map scale is 1 cm = 500 metres. Two points are 3.2 cm apart on the map. What is the) Tj T*
+(represented distance?) Tj T*
+() Tj T*
+(7. A route has 8 steps east and 5 steps west. What is the net horizontal displacement?) Tj T*
+() Tj T*
+(8. Route A takes 4 minutes but is blocked. Route B takes 6 minutes and is open. Which can be) Tj T*
+(used?) Tj T*
+() Tj T*
+(9. Choose the nearest open exit. Exit P is 100 m but closed; Exit Q is 150 m and open; Exit R is) Tj T*
+(200 m and open. Which is selected?) Tj T*
+() Tj T*
+(10. A and B are equally short routes. The instruction says to choose the one passing fewer) Tj T*
+(junctions. A passes 5 junctions; B passes 3. Which is selected?) Tj T*
+() Tj T*
+(Practice Set B) Tj T*
+() Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 6 of 15) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 18 0 R >>
+endobj
+18 0 obj
+<< /Length 2279 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 109) Tj ET
+BT /F1 7 Tf 40 728 Td 8 TL
+(Attempt each question before checking the separate answer key.) Tj T*
+() Tj T*
+(1. You face north and turn left twice. Which direction are you facing?) Tj T*
+() Tj T*
+(2. Point K is at \(5,4\). Move 2 units west and 3 units north. What is the new point?) Tj T*
+() Tj T*
+(3. A route moves 6 blocks south and 2 blocks north. What is the net displacement?) Tj T*
+() Tj T*
+(4. R is east of S. T is south of R. Relative to S, where is T?) Tj T*
+() Tj T*
+(5. A triangle points upward. Rotate the triangle 180 degrees. Which direction does its point) Tj T*
+(face?) Tj T*
+() Tj T*
+(6. A scale says 2 cm represents 1 km. A route on the map is 5 cm. What is the real distance?) Tj T*
+() Tj T*
+(7. From \(1,2\) to \(4,6\), how many grid steps are needed using only horizontal and vertical moves?) Tj T*
+() Tj T*
+(8. The shortest path crosses a node marked CLOSED. A longer path is fully open. Which path is) Tj T*
+(valid?) Tj T*
+() Tj T*
+(9. Choose the earliest available appointment after 10:00: 09:50, 10:00, 10:20 and 10:45. Which) Tj T*
+(is selected?) Tj T*
+() Tj T*
+(10. Two options meet all requirements. Choose the lowest cost: X costs 90 and Y costs 75. Which) Tj T*
+(is chosen?) Tj T*
+() Tj T*
+(Chapter-end test) Tj T*
+() Tj T*
+(Choose one answer for each question. Each question has four options.) Tj T*
+() Tj T*
+(1. Which direction is opposite to south-east?) Tj T*
+(A. North-east) Tj T*
+(B. South-west) Tj T*
+(C. North-west) Tj T*
+(D. South) Tj T*
+() Tj T*
+(2. You face north and turn right. Which direction do you face?) Tj T*
+(A. West) Tj T*
+(B. East) Tj T*
+(C. South) Tj T*
+(D. North-west) Tj T*
+() Tj T*
+(3. On a coordinate grid, east usually increases which value?) Tj T*
+(A. x) Tj T*
+(B. y) Tj T*
+(C. Both x and y) Tj T*
+(D. Neither) Tj T*
+() Tj T*
+(4. What is the grid distance from \(1,1\) to \(4,3\) using only horizontal and vertical moves?) Tj T*
+(A. 4) Tj T*
+(B. 5) Tj T*
+(C. 6) Tj T*
+(D. 7) Tj T*
+() Tj T*
+(5. A route has total distance 8. Another valid route has distance 11. How much shorter is the) Tj T*
+(first route?) Tj T*
+(A. 2) Tj T*
+(B. 3) Tj T*
+(C. 4) Tj T*
+(D. 19) Tj T*
+() Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 7 of 15) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 20 0 R >>
+endobj
+20 0 obj
+<< /Length 2673 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 109) Tj ET
+BT /F1 7 Tf 40 728 Td 8 TL
+(6. What should be checked before choosing the shortest route?) Tj T*
+(A. Only the route colour) Tj T*
+(B. Whether the route is allowed and free of barriers) Tj T*
+(C. Only the start label) Tj T*
+(D. The number of letters in the destination) Tj T*
+() Tj T*
+(7. In RDSO's illustrative spatial-scanning task, what is the basic challenge described?) Tj T*
+(A. Calculate train arrival times) Tj T*
+(B. Find the shortest route between marked stations on a map with barriers) Tj T*
+(C. Memorise station names) Tj T*
+(D. Choose a personality statement) Tj T*
+() Tj T*
+(8. A map scale is 1 square = 250 m. A route is 8 squares long. What is its distance?) Tj T*
+(A. 1 km) Tj T*
+(B. 1.5 km) Tj T*
+(C. 2 km) Tj T*
+(D. 2.5 km) Tj T*
+() Tj T*
+(9. An arrow points down. It is rotated 90 degrees clockwise. Which way does it point?) Tj T*
+(A. Left) Tj T*
+(B. Right) Tj T*
+(C. Up) Tj T*
+(D. Down) Tj T*
+() Tj T*
+(10. If two routes have equal distance and the instruction says fewer turns, what should decide?) Tj T*
+(A. Which route is drawn first) Tj T*
+(B. The number of turns) Tj T*
+(C. The colour of the route) Tj T*
+(D. The number of letters in the route name) Tj T*
+() Tj T*
+(11. Which is a sound decision when a required fact is missing and guessing is prohibited?) Tj T*
+(A. Estimate it) Tj T*
+(B. Copy a number from an unrelated case) Tj T*
+(C. Seek the authorised source or missing-data process) Tj T*
+(D. Ignore the requirement) Tj T*
+() Tj T*
+(12. Which priority is most appropriate when a stated safety reporting requirement conflicts with) Tj T*
+(routine optional work?) Tj T*
+(A. Do optional work first) Tj T*
+(B. Follow the authorised safety reporting procedure) Tj T*
+(C. Ignore both tasks) Tj T*
+(D. Guess what a supervisor would prefer) Tj T*
+() Tj T*
+(13. A point is 2 units east and 2 units north of your position. In which general direction is) Tj T*
+(it?) Tj T*
+(A. South-east) Tj T*
+(B. North-west) Tj T*
+(C. North-east) Tj T*
+(D. South-west) Tj T*
+() Tj T*
+(14. Which action helps reduce mistakes in mental rotation tasks?) Tj T*
+(A. Change your viewpoint randomly) Tj T*
+(B. Track one marked corner or arrow as the object turns) Tj T*
+(C. Assume every rotation is a mirror image) Tj T*
+(D. Ignore the direction of rotation) Tj T*
+() Tj T*
+(15. RDSO's illustrative guide says the names of the listed tests:) Tj T*
+(A. Are guaranteed never to change) Tj T*
+(B. Are only indicative and may change) Tj T*
+(C. Apply to every recruitment post unchanged) Tj T*
+(D. Are chosen by candidates) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 8 of 15) Tj ET
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 22 0 R >>
+endobj
+22 0 obj
+<< /Length 2320 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 109) Tj ET
+BT /F1 7 Tf 40 728 Td 8 TL
+() Tj T*
+(Visual learning guides) Tj T*
+() Tj T*
+(The original diagrams below illustrate compass orientation, coordinates, route planning,) Tj T*
+(barriers, landmarks, mental rotation and structured decisions. They are study illustrations, not) Tj T*
+(official RRB or RDSO test screens.) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+([Diagram]) Tj T*
+() Tj T*
+(Common errors to avoid) Tj T*
+() Tj T*
+(- Confusing the map's north direction with the physical top of a rotated page.) Tj T*
+(- Treating left and right as fixed compass directions.) Tj T*
+(- Reversing x and y when reading coordinates.) Tj T*
+(- Counting a diagonal move as one grid step when only horizontal and vertical movement is) Tj T*
+(allowed.) Tj T*
+(- Choosing a short path before checking barriers.) Tj T*
+(- Forgetting to include every link when adding route distance.) Tj T*
+(- Rotating a shape when the task asks for a mirror image.) Tj T*
+(- Applying an invented tie-break rule.) Tj T*
+(- Making a decision from missing or unverified information.) Tj T*
+(- Treating supplementary practice as an official description of the live test.) Tj T*
+() Tj T*
+(Personal review checklist) Tj T*
+() Tj T*
+(After every exercise, ask:) Tj T*
+(1. Did I read the map legend and orientation?) Tj T*
+(2. Did I locate the correct starting point and destination?) Tj T*
+(3. Did I track directions and coordinates consistently?) Tj T*
+(4. Did I remove blocked paths before comparing routes?) Tj T*
+(5. Did I use the exact decision rule given in the question?) Tj T*
+(6. Did I verify the chosen route or option?) Tj T*
+() Tj T*
+(Record the error type: direction error , coordinate error , distance error , barrier missed ,) Tj T*
+(rotation error , constraint missed or unsupported assumption . Practise the error type you made) Tj T*
+(rather than repeating random questions.) Tj T*
+() Tj T*
+(Important reminder) Tj T*
+() Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 9 of 15) Tj ET
+endstream
+endobj
+23 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 24 0 R >>
+endobj
+24 0 obj
+<< /Length 2894 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 109) Tj ET
+BT /F1 7 Tf 40 728 Td 8 TL
+(This chapter teaches general spatial reasoning and structured decision-making. It is not a) Tj T*
+(complete reproduction of any RDSO test booklet, a prediction of the live test, or a substitute) Tj T*
+(for official instructions. RDSO notes that its illustrative test names can change. Follow the) Tj T*
+(current recruitment notice and the instructions provided during the actual assessment.) Tj T*
+() Tj T*
+(References) Tj T*
+() Tj T*
+(- Research Designs and Standards Organisation \(RDSO\), Assistant Station Master ? Guidelines ,) Tj T*
+(including illustrative Spatial Scanning and Information Ordering test references:) Tj T*
+(https://rdso.indianrailways.gov.in/works/uploads/File/ASM guidline.pdf) Tj T*
+(- Ministry of Railways / Press Information Bureau, Indian Railways to Recruit 1,265 Station) Tj T*
+(Masters Nationwide , 27 October 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2329071) Tj T*
+(- Newcombe, N. S. \(2024\), Spatial Cognition , Open Encyclopedia of Cognitive Science, MIT Press:) Tj T*
+(https://oecs.mit.edu/pub/or750iar/) Tj T*
+() Tj T*
+(---) Tj T*
+() Tj T*
+(Next lesson: Chapter 110 ? Speed, Accuracy and Performance Review \(Lesson 012 of 012\).) Tj T*
+() Tj T*
+(Chapter 109 ? Decision-Making and Spatial Awareness: Separate Answer Key) Tj T*
+() Tj T*
+(Course: RRB Station Master ? Complete Study Course) Tj T*
+(Subject: 12 ? Computer Based Aptitude Test \(CBAT\) Preparation) Tj T*
+(Lesson: 011 of 012) Tj T*
+(Chapter: 109) Tj T*
+() Tj T*
+(Use this key only after attempting the lesson. The explanations show the calculation, route rule) Tj T*
+(or decision criterion used. In a real task, the displayed map legend and actual instructions) Tj T*
+(take priority.) Tj T*
+() Tj T*
+(Worked-example answer check) Tj T*
+() Tj T*
+(Example 1) Tj T*
+(Answer: At \(2,2\), which is 2 units east and 2 units north of the start.) Tj T*
+() Tj T*
+(Why: North raises y from 0 to 3; east raises x to 2; south lowers y to 2. Net displacement is 2) Tj T*
+(east and 2 north.) Tj T*
+() Tj T*
+(Example 2) Tj T*
+(Answer: North.) Tj T*
+() Tj T*
+(Why: When facing west, your right-hand side points north. A right turn changes the facing) Tj T*
+(direction by 90 degrees clockwise.) Tj T*
+() Tj T*
+(Example 3) Tj T*
+(Answer: East.) Tj T*
+() Tj T*
+(Why: When a person faces south, left is east. Left and right depend on the direction the person) Tj T*
+(faces.) Tj T*
+() Tj T*
+(Example 4) Tj T*
+(Answer: South-west.) Tj T*
+() Tj T*
+(Why: Opposite directions are 180 degrees apart. Reverse both parts of north-east to get) Tj T*
+(south-west.) Tj T*
+() Tj T*
+(Example 5) Tj T*
+(Answer: 3 units east and 2 units north.) Tj T*
+() Tj T*
+(Why: Subtract coordinates: x change = 4?1=3; y change = 3?1=2.) Tj T*
+() Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 10 of 15) Tj ET
+endstream
+endobj
+25 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 26 0 R >>
+endobj
+26 0 obj
+<< /Length 2354 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 109) Tj ET
+BT /F1 7 Tf 40 728 Td 8 TL
+(Example 6) Tj T*
+(Answer: 5 steps: north, north, east, east, east.) Tj T*
+() Tj T*
+(Why: The Manhattan lower bound is 3 east + 2 north = 5. N,N,E,E,E avoids both blocked) Tj T*
+(intersections and reaches T.) Tj T*
+() Tj T*
+(Example 7) Tj T*
+(Answer: P-Q-R-T, total distance 7.) Tj T*
+() Tj T*
+(Why: Add route segments: 2+2+3=7. P-S-T is 8, P-Q-S-T is 9, and the direct link is 10.) Tj T*
+() Tj T*
+(Example 8) Tj T*
+(Answer: House 8.) Tj T*
+() Tj T*
+(Why: The shortest route is P-Q-R-T, and it passes through R, where house 8 is located.) Tj T*
+() Tj T*
+(Example 9) Tj T*
+(Answer: Route 1, by 3 units.) Tj T*
+() Tj T*
+(Why: Subtract 6 from 9. When all other conditions are equal, the shorter valid route is) Tj T*
+(preferred.) Tj T*
+() Tj T*
+(Example 10) Tj T*
+(Answer: North-east.) Tj T*
+() Tj T*
+(Why: From N to P, the combined displacement is 3 east and 2 north.) Tj T*
+() Tj T*
+(Example 11) Tj T*
+(Answer: Right.) Tj T*
+() Tj T*
+(Why: A clockwise quarter-turn moves up to right. Track the arrow itself rather than changing) Tj T*
+(your viewpoint.) Tj T*
+() Tj T*
+(Example 12) Tj T*
+(Answer: Bottom-right corner.) Tj T*
+() Tj T*
+(Why: A half-turn moves every corner to its opposite corner: top-left becomes bottom-right.) Tj T*
+() Tj T*
+(Example 13) Tj T*
+(Answer: 1,400 metres, or 1.4 kilometres.) Tj T*
+() Tj T*
+(Why: Multiply 7 squares by 200 metres per square: 7?200=1,400 metres.) Tj T*
+() Tj T*
+(Example 14) Tj T*
+(Answer: Route B.) Tj T*
+() Tj T*
+(Why: A route marked closed is not valid. Choose the shortest route among routes that satisfy all) Tj T*
+(constraints.) Tj T*
+() Tj T*
+(Example 15) Tj T*
+(Answer: Follow the authorised procedure for the safety warning first, then complete the report) Tj T*
+(as soon as possible.) Tj T*
+() Tj T*
+(Why: The instruction makes the warning immediate and safety-related. Do not improvise) Tj T*
+(operational actions; use the authorised reporting process.) Tj T*
+() Tj T*
+(Example 16) Tj T*
+(Answer: Do not guess. Obtain the measurement from an authorised source or use the defined) Tj T*
+(missing-information process.) Tj T*
+() Tj T*
+(Why: A decision cannot be made reliably from a value that is absent when estimation is) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 11 of 15) Tj ET
+endstream
+endobj
+27 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 28 0 R >>
+endobj
+28 0 obj
+<< /Length 1943 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 109) Tj ET
+BT /F1 7 Tf 40 728 Td 8 TL
+(prohibited.) Tj T*
+() Tj T*
+(Example 17) Tj T*
+(Answer: Complete A, then B, and do C only if time remains.) Tj T*
+() Tj T*
+(Why: A is a prerequisite for B. B is required and time-bound. C is optional.) Tj T*
+() Tj T*
+(Example 18) Tj T*
+(Answer: Route Y.) Tj T*
+() Tj T*
+(Why: The stated tie-break rule decides between equal-distance routes. Y has fewer turns.) Tj T*
+() Tj T*
+(Example 19) Tj T*
+(Answer: Use the compass symbol, not the physical top edge of the rotated page.) Tj T*
+() Tj T*
+(Why: The map's own orientation reference controls direction. Do not assume page-up is north) Tj T*
+(after rotation.) Tj T*
+() Tj T*
+(Example 20) Tj T*
+(Answer: A-E-D, total distance 7.) Tj T*
+() Tj T*
+(Why: A-B-C-D is unavailable because B-C is blocked. A-E-D totals 3+4=7; A-B-D totals 2+7=9.) Tj T*
+() Tj T*
+(Practice Set A ? Answers and explanations) Tj T*
+() Tj T*
+(Question 1) Tj T*
+(Answer: North.) Tj T*
+() Tj T*
+(Explanation: A left turn from east points north.) Tj T*
+() Tj T*
+(Question 2) Tj T*
+(Answer: \(1,?1\).) Tj T*
+() Tj T*
+(Explanation: West reduces x to 1; south reduces y from 1 to ?1.) Tj T*
+() Tj T*
+(Question 3) Tj T*
+(Answer: 7 blocks.) Tj T*
+() Tj T*
+(Explanation: Add horizontal and vertical steps: 4+3=7.) Tj T*
+() Tj T*
+(Question 4) Tj T*
+(Answer: North-east.) Tj T*
+() Tj T*
+(Explanation: C is both north and east of A because A is west of B.) Tj T*
+() Tj T*
+(Question 5) Tj T*
+(Answer: Up.) Tj T*
+() Tj T*
+(Explanation: A counter-clockwise quarter-turn takes right to up.) Tj T*
+() Tj T*
+(Question 6) Tj T*
+(Answer: 1,600 metres.) Tj T*
+() Tj T*
+(Explanation: 3.2?500=1,600 metres.) Tj T*
+() Tj T*
+(Question 7) Tj T*
+(Answer: 3 steps east.) Tj T*
+() Tj T*
+(Explanation: Opposite directions subtract: 8?5=3 east.) Tj T*
+() Tj T*
+(Question 8) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 12 of 15) Tj ET
+endstream
+endobj
+29 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 30 0 R >>
+endobj
+30 0 obj
+<< /Length 1843 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 109) Tj ET
+BT /F1 7 Tf 40 728 Td 8 TL
+(Answer: Route B.) Tj T*
+() Tj T*
+(Explanation: A blocked route is invalid regardless of its shorter time.) Tj T*
+() Tj T*
+(Question 9) Tj T*
+(Answer: Exit Q.) Tj T*
+() Tj T*
+(Explanation: Only open exits qualify. Q is closer than R.) Tj T*
+() Tj T*
+(Question 10) Tj T*
+(Answer: Route B.) Tj T*
+() Tj T*
+(Explanation: Apply the stated tie-break rule after confirming equal length.) Tj T*
+() Tj T*
+(Practice Set B ? Answers and explanations) Tj T*
+() Tj T*
+(Question 1) Tj T*
+(Answer: South.) Tj T*
+() Tj T*
+(Explanation: Each left turn is 90 degrees; two left turns make a 180-degree turn.) Tj T*
+() Tj T*
+(Question 2) Tj T*
+(Answer: \(3,7\).) Tj T*
+() Tj T*
+(Explanation: Subtract 2 from x and add 3 to y.) Tj T*
+() Tj T*
+(Question 3) Tj T*
+(Answer: 4 blocks south.) Tj T*
+() Tj T*
+(Explanation: Subtract the northward movement from the southward movement.) Tj T*
+() Tj T*
+(Question 4) Tj T*
+(Answer: South-east.) Tj T*
+() Tj T*
+(Explanation: T is east and south of S.) Tj T*
+() Tj T*
+(Question 5) Tj T*
+(Answer: Downward.) Tj T*
+() Tj T*
+(Explanation: A half-turn reverses the direction.) Tj T*
+() Tj T*
+(Question 6) Tj T*
+(Answer: 2.5 km.) Tj T*
+() Tj T*
+(Explanation: Each centimetre represents 0.5 km; 5?0.5=2.5 km.) Tj T*
+() Tj T*
+(Question 7) Tj T*
+(Answer: 7 steps.) Tj T*
+() Tj T*
+(Explanation: Three east plus four north equals seven.) Tj T*
+() Tj T*
+(Question 8) Tj T*
+(Answer: The longer fully open path.) Tj T*
+() Tj T*
+(Explanation: Restrictions must be checked before comparing distance.) Tj T*
+() Tj T*
+(Question 9) Tj T*
+(Answer: 10:20.) Tj T*
+() Tj T*
+(Explanation: After 10:00 excludes 10:00 and earlier; 10:20 is earliest remaining.) Tj T*
+() Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 13 of 15) Tj ET
+endstream
+endobj
+31 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 32 0 R >>
+endobj
+32 0 obj
+<< /Length 2170 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 109) Tj ET
+BT /F1 7 Tf 40 728 Td 8 TL
+(Question 10) Tj T*
+(Answer: Option Y.) Tj T*
+() Tj T*
+(Explanation: The stated criterion is cost, and 75 is lower than 90.) Tj T*
+() Tj T*
+(Chapter-end test ? Answer key) Tj T*
+() Tj T*
+(Question Correct option Answer) Tj T*
+(---: :---: ---) Tj T*
+(1 C North-west) Tj T*
+(2 B East) Tj T*
+(3 A x) Tj T*
+(4 B 5) Tj T*
+(5 B 3) Tj T*
+(6 B Whether the route is allowed and free of barriers) Tj T*
+(7 B Find the shortest route between marked stations on a map with barriers) Tj T*
+(8 C 2 km) Tj T*
+(9 A Left) Tj T*
+(10 B The number of turns) Tj T*
+(11 C Seek the authorised source or missing-data process) Tj T*
+(12 B Follow the authorised safety reporting procedure) Tj T*
+(13 C North-east) Tj T*
+(14 B Track one marked corner or arrow as the object turns) Tj T*
+(15 B Are only indicative and may change) Tj T*
+() Tj T*
+(Chapter-end test ? Explanations) Tj T*
+() Tj T*
+(Question 1 ? C) Tj T*
+(Correct answer: North-west) Tj T*
+() Tj T*
+(Explanation: The opposite bearing is 180 degrees away: south-east becomes north-west.) Tj T*
+() Tj T*
+(Question 2 ? B) Tj T*
+(Correct answer: East) Tj T*
+() Tj T*
+(Explanation: A right turn from north points east.) Tj T*
+() Tj T*
+(Question 3 ? A) Tj T*
+(Correct answer: x) Tj T*
+() Tj T*
+(Explanation: In this chapter's convention, east increases x and north increases y.) Tj T*
+() Tj T*
+(Question 4 ? B) Tj T*
+(Correct answer: 5) Tj T*
+() Tj T*
+(Explanation: The differences are 3 horizontally and 2 vertically; 3+2=5.) Tj T*
+() Tj T*
+(Question 5 ? B) Tj T*
+(Correct answer: 3) Tj T*
+() Tj T*
+(Explanation: 11?8=3.) Tj T*
+() Tj T*
+(Question 6 ? B) Tj T*
+(Correct answer: Whether the route is allowed and free of barriers) Tj T*
+() Tj T*
+(Explanation: A closed or blocked route is not valid, even if it is shorter.) Tj T*
+() Tj T*
+(Question 7 ? B) Tj T*
+(Correct answer: Find the shortest route between marked stations on a map with barriers) Tj T*
+() Tj T*
+(Explanation: RDSO describes marked stations, street lines, barriers and numbered buildings along) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 14 of 15) Tj ET
+endstream
+endobj
+33 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 34 0 R >>
+endobj
+34 0 obj
+<< /Length 2228 >>
+stream
+q
+0.09 0.20 0.31 rg
+0 744 612 48 re f
+Q
+BT /F2 15 Tf 38 760 Td (STATION MASTER | CHAPTER 109) Tj ET
+BT /F1 7 Tf 40 728 Td 8 TL
+(a shortest route.) Tj T*
+() Tj T*
+(Question 8 ? C) Tj T*
+(Correct answer: 2 km) Tj T*
+() Tj T*
+(Explanation: 8?250=2,000 metres, which is 2 km.) Tj T*
+() Tj T*
+(Question 9 ? A) Tj T*
+(Correct answer: Left) Tj T*
+() Tj T*
+(Explanation: A clockwise quarter-turn takes down to left.) Tj T*
+() Tj T*
+(Question 10 ? B) Tj T*
+(Correct answer: The number of turns) Tj T*
+() Tj T*
+(Explanation: Use the task's explicit tie-break criterion.) Tj T*
+() Tj T*
+(Question 11 ? C) Tj T*
+(Correct answer: Seek the authorised source or missing-data process) Tj T*
+() Tj T*
+(Explanation: Resolve the missing fact through the stated process, not by inventing it.) Tj T*
+() Tj T*
+(Question 12 ? B) Tj T*
+(Correct answer: Follow the authorised safety reporting procedure) Tj T*
+() Tj T*
+(Explanation: A stated safety-related requirement takes priority; follow the authorised) Tj T*
+(procedure.) Tj T*
+() Tj T*
+(Question 13 ? C) Tj T*
+(Correct answer: North-east) Tj T*
+() Tj T*
+(Explanation: Positive east and north displacement places it north-east.) Tj T*
+() Tj T*
+(Question 14 ? B) Tj T*
+(Correct answer: Track one marked corner or arrow as the object turns) Tj T*
+() Tj T*
+(Explanation: Following a fixed reference feature helps maintain orientation.) Tj T*
+() Tj T*
+(Question 15 ? B) Tj T*
+(Correct answer: Are only indicative and may change) Tj T*
+() Tj T*
+(Explanation: The RDSO guide explicitly cautions that displayed names are indicative and may) Tj T*
+(change.) Tj T*
+() Tj T*
+(Self-assessment) Tj T*
+() Tj T*
+(- Strong: You kept direction, coordinates, route restrictions and decision criteria consistent.) Tj T*
+(- Needs practice: You understood the task but missed a turn, a coordinate, a distance or a) Tj T*
+(constraint.) Tj T*
+(- Review carefully: You ignored a barrier, invented missing information or chose an option) Tj T*
+(before checking all requirements.) Tj T*
+() Tj T*
+(A score on this supplementary exercise is not an official CBAT score and does not predict) Tj T*
+(selection or suitability.) Tj T*
+() Tj T*
+(End of Chapter 109 answer key.) Tj T*
+ET
+BT /F2 8 Tf 520 24 Td (Page 15 of 15) Tj ET
+endstream
+endobj
+xref
+0 35
+0000000000 65535 f 
+0000000031 00000 n 
+0000000080 00000 n 
+0000000234 00000 n 
+0000000304 00000 n 
+0000000379 00000 n 
+0000000515 00000 n 
+0000004399 00000 n 
+0000004535 00000 n 
+0000007616 00000 n 
+0000007753 00000 n 
+0000010993 00000 n 
+0000011131 00000 n 
+0000013828 00000 n 
+0000013966 00000 n 
+0000016780 00000 n 
+0000016918 00000 n 
+0000019857 00000 n 
+0000019995 00000 n 
+0000022326 00000 n 
+0000022464 00000 n 
+0000025189 00000 n 
+0000025327 00000 n 
+0000027699 00000 n 
+0000027837 00000 n 
+0000030783 00000 n 
+0000030921 00000 n 
+0000033327 00000 n 
+0000033465 00000 n 
+0000035460 00000 n 
+0000035598 00000 n 
+0000037493 00000 n 
+0000037631 00000 n 
+0000039853 00000 n 
+0000039991 00000 n 
+trailer
+<< /Size 35 /Root 1 0 R >>
+startxref
+42271
+%%EOF
