@@ -1,3 +1,20 @@
+# Chapter 110 – Speed, Accuracy and Performance Review: Image Index
+
+These original SVG diagrams are supplementary study illustrations, not official RRB / CBAT test screens.
+
+1. [Balance speed and accuracy](001-speed-and-accuracy-balance.svg) – Understand the task, respond steadily, check correctness, and review both measures
+2. [Calculate accuracy](002-accuracy-calculation.svg) – Correct answers divided by attempted answers
+3. [Calculate error rate](003-error-rate.svg) – Incorrect attempts divided by attempted answers
+4. [Attempt and completion rate](004-attempt-and-completion-rate.svg) – Compare submitted answers with all available items
+5. [Average time per item](005-time-per-item.svg) – Convert elapsed time and divide by items attempted
+6. [Untimed to timed practice](006-untimed-to-timed-practice.svg) – Learn first, then add time pressure gradually
+7. [Question selection and time awareness](007-question-selection-and-time-awareness.svg) – Follow directions and move on when permitted
+8. [Classify the cause of errors](008-error-classification.svg) – Identify knowledge, instruction, attention and calculation errors
+9. [Record a practice session](009-performance-practice-log.svg) – Track tasks, results, time and next actions
+10. [Compare similar sessions](010-compare-practice-sessions.svg) – Compare accuracy and speed under similar conditions
+11. [Improvement cycle](011-improvement-cycle.svg) – Measure, diagnose, practise and retest
+12. [Final performance checklist](012-final-performance-checklist.svg) – Review instructions, results, errors and next action
+
 # Chapter 109 – Decision-Making and Spatial Awareness: Image Index
 
 These original SVG diagrams are supplementary study illustrations, not official RRB / CBAT test screens.
