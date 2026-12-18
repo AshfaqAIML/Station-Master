@@ -2,7 +2,7 @@
 
 **Book:** 9 – Complete Topic-Wise Question Bank  
 **Source subject:** [Subject 06 – Advanced Mathematics and Applications](../../subjects/06-advanced-mathematics/README.md)  
-**Status:** In progress · Two topic sets published (50 original questions)
+**Status:** In progress · Three topic sets published (75 original questions)
 
 ## Purpose
 
@@ -14,8 +14,8 @@ This collection provides original topic-wise practice for the algebraic, geometr
 |---:|---|---|---|
 | 001 | Introduction to Algebra | Subject 06, Lesson 001 – Chapter 42 | Set 001 published; 25 original questions and separate explained key |
 | 002 | Algebraic Operations | Subject 06, Lesson 002 – Chapter 43 | Set 001 published; 25 original questions and separate explained key |
-| 003 | Linear Equations | Subject 06, Lesson 003 – Chapter 44 | Next |
-| 004 | Arithmetic Progression | Subject 06, Lesson 004 | Planned |
+| 003 | Linear Equations | Subject 06, Lesson 003 – Chapter 44 | Set 001 published; 25 original questions and separate explained key |
+| 004 | Arithmetic Progression | Subject 06, Lesson 004 | Next |
 | 005 | Basic Geometry | Subject 06, Lesson 005 | Planned |
 | 006 | Triangles and Circles | Subject 06, Lesson 006 | Planned |
 | 007 | Trigonometry | Subject 06, Lesson 007 | Planned |
@@ -37,6 +37,13 @@ The set covers variables, constants, coefficients, terms, expressions, word-to-e
 
 The set covers like and unlike terms, addition and subtraction, sign changes in brackets, multiplication, division, distributive property, products of two brackets and mixed simplification. It follows Chapter 43.
 
+## Linear Equations – Set 001
+
+- [Open learner question set – 25 MCQs](./questions/linear-equations-set-001.md)
+- [Open separate explained answer key](./answer-keys/linear-equations-set-001-answer-key.md)
+
+The set covers equation meaning and solutions, inverse operations, one-step and multi-step equations, variables on both sides, brackets, fractions, decimals, checking and word problems. It follows Chapter 44. All equations use readable notation rather than raw LaTeX source.
+
 ## Quality policy
 
 Attempt the learner set before opening the answer key. Every set must contain five questions at each difficulty level, unique IDs, four options per question, exactly one correct answer, detailed matching explanations, checked calculations and reciprocal links. Generated questions are original practice, not verified previous-year questions.
@@ -45,4 +52,4 @@ Attempt the learner set before opening the answer key. Every set must contain fi
 
 See the [Book 9 course outline](../course_outline_document.md) for the complete source hierarchy, collection design, question-ID conventions and publication QA.
 
-**Next task:** Linear Equations – Set 001 (Subject 06, Lesson 003, Chapter 44).
+**Next task:** Arithmetic Progression – Set 001 (Subject 06, Lesson 004).
