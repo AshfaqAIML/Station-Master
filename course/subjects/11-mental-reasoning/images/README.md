@@ -58,4 +58,18 @@ Original locally stored SVG diagrams for the Mental Reasoning lessons. They are 
 - [Check whether two ranks match](./ranking-same-person-check.svg)
 - [Ranking formula summary](./ranking-formula-summary.svg)
 
+## Lesson 005 – Arrangements
+- [A simple row arrangement](./arrangements-linear-row.svg)
+- [Seven steps for solving an arrangement](./arrangements-solving-steps.svg)
+- [Immediate left and right in a row](./arrangements-left-right.svg)
+- [Fixed end positions](./arrangements-fixed-ends.svg)
+- [An adjacent pair as one block](./arrangements-adjacent-block.svg)
+- [Numbered seats and remaining positions](./arrangements-numbered-seats.svg)
+- [Facing direction changes left and right](./arrangements-facing-direction.svg)
+- [Clockwise and anticlockwise directions](./arrangements-circle-directions.svg)
+- [Four-seat circular arrangement](./arrangements-four-seat-circle.svg)
+- [People facing the centre and outward](./arrangements-facing-circle.svg)
+- [Floor arrangement from bottom to top](./arrangements-floor-order.svg)
+- [Before and after sequence](./arrangements-sequence-order.svg)
+
 The illustrations support the written explanations. They do not replace reading the full lesson.
