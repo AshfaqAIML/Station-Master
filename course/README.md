@@ -3,13 +3,11 @@
 > **Start here.** This folder is the main learner-facing course. Follow the numbered subjects and open each subject's lesson list. Begin at Subject 01, Lesson 001.
 
 ## How the course is organised
-
 The course contains a course home, a subject index, numbered subject folders, lessons, answer keys, a question bank, mock examinations and revision resources.
 
 **Navigation:** Course home → Subjects → Subject README → Lesson 001 → Lesson 002 → continue in order.
 
 ## Course at a glance
-
 - **12 subjects**
 - **110 numbered lesson/chapter pages** in the current course plan
 - **13 Foundation Mathematics lessons drafted, each with an illustrated PDF**
@@ -24,15 +22,14 @@ The course contains a course home, a subject index, numbered subject folders, le
 - **Data Analysis and Interpretation Lessons 001–013 drafted with separate answer keys, original diagrams and illustrated PDFs**
 - **Logical Reasoning Lessons 001–009 drafted with separate explained answer keys and original diagrams. Page-by-page visual review remains pending**
 - **English Reading Comprehension Lessons 001–008 drafted with separate explained answer keys, original diagrams and individual 15-page illustrated PDFs**
-- **Mental Reasoning Lessons 001–003 drafted with separate explained answer keys, original diagrams and individual 15-page illustrated PDFs**
-- **14 lesson pages remain planned across the course**
+- **Mental Reasoning Lessons 001–004 drafted with separate explained answer keys, original diagrams and individual 15-page illustrated PDFs**
+- **13 lesson pages remain planned across the course**
 - Illustrated Markdown chapters with locally stored diagrams and a matching PDF for each full chapter
 - Separate question-bank, mock-exam and revision areas
 
 The lesson count follows the actual course plan. Chapter Markdown files are the main reader version; diagrams are embedded using local image files so they display on GitHub. Subjects do not all need the same number of lessons; chapters are not added only to reach a round number.
 
 ## Subjects and learning order
-
 | No. | Subject | Lessons | Type |
 |---:|---|---:|---|
 | 01 | [Foundation Mathematics](./subjects/01-foundation-mathematics/README.md) | 13 | Foundation |
@@ -51,7 +48,6 @@ The lesson count follows the actual course plan. Chapter Markdown files are the 
 Open the [complete subject index](./subjects/README.md) to browse every subject.
 
 ## Recommended study route
-
 1. Complete the four foundation subjects (Mathematics, Science, English and Reasoning).
 2. Study Mathematics and Advanced Mathematics.
 3. Study Basic Science.
@@ -62,7 +58,6 @@ Open the [complete subject index](./subjects/README.md) to browse every subject.
 8. Use revision resources for final preparation.
 
 ## Lesson-status labels
-
 - **Drafted:** A lesson has meaningful instructional content but may still need review.
 - **Planned:** The file is a structured outline; full teaching content has not yet been written.
 - **Reviewed / Verified:** Use these labels only after relevant educational, calculation, answer-key, source and visual checks are complete.
@@ -70,13 +65,11 @@ Open the [complete subject index](./subjects/README.md) to browse every subject.
 Do not confuse the existence of a lesson file with completion of its teaching content.
 
 ## Practice and revision
-
 - [Question bank](./question-bank/README.md)
 - [Mock examinations and tests](./mock-exams/README.md)
 - [Revision resources](./revision/README.md)
 
 ## Project documentation
-
 - [Master project guide and continuation instructions](../docs/MASTER-PROJECT-GUIDE.md)
 - [Teaching and writing standards](../docs/PROJECT-STANDARDS.md)
 - [Official syllabus analysis](../docs/OFFICIAL-SYLLABUS-ANALYSIS.md)
@@ -84,5 +77,4 @@ Do not confuse the existence of a lesson file with completion of its teaching co
 - [Live course progress](../progress/COURSE-STATUS.md)
 
 ## For readers
-
 Start with Subject 01 and follow its lesson list. Each lesson is a Markdown chapter with diagrams embedded where they improve understanding. When a subject is complete, its chapters will also be assembled into one continuous reader edition. The teaching language is simple English, with definitions, everyday examples, worked solutions and practice.

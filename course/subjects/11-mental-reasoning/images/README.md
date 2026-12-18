@@ -3,7 +3,6 @@
 Original locally stored SVG diagrams for the Mental Reasoning lessons. They are embedded in the Markdown lessons and can also be opened separately.
 
 ## Lesson 001 – Analogy
-
 - [Analogy structure](./analogy-structure.svg)
 - [Find the relationship](./analogy-relationship-check.svg)
 - [Six step analogy method](./analogy-six-step-method.svg)
@@ -18,7 +17,6 @@ Original locally stored SVG diagrams for the Mental Reasoning lessons. They are 
 - [Letter analogy method](./analogy-letter-method.svg)
 
 ## Lesson 002 – Series Completion
-
 - [A simple series and its next term](./series-basic-structure.svg)
 - [Seven step series-solving method](./series-solving-steps.svg)
 - [Constant addition pattern](./series-constant-addition.svg)
@@ -33,7 +31,6 @@ Original locally stored SVG diagrams for the Mental Reasoning lessons. They are 
 - [Word, calendar and symbol cycles](./series-word-calendar-symbols.svg)
 
 ## Lesson 003 – Coding and Decoding
-
 - [From original message to code and back](./coding-basic-process.svg)
 - [One-place forward letter shift](./coding-caesar-shift.svg)
 - [Alphabet wrap-around](./coding-alphabet-wrap.svg)
@@ -46,5 +43,19 @@ Original locally stored SVG diagrams for the Mental Reasoning lessons. They are 
 - [Find the shared word and shared code](./coding-language-clues.svg)
 - [Steps for decoding a message](./coding-decode-steps.svg)
 - [Check the code before answering](./coding-rule-validation.svg)
+
+## Lesson 004 – Ranking
+- [Ranking from first to last](./ranking-basic-line.svg)
+- [Total from opposite ends](./ranking-total-formula.svg)
+- [Convert between front and back](./ranking-opposite-end.svg)
+- [Count people between two ranks](./ranking-between-positions.svg)
+- [People ahead and behind](./ranking-ahead-behind.svg)
+- [Queue rank conversion](./ranking-queue-conversion.svg)
+- [Left and right position conversion](./ranking-left-right.svg)
+- [Compare two positions in one row](./ranking-two-people.svg)
+- [Rank changes in a race](./ranking-race-changes.svg)
+- [Arrange people by a stated quality](./ranking-comparison-order.svg)
+- [Check whether two ranks match](./ranking-same-person-check.svg)
+- [Ranking formula summary](./ranking-formula-summary.svg)
 
 The illustrations support the written explanations. They do not replace reading the full lesson.
