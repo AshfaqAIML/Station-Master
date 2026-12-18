@@ -34,7 +34,7 @@ The lesson count follows the actual course plan. Chapter Markdown files are the 
 | No. | Subject | Lessons | Type |
 |---:|---|---:|---|
 | 01 | [Foundation Mathematics](./subjects/01-foundation-mathematics/README.md) | 13 | Foundation |
-| 02 | [Foundation Science](./subjects/02-basic-science/README.md) | 9 | Foundation |
+| 02 | [Foundation Science](./subjects/02-foundation-science/README.md) | 9 | Foundation |
 | 03 | [Foundation English](./subjects/03-foundation-english/README.md) | 6 | Foundation |
 | 04 | [Foundation Reasoning](./subjects/04-foundation-reasoning/README.md) | 5 | Foundation |
 | 05 | [Mathematics – Arithmetic and Numerical Ability](./subjects/05-mathematics-arithmetic/README.md) | 8 | Core CBT Subject |
