@@ -86,7 +86,10 @@
 - [x] Logical Reasoning – Lesson 004 – Clocks drafted with a separate explained answer key and twelve original SVG diagrams.
 - [x] Logical Reasoning – Lesson 004 – illustrated PDF generated and confirmed on main (23 pages).
 - [x] Logical Reasoning – Lesson 005 – Calendars drafted with a separate explained answer key and thirteen original SVG diagrams.
-- [x] Logical Reasoning – Lesson 003 – illustrated PDF generated and confirmed on main (23 pages).
+- [x] Logical Reasoning – Lesson 005 – illustrated PDF generated and confirmed on main (25 pages).
+- [x] Logical Reasoning – Lesson 006 – Assumptions drafted with a separate explained answer key and thirteen original SVG diagrams.
+- [ ] Logical Reasoning – Lesson 006 – illustrated PDF build and remote publication check pending.
+- [x] Logical Reasoning – Lesson 005 – illustrated PDF generated and confirmed on main (25 pages).
 - [ ] Page-by-page visual review of all 12 Basic Science PDFs; automated generation, page counts and publication are verified, but manual page-by-page visual inspection remains pending.
 - [ ] Page-by-page visual review of Mathematics, Foundation English and Foundation Reasoning PDFs.
 
@@ -102,19 +105,19 @@
 | Advanced Mathematics and Applications | 10 | 10 | 0 |
 | Basic Science | 12 | 12 | 0 |
 | Data Analysis and Interpretation | 13 | 13 | 0 |
-| Logical Reasoning | 9 | 5 | 4 |
+| Logical Reasoning | 9 | 6 | 3 |
 | English Reading Comprehension | 8 | 0 | 8 |
 | Mental Reasoning | 5 | 0 | 5 |
 | CBAT Preparation | 12 | 0 | 12 |
 
 ## Course totals
 
-- Drafted lesson pages: **81 of 110**
-- Planned lesson pages: **29 of 110**
+- Drafted lesson pages: **82 of 110**
+- Planned lesson pages: **28 of 110**
 
 ## Immediate next task
 
-Chapter 80 – Clocks has a confirmed 23-page PDF on main. Logical Reasoning – Lesson 005 – Calendars is now drafted with a separate explained answer key and thirteen original SVG diagrams; its illustrated PDF build has been triggered. Confirm that PDF is generated and visible on main before starting Lesson 006 – Assumptions. Manual page-by-page visual inspection of the 12 Basic Science PDFs remains pending. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
+Chapter 81 – Calendars has a confirmed 25-page PDF on main. Logical Reasoning – Lesson 006 – Assumptions is now drafted with a separate explained answer key and thirteen original SVG diagrams; its illustrated PDF build has been triggered. Confirm that PDF is generated and visible on main before starting Lesson 007 – Blood Relations. Manual page-by-page visual inspection of the 12 Basic Science PDFs remains pending. Full coverage review of Advanced Mathematics and page-by-page visual reviews of Mathematics, Foundation English and Foundation Reasoning remain on the quality checklist.
 
 ## Completion labels
 

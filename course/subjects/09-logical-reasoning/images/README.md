@@ -79,3 +79,19 @@ All diagrams in this folder are original vector illustrations used in the subjec
 - [Weekday counts in common and leap years](./calendar-weekday-counts.svg)
 - [The 400-year Gregorian cycle](./calendar-400-year-cycle.svg)
 - [Calendar-solving checklist](./calendar-solving-checklist.svg)
+
+## Assumptions – Lesson 006
+
+- [Statement and unstated assumption](./assumption-statement-gap.svg)
+- [Assumption as a bridge between reason and proposal](./assumption-premise-bridge.svg)
+- [The denial test](./assumption-denial-test.svg)
+- [Fact, assumption, inference and conclusion](./assumption-fact-inference-conclusion.svg)
+- [Find an assumption in five steps](./assumption-options-method.svg)
+- [Assumptions behind advice](./assumption-purpose-goal.svg)
+- [Advertisement and target customer](./assumption-advertisement.svg)
+- [Policy and its purpose](./assumption-policy.svg)
+- [Feasibility and practical conditions](./assumption-feasibility.svg)
+- [Cause-and-effect assumption](./assumption-cause-effect.svg)
+- [Checking the scope of an option](./assumption-scope.svg)
+- [Testing two assumptions independently](./assumption-two-options.svg)
+- [Assumption solving checklist](./assumption-checklist.svg)
