@@ -22,7 +22,7 @@ This is an original learning resource, not an official RRB answer key. Attempt t
 | AM-ALG-L2-003 | A | x − 5 |
 | AM-ALG-L2-004 | C | 11 |
 | AM-ALG-L2-005 | B | 4y |
-| AM-ALG-L3-001 | B | 13 |
+| AM-ALG-L3-001 | C | 13 |
 | AM-ALG-L3-002 | D | −7 |
 | AM-ALG-L3-003 | A | 2(p + q) |
 | AM-ALG-L3-004 | C | 15 |
@@ -76,7 +76,7 @@ Substitute 4 for x:
 
 ## Level 3 – Moderate
 
-### AM-ALG-L3-001 – Option B: 13
+### AM-ALG-L3-001 – Option C: 13
 Substitute a = 5:
 
 3a − 2 = 3(5) − 2 = 15 − 2 = **13**.
