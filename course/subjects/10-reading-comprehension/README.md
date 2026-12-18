@@ -4,7 +4,7 @@
 **Subject index:** [All subjects](../README.md)  
 **Subject type:** Core CBT Subject  
 **Lesson pages:** 8  
-**Current content status:** 0 drafted; 8 planned.
+**Current content status:** 1 drafted; 7 planned.
 
 ## About this subject
 
@@ -22,7 +22,7 @@ Build passage-reading skills from short passages to examination-level texts, wit
 
 | No. | Lesson / chapter | Status |
 |---:|---|---|
-| 001 | [Understanding Passages](lessons/001-understanding-passages.md) | Planned |
+| 001 | [Understanding Passages](lessons/001-understanding-passages.md) | [Open PDF](lessons/001-understanding-passages.pdf) – 15 pages | Drafted |
 | 002 | [Main Idea](lessons/002-main-idea.md) | Planned |
 | 003 | [Supporting Ideas](lessons/003-supporting-ideas.md) | Planned |
 | 004 | [Finding Specific Information](lessons/004-finding-specific-information.md) | Planned |
@@ -30,6 +30,14 @@ Build passage-reading skills from short passages to examination-level texts, wit
 | 006 | [Logical Structure](lessons/006-logical-structure.md) | Planned |
 | 007 | [Writer's Style and Purpose](lessons/007-writer-s-style-and-purpose.md) | Planned |
 | 008 | [Drawing Conclusions and Inference](lessons/008-drawing-conclusions-and-inference.md) | Planned |
+
+## Latest lesson
+
+Lesson 001 – Understanding Passages introduces the reading-comprehension method from the beginning. It covers skimming, scanning, direct details, sequence, context clues, pronoun reference, cause and effect, comparison, fact and opinion, supported inference and unsupported options. It includes 20 worked examples, two 10-question practice sets, a 15-question test, a separate explained answer key, fifteen original SVG diagrams and a 15-page illustrated PDF.
+
+## Original diagrams
+
+- [View the subject's original diagrams](./images/README.md)
 
 ## Completion rule
 
