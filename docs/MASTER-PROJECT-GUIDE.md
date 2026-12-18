@@ -1050,7 +1050,7 @@ The original 14-prompt workflow has been used as the project-generation plan:
 
 ### 12.3 Immediate next actions
 
-1. Book 9 – Topic-Wise Question Bank is in progress. Mathematics and Numerical Ability is complete with eight verified sets (200 questions); Advanced Mathematics has six published sets (Introduction to Algebra, Algebraic Operations, Linear Equations, Arithmetic Progression, Basic Geometry and Triangles and Circles, 150 questions). Total: fourteen sets and 350 original questions.
+1. Book 9 – Topic-Wise Question Bank is in progress. Mathematics and Numerical Ability is complete with eight verified sets (200 questions); Advanced Mathematics has seven published sets (Introduction to Algebra, Algebraic Operations, Linear Equations, Arithmetic Progression, Basic Geometry, Triangles and Circles and Trigonometry, 175 questions). Total: fifteen sets and 375 original questions.
 2. Continue with **Advanced Mathematics – Mensuration, Set 001** (Subject 06, Lesson 008).
 3. Read the source lesson and its separate answer key before writing the set. Follow the existing Book 9 outline and five-level question standard.
 4. Check all 25 question IDs, options, calculations, answer mappings, mathematical rendering and source links. Update the collection index, central Question Bank index, course home, progress file and this guide after publication.
@@ -1125,7 +1125,7 @@ Use these files alongside this README:
 
 ## Final instruction
 
-**Continue the course; do not restart the planning process.** The project setup, syllabus map, and 11-book architecture have already been drafted. The Book 9 Mathematics and Numerical Ability collection is complete (eight sets, 200 questions). Advanced Mathematics has six published sets (150 questions). The next content deliverable is **Mensuration – Set 001** (Subject 06, Lesson 008), with 25 original questions, a separate explained answer key, independent checks and progress updates. Keep explanations very simple, start from zero, show every step, use enough solved examples and exercises, and verify the answers before moving on.
+**Continue the course; do not restart the planning process.** The project setup, syllabus map, and 11-book architecture have already been drafted. The Book 9 Mathematics and Numerical Ability collection is complete (eight sets, 200 questions). Advanced Mathematics has seven published sets (175 questions). The next content deliverable is **Mensuration – Set 001** (Subject 06, Lesson 008), with 25 original questions, a separate explained answer key, independent checks and progress updates. Keep explanations very simple, start from zero, show every step, use enough solved examples and exercises, and verify the answers before moving on.
 
 ## PDF publishing requirement
 
