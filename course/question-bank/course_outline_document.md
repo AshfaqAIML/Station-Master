@@ -5,7 +5,7 @@
 **Stage:** Stage 4 – Practice and Question Banks  
 **Book:** Book 9 – Complete Topic-Wise Question Bank  
 **Prepared:** 18 December 2026  
-**Status:** Master planning reference; Mathematics and Numerical Ability is complete with eight published and verified topic sets: Number System, LCM and HCF, Ratio and Proportion, Average, Percentage, Profit, Loss and Discount, Time, Speed and Distance, and Power and Work Set 001 (200 original questions total)
+**Status:** Master planning reference; Mathematics and Numerical Ability is complete with eight verified sets (200 questions), and Advanced Mathematics – Introduction to Algebra Set 001 is published (25 questions; 225 total across nine sets).
 
 ---
 
@@ -165,10 +165,11 @@ The following Set 001 learner files and separate answer keys are published:
 | Profit, Loss and Discount | [Set 001](./mathematics-and-numerical-ability/questions/profit-loss-and-discount-set-001.md) | [Answer key](./mathematics-and-numerical-ability/answer-keys/profit-loss-and-discount-set-001-answer-key.md) | Verified |
 | Time, Speed and Distance | [Set 001](./mathematics-and-numerical-ability/questions/time-speed-and-distance-set-001.md) | [Answer key](./mathematics-and-numerical-ability/answer-keys/time-speed-and-distance-set-001-answer-key.md) | Verified |
 | Power and Work | [Set 001](./mathematics-and-numerical-ability/questions/power-and-work-set-001.md) | [Answer key](./mathematics-and-numerical-ability/answer-keys/power-and-work-set-001-answer-key.md) | Verified |
+| Introduction to Algebra | [Set 001](./advanced-mathematics/questions/introduction-to-algebra-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/introduction-to-algebra-set-001-answer-key.md) | Verified |
 
-Each set contains 25 original questions across five difficulty levels. The eight published sets contain 200 questions in total. These are original practice questions, not actual previous-year questions.
+Each set contains 25 original questions across five difficulty levels. The nine published sets contain 225 questions in total. These are original practice questions, not actual previous-year questions.
 
-**Next Book 9 task:** Advanced Mathematics – Introduction to Algebra, Set 001 (Subject 06, Lesson 001). Read that lesson and its separate answer key before drafting the next set.
+**Next Book 9 task:** Advanced Mathematics – Algebraic Operations, Set 001 (Subject 06, Lesson 002). Read the source lesson and separate answer key before drafting.
 
 ## Repository layout
 
@@ -226,4 +227,4 @@ Create comparable subject folders for the other planned collections. Retain the 
 
 **Initial planning decision:** Begin the new Question Bank stage with the Mathematics and Numerical Ability collection, Number System Set 001. Keep each learner question set and its detailed answer key separate.
 
-**Current continuation point:** Power and Work – Set 001 is now published and verified. The Mathematics and Numerical Ability collection is complete; continue with Advanced Mathematics – Introduction to Algebra, Set 001.
+**Current continuation point:** Introduction to Algebra – Set 001 is published and verified. Mathematics and Numerical Ability is complete (8 sets, 200 questions); Advanced Mathematics has begun (1 set, 25 questions). Total Book 9 publication: 9 sets, 225 original questions. Continue with Algebraic Operations – Set 001 (Subject 06, Lesson 002).
