@@ -74,7 +74,7 @@
 ## Immediate next task
 Chapter 110 – Speed, Accuracy and Performance Review is drafted with 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and 12 original SVG diagrams. Its expected paired PDF remains absent from the remote main branch and needs a separate publication check. Page-by-page visual review of Chapters 99–110 and earlier PDF groups remains pending.
 
-The next Book 9 content task is **Advanced Mathematics – Linear Equations, Set 001** (Subject 06, Lesson 003 – Chapter 44). Introduction to Algebra and Algebraic Operations Set 001 are published with 25 original MCQs each and separate explained answer keys. Book 9 now has ten sets and 250 original questions; Mathematics and Numerical Ability remains complete at eight sets and 200 questions.
+The next Book 9 content task is **Advanced Mathematics – Arithmetic Progression, Set 001** (Subject 06, Lesson 004). Introduction to Algebra, Algebraic Operations and Linear Equations Set 001 are published with 25 original MCQs each and separate explained answer keys. Book 9 now has eleven sets and 275 original questions; Mathematics and Numerical Ability remains complete at eight sets and 200 questions.
 
 
 ## Book 9 – Question Bank progress
@@ -92,14 +92,15 @@ The next Book 9 content task is **Advanced Mathematics – Linear Equations, Set
 - [x] Time, Speed and Distance – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; question IDs, units, calculations, answer mappings and source links checked.
 - [x] Power and Work – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; formulas, units, numerical results, answer mappings and source links checked.
 - [x] Mathematics and Numerical Ability question-bank collection complete: eight topic sets, 200 original questions and eight separate explained answer keys.
-- [x] Advanced Mathematics collection in progress: Introduction to Algebra and Algebraic Operations – Set 001 published (50 original questions and two separate explained keys). Further Subject 06 topics remain.
+- [x] Advanced Mathematics collection in progress: Introduction to Algebra, Algebraic Operations and Linear Equations – Set 001 published (75 original questions and three separate explained keys). Further Subject 06 topics remain.
 - [ ] Basic Science, Data Analysis and Interpretation, Logical Reasoning, Reading Comprehension and Mental Reasoning collections remain to be built.
 
 - [x] Introduction to Algebra – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; IDs, option mapping, substitutions, expressions, answer explanations and source links checked.
 - [x] Algebraic Operations – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; like-term classification, bracket signs, multiplication, division, distributive operations, products of brackets and answer mappings checked.
-- [x] Book 9 publication total: ten sets and 250 original questions (eight Mathematics and Numerical Ability sets plus two Advanced Mathematics sets).
+- [x] Linear Equations – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; one-step and multi-step equations, variables on both sides, brackets, fractions, decimals, checking and word-problem calculations and answer mappings checked. Mathematical notation checked for raw LaTeX commands and square-bracket delimiters.
+- [x] Book 9 publication total: eleven sets and 275 original questions (eight Mathematics and Numerical Ability sets plus three Advanced Mathematics sets).
 
-**Next Book 9 task:** Advanced Mathematics – Linear Equations, Set 001 (Subject 06, Lesson 003 – Chapter 44).
+**Next Book 9 task:** Advanced Mathematics – Arithmetic Progression, Set 001 (Subject 06, Lesson 004).
 
 ## Completion labels
 - **Planned:** The page exists as a lesson outline; full teaching content is not written.
