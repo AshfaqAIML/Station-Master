@@ -474,6 +474,12 @@ This chapter teaches general spatial reasoning and structured decision-making. I
 - Ministry of Railways / Press Information Bureau, *Indian Railways to Recruit 1,265 Station Masters Nationwide*, 27 October 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2329071
 - Newcombe, N. S. (2024), *Spatial Cognition*, Open Encyclopedia of Cognitive Science, MIT Press: https://oecs.mit.edu/pub/or750iar/
 
+
+## PDF and answer key
+
+- [Illustrated 15-page PDF](011-decision-making-and-spatial-awareness.pdf)
+- [Separate explained answer key](../answer-keys/011-decision-making-and-spatial-awareness-answer-key.md)
+
 ---
 
 **Next lesson:** Chapter 110 – Speed, Accuracy and Performance Review (Lesson 012 of 012).
