@@ -12,7 +12,7 @@ This directory contains the learner-facing subject folders. Open a subject, then
 | [Advanced Mathematics and Applications](./06-advanced-mathematics/README.md) | 10 | 10 drafted; 0 planned | Core CBT Subject |
 | [Basic Science](./07-basic-science/README.md) | 12 | 12 drafted; 0 planned | Core CBT Subject |
 | [Data Analysis and Interpretation](./08-data-analysis-interpretation/README.md) | 13 | 13 drafted; 0 planned | Core CBT Subject |
-| [Logical Reasoning](./09-logical-reasoning/README.md) | 9 | 3 drafted; 6 planned | Core CBT Subject |
+| [Logical Reasoning](./09-logical-reasoning/README.md) | 9 | 4 drafted; 5 planned | Core CBT Subject |
 | [English Reading Comprehension](./10-reading-comprehension/README.md) | 8 | 0 drafted; 8 planned | Core CBT Subject |
 | [Mental Reasoning](./11-mental-reasoning/README.md) | 5 | 0 drafted; 5 planned | Core CBT Subject |
 | [Computer Based Aptitude Test (CBAT) Preparation](./12-cbat-preparation/README.md) | 12 | 0 drafted; 12 planned | Separate Aptitude Stage |

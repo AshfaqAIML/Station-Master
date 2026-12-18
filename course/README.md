@@ -22,8 +22,8 @@ The course contains a course home, a subject index, numbered subject folders, le
 - **Advanced Mathematics and Applications Lessons 001–010 drafted with illustrated PDFs; complete reader is 230 pages**
 - **Basic Science Lessons 001–012 drafted with separate answer keys and individual illustrated PDFs**
 - **Data Analysis and Interpretation Lessons 001–013 drafted with separate answer keys and original diagrams; all 13 illustrated PDFs are published**
-- **Logical Reasoning Lessons 001–002 drafted with separate explained answer keys and twelve original SVG diagrams each; Lesson 003 – Syllogism has a separate explained answer key and fourteen original SVG diagrams. Lessons 001–002 have published 21-page PDFs and Lesson 003's PDF build has been triggered**
-- **31 lesson pages remain planned across the course**
+- **Logical Reasoning Lessons 001–004 drafted with separate explained answer keys and original diagrams. Lessons 001–003 have published PDFs (21, 21 and 23 pages); Lesson 004 – Clocks has twelve original SVG diagrams and its PDF build has been triggered**
+- **30 lesson pages remain planned across the course**
 - Illustrated Markdown chapters with locally stored diagrams and a matching PDF for each full chapter
 - Separate question-bank, mock-exam and revision areas
 

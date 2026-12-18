@@ -48,3 +48,18 @@ All diagrams in this folder are original vector illustrations used in the subjec
 - [Existence is not automatic](./syllogism-existence-warning.svg)
 - [Possible versus definite conclusions](./syllogism-possible-not-definite.svg)
 - [Syllogism solving checklist](./syllogism-solving-checklist.svg)
+
+## Clocks – Lesson 004
+
+- [Parts of an analogue clock](./clocks-parts.svg)
+- [Thirty-degree spaces on a clock face](./clock-face-angles.svg)
+- [How the hour hand moves](./clock-hour-hand-motion.svg)
+- [Minute-hand and hour-hand movement](./clock-hand-motion.svg)
+- [Finding each hand's position](./clock-angle-formula.svg)
+- [Choosing the smaller angle](./clock-smaller-angle.svg)
+- [When clock hands overlap](./clock-coincidence.svg)
+- [Right-angle times](./clock-right-angle-times.svg)
+- [Opposite clock hands](./clock-opposite-hands.svg)
+- [Counting elapsed time](./clock-elapsed-time.svg)
+- [Mirror-image clock time](./clock-mirror-time.svg)
+- [Clock-question solving checklist](./clock-solving-checklist.svg)
