@@ -51,7 +51,7 @@
 - [x] English Reading Comprehension – Lesson 002 – twelve original SVG diagrams published and embedded in the lesson; illustrated PDF published (15 pages)
 - [x] English Reading Comprehension – Lesson 003 – Supporting Ideas drafted with 20 worked examples, two 10-question practice sets, a 15-question test and a separate explained answer key
 - [x] English Reading Comprehension – Lesson 003 – twelve original SVG diagrams published and embedded in the lesson
-- [ ] English Reading Comprehension – Lesson 003 illustrated PDF must be generated and verified on main
+- [x] English Reading Comprehension – Lesson 003 illustrated PDF generated and verified on main (15 pages; PDF 1.4; readable file confirmed)
 - [ ] Page-by-page visual review of all English Reading Comprehension PDFs; structure and publication are checked, visual review remains pending
 
 ## Subject inventory
@@ -78,7 +78,7 @@
 
 ## Immediate next task
 
-Chapter 88 – Supporting Ideas is published with its separate answer key and twelve original SVG diagrams. Generate and verify its illustrated PDF, then continue to Chapter 89 – Finding Specific Information. Page-by-page visual review of the Logical Reasoning, Basic Science, Reading Comprehension and other previously listed PDF groups remains on the quality checklist.
+Chapter 88 – Supporting Ideas is published with its separate answer key, twelve original SVG diagrams and a 15-page illustrated PDF. Next, develop Chapter 89 – Finding Specific Information. Page-by-page visual review of the Logical Reasoning, Basic Science, Reading Comprehension and other previously listed PDF groups remains on the quality checklist.
 
 ## Completion labels
 
