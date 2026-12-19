@@ -1,6 +1,6 @@
 # Basic Science Question Bank
 
-**Status:** In progress · Eleven topic sets published (275 original questions)
+**Status:** In progress · Twelve topic sets published (300 original questions)
 
 This collection follows Subject 07 – Basic Science in lesson order. Each topic set contains 25 original single-answer questions across five difficulty levels, with a separate explained answer key.
 
@@ -19,7 +19,7 @@ This collection follows Subject 07 – Basic Science in lesson order. Each topic
 | 009 | Kinetic Energy | Subject 07, Lesson 009 – Chapter 60 | Set 001 published; 25 questions and separate explained key |
 | 010 | Heat and Temperature | Subject 07, Lesson 010 – Chapter 61 | Set 001 published; 25 questions and separate explained key |
 | 011 | Basic Electricity | Subject 07, Lesson 011 – Chapter 62 | Set 001 published; 25 questions and separate explained key |
-| 012 | Levers and Simple Machines | Subject 07, Lesson 012 – Chapter 63 | Planned |
+| 012 | Levers and Simple Machines | Subject 07, Lesson 012 – Chapter 63 | Set 001 published; 25 questions and separate explained key |
 
 ## Units and Measurements – Set 001
 
@@ -137,3 +137,15 @@ Coverage includes heat and temperature, temperature scales and conversions, ther
 Coverage includes electric charge and current, voltage, resistance, circuit components, ammeter and voltmeter connections, Ohm's law, series and parallel circuits, electrical power and energy, kilowatt-hour calculations and fuse safety.
 
 **Next topic:** Levers and Simple Machines – Set 001 (Subject 07, Lesson 012 – Chapter 63).
+
+
+## Levers and Simple Machines – Set 001
+
+- [Learner question set – 25 MCQs](./questions/levers-and-simple-machines-set-001.md)
+- [Separate explained answer key](./answer-keys/levers-and-simple-machines-set-001-answer-key.md)
+- [Source lesson – Chapter 63](../../subjects/07-basic-science/lessons/012-levers-and-simple-machines.md)
+- [Source lesson answer key](../../subjects/07-basic-science/answer-keys/012-levers-and-simple-machines-answer-key.md)
+
+Coverage includes lever parts and classes, moments and the principle of moments, mechanical advantage, velocity ratio, efficiency, work input/output, fixed and movable pulleys, block-and-tackle systems, inclined planes, wheel and axle, wedges and screws.
+
+**Next task:** Basic Science's current 12-lesson question sequence is complete. Proceed to the next Book 9 collection according to the master outline.

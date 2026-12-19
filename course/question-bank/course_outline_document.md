@@ -5,7 +5,7 @@
 **Stage:** Stage 4 – Practice and Question Banks  
 **Book:** Book 9 – Complete Topic-Wise Question Bank  
 **Prepared:** 18 December 2026  
-**Status:** Master planning reference; Mathematics and Numerical Ability is complete with eight verified sets (200 questions), Advanced Mathematics is complete with ten published sets (250 questions), and Basic Science has eleven published sets, including Basic Electricity (275 questions). Book 9 total: 725 original questions across twenty-nine sets.
+**Status:** Master planning reference; Mathematics and Numerical Ability is complete with eight verified sets (200 questions), Advanced Mathematics is complete with ten published sets (250 questions), and Basic Science has twelve published sets, including Levers and Simple Machines (300 questions). Book 9 total: 725 original questions across twenty-nine sets.
 
 ---
 
@@ -182,7 +182,7 @@ The following Set 001 learner files and separate answer keys are published:
 | Mass, Weight and Density | [Set 001](./basic-science/questions/mass-weight-and-density-set-001.md) | [Answer key](./basic-science/answer-keys/mass-weight-and-density-set-001-answer-key.md) | Published; content checks passed; rendered visual review pending |
 | Motion | [Set 001](./basic-science/questions/motion-set-001.md) | [Answer key](./basic-science/answer-keys/motion-set-001-answer-key.md) | Published; content checks passed; rendered visual review pending |
 
-Each set contains 25 original questions across five difficulty levels. The twenty-nine published sets contain 725 questions in total. These are original practice questions, not actual previous-year questions.
+Each set contains 25 original questions across five difficulty levels. The thirty published sets contain 750 questions in total. These are original practice questions, not actual previous-year questions.
 
 **Next Book 9 task:** Basic Science – Kinetic Energy, Set 001 (Subject 07, Lesson 009 – Chapter 60). Read the source lesson and separate answer key before drafting.
 
@@ -250,7 +250,7 @@ All mathematical expressions in learner-facing question sets and answer keys mus
 
 **Initial planning decision:** Begin the new Question Bank stage with the Mathematics and Numerical Ability collection, Number System Set 001. Keep each learner question set and its detailed answer key separate.
 
-**Current continuation point:** Units and Measurements, Mass, Weight and Density, Motion, Speed and Velocity, Relative Velocity, Friction, and Work and Power – Set 001 are published; content checks passed and rendered visual review remains pending. Mathematics and Numerical Ability is complete (8 sets, 200 questions); Advanced Mathematics is complete (10 sets, 250 questions); Basic Science has eleven published sets (275 questions). Total Book 9 publication: 29 sets, 725 original questions. Continue with Levers and Simple Machines – Set 001 (Subject 07, Lesson 012 – Chapter 63).
+**Current continuation point:** Units and Measurements, Mass, Weight and Density, Motion, Speed and Velocity, Relative Velocity, Friction, and Work and Power – Set 001 are published; content checks passed and rendered visual review remains pending. Mathematics and Numerical Ability is complete (8 sets, 200 questions); Advanced Mathematics is complete (10 sets, 250 questions); Basic Science has twelve published sets (300 questions). Total Book 9 publication: 30 sets, 750 original questions. The current 12-lesson Basic Science question sequence is complete; proceed to the next collection as defined in the master outline.
 
 ### Basic Science – Basic Electricity Set 001
 
@@ -260,3 +260,13 @@ All mathematical expressions in learner-facing question sets and answer keys mus
 - Scope: charge, current, voltage, resistance, circuit components, measuring instruments, Ohm's law, series/parallel circuits, electrical power and energy, kWh and fuse safety.
 - Set specification: 25 original single-answer MCQs, five at each difficulty level, with four options per question.
 - **Next task:** Levers and Simple Machines – Set 001 (Subject 07, Lesson 012 – Chapter 63).
+
+
+### Basic Science – Levers and Simple Machines Set 001
+
+- Source lesson: course/subjects/07-basic-science/lessons/012-levers-and-simple-machines.md and its separate answer key.
+- Learner set: course/question-bank/basic-science/questions/levers-and-simple-machines-set-001.md.
+- Explained answer key: course/question-bank/basic-science/answer-keys/levers-and-simple-machines-set-001-answer-key.md.
+- Scope: lever parts and classes, moments, principle of moments, MA, VR, efficiency, work, pulleys, inclined planes, wheel and axle, wedges and screws.
+- Set specification: 25 original single-answer MCQs, five at each difficulty level, with four options per question.
+- **Next task:** Begin the next Book 9 collection in the master outline after confirming its authoritative source sequence.
