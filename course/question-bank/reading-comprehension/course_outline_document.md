@@ -438,3 +438,65 @@ Do not turn this set into a main-idea, inference, application-rule or specific-i
 - `answer-keys/logical-structure-set-001-answer-key.md`
 - This planning record appended to the collection outline.
 - Updated collection README, central Question Bank README and Book 9 master outline.
+
+ 
+# Set Planning Document – Writer's Style and Purpose – Set 001
+
+**Book:** 9 – Complete Topic-Wise Question Bank  
+**Collection:** Reading Comprehension (Subject 10)  
+**Source:** Lesson 007 – Chapter 92, Writer's Style and Purpose, and its separate answer key  
+**Prepared:** 19 December 2026  
+**Status:** Source-aligned plan for Set 001.
+
+## Source inspection and authority
+
+The complete Chapter 92 lesson and its separate answer key were fetched from the repository before drafting. The review covered the definitions of purpose, style, tone and audience; common purposes; tone categories; formal and informal style; audience clues; fact, opinion and bias; balanced writing; word choice and mood; rhetorical questions; the six-step method; all 20 worked examples; Practice Sets A and B; and the 15-question chapter-end test. The Subject 10 README, collection index and outline, preceding Logical Structure learner set and answer key, central Question Bank README and Book 9 master outline were also checked. Chapter 92 governs terminology and scope; Book 9 governs the set format and difficulty progression.
+
+## Learning outcomes
+
+- Distinguish purpose (why a passage is written) from style (how it is expressed), tone (the attitude conveyed) and audience (who it addresses).
+- Recognise purposes including informing, explaining, persuading, entertaining, instructing, warning/advising, raising awareness, and analysing/evaluating.
+- Identify tones from whole-passage evidence, including neutral, friendly, formal, informal, optimistic, pessimistic, cautious, critical, sympathetic, urgent, humorous and angry.
+- Distinguish formal from informal language without assuming that formality automatically determines tone.
+- Identify the intended audience using greetings, instructions, needed information and language level rather than topic alone.
+- Separate checkable facts from opinions and recognise evaluative language.
+- Distinguish an opinion from bias and recognise balanced presentation.
+- Explain how descriptive or evaluative word choice shapes mood and attitude.
+- Recognise the function of a rhetorical question.
+
+## Set blueprint
+
+| Level | Questions | Intended demand |
+|---|---:|---|
+| Very Easy | 5 | Identify direct purposes, a clearly signalled tone, audience and fact/opinion. |
+| Easy | 5 | Distinguish purpose from tone, identify formal/informal style, and recognise calls to action and rhetorical questions. |
+| Moderate | 5 | Analyse whole-passage tone, balanced presentation, evaluative wording, mood and audience clues. |
+| Difficult | 5 | Distinguish cautious, critical, sympathetic or measured tone; separate opinion from bias; identify analytical purpose and evidence. |
+| Examination Level | 5 | Integrate purpose, audience, tone, style and balance across longer original passages; avoid conclusions based on one word alone. |
+
+## Item design and boundaries
+
+Use original passages in everyday and public contexts such as library announcements, community proposals, guidance notices, survey summaries, learner messages, public information and descriptive writing. Vary the question target so the set tests distinct features without repeating the same definition question. Include all major purpose groups and representative tone/style/audience/fact-opinion/balance/word-choice/rhetorical-question concepts.
+
+Tone and purpose questions must include enough contextual evidence to make the intended answer defensible. Avoid treating one negative word as proof of an entirely negative tone, or a single opinion as proof of bias. A balanced passage may still reach a recommendation. A rhetorical question is identified by its function in context, not merely by a question mark. The focus remains Chapter 92; do not expand into the separate specialist inference or logical-structure lessons. No outside facts are required, and fictional service settings must not be represented as official rules.
+
+## Answer-key and validation plan
+
+- IDs: RC-WSP-L1-001 through RC-WSP-L5-005.
+- Exactly 25 questions, five at each difficulty level, with four options A–D.
+- One unambiguous correct answer per item, supported by the full passage.
+- Check distinction among purpose, tone, style and audience in every relevant question.
+- Verify fact versus opinion and avoid equating all opinions with bias.
+- Verify that balanced presentation fairly acknowledges more than one side; evaluate one-sided language in context.
+- For tone and mood, ensure the cited words and full passage support the selected description.
+- Keep learner questions and separate explained key distinct; match each ID, answer letter and option wording.
+- Explanations must cite specific wording or context, not rely on labels alone.
+- No raw LaTeX and no unsupported previous-year-question claims.
+- Re-fetch all changed files after publication and repeat structural and content checks.
+
+## Publication files
+
+- `questions/writers-style-and-purpose-set-001.md`
+- `answer-keys/writers-style-and-purpose-set-001-answer-key.md`
+- This planning record appended to the collection outline.
+- Updated collection README, central Question Bank README and Book 9 master outline.
