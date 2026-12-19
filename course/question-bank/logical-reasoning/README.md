@@ -1,6 +1,6 @@
 # Logical Reasoning Question Bank
 
-**Status:** Five topic sets published – 125 original questions.
+**Status:** Six topic sets published – 150 original questions.
 
 This collection follows Subject 09 – Logical Reasoning in lesson order. Learner questions and explained answer keys are kept separate.
 
@@ -13,7 +13,7 @@ This collection follows Subject 09 – Logical Reasoning in lesson order. Learne
 | 003 | Syllogism | 79 | Set 001 published |
 | 004 | Clocks | 80 | Set 001 published |
 | 005 | Calendars | 81 | Set 001 published |
-| 006 | Assumptions | 82 | Planned |
+| 006 | Assumptions | 82 | Set 001 published |
 | 007 | Blood Relations | 83 | Planned |
 | 008 | Family Trees | 84 | Planned |
 | 009 | Logical Puzzles | 85 | Planned |
@@ -46,6 +46,14 @@ This collection follows Subject 09 – Logical Reasoning in lesson order. Learne
 - [Source lesson answer key](../../subjects/09-logical-reasoning/answer-keys/005-calendars-answer-key.md)
 - **Coverage:** month lengths, Gregorian leap years, odd days, weekday movement, reference-date calculations, elapsed days, weekday frequencies and the 400-year cycle.
 
+## Assumptions – Set 001
+- [Learner question set – 25 MCQs](./questions/assumptions-set-001.md)
+- [Separate explained answer key](./answer-keys/assumptions-set-001-answer-key.md)
+- [Comprehensive set outline](./course_outline_document.md)
+- [Source lesson – Chapter 82](../../subjects/09-logical-reasoning/lessons/006-assumptions.md)
+- [Source lesson answer key](../../subjects/09-logical-reasoning/answer-keys/006-assumptions-answer-key.md)
+- **Coverage:** unstated ideas, statement purpose, facts versus assumptions and conclusions, denial test, advice and policy assumptions, feasibility, cause-and-effect links, option scope and paired assumptions.
+
 ## Quality policy
 - Five questions at each of five difficulty levels.
 - Four options A–D and exactly one correct answer.
@@ -54,4 +62,4 @@ This collection follows Subject 09 – Logical Reasoning in lesson order. Learne
 - Keep learner questions and explained answers separate.
 - Label generated questions as original practice, not actual PYQs.
 
-**Next:** Assumptions – Set 001 (Subject 09, Lesson 006 – Chapter 82). Inspect the complete source lesson and separate answer key before planning and drafting.
+**Next:** Blood Relations – Set 001 (Subject 09, Lesson 007 – Chapter 83). Inspect the complete source lesson and separate answer key before planning and drafting.

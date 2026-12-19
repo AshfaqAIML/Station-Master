@@ -13,7 +13,7 @@ This is the central entry point for Book 9 – Complete Topic-Wise Question Bank
 | [Advanced Mathematics](./advanced-mathematics/README.md) | Complete – ten topic sets (250 questions) |
 | [Basic Science](./basic-science/README.md) | Complete – thirteen topic sets (325 questions) |
 | [Data Analysis and Interpretation](./data-analysis-and-interpretation/README.md) | In progress – thirteen topic sets (325 questions) |
-| [Logical Reasoning](./logical-reasoning/README.md) | In progress – five topic sets (125 questions) |
+| [Logical Reasoning](./logical-reasoning/README.md) | In progress – six topic sets (150 questions) |
 | Reading Comprehension | Planned |
 | Mental Reasoning | Planned |
 
@@ -34,6 +34,6 @@ This is the central entry point for Book 9 – Complete Topic-Wise Question Bank
 ## Publication checks
 Check wording, options, unique correct answers, calculations, answer-key explanations, syllabus mapping and file links. Keep answer keys separate. The question bank does not guarantee future RRB paper distribution or content; use the latest official notification and corrigenda for recruitment rules.
 
-**Current Book 9 count:** 49 published sets and 1,225 original questions: Mathematics and Numerical Ability (8/200), Advanced Mathematics (10/250), Basic Science (13/325), Data Analysis and Interpretation (13/325), and Logical Reasoning (5/125).
+**Current Book 9 count:** 50 published sets and 1,250 original questions: Mathematics and Numerical Ability (8/200), Advanced Mathematics (10/250), Basic Science (13/325), Data Analysis and Interpretation (13/325), and Logical Reasoning (6/150).
 
-**Next task:** Assumptions – Set 001 (Subject 09, Lesson 006 – Chapter 82). Inspect the complete source lesson and separate answer key before planning and drafting.
+**Next task:** Blood Relations – Set 001 (Subject 09, Lesson 007 – Chapter 83). Inspect the complete source lesson and separate answer key before planning and drafting.
