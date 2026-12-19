@@ -280,3 +280,13 @@ All mathematical expressions in learner-facing question sets and answer keys mus
 - Scope: table anatomy, row/column lookup, units, grouped headings, totals, averages, ratios, percentages, missing values, timetables, rankings, ties and cross-checking.
 - Set specification: 25 original single-answer MCQs, five at each of five difficulty levels, with four options per question.
 - **Next task:** Bar Graphs – Set 001 (Subject 08, Lesson 004 – Chapter 67). Read the full source lesson and separate answer key before drafting.
+
+
+### Data Analysis and Interpretation – Bar Graphs Set 001
+
+- Source lesson: `course/subjects/08-data-analysis-interpretation/lessons/004-bar-graphs.md` and its separate answer key.
+- Learner set: `course/question-bank/data-analysis-and-interpretation/questions/bar-graphs-set-001.md`.
+- Explained answer key: `course/question-bank/data-analysis-and-interpretation/answer-keys/bar-graphs-set-001-answer-key.md`.
+- Scope: axes, scales, horizontal/vertical bars, single/grouped/stacked graphs, legends, totals, averages, percentages, baselines and misleading design.
+- Set specification: 25 original single-answer MCQs, five at each of five difficulty levels, four options each.
+- **Next task:** Line Graphs – Set 001 (Subject 08, Lesson 005 – Chapter 68). Read the full source lesson and separate answer key before drafting.
