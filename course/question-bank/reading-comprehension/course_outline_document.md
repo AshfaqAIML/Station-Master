@@ -1,0 +1,145 @@
+# Course Outline Document – Reading Comprehension Question Bank
+
+**Repository:** [AshfaqAIML/Station-Master](https://github.com/AshfaqAIML/Station-Master)  
+**Programme:** RRB Station Master – Complete Study Course  
+**Stage:** Stage 4 – Practice and Question Banks  
+**Book:** Book 9 – Complete Topic-Wise Question Bank  
+**Collection:** Subject 10 – English Reading Comprehension  
+**Source sequence:** Chapters 86–93 (Lessons 001–008)  
+**Prepared:** 19 December 2026  
+**Status:** Collection architecture prepared; no Reading Comprehension question sets published yet.
+
+## Purpose and source hierarchy
+
+This document governs the Reading Comprehension question-bank collection. The source lessons and their separate answer keys determine terminology, scope and taught methods. The Subject 10 README determines lesson order. The Book 9 master outline governs set structure, difficulty progression and publication. Official RRB notifications govern examination rules; this question bank must not invent official question frequencies or mark distributions.
+
+The source inspection confirmed eight drafted lessons:
+- Chapter 86 – Understanding Passages
+- Chapter 87 – Main Idea
+- Chapter 88 – Supporting Ideas
+- Chapter 89 – Finding Specific Information
+- Chapter 90 – Application Questions
+- Chapter 91 – Logical Structure
+- Chapter 92 – Writer's Style and Purpose
+- Chapter 93 – Drawing Conclusions and Inference
+
+Chapter 86 and its separate answer key were inspected directly before preparing the first-set plan. The remaining lesson sequence and scope were checked against the Subject 10 README; each later set must be planned against its complete source lesson and answer key before drafting.
+
+## Collection objective
+
+Develop passage-based comprehension skills progressively. Learners should read for general meaning, locate direct evidence, interpret structure and language, distinguish supported conclusions from guesses, and select answers that match the text rather than outside assumptions.
+
+## Authoritative topic sequence and scope
+
+| Lesson | Chapter | Topic | Planned question-bank coverage |
+|---:|---:|---|---|
+| 001 | 86 | Understanding Passages | Passage purpose and general meaning; reading method; direct details; skimming and scanning; event order; context clues; pronoun reference; cause/effect; comparison; fact/opinion; inference; not-stated questions; paragraph roles; evidence-based option selection. |
+| 002 | 87 | Main Idea | Topic versus central message; stated and implied main ideas; supporting details; suitable titles; summaries; overly broad/narrow choices. |
+| 003 | 88 | Supporting Ideas | Reasons, examples, facts, explanations, descriptions and details that develop a central point; relevance and evidence. |
+| 004 | 89 | Finding Specific Information | Scanning for names, places, numbers, dates, times, notices, timetables, keywords and equivalent wording; negative questions. |
+| 005 | 90 | Application Questions | Apply passage rules and instructions to new situations; conditions, limits, exceptions, multiple requirements and evidence. |
+| 006 | 91 | Logical Structure | Sequence, cause/effect, comparison/contrast, problem/solution, general-to-specific, process, claim/evidence, conditions and conclusions. |
+| 007 | 92 | Writer's Style and Purpose | Purpose, audience, tone, style, fact/opinion, balance, bias, word choice and rhetorical devices. |
+| 008 | 93 | Drawing Conclusions and Inference | Stated facts versus inferences; combining clues; conclusions; predictions; feelings, causes, settings and context; evidence strength; avoiding unsupported guesses. |
+
+Do not prematurely test later lessons' specialised content as if it has already been taught in Lesson 001. A question set may include only the foundational treatment explicitly present in its source lesson.
+
+## Set architecture
+
+Each topic set contains 25 original single-answer MCQs:
+- Level 1 – Very Easy: 5 questions.
+- Level 2 – Easy: 5 questions.
+- Level 3 – Moderate: 5 questions.
+- Level 4 – Difficult: 5 questions.
+- Level 5 – Examination Level: 5 questions.
+
+Every item must have a unique ID, a short passage or text stimulus where required, one clear question, four options A–D and exactly one defensible answer. Examination Level means original examination-style practice, not an authentic past-paper question.
+
+## Reading stimulus standards
+
+1. Write original passages, notices, instructions, timetables or short extracts suitable for the tested skill.
+2. Include every fact needed to answer; do not require specialist knowledge or web research.
+3. Keep passage length proportionate to the question and difficulty.
+4. Use clear names, dates, quantities and time references; avoid accidental conflicts.
+5. Ensure pronouns have an unambiguous antecedent unless ambiguity itself is the explicit learning objective.
+6. For sequence questions, make time markers precise.
+7. For cause/effect questions, state the causal link or provide sufficient evidence; mere co-occurrence is not proof.
+8. For comparison questions, identify the same dimension being compared.
+9. For fact/opinion questions, make the distinction defensible from wording.
+10. For inference questions, provide sufficient clues and avoid conclusions that require guessing.
+11. For NOT stated / NOT supported questions, ensure exactly one option is genuinely unsupported and the other three are supported.
+12. Keep the correct answer independent of option position and avoid grammatical or length clues.
+
+## Difficulty progression
+
+| Level | Intended demand |
+|---|---|
+| 1 – Very Easy | One short passage, direct retrieval, obvious sequence or simple vocabulary clue. |
+| 2 – Easy | Two related details, clear pronoun reference, simple cause/effect or comparison. |
+| 3 – Moderate | Combine evidence across sentences, distinguish fact/opinion, follow a paragraph or process. |
+| 4 – Difficult | Multi-step evidence, subtle paraphrase, negative wording, competing but text-grounded options. |
+| 5 – Examination Level | Longer or denser original stimulus, integrated comprehension skills, precise inference and distractors that require close textual checking. |
+
+## First set plan – Understanding Passages Set 001
+
+**Source:** Subject 10, Lesson 001 – Chapter 86, plus its separate answer key.
+
+The set should test the introductory skills taught in Chapter 86 without replacing the deeper treatment reserved for Chapters 87–93.
+
+Recommended 25-item blueprint:
+- Level 1: identify a passage's subject; retrieve a stated time/place/number; identify a directly stated action; locate a simple sequence step; distinguish skimming from scanning.
+- Level 2: scan for a named detail; interpret a time-order word; resolve a clear pronoun; use an explanatory context clue; identify a stated cause or result.
+- Level 3: distinguish fact from opinion; identify a shared or contrasting detail; interpret a paragraph's role; select a supported inference; recognise a detail not supplied.
+- Level 4: combine evidence from separate sentences; answer a negative question; distinguish a cause from a coincidental event; reject an option that changes a number or condition; infer a word from contrast or result clues.
+- Level 5: interpret a compact multi-paragraph passage; combine sequence and direct retrieval; distinguish stated fact, inference and unsupported guess; compare two services using multiple details; identify the only unsupported conclusion.
+
+Use diverse everyday and public-service contexts. Railway-related examples may be used, but do not imply that fictional passages state official railway policy.
+
+## File and ID conventions
+
+Collection directory: `course/question-bank/reading-comprehension/`
+
+- Collection outline: `course_outline_document.md`
+- Collection index: `README.md`
+- Learner sets: `questions/<topic-slug>-set-001.md`
+- Separate answer keys: `answer-keys/<topic-slug>-set-001-answer-key.md`
+
+ID prefix: `RC-UP` for Understanding Passages. Use sequential IDs `RC-UP-L1-001` through `RC-UP-L5-005`. Later topics receive distinct prefixes.
+
+## Answer-key requirements
+
+Provide the correct option and answer for every question, followed by a concise explanation identifying the relevant sentence or clue. For inference questions, explain why the conclusion is supported and why it does not exceed the evidence. For NOT-stated questions, explain why the selected option is absent or unsupported and why the alternatives are supported. Recheck every stimulus and option against the answer key.
+
+## Validation checklist
+
+- Exactly 25 unique questions and five questions per level.
+- Four options A–D for every question.
+- Exactly one defensible correct answer per question.
+- Unique IDs and exact question-to-answer-key alignment.
+- All passages and stimuli are original and self-contained.
+- Every answer is supported by the passage.
+- Check dates, times, names, numbers, pronouns, sequence and comparison dimensions.
+- Verify all negative questions and inference boundaries.
+- Ensure distractors are plausible but clearly contradicted or unsupported.
+- No answer labels or explanations in the learner file.
+- No actual-PYQ claims without source verification.
+- No raw LaTeX commands.
+- Update collection README, central Question Bank README and Book 9 master outline after each set.
+- Re-fetch all changed files from GitHub after publication and verify content.
+
+## Publication sequence
+
+1. Understanding Passages – Set 001 (Chapter 86).
+2. Main Idea – Set 001 (Chapter 87).
+3. Supporting Ideas – Set 001 (Chapter 88).
+4. Finding Specific Information – Set 001 (Chapter 89).
+5. Application Questions – Set 001 (Chapter 90).
+6. Logical Structure – Set 001 (Chapter 91).
+7. Writer's Style and Purpose – Set 001 (Chapter 92).
+8. Drawing Conclusions and Inference – Set 001 (Chapter 93).
+
+## Current Book 9 checkpoint
+
+Before this collection, Book 9 had 53 sets and 1,325 original questions across Mathematics and Numerical Ability, Advanced Mathematics, Basic Science, Data Analysis and Interpretation, and Logical Reasoning. The Reading Comprehension collection is now planned but contributes zero published sets and zero questions until its first set is committed and verified.
+
+**Next task:** Draft and publish Understanding Passages – Set 001 only after rechecking the full Chapter 86 lesson and its answer key.

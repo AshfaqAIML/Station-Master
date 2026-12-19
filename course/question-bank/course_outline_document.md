@@ -18,7 +18,7 @@ Consult this document before drafting each new subject collection or set. The la
 | Basic Science | Subject 07 – Basic Science | 13 sets / 325 questions |
 | Data Analysis and Interpretation | Subject 08 – Data Analysis and Interpretation | 13 sets / 325 questions |
 | Logical Reasoning | Subject 09 – Logical Reasoning | 9 sets / 225 questions |
-| Reading Comprehension | Subject 10 – English Reading Comprehension | Planned |
+| Reading Comprehension | Subject 10 – English Reading Comprehension | Collection outline created; Set 001 next |
 | Mental Reasoning | Subject 11 – Mental Reasoning | Planned |
 
 Subject 12 CBAT preparation remains separate. Generic MCQs do not replace official aptitude-test practice.
@@ -62,4 +62,4 @@ Each collection contains a README, comprehensive course_outline_document.md, que
 
 **Latest Book 9 publication:** Logical Puzzles – Set 001 (Subject 09, Lesson 009 – Chapter 85), 25 original MCQs and a separate explained answer key.
 
-**Next task:** Inspect the Book 9 master outline and progress records to identify the next incomplete collection or set. Subject 09 has reached the end of its listed lesson sequence.
+**Current next collection:** Reading Comprehension (Subject 10). The collection outline has been created after inspecting all eight source lesson titles and the first lesson with its separate answer key. Next: publish Understanding Passages – Set 001 (Chapter 86).
