@@ -13,7 +13,7 @@ This is the central entry point for Book 9 – Complete Topic-Wise Question Bank
 | [Advanced Mathematics](./advanced-mathematics/README.md) | Complete – ten topic sets (250 questions) |
 | [Basic Science](./basic-science/README.md) | Complete – thirteen topic sets (325 questions) |
 | [Data Analysis and Interpretation](./data-analysis-and-interpretation/README.md) | In progress – twelve topic sets (300 questions) |
-| Logical Reasoning | Planned |
+| [Logical Reasoning](./logical-reasoning/README.md) | In progress – one topic set (25 questions) |
 | Reading Comprehension | Planned |
 | Mental Reasoning | Planned |
 
@@ -34,6 +34,6 @@ This is the central entry point for Book 9 – Complete Topic-Wise Question Bank
 ## Publication checks
 Check wording, options, unique correct answers, calculations, answer-key explanations, syllabus mapping and file links. Keep answer keys separate. The question bank does not guarantee future RRB paper distribution or content; use the latest official notification and corrigenda for recruitment rules.
 
-**Current Book 9 count:** 43 published sets and 1,075 original questions: Mathematics and Numerical Ability (8/200), Advanced Mathematics (10/250), Basic Science (12/300), and Data Analysis and Interpretation (13/325).
+**Current Book 9 count:** 45 published sets and 1,125 original questions: Mathematics and Numerical Ability (8/200), Advanced Mathematics (10/250), Basic Science (13/325), Data Analysis and Interpretation (13/325), and Logical Reasoning (1/25).
 
-**Next task:** Confirm the authoritative Subject 08 sequence; its current lesson index ends at Lesson 013.
+**Next task:** Binary Logic – Set 001 (Subject 09, Lesson 002 – Chapter 78). Inspect the complete source lesson and separate answer key before drafting.
