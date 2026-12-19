@@ -37,7 +37,7 @@
 
 | ID | Answer | Explanation |
 |---|:---:|---|
-| DI-DIST-L4-001 | **B** | Estimated mean = sum of (midpoint × frequency) ÷ total frequency. Weighted total = (5 × 2) + (15 × 3) + (25 × 5) = 10 + 45 + 125 = 180. Total frequency = 2 + 3 + 5 = 10. Estimated mean = 180 ÷ 10 = 18. |
+| DI-DIST-L4-001 | **C** | Estimated mean = sum of (midpoint × frequency) ÷ total frequency. Weighted total = (5 × 2) + (15 × 3) + (25 × 5) = 10 + 45 + 125 = 180. Total frequency = 2 + 3 + 5 = 10. Estimated mean = 180 ÷ 10 = 18. |
 | DI-DIST-L4-002 | **C** | A density = 12 ÷ 4 = 3. B density = 15 ÷ 5 = 3. They have equal frequency density and therefore equal rectangle heights on the same histogram scale. |
 | DI-DIST-L4-003 | **A** | Approximate symmetry means the two sides are broadly balanced around the centre. It does not require perfect equality or a particular mathematical distribution. |
 | DI-DIST-L4-004 | **B** | Midpoint = (30 + 50) ÷ 2 = 40. Relative frequency = 12 ÷ 60 = 0.20. |
@@ -48,7 +48,7 @@
 | ID | Answer | Explanation |
 |---|:---:|---|
 | DI-DIST-L5-001 | **C** | Cumulative frequency through 30–40 = 4 + 7 + 12 + 5 = 28. |
-| DI-DIST-L5-002 | **B** | Midpoints are 5, 15, 25 and 35. Weighted total = (3 × 5) + (5 × 15) + (7 × 25) + (5 × 35) = 15 + 75 + 175 + 175 = 440. Total frequency = 20. Estimated mean = 440 ÷ 20 = 22. |
+| DI-DIST-L5-002 | **C** | Midpoints are 5, 15, 25 and 35. Weighted total = (3 × 5) + (5 × 15) + (7 × 25) + (5 × 35) = 15 + 75 + 175 + 175 = 440. Total frequency = 20. Estimated mean = 440 ÷ 20 = 22. |
 | DI-DIST-L5-003 | **A** | A density = 18 ÷ 6 = 3; B density = 20 ÷ 10 = 2. Class A has the greater density and therefore the taller rectangle on a common vertical scale. |
 | DI-DIST-L5-004 | **B** | A longer right tail indicates positive skew. In a typical single-peaked positively skewed distribution, mean > median > mode. This is a common pattern, not a universal rule for every dataset. |
 | DI-DIST-L5-005 | **C** | If widths are unequal, raw frequencies alone do not determine rectangle heights. Compare frequency densities; the rectangle area, not height alone, represents frequency. |
@@ -67,7 +67,7 @@
 | DI-DIST-L3-005 | D | DI-DIST-L4-001 | B |
 | DI-DIST-L4-002 | C | DI-DIST-L4-003 | A |
 | DI-DIST-L4-004 | B | DI-DIST-L4-005 | C |
-| DI-DIST-L5-001 | C | DI-DIST-L5-002 | B |
+| DI-DIST-L5-001 | C | DI-DIST-L5-002 | C |
 | DI-DIST-L5-003 | A | DI-DIST-L5-004 | B |
 | DI-DIST-L5-005 | C | | |
 
