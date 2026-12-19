@@ -12,8 +12,8 @@ This is the central entry point for Book 9 – Complete Topic-Wise Question Bank
 |---|---|
 | [Mathematics and Numerical Ability](./mathematics-and-numerical-ability/README.md) | Complete – eight topic sets verified (200 questions total) |
 | [Advanced Mathematics](./advanced-mathematics/README.md) | Complete – ten topic sets verified (250 questions total) |
-| [Basic Science](./basic-science/README.md) | In progress – eleven topic sets published (275 questions) |
-| Data Analysis and Interpretation | Planned |
+| [Basic Science](./basic-science/README.md) | Complete – twelve topic sets published (300 questions total) |
+| [Data Analysis and Interpretation](./data-analysis-and-interpretation/README.md) | In progress – Introduction to Data Set 001 published (25 questions) |
 | Logical Reasoning | Planned |
 | Reading Comprehension | Planned |
 | Mental Reasoning | Planned |
@@ -42,4 +42,6 @@ Do not publish a set as verified without checking question wording, options, uni
 
 The question bank is supplementary preparation material. It does not guarantee the distribution or content of a future RRB paper. Use the latest official RRB notification and corrigenda for syllabus and recruitment rules.
 
-The Mathematics and Numerical Ability collection is complete with eight verified sets (200 questions). Advanced Mathematics is complete with ten published sets: Introduction to Algebra, Algebraic Operations, Linear Equations, Arithmetic Progression, Basic Geometry, Triangles and Circles, Trigonometry, Mensuration, Probability and Statistics (250 original questions, each with a separate explained answer key). Basic Science has twelve published sets (300 original questions), including Levers and Simple Machines – Set 001. Book 9 now contains 30 published sets and 750 original questions. The 12-topic Basic Science collection is complete (300 original questions). Continue with the next Book 9 collection as specified in the master outline.
+**Current Book 9 count:** 31 published sets and 775 original questions: Mathematics and Numerical Ability (8 sets, 200 questions), Advanced Mathematics (10 sets, 250 questions), Basic Science (12 sets, 300 questions), and Data Analysis and Interpretation (1 set, 25 questions). All questions are original practice, not actual previous-year questions.
+
+**Next task:** Data Analysis and Interpretation – Reading Text-Based Data, Set 001 (Subject 08, Lesson 002 – Chapter 65). Consult its full source lesson and separate answer key before drafting.
