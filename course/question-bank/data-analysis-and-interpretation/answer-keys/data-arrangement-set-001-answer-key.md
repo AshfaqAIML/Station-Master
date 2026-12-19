@@ -38,8 +38,8 @@
 | ID | Answer | Explanation |
 |---|:---:|---|
 | DI-DA-L4-001 | **A** | A-B-C must occupy positions 1–3. D and E must follow in that order, and F is last: A, B, C, D, E, F. |
-| DI-DA-L4-002 | **C** | T is before Q; Q is before R; and P is also before R. R is before S. T must be before Q, R and S, so T is first among the five. |
-| DI-DA-L4-003 | **B** | A, B and C occupy positions 1, 2 and 3. F is position 6. D must be before E in positions 4 and 5, so D is 4 and E is 5. **Correct option: A (D).** |
+| DI-DA-L4-002 | **C** | T is before Q, Q is before R, and R is before S. Therefore T is definitely before both R and S. P is before R but its order relative to T is not fixed. |
+| DI-DA-L4-003 | **A** | A, B and C occupy positions 1, 2 and 3. F is position 6. D must be before E in positions 4 and 5, so D is 4 and E is 5. |
 | DI-DA-L4-004 | **C** | Ten minutes before 07:15 is 07:05. |
 | DI-DA-L4-005 | **C** | Y is 8 positions below rank 12, so Y is 20th from the top. From the bottom: 40 − 20 + 1 = 21st. |
 
@@ -78,7 +78,7 @@
 - “Before” is not treated as “immediately before”.
 - Timetable comparisons include minutes.
 - All linked blocks and complete orders were checked against every stated clue.
-- Q3-003 answer is 15th from bottom (option B); Q4-003 answer is D in position 4 (option A); Q5-004 has five candidates between the two ranks (option A). These corrections are reflected in the final answer list.
+- Q3-003 is 15th from bottom (option B); Q4-003 places D in position 4 (option A); Q5-004 has five candidates between the two ranks (option A). The final answer list matches these results.
 - These are original practice questions, not official RRB questions or verified previous-year questions.
 
 **End of answer key.**

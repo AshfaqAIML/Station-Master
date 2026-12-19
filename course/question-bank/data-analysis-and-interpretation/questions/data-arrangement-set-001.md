@@ -128,11 +128,11 @@ Six books A, B, C, D, E and F occupy positions 1 to 6, one per position. A is fi
 - D. B, A, C, D, E, F
 
 ### DI-DA-L4-002
-Five meetings P, Q, R, S and T occur at different times. P is before R; Q is before R; R is before S; and T is before Q. Which event must occur first?
-- A. P
-- B. Q
+Five meetings P, Q, R, S and T occur at different times. P is before R; Q is before R; R is before S; and T is before Q. Which event is definitely before both R and S?
+- A. P only
+- B. Q only
 - C. T
-- D. R
+- D. None of them
 
 ### DI-DA-L4-003
 Six people A, B, C, D, E and F occupy a row from left to right. A is at the extreme left, F at the extreme right, B is immediately to the right of A, C is immediately to the right of B, and D is somewhere to the left of E. Who occupies position 4?
