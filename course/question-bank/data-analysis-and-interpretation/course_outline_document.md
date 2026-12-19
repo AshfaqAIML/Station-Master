@@ -1,58 +1,72 @@
-# Course Outline Document – Data Arrangement
+# Course Outline Document – Multi-Source Data Analysis
 
 **Book:** 9 – Complete Topic-Wise Question Bank  
 **Collection:** Subject 08 – Data Analysis and Interpretation  
-**Source lesson:** Lesson 011 – Chapter 74, Data Arrangement  
+**Source:** Lesson 012 – Chapter 75, Multi-Source Data Analysis  
 **Set:** Set 001 – 25 original MCQs
 
 ## Source material inspected
-- Complete lesson: `course/subjects/08-data-analysis-interpretation/lessons/011-data-arrangement.md`.
-- Complete separate key: `course/subjects/08-data-analysis-interpretation/answer-keys/011-data-arrangement-answer-key.md`.
-- Subject 08 README, course README, current collection README and outline, central Question Bank README, Book 9 master outline, and the preceding Data Sufficiency set and key as format references.
+Complete Chapter 75 lesson and separate answer key, Subject 08 README, current collection README and outline, central Question Bank README, Book 9 master outline, and preceding learner set and answer key for house style.
 
-## Scope and outcomes
-Assess ordered lists and sequences; positions counted from a stated side; before/after versus immediately before/after; between, adjacent and not adjacent; fixed and linked positions; rank from top and bottom; ascending and descending numerical order; chronological timetables; tabular record alignment; constraint checking; elimination; and whether an arrangement is unique.
+## Learning outcomes and assessed scope
+- Select the appropriate source: passage, table, bar chart, line graph, pie chart or timetable.
+- Combine a narrative condition with exact table values.
+- Calculate totals, differences, averages, percentages and percentage changes.
+- Convert pie-chart shares into counts using the correct whole.
+- Distinguish a count of entries from a count of unique people.
+- Recognise repeated presentations of one total and avoid double-counting.
+- Reconcile category, weekly and percentage breakdowns with a shared total.
+- Compare attendance rates and pass rates using the correct denominator.
+- Interpret weekly trend values and distinguish absolute from percentage change.
+- Identify unsupported conclusions and information that cannot be determined.
 
-## Source-grounded rules
-- Use only conditions stated in the question.
-- “Before” and “after” establish relative order, not adjacency.
-- “Immediately before/after” means neighbouring positions.
-- A fixed position is entered before applying linked clues.
-- For ranks from opposite ends of one untied list: total = rank from top + rank from bottom − 1.
-- Rank from top = total − rank from bottom + 1; rank from bottom = total − rank from top + 1.
-- Ascending is smallest to largest; descending is largest to smallest.
-- Compare complete times, including minutes.
-- A valid arrangement satisfies every clue. Do not claim uniqueness unless exactly one order satisfies them.
-- Keep each person's/item's associated facts together in a table.
+## Authoritative source data
 
-## Coverage plan
-25 original single-answer questions, five per difficulty level:
-- Level 1: direct position, immediate neighbour, relative order, simple rank total, ascending/descending.
-- Level 2: rank from an end, chronological ordering, fixed gaps, adjacency, simple record tables.
-- Level 3: linked consecutive blocks, several relative-order constraints, multi-clue row order, rank conversion, mark ordering.
-- Level 4: multi-condition unique arrangements, timetable sequencing, non-adjacency and fixed positions, constraint elimination.
-- Level 5: longer linked chains, combined position/rank calculations, multiple constraints with a single valid order, uniqueness testing and mixed arrangement.
+### Station X – June 2026
+- Monthly entries: April 10,000; May 12,000; June 15,000.
+- Passage: June is 25% above May; the report counts entries, not unique individuals; 40% of June entries occur in two daily peak windows; maintenance affected one day but no daily loss figure is supplied.
+- Counter breakdown: A 6,000; B 5,000; C 4,000; total 15,000.
+- Weekly breakdown: Week 1 3,000; Week 2 3,400; Week 3 3,600; Week 4 5,000; total 15,000.
+- Arrival method: bus 40%; taxi 30%; walking 20%; other 10%; total 100%.
+- These are separate classifications of the same June entries, not separate totals to add together.
 
-## Item construction and answer conventions
-- IDs: `DI-DA-L1-001` through `DI-DA-L5-005`.
-- Four options A–D, exactly one correct answer per question.
-- Each puzzle states the complete set of items/positions needed; no unstated assumptions.
-- If asking for a complete order or exact position, clues must determine one answer. If the learning objective is to test non-uniqueness, options must explicitly reflect that.
-- Generated items are original practice, not official RRB questions or verified PYQs.
+### Training programme
+- Registered 240; attended 200; passed 160.
+- Batch A: registered 120, attended 110, passed 88; absent 10; 55% of all passes.
+- Batch B: registered 120, attended 90, passed 72; absent 30; 45% of all passes.
+- Weekly mock-test averages: 48, 54, 60, 66 (out of 100).
+
+## Coverage and difficulty progression
+25 original single-answer MCQs; five per level:
+- Level 1: direct extraction, basic source identification, simple sum and percentage.
+- Level 2: combine passage and table, derive a share/count, identify correct denominator, average.
+- Level 3: combine multiple tables and chart shares, calculate changes and compare rates.
+- Level 4: cross-source consistency, shared-total interpretation, data sufficiency and careful denominator choice.
+- Level 5: integrated multi-source reasoning, percentage changes, justified conclusions, non-identifiability and mixed-source traps.
+
+## Item and answer conventions
+- IDs: DI-MS-L1-001 through DI-MS-L5-005.
+- Four options A–D, exactly one correct option.
+- State the reporting period, group, unit and denominator whenever needed.
+- Treat all Station X monthly/counter/weekly/arrival figures as entries, not unique people.
+- Never add parallel breakdowns of the same 15,000 June entries.
+- Keep calculations exact until final rounding; label approximations.
+- Do not infer individual overlap between different classifications from equal numerical values.
+- Questions are original practice, not official RRB questions or verified PYQs.
 
 ## Validation checklist
-1. Exactly 25 unique IDs and five questions at each level.
-2. Check every position, rank formula, sequence, time and numerical sort independently.
-3. For each constraint puzzle, enumerate or logically eliminate alternatives; confirm the stated answer satisfies every clue.
-4. Confirm that no extra person/item is omitted or duplicated.
-5. Check all options and ensure exactly one correct response.
-6. Match every answer letter to the learner file and explain the reasoning.
-7. Use readable arithmetic and avoid raw LaTeX commands.
-8. Keep learner questions and explained answer key separate.
+1. 25 unique IDs and five items at each difficulty level.
+2. Recalculate every total, difference, average, rate and percentage independently.
+3. Check every denominator and reporting period.
+4. Confirm that no repeated view of the same total is double-counted.
+5. Ensure unsupported facts remain explicitly undetermined.
+6. Confirm four options and one defensible answer per item.
+7. Match every answer letter to the learner file and provide a clear explanation.
+8. Use readable arithmetic, not raw LaTeX commands.
 
 ## Publication paths
-- Learner set: `questions/data-arrangement-set-001.md`
-- Explained key: `answer-keys/data-arrangement-set-001-answer-key.md`
+- Learner set: `questions/multi-source-data-analysis-set-001.md`
+- Explained key: `answer-keys/multi-source-data-analysis-set-001-answer-key.md`
 
 ## Next topic
-Multi-Source Data Analysis – Set 001 (Subject 08, Lesson 012 – Chapter 75).
+Drawing Conclusions – Set 001 (Subject 08, Lesson 013 – Chapter 76).

@@ -5,7 +5,7 @@
 **Stage:** Stage 4 – Practice and Question Banks  
 **Book:** Book 9 – Complete Topic-Wise Question Bank  
 **Prepared:** 19 December 2026  
-**Status:** Mathematics and Numerical Ability: 8 sets (200); Advanced Mathematics: 10 (250); Basic Science: 12 (300); Data Analysis and Interpretation: 11 (275). Total: 41 sets / 1,025 original questions.
+**Status:** Mathematics and Numerical Ability: 8 sets (200); Advanced Mathematics: 10 (250); Basic Science: 12 (300); Data Analysis and Interpretation: 12 (300). Total: 42 sets / 1,050 original questions.
 
 ## Purpose and source hierarchy
 Consult this document before drafting each new subject collection or set. The latest applicable RRB notification and corrigenda control official examination rules. Subject-wise syllabus crosswalks control topic mapping. Course lessons and separate answer keys control teaching scope and terminology. Label generated questions as original practice. Actual PYQ labels require verification of the paper, year, examination and source.
@@ -18,7 +18,7 @@ Do not invent chapter-wise mark allocations, frequency guarantees or official PY
 | Mathematics and Numerical Ability | Subject 05 – Arithmetic and Numerical Ability | 8 sets / 200 questions |
 | Advanced Mathematics | Subject 06 – Advanced Mathematics and Applications | 10 sets / 250 questions |
 | Basic Science | Subject 07 – Basic Science | 12 sets / 300 questions |
-| Data Analysis and Interpretation | Subject 08 – Data Analysis and Interpretation | 11 sets / 275 questions |
+| Data Analysis and Interpretation | Subject 08 – Data Analysis and Interpretation | 12 sets / 300 questions |
 | Logical Reasoning | Subject 09 – Logical Reasoning | Planned |
 | Reading Comprehension | Subject 10 – English Reading Comprehension | Planned |
 | Mental Reasoning | Subject 11 – Mental Reasoning | Planned |
@@ -46,14 +46,14 @@ Each collection contains a README, comprehensive `course_outline_document.md`, `
 - Mathematics and Numerical Ability: 8 sets – 200 questions.
 - Advanced Mathematics: 10 sets – 250 questions.
 - Basic Science: 12 sets – 300 questions.
-- Data Analysis and Interpretation: Lessons 001–011 (Chapters 64–74), eleven topic sets and eleven separate answer keys – 275 questions.
+- Data Analysis and Interpretation: Lessons 001–012 (Chapters 64–75), twelve topic sets and twelve separate answer keys – 300 questions.
 
-**Book 9 total: 41 sets / 1,025 original questions.**
+**Book 9 total: 42 sets / 1,050 original questions.**
 
 ## Data Analysis and Interpretation – published sequence
-Lessons 001–011, Chapters 64–74, each have Set 001 and a separate answer key. Topics: Introduction to Data; Reading Text-Based Data; Understanding Tables; Bar Graphs; Line Graphs; Pie Charts; Scatter Plots; Statistical Curves and Distributions; Venn Diagrams; Data Sufficiency; Data Arrangement.
+Lessons 001–012, Chapters 64–75, each have Set 001 and a separate answer key. Topics: Introduction to Data; Reading Text-Based Data; Understanding Tables; Bar Graphs; Line Graphs; Pie Charts; Scatter Plots; Statistical Curves and Distributions; Venn Diagrams; Data Sufficiency; Data Arrangement; Multi-Source Data Analysis.
 
-### Latest: Data Arrangement – Set 001
-Grounded in Subject 08, Lesson 011 – Chapter 74 and its separate answer key. The set covers relative order, fixed and linked positions, immediate neighbours, ranks from both ends, numerical ordering, chronological timetables, tabular records, checking every constraint and recognising non-uniqueness. The lesson's key distinctions are preserved: “before” is not “immediately before”; a valid order must satisfy every clue; uniqueness must be established rather than assumed.
+### Latest: Multi-Source Data Analysis – Set 001
+Grounded in Subject 08, Lesson 012 – Chapter 75 and its separate answer key. The set tests source selection, cross-source arithmetic, totals, averages, percentage change, denominator choice, multiple breakdowns of one total, attendance and pass rates, consistency checks, and recognising unsupported conclusions. The Station X data counts entries, not unique individuals; the counter, weekly and arrival-method tables are parallel classifications of the same 15,000 June entries.
 
-**Next task:** Multi-Source Data Analysis – Set 001 (Subject 08, Lesson 012 – Chapter 75). Inspect its complete source lesson and separate answer key before preparing the next set outline and questions.
+**Next task:** Drawing Conclusions – Set 001 (Subject 08, Lesson 013 – Chapter 76). Inspect its complete source lesson and separate answer key before preparing the next set outline and questions.
