@@ -27,10 +27,10 @@
 
 | ID | Answer | Explanation |
 |---|:---:|---|
-| DI-VENN-L3-001 | **C** | Union = 52 + 38 − 15 = 75. Neither = 90 − 75 = 15. **Correction:** the calculated answer is 15, so option A is correct. |
+| DI-VENN-L3-001 | **A** | Union = 52 + 38 − 15 = 75. Neither = 90 − 75 = 15. |
 | DI-VENN-L3-002 | **B** | Union = 28 + 17 + 31 = 76. Neither = 100 − 76 = 24. |
 | DI-VENN-L3-003 | **B** | AB only = inclusive n(A ∩ B) − n(A ∩ B ∩ C) = 14 − 5 = 9. |
-| DI-VENN-L3-004 | **B** | Pair-only regions are AB: 12 − 4 = 8; AC: 10 − 4 = 6; BC: 9 − 4 = 5. Exactly two = 8 + 6 + 5 = 19. **Correction:** option C is correct. |
+| DI-VENN-L3-004 | **C** | Pair-only regions are AB: 12 − 4 = 8; AC: 10 − 4 = 6; BC: 9 − 4 = 5. Exactly two = 8 + 6 + 5 = 19. |
 | DI-VENN-L3-005 | **B** | Union = 36 + 30 − 14 = 52. Neither = 80 − 52 = 28. |
 
 ## Level 4 – Difficult
@@ -48,10 +48,10 @@
 | ID | Answer | Explanation |
 |---|:---:|---|
 | DI-VENN-L5-001 | **B** | Inclusion–exclusion: union = 82 + 70 + 48 − 35 − 24 − 20 + 12 = 133. |
-| DI-VENN-L5-002 | **B** | None = 150 − 133 = 17. **Correction:** option A is correct. |
+| DI-VENN-L5-002 | **A** | None = 150 − 133 = 17. |
 | DI-VENN-L5-003 | **B** | Exactly two = (35 − 12) + (24 − 12) + (20 − 12) = 23 + 12 + 8 = 43. |
-| DI-VENN-L5-004 | **B** | Pair-only regions are 15, 10 and 8. Single-only regions: A = 56 − 15 − 10 − 10 = 21; B = 48 − 15 − 8 − 10 = 15; C = 40 − 10 − 8 − 10 = 12. Exactly one = 21 + 15 + 12 = 48. **Correction:** option C is correct. |
-| DI-VENN-L5-005 | **C** | Pair-only regions: AB = 10, AC = 7, BC = 5. Single-only: A = 45 − 10 − 7 − 7 = 21; B = 38 − 10 − 5 − 7 = 16; C = 32 − 7 − 5 − 7 = 13. Exactly one = 21 + 16 + 13 = 50. **Correction:** none of the options equals 50; this item must be revised before publication. |
+| DI-VENN-L5-004 | **C** | Pair-only regions are 15, 10 and 8. Single-only regions: A = 56 − 15 − 10 − 10 = 21; B = 48 − 15 − 8 − 10 = 15; C = 40 − 10 − 8 − 10 = 12. Exactly one = 21 + 15 + 12 = 48. |
+| DI-VENN-L5-005 | **C** | Pair-only regions: AB = 17 − 7 = 10, AC = 14 − 7 = 7, BC = 12 − 7 = 5. Single-only: A = 45 − 10 − 7 − 7 = 21; B = 38 − 10 − 5 − 7 = 16; C = 32 − 7 − 5 − 7 = 13. Exactly one = 21 + 16 + 13 = 50. |
 
 ## Final answer list
 

@@ -189,7 +189,7 @@ D. 54
 In a three-set survey, n(A) = 45, n(B) = 38, n(C) = 32; inclusive intersections AB = 17, AC = 14, BC = 12; and all three = 7. If the universal total is 80, how many belong to exactly one set?
 A. 35
 B. 42
-C. 49
+C. 50
 D. 56
 
 ---
