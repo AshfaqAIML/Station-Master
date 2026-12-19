@@ -138,6 +138,67 @@ Provide the correct option and answer for every question, followed by a concise 
 7. Writer's Style and Purpose – Set 001 (Chapter 92).
 8. Drawing Conclusions and Inference – Set 001 (Chapter 93).
 
+# Set Planning Document – Main Idea – Set 001
+
+**Book:** 9 – Complete Topic-Wise Question Bank  
+**Collection:** Reading Comprehension (Subject 10)  
+**Source:** Lesson 002 – Chapter 87, Main Idea, and its separate answer key  
+**Prepared:** 19 December 2026  
+**Status:** Planning and source-alignment record for the published Set 001.
+
+## Source inspection and authority
+
+Before drafting, the complete Chapter 87 lesson and its separate answer key were fetched from the repository. The collection outline, collection README, Subject 10 README, prior Understanding Passages set and answer key, and Book 9 master outline were also checked. Chapter 87 controls tested terminology and scope; the Book 9 master outline controls the 25-question/five-level format.
+
+## Learning outcomes to assess
+
+- Distinguish the topic (subject) from the main idea (what the writer says about it).
+- Identify a central message that covers the whole paragraph or passage.
+- Separate the main idea from one supporting example or minor detail.
+- Recognise stated and implied main ideas without inventing information.
+- Avoid assuming the first or final sentence must always be the main idea.
+- Choose a suitable title and a concise summary.
+- Reject options that are too broad, too narrow or unrelated.
+- Use the passage's combined evidence rather than matching isolated words.
+
+## Set blueprint
+
+| Level | Questions | Planned emphasis |
+|---|---:|---|
+| Very Easy | 5 | Short, direct paragraphs; whole-message recognition; a suitable title |
+| Easy | 5 | Clear central purpose across multiple details; distinguish examples from message |
+| Moderate | 5 | Combine details; identify the overall point across related sentences |
+| Difficult | 5 | Implied or distributed central message; distinguish close but incomplete options |
+| Examination Level | 5 | Longer, denser original passages; whole-passage synthesis and precise titles/summaries |
+
+## Item-level design decisions
+
+The 25 items use original public-life and everyday contexts: library services, water access, transport information, community sharing, health awareness, streetlight reporting, school sports, station signs, home gardening, office applications, school arrival, public gardens, museum exhibits, repair sessions, reading rooms, water supply, computer learning, public transport, school gardens, clinic access, library access, stream cleanliness, adult learning, rainwater collection and shared public facilities.
+
+The questions deliberately vary where the central message is expressed or how it is assembled. Some ask directly for the main idea; others ask for the best title or summary. Distractors include a single detail, a claim broader than the passage, an unsupported extension, or an unrelated statement. No outside knowledge is needed.
+
+## Exclusions and boundaries
+
+Do not turn this set into a specialist test of supporting-idea classification, specific-information scanning, application rules, logical structure, writer's purpose or inference methods reserved for later lessons. Ordinary evidence-based interpretation is used only as needed to identify the main idea. No fictional passage is represented as official railway policy or an authentic RRB question.
+
+## Answer-key and validation plan
+
+- Keep learner questions and explanations in separate files.
+- Use IDs RC-MI-L1-001 through RC-MI-L5-005.
+- Confirm five items at each level and four options A–D for each.
+- Independently check that each keyed option covers the whole passage and is uniquely defensible.
+- Ensure no distractor is also a valid central message.
+- Match every answer-key ID, letter and explanation to the learner file.
+- Check that each question stays within Chapter 87's scope and that no raw LaTeX or PYQ claims appear.
+- After publication, fetch all changed files from GitHub and recheck the committed content.
+
+## Publication files
+
+- `questions/main-idea-set-001.md`
+- `answer-keys/main-idea-set-001-answer-key.md`
+- `course_outline_document.md` (this planning record appended to the collection outline)
+- Collection README, central Question Bank README and Book 9 master outline.
+
 ## Current Book 9 checkpoint
 
 Before this collection, Book 9 had 53 sets and 1,325 original questions across Mathematics and Numerical Ability, Advanced Mathematics, Basic Science, Data Analysis and Interpretation, and Logical Reasoning. The Reading Comprehension collection is now planned but contributes zero published sets and zero questions until its first set is committed and verified.

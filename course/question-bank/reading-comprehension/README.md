@@ -1,6 +1,6 @@
 # Reading Comprehension Question Bank
 
-**Status:** Collection architecture created; no question sets published yet.
+**Status:** Two topic sets published – 50 original questions with separate explained answer keys.
 
 This collection follows Subject 10 – English Reading Comprehension in lesson order. Each topic set will contain 25 original single-answer MCQs across five difficulty levels, with a separate explained answer key. Questions must be grounded in the corresponding lesson and its separate answer key.
 
@@ -9,7 +9,7 @@ This collection follows Subject 10 – English Reading Comprehension in lesson o
 | Lesson | Topic | Source chapter | Set status |
 |---|---|---:|---|
 | 001 | Understanding Passages | 86 | Set 001 published |
-| 002 | Main Idea | 87 | Planned |
+| 002 | Main Idea | 87 | Set 001 published |
 | 003 | Supporting Ideas | 88 | Planned |
 | 004 | Finding Specific Information | 89 | Planned |
 | 005 | Application Questions | 90 | Planned |
@@ -37,8 +37,10 @@ This collection follows Subject 10 – English Reading Comprehension in lesson o
 ## Published set
 
 - [Understanding Passages – Set 001](./questions/understanding-passages-set-001.md) – 25 original MCQs.
+- [Main Idea – Set 001](./questions/main-idea-set-001.md) – 25 original MCQs.
+- [Main Idea – Set 001 answer key](./answer-keys/main-idea-set-001-answer-key.md) – separate explanations.
 - [Separate explained answer key](./answer-keys/understanding-passages-set-001-answer-key.md).
 
 ## Next task
 
-Main Idea – Set 001 (Subject 10, Lesson 002 – Chapter 87). Inspect its complete source lesson and separate answer key before drafting.
+Supporting Ideas – Set 001 (Subject 10, Lesson 003 – Chapter 88). Inspect its complete source lesson and separate answer key before drafting.
