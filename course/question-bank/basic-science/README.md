@@ -1,6 +1,6 @@
 # Basic Science Question Bank
 
-**Status:** In progress · Nine topic sets published (225 original questions)
+**Status:** In progress · Eleven topic sets published (275 original questions)
 
 This collection follows Subject 07 – Basic Science in lesson order. Each topic set contains 25 original single-answer questions across five difficulty levels, with a separate explained answer key.
 
@@ -18,7 +18,7 @@ This collection follows Subject 07 – Basic Science in lesson order. Each topic
 | 008 | Energy | Subject 07, Lesson 008 – Chapter 59 | Set 001 published; 25 questions and separate explained key |
 | 009 | Kinetic Energy | Subject 07, Lesson 009 – Chapter 60 | Set 001 published; 25 questions and separate explained key |
 | 010 | Heat and Temperature | Subject 07, Lesson 010 – Chapter 61 | Set 001 published; 25 questions and separate explained key |
-| 011 | Basic Electricity | Subject 07, Lesson 011 – Chapter 62 | Planned |
+| 011 | Basic Electricity | Subject 07, Lesson 011 – Chapter 62 | Set 001 published; 25 questions and separate explained key |
 | 012 | Levers and Simple Machines | Subject 07, Lesson 012 – Chapter 63 | Planned |
 
 ## Units and Measurements – Set 001
@@ -125,3 +125,15 @@ Coverage includes heat and temperature, temperature scales and conversions, ther
 ## Next task
 
 **Heat and Temperature – Set 001** (Subject 07, Lesson 010 – Chapter 61). Read its complete source lesson and separate answer key before drafting.
+
+
+## Basic Electricity – Set 001
+
+- [Learner question set – 25 MCQs](./questions/basic-electricity-set-001.md)
+- [Separate explained answer key](./answer-keys/basic-electricity-set-001-answer-key.md)
+- [Source lesson – Chapter 62](../../subjects/07-basic-science/lessons/011-basic-electricity.md)
+- [Source lesson answer key](../../subjects/07-basic-science/answer-keys/011-basic-electricity-answer-key.md)
+
+Coverage includes electric charge and current, voltage, resistance, circuit components, ammeter and voltmeter connections, Ohm's law, series and parallel circuits, electrical power and energy, kilowatt-hour calculations and fuse safety.
+
+**Next topic:** Levers and Simple Machines – Set 001 (Subject 07, Lesson 012 – Chapter 63).

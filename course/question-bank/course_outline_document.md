@@ -5,7 +5,7 @@
 **Stage:** Stage 4 – Practice and Question Banks  
 **Book:** Book 9 – Complete Topic-Wise Question Bank  
 **Prepared:** 18 December 2026  
-**Status:** Master planning reference; Mathematics and Numerical Ability is complete with eight verified sets (200 questions), Advanced Mathematics is complete with ten published sets (250 questions), and Basic Science has nine published sets: Units and Measurements, Mass, Weight and Density, Motion, Speed and Velocity, Relative Velocity, Friction, Work and Power, Energy, and Kinetic Energy (225 questions). Book 9 total: 675 original questions across twenty-seven sets.
+**Status:** Master planning reference; Mathematics and Numerical Ability is complete with eight verified sets (200 questions), Advanced Mathematics is complete with ten published sets (250 questions), and Basic Science has eleven published sets, including Basic Electricity (275 questions). Book 9 total: 725 original questions across twenty-nine sets.
 
 ---
 
@@ -182,7 +182,7 @@ The following Set 001 learner files and separate answer keys are published:
 | Mass, Weight and Density | [Set 001](./basic-science/questions/mass-weight-and-density-set-001.md) | [Answer key](./basic-science/answer-keys/mass-weight-and-density-set-001-answer-key.md) | Published; content checks passed; rendered visual review pending |
 | Motion | [Set 001](./basic-science/questions/motion-set-001.md) | [Answer key](./basic-science/answer-keys/motion-set-001-answer-key.md) | Published; content checks passed; rendered visual review pending |
 
-Each set contains 25 original questions across five difficulty levels. The twenty-seven published sets contain 675 questions in total. These are original practice questions, not actual previous-year questions.
+Each set contains 25 original questions across five difficulty levels. The twenty-nine published sets contain 725 questions in total. These are original practice questions, not actual previous-year questions.
 
 **Next Book 9 task:** Basic Science – Kinetic Energy, Set 001 (Subject 07, Lesson 009 – Chapter 60). Read the source lesson and separate answer key before drafting.
 
@@ -250,4 +250,13 @@ All mathematical expressions in learner-facing question sets and answer keys mus
 
 **Initial planning decision:** Begin the new Question Bank stage with the Mathematics and Numerical Ability collection, Number System Set 001. Keep each learner question set and its detailed answer key separate.
 
-**Current continuation point:** Units and Measurements, Mass, Weight and Density, Motion, Speed and Velocity, Relative Velocity, Friction, and Work and Power – Set 001 are published; content checks passed and rendered visual review remains pending. Mathematics and Numerical Ability is complete (8 sets, 200 questions); Advanced Mathematics is complete (10 sets, 250 questions); Basic Science has ten published sets (250 questions). Total Book 9 publication: 28 sets, 700 original questions. Continue with Basic Electricity – Set 001 (Subject 07, Lesson 011 – Chapter 62).
+**Current continuation point:** Units and Measurements, Mass, Weight and Density, Motion, Speed and Velocity, Relative Velocity, Friction, and Work and Power – Set 001 are published; content checks passed and rendered visual review remains pending. Mathematics and Numerical Ability is complete (8 sets, 200 questions); Advanced Mathematics is complete (10 sets, 250 questions); Basic Science has eleven published sets (275 questions). Total Book 9 publication: 29 sets, 725 original questions. Continue with Levers and Simple Machines – Set 001 (Subject 07, Lesson 012 – Chapter 63).
+
+### Basic Science – Basic Electricity Set 001
+
+- Source lesson: course/subjects/07-basic-science/lessons/011-basic-electricity.md and its separate answer key.
+- Learner set: course/question-bank/basic-science/questions/basic-electricity-set-001.md.
+- Explained answer key: course/question-bank/basic-science/answer-keys/basic-electricity-set-001-answer-key.md.
+- Scope: charge, current, voltage, resistance, circuit components, measuring instruments, Ohm's law, series/parallel circuits, electrical power and energy, kWh and fuse safety.
+- Set specification: 25 original single-answer MCQs, five at each difficulty level, with four options per question.
+- **Next task:** Levers and Simple Machines – Set 001 (Subject 07, Lesson 012 – Chapter 63).
