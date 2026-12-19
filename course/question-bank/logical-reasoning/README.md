@@ -1,6 +1,6 @@
 # Logical Reasoning Question Bank
 
-**Status:** Seven topic sets published – 175 original questions.
+**Status:** Eight topic sets published – 200 original questions.
 
 This collection follows Subject 09 – Logical Reasoning in lesson order. Learner questions and explained answer keys are kept separate.
 
@@ -15,59 +15,36 @@ This collection follows Subject 09 – Logical Reasoning in lesson order. Learne
 | 005 | Calendars | 81 | Set 001 published |
 | 006 | Assumptions | 82 | Set 001 published |
 | 007 | Blood Relations | 83 | Set 001 published |
-| 008 | Family Trees | 84 | Planned |
+| 008 | Family Trees | 84 | Set 001 published |
 | 009 | Logical Puzzles | 85 | Planned |
 
-## Introduction to Logic – Set 001
-- [Learner question set – 25 MCQs](./questions/introduction-to-logic-set-001.md)
-- [Separate explained answer key](./answer-keys/introduction-to-logic-set-001-answer-key.md)
-- **Coverage:** statements, premises, conclusions, facts and opinions, validity and soundness, deduction, induction and unsupported inferences.
+## Published sets
 
-## Binary Logic – Set 001
-- [Learner question set – 25 MCQs](./questions/binary-logic-set-001.md)
-- [Separate explained answer key](./answer-keys/binary-logic-set-001-answer-key.md)
-- **Coverage:** binary truth values, logical operators, conditionals, truth tables and De Morgan's laws.
+| Topic | Learner set | Explained answer key |
+|---|---|---|
+| Introduction to Logic | [25 MCQs](./questions/introduction-to-logic-set-001.md) | [Answer key](./answer-keys/introduction-to-logic-set-001-answer-key.md) |
+| Binary Logic | [25 MCQs](./questions/binary-logic-set-001.md) | [Answer key](./answer-keys/binary-logic-set-001-answer-key.md) |
+| Syllogism | [25 MCQs](./questions/syllogism-set-001.md) | [Answer key](./answer-keys/syllogism-set-001-answer-key.md) |
+| Clocks | [25 MCQs](./questions/clocks-set-001.md) | [Answer key](./answer-keys/clocks-set-001-answer-key.md) |
+| Calendars | [25 MCQs](./questions/calendars-set-001.md) | [Answer key](./answer-keys/calendars-set-001-answer-key.md) |
+| Assumptions | [25 MCQs](./questions/assumptions-set-001.md) | [Answer key](./answer-keys/assumptions-set-001-answer-key.md) |
+| Blood Relations | [25 MCQs](./questions/blood-relations-set-001.md) | [Answer key](./answer-keys/blood-relations-set-001-answer-key.md) |
+| Family Trees | [25 MCQs](./questions/family-trees-set-001.md) | [Answer key](./answer-keys/family-trees-set-001-answer-key.md) |
 
-## Syllogism – Set 001
-- [Learner question set – 25 MCQs](./questions/syllogism-set-001.md)
-- [Separate explained answer key](./answer-keys/syllogism-set-001-answer-key.md)
-- **Coverage:** categorical statements, Venn diagrams, existence and definite conclusions.
+## Family Trees – Set 001
 
-## Clocks – Set 001
-- [Learner question set – 25 MCQs](./questions/clocks-set-001.md)
-- [Separate explained answer key](./answer-keys/clocks-set-001-answer-key.md)
-- **Coverage:** hand speeds and positions, smaller angles, overlaps, right angles, opposite hands, elapsed time and standard vertical-mirror questions.
-
-## Calendars – Set 001
-- [Learner question set – 25 MCQs](./questions/calendars-set-001.md)
-- [Separate explained answer key](./answer-keys/calendars-set-001-answer-key.md)
 - [Comprehensive set outline](./course_outline_document.md)
-- [Source lesson – Chapter 81](../../subjects/09-logical-reasoning/lessons/005-calendars.md)
-- [Source lesson answer key](../../subjects/09-logical-reasoning/answer-keys/005-calendars-answer-key.md)
-- **Coverage:** month lengths, Gregorian leap years, odd days, weekday movement, reference-date calculations, elapsed days, weekday frequencies and the 400-year cycle.
-
-## Assumptions – Set 001
-- [Learner question set – 25 MCQs](./questions/assumptions-set-001.md)
-- [Separate explained answer key](./answer-keys/assumptions-set-001-answer-key.md)
-- [Comprehensive set outline](./course_outline_document.md)
-- [Source lesson – Chapter 82](../../subjects/09-logical-reasoning/lessons/006-assumptions.md)
-- [Source lesson answer key](../../subjects/09-logical-reasoning/answer-keys/006-assumptions-answer-key.md)
-- **Coverage:** unstated ideas, statement purpose, facts versus assumptions and conclusions, denial test, advice and policy assumptions, feasibility, cause-and-effect links, option scope and paired assumptions.
-
-## Blood Relations – Set 001
-- [Learner question set – 25 MCQs](./questions/blood-relations-set-001.md)
-- [Separate explained answer key](./answer-keys/blood-relations-set-001-answer-key.md)
-- [Comprehensive set outline](./course_outline_document.md)
-- [Source lesson – Chapter 83](../../subjects/09-logical-reasoning/lessons/007-blood-relations.md)
-- [Source lesson answer key](../../subjects/09-logical-reasoning/answer-keys/007-blood-relations-answer-key.md)
-- **Coverage:** relationship direction, gender-neutral links, generations, maternal and paternal relatives, marriage and in-laws, coded relations, half-sibling ambiguity and unsupported assumptions.
+- [Source lesson – Chapter 84](../../subjects/09-logical-reasoning/lessons/008-family-trees.md)
+- [Source lesson answer key](../../subjects/09-logical-reasoning/answer-keys/008-family-trees-answer-key.md)
+- **Coverage:** symbols, generation levels, parent-child and sibling branches, maternal and paternal sides, cousins, marriage and special links, relationship tracing, counting unique people, gender and insufficient information.
 
 ## Quality policy
 - Five questions at each of five difficulty levels.
 - Four options A–D and exactly one correct answer.
-- Recalculate all leap-year rules, odd-day remainders and weekday calculations.
-- Distinguish elapsed days from inclusive date counting.
+- Reconstruct every tree from the clues; verify direction and generation.
+- Count each named person once.
+- Do not infer gender from names, parenthood from marriage or a specific shared parent from sibling status alone.
 - Keep learner questions and explained answers separate.
 - Label generated questions as original practice, not actual PYQs.
 
-**Next:** Family Trees – Set 001 (Subject 09, Lesson 008 – Chapter 84). Inspect the complete source lesson and separate answer key before planning and drafting.
+**Next:** Logical Puzzles – Set 001 (Subject 09, Lesson 009 – Chapter 85). Inspect the complete source lesson and separate answer key before planning and drafting.
