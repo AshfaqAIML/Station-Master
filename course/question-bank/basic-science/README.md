@@ -124,7 +124,7 @@ Coverage includes heat and temperature, temperature scales and conversions, ther
 
 ## Next task
 
-**Heat and Temperature – Set 001** (Subject 07, Lesson 010 – Chapter 61). Read its complete source lesson and separate answer key before drafting.
+**Levers and Simple Machines – Set 001** (Subject 07, Lesson 012 – Chapter 63). Read its complete source lesson and separate answer key before drafting.
 
 
 ## Basic Electricity – Set 001
