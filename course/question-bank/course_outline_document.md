@@ -5,7 +5,7 @@
 **Stage:** Stage 4 – Practice and Question Banks  
 **Book:** Book 9 – Complete Topic-Wise Question Bank  
 **Prepared:** 19 December 2026  
-**Status:** 52 sets / 1,300 original questions published across five active collections.
+**Status:** 53 sets / 1,325 original questions published across five active collections.
 
 ## Purpose and source hierarchy
 Consult this document before drafting each new subject collection or set. The latest applicable RRB notification and corrigenda control official examination rules. Subject-wise syllabus crosswalks control topic mapping. Course lessons and separate answer keys control teaching scope and terminology. Label generated questions as original practice. Actual PYQ labels require verification of the paper, year, examination and source. Do not invent chapter-wise mark allocations, frequency guarantees or official PYQ claims.
@@ -17,7 +17,7 @@ Consult this document before drafting each new subject collection or set. The la
 | Advanced Mathematics | Subject 06 – Advanced Mathematics and Applications | 10 sets / 250 questions |
 | Basic Science | Subject 07 – Basic Science | 13 sets / 325 questions |
 | Data Analysis and Interpretation | Subject 08 – Data Analysis and Interpretation | 13 sets / 325 questions |
-| Logical Reasoning | Subject 09 – Logical Reasoning | 8 sets / 200 questions |
+| Logical Reasoning | Subject 09 – Logical Reasoning | 9 sets / 225 questions |
 | Reading Comprehension | Subject 10 – English Reading Comprehension | Planned |
 | Mental Reasoning | Subject 11 – Mental Reasoning | Planned |
 
@@ -45,9 +45,9 @@ Each collection contains a README, comprehensive course_outline_document.md, que
 - Advanced Mathematics: 10 sets – 250 questions.
 - Basic Science: 13 sets – 325 questions.
 - Data Analysis and Interpretation: 13 sets – 325 questions.
-- Logical Reasoning: Lessons 001–008 (Chapters 77–84), eight topic sets and eight separate answer keys – 200 questions.
+- Logical Reasoning: Lessons 001–009 (Chapters 77–85), nine topic sets and nine separate answer keys – 225 questions. Lesson 009 – Logical Puzzles completes the currently listed Subject 09 lesson sequence.
 
-**Book 9 total: 52 sets / 1,300 original questions.**
+**Book 9 total: 53 sets / 1,325 original questions.**
 
 ## Logical Reasoning – published sequence
 - Introduction to Logic – Set 001: Chapter 77.
@@ -57,8 +57,9 @@ Each collection contains a README, comprehensive course_outline_document.md, que
 - Calendars – Set 001: Chapter 81.
 - Assumptions – Set 001: Chapter 82.
 - Blood Relations – Set 001: Chapter 83.
-- Family Trees – Set 001: Chapter 84. Coverage: symbols, generation levels, parent-child and sibling branches, maternal and paternal sides, cousins, marriage and special links, relationship tracing, counting unique people, gender and insufficient information. The complete source lesson and separate answer key were inspected before planning and drafting.
+- Family Trees – Set 001: Chapter 84.
+- Logical Puzzles – Set 001: Chapter 85. Coverage: clue interpretation, linear and circular seating, ordering, scheduling, floors, matching grids, grouping, ranking, truth/lie reasoning, elimination and uniqueness checks. The complete source lesson and separate answer key were inspected before planning and drafting.
 
-**Latest Book 9 publication:** Family Trees – Set 001 (Subject 09, Lesson 008 – Chapter 84), 25 original MCQs and a separate explained answer key.
+**Latest Book 9 publication:** Logical Puzzles – Set 001 (Subject 09, Lesson 009 – Chapter 85), 25 original MCQs and a separate explained answer key.
 
-**Next task:** Logical Puzzles – Set 001 (Subject 09, Lesson 009 – Chapter 85). Inspect its complete source lesson and separate answer key first.
+**Next task:** Inspect the Book 9 master outline and progress records to identify the next incomplete collection or set. Subject 09 has reached the end of its listed lesson sequence.

@@ -13,7 +13,7 @@ This is the central entry point for Book 9 – Complete Topic-Wise Question Bank
 | [Advanced Mathematics](./advanced-mathematics/README.md) | Complete – ten topic sets (250 questions) |
 | [Basic Science](./basic-science/README.md) | Complete – thirteen topic sets (325 questions) |
 | [Data Analysis and Interpretation](./data-analysis-and-interpretation/README.md) | In progress – thirteen topic sets (325 questions) |
-| [Logical Reasoning](./logical-reasoning/README.md) | In progress – eight topic sets (200 questions) |
+| [Logical Reasoning](./logical-reasoning/README.md) | Complete lesson coverage – nine topic sets (225 questions) |
 | Reading Comprehension | Planned |
 | Mental Reasoning | Planned |
 
@@ -34,6 +34,6 @@ This is the central entry point for Book 9 – Complete Topic-Wise Question Bank
 ## Publication checks
 Check wording, options, unique correct answers, calculations, answer-key explanations, syllabus mapping and file links. Keep answer keys separate. The question bank does not guarantee future RRB paper distribution or content; use the latest official notification and corrigenda for recruitment rules.
 
-**Current Book 9 count:** 52 published sets and 1,300 original questions: Mathematics and Numerical Ability (8/200), Advanced Mathematics (10/250), Basic Science (13/325), Data Analysis and Interpretation (13/325), and Logical Reasoning (8/200).
+**Current Book 9 count:** 53 published sets and 1,325 original questions: Mathematics and Numerical Ability (8/200), Advanced Mathematics (10/250), Basic Science (13/325), Data Analysis and Interpretation (13/325), and Logical Reasoning (9/225).
 
-**Next task:** Logical Puzzles – Set 001 (Subject 09, Lesson 009 – Chapter 85). Inspect the complete source lesson and separate answer key before planning and drafting.
+**Next task:** Review the Book 9 master outline and progress records to identify the next incomplete collection or set; do not assume another Logical Reasoning lesson exists.

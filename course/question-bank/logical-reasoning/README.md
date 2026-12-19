@@ -1,6 +1,6 @@
 # Logical Reasoning Question Bank
 
-**Status:** Eight topic sets published – 200 original questions.
+**Status:** Nine topic sets published – 225 original questions.
 
 This collection follows Subject 09 – Logical Reasoning in lesson order. Learner questions and explained answer keys are kept separate.
 
@@ -16,7 +16,7 @@ This collection follows Subject 09 – Logical Reasoning in lesson order. Learne
 | 006 | Assumptions | 82 | Set 001 published |
 | 007 | Blood Relations | 83 | Set 001 published |
 | 008 | Family Trees | 84 | Set 001 published |
-| 009 | Logical Puzzles | 85 | Planned |
+| 009 | Logical Puzzles | 85 | Set 001 published |
 
 ## Published sets
 
@@ -30,21 +30,24 @@ This collection follows Subject 09 – Logical Reasoning in lesson order. Learne
 | Assumptions | [25 MCQs](./questions/assumptions-set-001.md) | [Answer key](./answer-keys/assumptions-set-001-answer-key.md) |
 | Blood Relations | [25 MCQs](./questions/blood-relations-set-001.md) | [Answer key](./answer-keys/blood-relations-set-001-answer-key.md) |
 | Family Trees | [25 MCQs](./questions/family-trees-set-001.md) | [Answer key](./answer-keys/family-trees-set-001-answer-key.md) |
+| Logical Puzzles | [25 MCQs](./questions/logical-puzzles-set-001.md) | [Answer key](./answer-keys/logical-puzzles-set-001-answer-key.md) |
 
-## Family Trees – Set 001
+## Logical Puzzles – Set 001
 
 - [Comprehensive set outline](./course_outline_document.md)
-- [Source lesson – Chapter 84](../../subjects/09-logical-reasoning/lessons/008-family-trees.md)
-- [Source lesson answer key](../../subjects/09-logical-reasoning/answer-keys/008-family-trees-answer-key.md)
-- **Coverage:** symbols, generation levels, parent-child and sibling branches, maternal and paternal sides, cousins, marriage and special links, relationship tracing, counting unique people, gender and insufficient information.
+- [Source lesson – Chapter 85](../../subjects/09-logical-reasoning/lessons/009-logical-puzzles.md)
+- [Source lesson answer key](../../subjects/09-logical-reasoning/answer-keys/009-logical-puzzles-answer-key.md)
+- **Coverage:** clue interpretation, linear and circular seating, ordering, scheduling, floors, matching grids, grouping, ranking, truth/lie reasoning, elimination and uniqueness checks.
 
 ## Quality policy
 - Five questions at each of five difficulty levels.
 - Four options A–D and exactly one correct answer.
-- Reconstruct every tree from the clues; verify direction and generation.
-- Count each named person once.
-- Do not infer gender from names, parenthood from marriage or a specific shared parent from sibling status alone.
+- Check every clue against the final arrangement.
+- Distinguish immediate from non-immediate order and preserve stated facing direction.
+- Do not treat unknown grid cells as confirmed.
+- Verify group size, exclusions, rankings and truth/lie assumptions.
+- If multiple arrangements fit, do not claim a unique answer.
 - Keep learner questions and explained answers separate.
 - Label generated questions as original practice, not actual PYQs.
 
-**Next:** Logical Puzzles – Set 001 (Subject 09, Lesson 009 – Chapter 85). Inspect the complete source lesson and separate answer key before planning and drafting.
+**Next:** Inspect the Book 9 master outline and progress records to identify the next incomplete collection or set. Subject 09 Lesson 009 is the final lesson in this sequence.
