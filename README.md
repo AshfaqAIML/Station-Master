@@ -83,8 +83,8 @@ The following counts describe the files present on the remote `main` branch when
 | Combined subject-reader PDFs present | 10 |
 | Total PDFs in the subject resource tree | 119 |
 | Local SVG diagrams and visual assets | 1,037 |
-| Published Book 9 topic sets | 19 |
-| Original Book 9 questions in those sets | 475 |
+| Published Book 9 topic sets | 20 |
+| Original Book 9 questions in those sets | 500 |
 
 The missing individual PDF is the expected **Subject 12, Lesson 012 / Chapter 110 – Speed, Accuracy and Performance Review** PDF. Its Markdown source, separate answer key and original diagrams are present. The missing PDF is recorded as pending in the progress and master guide documents; do not infer that it exists merely because the automated build was reported successful.
 
@@ -350,7 +350,7 @@ Each topic set should use five difficulty levels: Very Easy, Easy, Moderate, Dif
 | Ratio and Proportion – Set 001 | [Questions](course/question-bank/mathematics-and-numerical-ability/questions/ratio-and-proportion-set-001.md) | [Explained answers](course/question-bank/mathematics-and-numerical-ability/answer-keys/ratio-and-proportion-set-001-answer-key.md) |
 | Average – Set 001 | [Questions](course/question-bank/mathematics-and-numerical-ability/questions/average-set-001.md) | [Explained answers](course/question-bank/mathematics-and-numerical-ability/answer-keys/average-set-001-answer-key.md) |
 
-These eighteen sets contain **450 original practice questions**. They are not actual previous-year questions. The Mathematics and Numerical Ability question-bank collection is complete; the Advanced Mathematics collection has published **Introduction to Algebra – Set 001**, **Algebraic Operations – Set 001**, **Linear Equations – Set 001**, **Arithmetic Progression – Set 001**, **Basic Geometry – Set 001**, **Triangles and Circles – Set 001**, **Trigonometry – Set 001**, **Mensuration – Set 001**, **Probability – Set 001** and **Statistics – Set 001**. The Advanced Mathematics collection is complete; Basic Science has started with **Units and Measurements – Set 001**. The next task is **Mass, Weight and Density – Set 001**. Confirm the latest task in [Course Status](progress/COURSE-STATUS.md) and the collection README before continuing.
+These twenty sets contain **500 original practice questions**. They are not actual previous-year questions. The Mathematics and Numerical Ability question-bank collection is complete; the Advanced Mathematics collection has published **Introduction to Algebra – Set 001**, **Algebraic Operations – Set 001**, **Linear Equations – Set 001**, **Arithmetic Progression – Set 001**, **Basic Geometry – Set 001**, **Triangles and Circles – Set 001**, **Trigonometry – Set 001**, **Mensuration – Set 001**, **Probability – Set 001** and **Statistics – Set 001**. The Advanced Mathematics collection is complete; Basic Science has published **Units and Measurements – Set 001** and **Mass, Weight and Density – Set 001**. The next task is **Motion – Set 001**. Confirm the latest task in [Course Status](progress/COURSE-STATUS.md) and the collection README before continuing.
 
 ### Book 10 – Tests and Mock Examinations
 
@@ -413,11 +413,11 @@ This section is a high-level snapshot, not a replacement for the live [Course St
 - The subject folders contain separate answer-key files and locally stored diagrams.
 - 109 individual lesson PDFs and 10 combined reader PDFs are present in the checked repository inventory.
 - Subject lesson pages are at different stages of drafting, checking and visual review. Consult each subject README for its own status.
-- Book 9 has eighteen published and checked topic sets (450 original questions): eight in the completed Mathematics and Numerical Ability collection and ten in the completed Advanced Mathematics collection.
+- Book 9 has twenty published topic sets (500 original questions): eight in the completed Mathematics and Numerical Ability collection, ten in the completed Advanced Mathematics collection and two in Basic Science.
 
 ### Explicitly recorded next work
 
-- **Next Book 9 task:** Basic Science – Units and Measurements, Set 001 (Subject 07, Lesson 001).
+- **Next Book 9 task:** Basic Science – Motion, Set 001 (Subject 07, Lesson 003 – Chapter 54).
 - The Mathematics and Numerical Ability question-bank collection is complete; Advanced Mathematics is complete with ten published Set 001 topics through Statistics.
 - Basic Science has started with Units and Measurements – Set 001. The remaining Basic Science topics and the Data Analysis and Interpretation, Logical Reasoning, Reading Comprehension and Mental Reasoning collections still need to be built.
 
