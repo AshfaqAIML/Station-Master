@@ -1,67 +1,62 @@
-# Course Outline Document – Venn Diagrams
+# Course Outline Document – Data Sufficiency
 
 **Book:** 9 – Complete Topic-Wise Question Bank  
 **Collection:** Data Analysis and Interpretation  
-**Source:** Subject 08, Lesson 009 – Chapter 72  
+**Source:** Subject 08, Lesson 010 – Chapter 73  
 **Set:** Set 001 – 25 original MCQs
 
 ## Authoritative source material inspected
-- `course/subjects/08-data-analysis-interpretation/lessons/009-venn-diagrams.md` – full Chapter 72, including concepts, symbols, 20 worked examples, common mistakes, problem-solving method, Practice Sets A and B, and the 15-question chapter-end test.
-- `course/subjects/08-data-analysis-interpretation/answer-keys/009-venn-diagrams-answer-key.md` – full worked solutions for both practice sets and all 15 chapter-test questions, including arithmetic checks.
-- `course/subjects/08-data-analysis-interpretation/README.md` – Subject 08 sequence, scope and lesson status.
-- Current Data Analysis and Interpretation question-bank README, collection outline, central Question Bank README and Book 9 master outline.
-- Existing topic-set conventions for separate learner questions and explained answer keys.
+- `course/subjects/08-data-analysis-interpretation/lessons/010-data-sufficiency.md` – complete lesson including definition, terminology, five-step method, sufficiency patterns, 20 worked examples, two practice sets, common mistakes and chapter-end test.
+- `course/subjects/08-data-analysis-interpretation/answer-keys/010-data-sufficiency-answer-key.md` – separate reasoning for all worked examples, practice questions and chapter test.
+- Subject 08 README and the current collection README, collection outline, central Question Bank README and Book 9 master outline.
+- Existing question-bank structure and five-level difficulty policy.
 
 ## Learning outcomes and coverage
-The set tests the ability to:
-- Identify sets, members and the universal set.
-- Interpret union, intersection, complement and empty intersection.
-- Distinguish only A, only B, exactly one, at least one and neither.
-- Apply two-set inclusion–exclusion and recover missing overlaps or outside regions.
-- Read two-set Venn regions and check that all regions sum to the universal total.
-- Interpret three-set Venn diagrams, inclusive pair intersections and the triple intersection.
-- Calculate pair-only, single-only, exactly-two, exactly-one, at-least-two and none regions.
-- Apply three-set inclusion–exclusion to survey data.
+Assess whether information guarantees one definite answer; distinguish one possible value from a unique value; test Statement I and Statement II independently; combine statements only when necessary; identify hidden assumptions; and recognize the sufficiency outcomes listed in the source lesson.
 
-## Mathematical conventions and safeguards
-- n(A ∪ B) = n(A) + n(B) − n(A ∩ B).
-- Neither A nor B = n(U) − n(A ∪ B).
-- A only = n(A) − n(A ∩ B); B only is analogous.
-- Exactly one of two sets = A only + B only.
-- For three sets, pairwise intersections are inclusive and therefore include the triple intersection.
-- Pair-only AB = n(A ∩ B) − n(A ∩ B ∩ C), with analogous formulas for AC and BC.
-- n(A ∪ B ∪ C) = n(A) + n(B) + n(C) − n(A ∩ B) − n(A ∩ C) − n(B ∩ C) + n(A ∩ B ∩ C).
-- Calculate three-set regions from the centre outward: triple, pair-only, single-only, then outside.
-- “At least two” includes exactly two and all three; “exactly two” excludes the triple region.
-- The sum of all disjoint regions, including none, must equal the universal total.
-- Do not treat pairwise intersection values as pair-only counts unless explicitly stated.
-- No external diagram is needed; every question supplies sufficient numeric data or asks a definition.
+Topic contexts follow the lesson: exact age/value, positivity and sign, parity, sums and two variables, rectangle and square measurements, speed and time, averages, comparisons, remainders, direction, percentage, prime numbers, attendance, worker counts and cost.
+
+## Source-grounded method
+1. Read the question and identify the exact fact requested.
+2. Test Statement I alone, without using II.
+3. Test Statement II alone, without using I.
+4. If neither alone is sufficient, combine both.
+5. Decide whether one definite answer is guaranteed.
+
+A sufficient statement fixes one answer. An insufficient statement leaves multiple possible answers. Do not assume positivity, integrality or other conditions unless supplied.
+
+## Answer-code convention for this set
+The source lesson lists five conceptual patterns but does not prescribe a universal exam option code. This set uses four explicit outcomes to keep four options per question:
+- A: I alone sufficient; II alone insufficient.
+- B: II alone sufficient; I alone insufficient.
+- C: both together sufficient; neither alone sufficient.
+- D: each alone sufficient.
+
+The fifth conceptual pattern from the source—both statements together still insufficient—is not used in this set. Always follow the code order stated in an actual examination; codes can differ by examination.
 
 ## Set design
 - 25 original single-answer MCQs, five per difficulty level.
-- Four options A–D, exactly one defensible answer.
-- IDs DI-VENN-L1-001 through DI-VENN-L5-005.
-- Level 1: universal set, intersection, only-A, disjoint sets and complement.
-- Level 2: union, neither, only-A, exactly one and a missing intersection.
-- Level 3: two-set none, region totals, pair-only from inclusive intersection, exactly two and neither.
-- Level 4: recover intersection from none, calculate single-only and none for three sets, complete two-set regions and pair-only counts.
-- Level 5: three-set inclusion–exclusion, none, exactly two and exactly one with multi-step survey data.
-- Questions are original practice, not official RRB questions or verified previous-year questions.
+- IDs DI-DS-L1-001 through DI-DS-L5-005.
+- Every question has a precise target question and two independent statements.
+- Level 1: direct value, parity, sum, sign and rectangle perimeter.
+- Level 2: comparison, percentage, remainder, mean and equilateral triangle.
+- Level 3: simultaneous variables, positivity, rectangle area, largest value and age difference.
+- Level 4: speed, sign constraints, attendance, average and remainder.
+- Level 5: square area, workforce, divisibility, unit cost and simultaneous equations.
 
 ## Validation checklist
-1. Confirm 25 unique IDs and five questions at each level.
-2. Confirm four options and one correct answer for every item.
-3. Recalculate every two-set union, intersection, complement and neither value.
-4. For three-set problems, distinguish inclusive pair intersections from pair-only regions.
-5. Recalculate all seven inside regions and the outside region when applicable.
-6. Verify exactly-one, exactly-two and at-least-two wording against included regions.
-7. Check that all regions sum to the stated universal total.
-8. Match every answer letter, explanation and final answer-list entry to learner options.
-9. Use readable arithmetic, not raw LaTeX commands.
+1. Confirm 25 unique IDs and five questions per level.
+2. Confirm all four options use the declared code convention.
+3. Test each statement separately before testing the combination.
+4. Ensure every correct classification follows from the exact target question.
+5. Check that no unstated positivity, integer or real-world assumption is introduced.
+6. Recalculate all numerical values, dimensions, rates, percentages and remainders.
+7. Match every answer letter and explanation to the learner options.
+8. Use readable arithmetic, not raw LaTeX commands.
 
 ## Publication paths
-- Learner set: `questions/venn-diagrams-set-001.md`
-- Explained answer key: `answer-keys/venn-diagrams-set-001-answer-key.md`
+- Learner set: `questions/data-sufficiency-set-001.md`
+- Explained answer key: `answer-keys/data-sufficiency-set-001-answer-key.md`
 
 ## Next topic
-Data Sufficiency – Set 001 (Subject 08, Lesson 010 – Chapter 73). Inspect its complete source lesson and separate answer key before drafting the next set.
+Data Arrangement – Set 001 (Subject 08, Lesson 011 – Chapter 74). Inspect the full lesson and separate answer key before drafting the next set.
