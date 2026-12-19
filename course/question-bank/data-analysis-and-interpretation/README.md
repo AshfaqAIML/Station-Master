@@ -1,6 +1,6 @@
 # Data Analysis and Interpretation Question Bank
 
-**Status:** Eight topic sets published – 200 original questions.
+**Status:** Nine topic sets published – 225 original questions.
 
 This collection follows Subject 08 – Data Analysis and Interpretation in lesson order. Each set is grounded in its corresponding source lesson and separate answer key. Learner questions and explained answer keys are kept separate.
 
@@ -16,7 +16,7 @@ This collection follows Subject 08 – Data Analysis and Interpretation in lesso
 | 006 | Pie Charts | 69 | Set 001 published |
 | 007 | Scatter Plots | 70 | Set 001 published |
 | 008 | Statistical Curves and Distributions | 71 | Set 001 published |
-| 009 | Venn Diagrams | 72 | Planned |
+| 009 | Venn Diagrams | 72 | Set 001 published |
 | 010 | Data Sufficiency | 73 | Planned |
 | 011 | Data Arrangement | 74 | Planned |
 | 012 | Multi-Source Data Analysis | 75 | Planned |
@@ -73,14 +73,21 @@ This collection follows Subject 08 – Data Analysis and Interpretation in lesso
 - [Separate explained answer key](./answer-keys/statistical-curves-and-distributions-set-001-answer-key.md)
 - [Source lesson – Chapter 71](../../subjects/08-data-analysis-interpretation/lessons/008-statistical-curves-and-distributions.md)
 - [Source lesson answer key](../../subjects/08-data-analysis-interpretation/answer-keys/008-statistical-curves-and-distributions-answer-key.md)
-- [Set planning document](./course_outline_document.md)
 - **Coverage:** frequency tables, intervals, width and midpoint, relative and cumulative frequency, modal class, histograms, frequency polygons, frequency density, distribution shapes, grouped mean estimates and careful comparisons.
+
+## Venn Diagrams – Set 001
+- [Learner question set – 25 MCQs](./questions/venn-diagrams-set-001.md)
+- [Separate explained answer key](./answer-keys/venn-diagrams-set-001-answer-key.md)
+- [Source lesson – Chapter 72](../../subjects/08-data-analysis-interpretation/lessons/009-venn-diagrams.md)
+- [Source lesson answer key](../../subjects/08-data-analysis-interpretation/answer-keys/009-venn-diagrams-answer-key.md)
+- [Set planning document](./course_outline_document.md)
+- **Coverage:** sets and universal set, union, intersection, complement, disjoint sets, only/exactly one/at least one/neither, inclusive three-set intersections, pair-only regions, inclusion–exclusion and survey-region checks.
 
 ## Quality policy
 - Five questions at each of five difficulty levels.
 - Four options per MCQ and exactly one correct answer.
 - Check all calculations and answer-key alignment.
-- Keep later graph topics in their own source-aligned sets.
+- Keep later topics in their own source-aligned sets.
 - Label generated questions as original practice, not actual PYQs.
 
-**Next topic:** Venn Diagrams – Set 001 (Subject 08, Lesson 009 – Chapter 72). Inspect its complete source lesson and separate answer key before drafting.
+**Next topic:** Data Sufficiency – Set 001 (Subject 08, Lesson 010 – Chapter 73). Inspect its complete source lesson and separate answer key before drafting.
