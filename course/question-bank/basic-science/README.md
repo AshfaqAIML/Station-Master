@@ -43,7 +43,7 @@ Coverage includes mass and inertia, weight and gravity, Earth/Moon comparisons, 
 
 - Five questions at each difficulty level: Very Easy, Easy, Moderate, Difficult and Examination Level.
 - Four options per MCQ and exactly one correct answer.
-- Unique IDs use the `BS-MEAS` prefix for this topic.
+- Unique IDs use the `BS-MEAS` prefix for Units and Measurements and the `BS-MWD` prefix for Mass, Weight and Density.
 - Keep learner questions and explained answer keys separate.
 - Verify every numerical calculation, unit, answer letter and source link.
 - Label generated questions as original practice, never as actual PYQs without a verified paper.
@@ -52,4 +52,4 @@ Coverage includes mass and inertia, weight and gravity, Earth/Moon comparisons, 
 
 ## Next task
 
-**Mass, Weight and Density – Set 001** (Subject 07, Lesson 002 – Chapter 53). Read its complete source lesson and separate answer key before drafting.
+**Motion – Set 001** (Subject 07, Lesson 003 – Chapter 54). Read its complete source lesson and separate answer key before drafting.
