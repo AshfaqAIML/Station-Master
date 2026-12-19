@@ -378,3 +378,63 @@ The set covers conditions, limits, multiple requirements, exceptions, negative r
 - `answer-keys/application-questions-set-001-answer-key.md`
 - This planning record appended to the collection outline.
 - Updated collection README, central Question Bank README and Book 9 master outline.
+
+ 
+# Set Planning Document – Logical Structure – Set 001
+
+**Book:** 9 – Complete Topic-Wise Question Bank  
+**Collection:** Reading Comprehension (Subject 10)  
+**Source:** Lesson 006 – Chapter 91, Logical Structure, and its separate answer key  
+**Prepared:** 19 December 2026  
+**Status:** Source-aligned plan for Set 001.
+
+## Source inspection and authority
+
+The complete Chapter 91 lesson and its separate answer key were fetched and reviewed before drafting. This includes the lesson objectives, pattern descriptions, connector table, six-step method, 20 worked examples, both ten-item practice sets and the 15-question chapter-end test. The Subject 10 README, Reading Comprehension collection outline and README, previous Application Questions learner set and answer key, central Question Bank README and Book 9 master outline were also checked. Chapter 91 controls the terminology and coverage; Book 9 controls the 25-question structure and five-level progression.
+
+## Learning outcomes
+
+- Distinguish the main idea (what a passage is about) from logical structure (how its ideas are arranged and connected).
+- Recognise sequence and chronological order, including stages in a process.
+- Identify cause and effect without confusing time order or coincidence with causation.
+- Recognise comparison and contrast, including passages that use both.
+- Identify a problem, its cause where stated, and a solution or response.
+- Distinguish general-to-specific illustration from specific-to-general conclusion.
+- Recognise claim and supporting evidence, examples, conditions and results.
+- Identify order of importance and mixed structures.
+- Interpret connectors as clues, then confirm the relationship by reading the connected sentences together.
+
+## Set blueprint
+
+| Level | Questions | Intended demand |
+|---|---:|---|
+| Very Easy | 5 | Identify a clearly signalled sequence, cause/effect, comparison, example or problem/solution pattern in a short stimulus. |
+| Easy | 5 | Identify how adjacent sentences relate; distinguish example, evidence, result and contrast. |
+| Moderate | 5 | Interpret multi-sentence passages, separate cause from sequence, and identify general/specific or condition/result relationships. |
+| Difficult | 5 | Handle mixed relationships, order of importance, claim/evidence, specific-to-general conclusions and close distractors. |
+| Examination Level | 5 | Analyse denser original passages with more than one structure pattern; identify the dominant organisation or the exact role of a sentence. |
+
+## Item design and boundaries
+
+Use original, self-contained passages in ordinary and public-life contexts. Balance the source lesson's patterns: sequence/chronological order, cause and effect, comparison and contrast, problem and solution, general-to-specific, specific-to-general, process/stages, claim and evidence, example/illustration, condition and result, order of importance and mixed structure. Include connector clues such as first, next, finally, because, therefore, however, both, for example, if and unless, but do not make the answer depend on a connector alone. Require the learner to read the surrounding sentence(s) and interpret their relationship.
+
+Do not turn this set into a main-idea, inference, application-rule or specific-information test. Some simple factual comprehension is necessary to explain structure, but the target must remain the arrangement or relationship between ideas. Keep chronology distinct from causality: a later event is not automatically caused by the earlier one. Any fictional procedure or public-service context is a reading exercise, not official railway policy.
+
+## Answer-key and validation plan
+
+- IDs: RC-LS-L1-001 through RC-LS-L5-005.
+- Exactly 25 questions, five at each level, four options A–D.
+- One unambiguous correct option per item, supported by the supplied passage.
+- Check that alternatives are meaningfully distinct and do not describe a second valid pattern in the same passage unless the question asks for the mixed or dominant structure.
+- Check sequence versus cause, comparison versus contrast, problem versus cause, general versus specific, and claim versus evidence carefully.
+- Keep the learner set and separate explained key distinct; match every ID, answer letter and answer wording.
+- Explanations should cite the actual relationship or sentence function, not merely repeat a connector.
+- No raw LaTeX and no unsupported previous-year-question claims.
+- Re-fetch all changed files after publication and repeat structural and content checks.
+
+## Publication files
+
+- `questions/logical-structure-set-001.md`
+- `answer-keys/logical-structure-set-001-answer-key.md`
+- This planning record appended to the collection outline.
+- Updated collection README, central Question Bank README and Book 9 master outline.

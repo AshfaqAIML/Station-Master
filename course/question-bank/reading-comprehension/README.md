@@ -1,6 +1,6 @@
 # Reading Comprehension Question Bank
 
-**Status:** Five topic sets published – 125 original questions with separate explained answer keys.
+**Status:** Six topic sets published – 150 original questions with separate explained answer keys.
 
 This collection follows Subject 10 – English Reading Comprehension in lesson order. Each topic set will contain 25 original single-answer MCQs across five difficulty levels, with a separate explained answer key. Questions must be grounded in the corresponding lesson and its separate answer key.
 
@@ -13,7 +13,7 @@ This collection follows Subject 10 – English Reading Comprehension in lesson o
 | 003 | Supporting Ideas | 88 | Set 001 published |
 | 004 | Finding Specific Information | 89 | Set 001 published |
 | 005 | Application Questions | 90 | Set 001 published |
-| 006 | Logical Structure | 91 | Planned |
+| 006 | Logical Structure | 91 | Set 001 published |
 | 007 | Writer's Style and Purpose | 92 | Planned |
 | 008 | Drawing Conclusions and Inference | 93 | Planned |
 
@@ -53,6 +53,11 @@ This collection follows Subject 10 – English Reading Comprehension in lesson o
 - [Application Questions – Set 001](./questions/application-questions-set-001.md) – 25 original MCQs.
 - [Application Questions – Set 001 answer key](./answer-keys/application-questions-set-001-answer-key.md) – separate explanations.
 
+## Published set
+
+- [Logical Structure – Set 001](./questions/logical-structure-set-001.md) – 25 original MCQs.
+- [Logical Structure – Set 001 answer key](./answer-keys/logical-structure-set-001-answer-key.md) – separate explanations.
+
 ## Next task
 
-Logical Structure – Set 001 (Subject 10, Lesson 006 – Chapter 91). Inspect its complete source lesson and separate answer key before drafting.
+Writer's Style and Purpose – Set 001 (Subject 10, Lesson 007 – Chapter 92). Inspect its complete source lesson and separate answer key before drafting.
