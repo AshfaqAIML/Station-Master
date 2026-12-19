@@ -1,62 +1,58 @@
-# Course Outline Document – Data Sufficiency
+# Course Outline Document – Data Arrangement
 
 **Book:** 9 – Complete Topic-Wise Question Bank  
-**Collection:** Data Analysis and Interpretation  
-**Source:** Subject 08, Lesson 010 – Chapter 73  
+**Collection:** Subject 08 – Data Analysis and Interpretation  
+**Source lesson:** Lesson 011 – Chapter 74, Data Arrangement  
 **Set:** Set 001 – 25 original MCQs
 
-## Authoritative source material inspected
-- `course/subjects/08-data-analysis-interpretation/lessons/010-data-sufficiency.md` – complete lesson including definition, terminology, five-step method, sufficiency patterns, 20 worked examples, two practice sets, common mistakes and chapter-end test.
-- `course/subjects/08-data-analysis-interpretation/answer-keys/010-data-sufficiency-answer-key.md` – separate reasoning for all worked examples, practice questions and chapter test.
-- Subject 08 README and the current collection README, collection outline, central Question Bank README and Book 9 master outline.
-- Existing question-bank structure and five-level difficulty policy.
+## Source material inspected
+- Complete lesson: `course/subjects/08-data-analysis-interpretation/lessons/011-data-arrangement.md`.
+- Complete separate key: `course/subjects/08-data-analysis-interpretation/answer-keys/011-data-arrangement-answer-key.md`.
+- Subject 08 README, course README, current collection README and outline, central Question Bank README, Book 9 master outline, and the preceding Data Sufficiency set and key as format references.
 
-## Learning outcomes and coverage
-Assess whether information guarantees one definite answer; distinguish one possible value from a unique value; test Statement I and Statement II independently; combine statements only when necessary; identify hidden assumptions; and recognize the sufficiency outcomes listed in the source lesson.
+## Scope and outcomes
+Assess ordered lists and sequences; positions counted from a stated side; before/after versus immediately before/after; between, adjacent and not adjacent; fixed and linked positions; rank from top and bottom; ascending and descending numerical order; chronological timetables; tabular record alignment; constraint checking; elimination; and whether an arrangement is unique.
 
-Topic contexts follow the lesson: exact age/value, positivity and sign, parity, sums and two variables, rectangle and square measurements, speed and time, averages, comparisons, remainders, direction, percentage, prime numbers, attendance, worker counts and cost.
+## Source-grounded rules
+- Use only conditions stated in the question.
+- “Before” and “after” establish relative order, not adjacency.
+- “Immediately before/after” means neighbouring positions.
+- A fixed position is entered before applying linked clues.
+- For ranks from opposite ends of one untied list: total = rank from top + rank from bottom − 1.
+- Rank from top = total − rank from bottom + 1; rank from bottom = total − rank from top + 1.
+- Ascending is smallest to largest; descending is largest to smallest.
+- Compare complete times, including minutes.
+- A valid arrangement satisfies every clue. Do not claim uniqueness unless exactly one order satisfies them.
+- Keep each person's/item's associated facts together in a table.
 
-## Source-grounded method
-1. Read the question and identify the exact fact requested.
-2. Test Statement I alone, without using II.
-3. Test Statement II alone, without using I.
-4. If neither alone is sufficient, combine both.
-5. Decide whether one definite answer is guaranteed.
+## Coverage plan
+25 original single-answer questions, five per difficulty level:
+- Level 1: direct position, immediate neighbour, relative order, simple rank total, ascending/descending.
+- Level 2: rank from an end, chronological ordering, fixed gaps, adjacency, simple record tables.
+- Level 3: linked consecutive blocks, several relative-order constraints, multi-clue row order, rank conversion, mark ordering.
+- Level 4: multi-condition unique arrangements, timetable sequencing, non-adjacency and fixed positions, constraint elimination.
+- Level 5: longer linked chains, combined position/rank calculations, multiple constraints with a single valid order, uniqueness testing and mixed arrangement.
 
-A sufficient statement fixes one answer. An insufficient statement leaves multiple possible answers. Do not assume positivity, integrality or other conditions unless supplied.
-
-## Answer-code convention for this set
-The source lesson lists five conceptual patterns but does not prescribe a universal exam option code. This set uses four explicit outcomes to keep four options per question:
-- A: I alone sufficient; II alone insufficient.
-- B: II alone sufficient; I alone insufficient.
-- C: both together sufficient; neither alone sufficient.
-- D: each alone sufficient.
-
-The fifth conceptual pattern from the source—both statements together still insufficient—is not used in this set. Always follow the code order stated in an actual examination; codes can differ by examination.
-
-## Set design
-- 25 original single-answer MCQs, five per difficulty level.
-- IDs DI-DS-L1-001 through DI-DS-L5-005.
-- Every question has a precise target question and two independent statements.
-- Level 1: direct value, parity, sum, sign and rectangle perimeter.
-- Level 2: comparison, percentage, remainder, mean and equilateral triangle.
-- Level 3: simultaneous variables, positivity, rectangle area, largest value and age difference.
-- Level 4: speed, sign constraints, attendance, average and remainder.
-- Level 5: square area, workforce, divisibility, unit cost and simultaneous equations.
+## Item construction and answer conventions
+- IDs: `DI-DA-L1-001` through `DI-DA-L5-005`.
+- Four options A–D, exactly one correct answer per question.
+- Each puzzle states the complete set of items/positions needed; no unstated assumptions.
+- If asking for a complete order or exact position, clues must determine one answer. If the learning objective is to test non-uniqueness, options must explicitly reflect that.
+- Generated items are original practice, not official RRB questions or verified PYQs.
 
 ## Validation checklist
-1. Confirm 25 unique IDs and five questions per level.
-2. Confirm all four options use the declared code convention.
-3. Test each statement separately before testing the combination.
-4. Ensure every correct classification follows from the exact target question.
-5. Check that no unstated positivity, integer or real-world assumption is introduced.
-6. Recalculate all numerical values, dimensions, rates, percentages and remainders.
-7. Match every answer letter and explanation to the learner options.
-8. Use readable arithmetic, not raw LaTeX commands.
+1. Exactly 25 unique IDs and five questions at each level.
+2. Check every position, rank formula, sequence, time and numerical sort independently.
+3. For each constraint puzzle, enumerate or logically eliminate alternatives; confirm the stated answer satisfies every clue.
+4. Confirm that no extra person/item is omitted or duplicated.
+5. Check all options and ensure exactly one correct response.
+6. Match every answer letter to the learner file and explain the reasoning.
+7. Use readable arithmetic and avoid raw LaTeX commands.
+8. Keep learner questions and explained answer key separate.
 
 ## Publication paths
-- Learner set: `questions/data-sufficiency-set-001.md`
-- Explained answer key: `answer-keys/data-sufficiency-set-001-answer-key.md`
+- Learner set: `questions/data-arrangement-set-001.md`
+- Explained key: `answer-keys/data-arrangement-set-001-answer-key.md`
 
 ## Next topic
-Data Arrangement – Set 001 (Subject 08, Lesson 011 – Chapter 74). Inspect the full lesson and separate answer key before drafting the next set.
+Multi-Source Data Analysis – Set 001 (Subject 08, Lesson 012 – Chapter 75).
