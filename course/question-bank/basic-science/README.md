@@ -1,6 +1,6 @@
 # Basic Science Question Bank
 
-**Status:** In progress · Six topic sets published (150 original questions)
+**Status:** In progress · Seven topic sets published (175 original questions)
 
 This collection follows Subject 07 – Basic Science in lesson order. Each topic set contains 25 original single-answer questions across five difficulty levels, with a separate explained answer key.
 
@@ -14,7 +14,7 @@ This collection follows Subject 07 – Basic Science in lesson order. Each topic
 | 004 | Speed and Velocity | Subject 07, Lesson 004 – Chapter 55 | Set 001 published; 25 questions and separate explained key |
 | 005 | Relative Velocity | Subject 07, Lesson 005 – Chapter 56 | Set 001 published; 25 questions and separate explained key |
 | 006 | Friction | Subject 07, Lesson 006 – Chapter 57 | Set 001 published; 25 questions and separate explained key |
-| 007 | Work and Power | Subject 07, Lesson 007 – Chapter 58 | Planned |
+| 007 | Work and Power | Subject 07, Lesson 007 – Chapter 58 | Set 001 published; 25 questions and separate explained key |
 | 008 | Energy | Subject 07, Lesson 008 – Chapter 59 | Planned |
 | 009 | Kinetic Energy | Subject 07, Lesson 009 – Chapter 60 | Planned |
 | 010 | Heat and Temperature | Subject 07, Lesson 010 – Chapter 61 | Planned |
@@ -75,11 +75,20 @@ Coverage includes reference frames, relative velocity, signed directions, same/o
 
 Coverage includes friction direction and types, limiting and sliding friction, normal reaction, coefficients, static-friction adjustment, vehicle grip, braking, drag and methods of increasing or reducing friction.
 
+## Work and Power – Set 001
+
+- [Open learner question set – 25 MCQs](./questions/work-and-power-set-001.md)
+- [Open separate explained answer key](./answer-keys/work-and-power-set-001-answer-key.md)
+- [Open source lesson – Chapter 58](../../subjects/07-basic-science/lessons/007-work-and-power.md)
+- [Open source lesson answer key](../../subjects/07-basic-science/answer-keys/007-work-and-power-answer-key.md)
+
+Coverage includes the scientific meaning of work, positive/negative/zero work, force and displacement, work at an angle, work against gravity, power, work–time calculations, power of moving vehicles, watts, kilowatts, horsepower and force–displacement graphs.
+
 ## Quality policy
 
 - Five questions at each difficulty level: Very Easy, Easy, Moderate, Difficult and Examination Level.
 - Four options per MCQ and exactly one correct answer.
-- Unique IDs use the `BS-MEAS` prefix for Units and Measurements, `BS-MWD` for Mass, Weight and Density, `BS-MOT` for Motion, and `BS-SV` for Speed and Velocity, and `BS-RV` for Relative Velocity, and `BS-FR` for Friction.
+- Unique IDs use the `BS-MEAS` prefix for Units and Measurements, `BS-MWD` for Mass, Weight and Density, `BS-MOT` for Motion, and `BS-SV` for Speed and Velocity, and `BS-RV` for Relative Velocity, and `BS-FR` for Friction, and `BS-WP` for Work and Power.
 - Keep learner questions and explained answer keys separate.
 - Verify every numerical calculation, unit, answer letter and source link.
 - Label generated questions as original practice, never as actual PYQs without a verified paper.
