@@ -5,132 +5,132 @@
 **Source:** Lesson 004 – Chapter 89, Finding Specific Information  
 **Related learner set:** [Finding Specific Information – Set 001](../questions/finding-specific-information-set-001.md)
 
-These are original practice questions. Each explanation identifies the exact detail and, where relevant, distinguishes it from a nearby or similar fact.
+## Answers and explanations
 
-## Level 1 – Very Easy
+### Level 1 – Very Easy
 
-### RC-FSI-L1-001
-**Correct option: The notice directly names Room 6 as the location. — undefined**  
-undefined
+#### RC-FSI-L1-001
+**Correct option: A — Room 6**  
+Room 6 is the location explicitly assigned to the vaccination desk.
 
-### RC-FSI-L1-002
-**Correct option: The stated meeting day is Thursday. — undefined**  
-undefined
+#### RC-FSI-L1-002
+**Correct option: B — Thursday**  
+The notice directly states that the club meets on Thursday.
 
-### RC-FSI-L1-003
-**Correct option: The exact weight is given as 2.8 kilograms. — undefined**  
-undefined
+#### RC-FSI-L1-003
+**Correct option: C — 2.8 kilograms**  
+The exact weight is 2.8 kilograms.
 
-### RC-FSI-L1-004
-**Correct option: The question asks for opening time, not closing time. — undefined**  
-undefined
+#### RC-FSI-L1-004
+**Correct option: B — 8:30 a.m.**  
+The opening time is 8:30 a.m.; 3 p.m. is the closing time.
 
-### RC-FSI-L1-005
-**Correct option: The founding year is stated directly as 1996. — undefined**  
-undefined
+#### RC-FSI-L1-005
+**Correct option: C — 1996**  
+The founding year is stated as 1996.
 
-## Level 2 – Easy
+### Level 2 – Easy
 
-### RC-FSI-L2-001
-**Correct option: The date by which applications must arrive is 17 July. — undefined**  
-undefined
+#### RC-FSI-L2-001
+**Correct option: B — 17 July**  
+Applications must reach the office by 17 July.
 
-### RC-FSI-L2-002
-**Correct option: Match the Green Line to its own departure bay: Bay 5. — undefined**  
-undefined
+#### RC-FSI-L2-002
+**Correct option: C — Bay 5**  
+The Green Line is assigned to Bay 5, not the Blue Line's Bay 3.
 
-### RC-FSI-L2-003
-**Correct option: The timetable gives 10:45 a.m. as the arrival time. — undefined**  
-undefined
+#### RC-FSI-L2-003
+**Correct option: B — 10:45 a.m.**  
+The listed arrival time is 10:45 a.m.
 
-### RC-FSI-L2-004
-**Correct option: The passage uses 'opposite' to identify the public park. — undefined**  
-undefined
+#### RC-FSI-L2-004
+**Correct option: C — The public park**  
+The location relationship says it is opposite the public park.
 
-### RC-FSI-L2-005
-**Correct option: The exact number of girls is stated as 230; no calculation is needed. — undefined**  
-undefined
+#### RC-FSI-L2-005
+**Correct option: B — 230**  
+The number of girls is given directly as 230.
 
-## Level 3 – Moderate
+### Level 3 – Moderate
 
-### RC-FSI-L3-001
-**Correct option: The required arrival time is 8:30 a.m.; gate-closing and examination times are different. — undefined**  
-undefined
+#### RC-FSI-L3-001
+**Correct option: C — 8:30 a.m.**  
+The required entry time is 8:30 a.m.; the gate-closing and examination times are different.
 
-### RC-FSI-L3-002
-**Correct option: The sequence explicitly places Lakhanpur after Noorabad. — undefined**  
-undefined
+#### RC-FSI-L3-002
+**Correct option: B — Lakhanpur**  
+Lakhanpur is named immediately after Noorabad in the route.
 
-### RC-FSI-L3-003
-**Correct option: The geography section is assigned to Shelf G-08. — undefined**  
-undefined
+#### RC-FSI-L3-003
+**Correct option: B — Shelf G-08**  
+The geography section is listed at Shelf G-08.
 
-### RC-FSI-L3-004
-**Correct option: The end of the evening shift is 10 p.m. — undefined**  
-undefined
+#### RC-FSI-L3-004
+**Correct option: C — 10 p.m.**  
+The evening shift ends at 10 p.m.
 
-### RC-FSI-L3-005
-**Correct option: The negative statement excludes bank cheques. — undefined**  
-undefined
+#### RC-FSI-L3-005
+**Correct option: C — Bank cheque**  
+Bank cheques are explicitly not accepted.
 
-## Level 4 – Difficult
+### Level 4 – Difficult
 
-### RC-FSI-L4-001
-**Correct option: The enquiry desk handles questions; it is located at counter 4. — undefined**  
-undefined
+#### RC-FSI-L4-001
+**Correct option: B — Counter 4**  
+Questions about a delayed train belong at the enquiry desk, counter 4.
 
-### RC-FSI-L4-002
-**Correct option: The question asks about online submission, whose deadline is 12 September. — undefined**  
-undefined
+#### RC-FSI-L4-002
+**Correct option: C — 12 September**  
+The online submission deadline is 12 September; 16 September is for fee payment.
 
-### RC-FSI-L4-003
-**Correct option: The destination arrival time is 11:20 a.m.; 9:50 a.m. is the departure time. — undefined**  
-undefined
+#### RC-FSI-L4-003
+**Correct option: B — 11:20 a.m.**  
+The arrival time at Anantnag is 11:20 a.m.
 
-### RC-FSI-L4-004
-**Correct option: Read the subject and room from the same row: Chemistry is in Room 16. — undefined**  
-undefined
+#### RC-FSI-L4-004
+**Correct option: C — Room 16**  
+Chemistry is paired with Room 16 in the list.
 
-### RC-FSI-L4-005
-**Correct option: Gate C is reserved for deliveries, so it is not a visitor entrance. — undefined**  
-undefined
+#### RC-FSI-L4-005
+**Correct option: C — Gate C**  
+Gate C is reserved for deliveries, not visitors.
 
-## Level 5 – Examination Level
+### Level 5 – Examination Level
 
-### RC-FSI-L5-001
-**Correct option: The notice gives a separate closing time for the reference section: 4:30 p.m. — undefined**  
-undefined
+#### RC-FSI-L5-001
+**Correct option: B — 4:30 p.m.**  
+The reference section has its own closing time: 4:30 p.m.
 
-### RC-FSI-L5-002
-**Correct option: The New Market row is Route 24 at 7:05 a.m., and its stand is 4. — undefined**  
-undefined
+#### RC-FSI-L5-002
+**Correct option: C — Stand 4**  
+The New Market service at 7:05 a.m. is Route 24 from Stand 4.
 
-### RC-FSI-L5-003
-**Correct option: The printed form and original identity document have the later delivery deadline of 8 May. — undefined**  
-undefined
+#### RC-FSI-L5-003
+**Correct option: B — 8 May**  
+The printed form must reach Office 2 by 8 May; 3 May is the upload deadline.
 
-### RC-FSI-L5-004
-**Correct option: Match the exact train number and the action 'arrives'; Train 12436 arrives on Platform 3. — undefined**  
-undefined
+#### RC-FSI-L5-004
+**Correct option: B — Platform 3**  
+Train 12436 is the arriving train, and its platform is 3.
 
-### RC-FSI-L5-005
-**Correct option: The final sentence assigns players to the west entrance; the east entrance is for spectators. — undefined**  
-undefined
+#### RC-FSI-L5-005
+**Correct option: B — West entrance**  
+The notice explicitly directs players to the west entrance.
 
 ## Answer summary
 
 | Level | Answer sequence |
 |---|---|
-| Level 1 | The notice directly names Room 6 as the location., The stated meeting day is Thursday., The exact weight is given as 2.8 kilograms., The question asks for opening time, not closing time., The founding year is stated directly as 1996. |
-| Level 2 | The date by which applications must arrive is 17 July., Match the Green Line to its own departure bay: Bay 5., The timetable gives 10:45 a.m. as the arrival time., The passage uses 'opposite' to identify the public park., The exact number of girls is stated as 230; no calculation is needed. |
-| Level 3 | The required arrival time is 8:30 a.m.; gate-closing and examination times are different., The sequence explicitly places Lakhanpur after Noorabad., The geography section is assigned to Shelf G-08., The end of the evening shift is 10 p.m., The negative statement excludes bank cheques. |
-| Level 4 | The enquiry desk handles questions; it is located at counter 4., The question asks about online submission, whose deadline is 12 September., The destination arrival time is 11:20 a.m.; 9:50 a.m. is the departure time., Read the subject and room from the same row: Chemistry is in Room 16., Gate C is reserved for deliveries, so it is not a visitor entrance. |
-| Level 5 | The notice gives a separate closing time for the reference section: 4:30 p.m., The New Market row is Route 24 at 7:05 a.m., and its stand is 4., The printed form and original identity document have the later delivery deadline of 8 May., Match the exact train number and the action 'arrives'; Train 12436 arrives on Platform 3., The final sentence assigns players to the west entrance; the east entrance is for spectators. |
+| Level 1 | A, B, C, B, C |
+| Level 2 | B, C, B, C, B |
+| Level 3 | C, B, B, C, C |
+| Level 4 | B, C, B, C, C |
+| Level 5 | B, C, B, B, B |
 
 ## Validation checklist
 
-- 25 unique question IDs; five questions at each of five difficulty levels.
-- Four options A–D for every question and one intended correct answer.
-- Each answer is directly supported by its original notice, passage or table.
+- 25 unique IDs; five questions at each of five difficulty levels.
+- Four options A–D and one correct answer for every question.
+- All answers and explanations are supported by the associated stimulus.
 - Learner questions and explanations are separate.
-- No unsupported previous-year-question claims or raw LaTeX commands.
+- No unsupported PYQ claims or raw LaTeX commands.

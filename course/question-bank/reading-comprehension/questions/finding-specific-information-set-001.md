@@ -5,293 +5,293 @@
 **Source:** Lesson 004 – Chapter 89, Finding Specific Information  
 **Set:** 001 | **Questions:** 25 | **Type:** Original practice MCQs
 
-These questions are original practice material, not official RRB questions or verified previous-year questions. Read each passage carefully and choose one answer. The answer key is published separately.
+These original questions are not official RRB questions or verified previous-year questions. Choose one answer for each item. The explained answer key is published separately.
 
 ## Level 1 – Very Easy
 
 ### RC-FSI-L1-001
 
-> A community notice says the vaccination desk will operate in Room 6 on Tuesday. In which room will the desk operate?
+> A community notice says the vaccination desk will operate in Room 6 on Tuesday. In which room will the desk
 
-**Room 6**
+**operate?**
 
-A. Room 5  
-B. Room  Tuesday  
-C. The main hall  
-D. A
+A. Room 6  
+B. Room 5  
+C. Room 7  
+D. The main hall
 
 ### RC-FSI-L1-002
 
-> The reading club meets every Thursday at 4 p.m. On which day does it meet?
+> The reading club meets every Thursday at 4 p.m. On which day does it
 
-**Wednesday**
+**meet?**
 
-A. Thursday  
-B. Friday  
-C. Saturday  
-D. B
+A. Wednesday  
+B. Thursday  
+C. Friday  
+D. Saturday
 
 ### RC-FSI-L1-003
 
-> A parcel weighs 2.8 kilograms. What is its weight?
+> A parcel weighs 2.8 kilograms. What is its
 
-**2.5 kilograms**
+**weight?**
 
-A. 8.2 kilograms  
-B. 2.8 kilograms  
-C. 28 kilograms  
-D. C
+A. 2.5 kilograms  
+B. 8.2 kilograms  
+C. 2.8 kilograms  
+D. 28 kilograms
 
 ### RC-FSI-L1-004
 
-> The clinic opens at 8:30 a.m. and closes at 3 p.m. At what time does it open?
+> The clinic opens at 8:30 a.m. and closes at 3 p.m. At what time does it
 
-**3 p.m.**
+**open?**
 
-A. 8:30 a.m.  
-B. 8:30 p.m.  
-C. 9:30 a.m.  
-D. B
+A. 3 p.m.  
+B. 8:30 a.m.  
+C. 8:30 p.m.  
+D. 9:30 a.m.
 
 ### RC-FSI-L1-005
 
-> The museum was founded in 1996. In which year was it founded?
+> The museum was founded in 1996. In which year was it
 
-**1969**
+**founded?**
 
-A. 1999  
-B. 1996  
-C. 2006  
-D. C
+A. 1969  
+B. 1999  
+C. 1996  
+D. 2006
 
 ## Level 2 – Easy
 
 ### RC-FSI-L2-001
 
-> The notice states that applications must be delivered to the office by 17 July. What is the deadline?
+> The notice states that applications must be delivered to the office by 17 July. What is the
 
-**17 June**
+**deadline?**
 
-A. 17 July  
-B. 7 July  
-C. 17 August  
-D. B
+A. 17 June  
+B. 17 July  
+C. 7 July  
+D. 17 August
 
 ### RC-FSI-L2-002
 
-> The Blue Line bus departs from Bay 3 at 7:25 a.m.; the Green Line leaves from Bay 5 at 7:40 a.m. From which bay does the Green Line leave?
+> The Blue Line bus departs from Bay 3 at 7:25 a.m.; the Green Line leaves from Bay 5 at 7:40 a.m. From which bay does the Green Line
 
-**Bay 3**
+**leave?**
 
-A. Bay 4  
-B. Bay 5  
-C. Bay 7  
-D. C
+A. Bay 3  
+B. Bay 4  
+C. Bay 5  
+D. Bay 7
 
 ### RC-FSI-L2-003
 
-> A timetable lists Train 14620 as arriving at 10:45 a.m. What is its arrival time?
+> A timetable lists Train 14620 as arriving at 10:45 a.m. What is its arrival
 
-**10:15 a.m.**
+**time?**
 
-A. 10:45 a.m.  
-B. 11:45 a.m.  
-C. 10:45 p.m.  
-D. B
+A. 10:15 a.m.  
+B. 10:45 a.m.  
+C. 11:45 a.m.  
+D. 10:45 p.m.
 
 ### RC-FSI-L2-004
 
-> The visitor centre is situated beside the post office and opposite the public park. What is the visitor centre opposite?
+> The visitor centre is situated beside the post office and opposite the public park. What is the visitor centre
 
-**The post office**
+**opposite?**
 
-A. The bus stop  
-B. The public park  
-C. The library  
-D. C
+A. The post office  
+B. The bus stop  
+C. The public park  
+D. The library
 
 ### RC-FSI-L2-005
 
-> A school has 420 students: 230 girls and the remaining students are boys. How many girls are there?
+> A school has 420 students: 230 girls and the remaining students are boys. How many girls are
 
-**190**
+**there?**
 
-A. 230  
-B. 420  
-C. 650  
-D. B
+A. 190  
+B. 230  
+C. 420  
+D. 650
 
 ## Level 3 – Moderate
 
 ### RC-FSI-L3-001
 
-> A notice says the examination begins at 9:00 a.m. Candidates must enter the centre by 8:30 a.m., and the gate closes at 8:45 a.m. By what time must candidates enter the centre?
+> A notice says the examination begins at 9:00 a.m. Candidates must enter the centre by 8:30 a.m., and the gate closes at 8:45 a.m. By what time must candidates enter the
 
-**8:45 a.m.**
+**centre?**
 
-A. 9:00 a.m.  
-B. 8:30 a.m.  
-C. 9:30 a.m.  
-D. C
+A. 8:45 a.m.  
+B. 9:00 a.m.  
+C. 8:30 a.m.  
+D. 9:30 a.m.
 
 ### RC-FSI-L3-002
 
-> The route from Hill Town to the city passes through Noorabad, then Lakhanpur, before reaching the city. Which place comes immediately after Noorabad?
+> The route from Hill Town to the city passes through Noorabad, then Lakhanpur, before reaching the city. Which place comes immediately after
 
-**Hill Town**
+**Noorabad?**
 
-A. Lakhanpur  
-B. The city  
-C. Noorabad  
-D. B
+A. Hill Town  
+B. Lakhanpur  
+C. The city  
+D. Noorabad
 
 ### RC-FSI-L3-003
 
-> The library catalogue lists the history section on Shelf H-12 and the geography section on Shelf G-08. Where are the geography books located?
+> The library catalogue lists the history section on Shelf H-12 and the geography section on Shelf G-08. Where are the geography books
 
-**Shelf H-12**
+**located?**
 
-A. Shelf G-08  
-B. Shelf G-12  
-C. Shelf H-08  
-D. B
+A. Shelf H-12  
+B. Shelf G-08  
+C. Shelf G-12  
+D. Shelf H-08
 
 ### RC-FSI-L3-004
 
-> A shift register shows the morning shift from 6 a.m. to 2 p.m. and the evening shift from 2 p.m. to 10 p.m. When does the evening shift finish?
+> A shift register shows the morning shift from 6 a.m. to 2 p.m. and the evening shift from 2 p.m. to 10 p.m. When does the evening shift
 
-**2 p.m.**
+**finish?**
 
-A. 6 p.m.  
-B. 10 p.m.  
-C. 10 a.m.  
-D. C
+A. 2 p.m.  
+B. 6 p.m.  
+C. 10 p.m.  
+D. 10 a.m.
 
 ### RC-FSI-L3-005
 
-> A notice permits payment by cash or card. It specifically says that bank cheques are not accepted. Which method is excluded?
+> A notice permits payment by cash or card. It specifically says that bank cheques are not accepted. Which method is
 
-**Cash**
+**excluded?**
 
-A. Card  
-B. Bank cheque  
-C. Cash and card  
-D. C
+A. Cash  
+B. Card  
+C. Bank cheque  
+D. Cash and card
 
 ## Level 4 – Difficult
 
 ### RC-FSI-L4-001
 
-> A station notice lists three services: cloakroom counter 2, enquiry desk counter 4, and parcel office counter 7. A passenger wants to ask about a delayed train. Which counter should the passenger visit?
+> A station notice lists three services: cloakroom counter 2, enquiry desk counter 4, and parcel office counter 7. A passenger wants to ask about a delayed train. Which counter should the passenger
 
-**Counter 2**
+**visit?**
 
-A. Counter 4  
-B. Counter 7  
-C. Counter 5  
-D. B
+A. Counter 2  
+B. Counter 4  
+C. Counter 7  
+D. Counter 5
 
 ### RC-FSI-L4-002
 
-> The application schedule gives 12 September as the final date for online submission and 16 September as the final date for fee payment. What is the last date for online submission?
+> The application schedule gives 12 September as the final date for online submission and 16 September as the final date for fee payment. What is the last date for online
 
-**16 September**
+**submission?**
 
-A. 12 October  
-B. 12 September  
-C. 16 August  
-D. C
+A. 16 September  
+B. 12 October  
+C. 12 September  
+D. 16 August
 
 ### RC-FSI-L4-003
 
-> A bus notice says the vehicle reaches Anantnag at 11:20 a.m. after leaving Srinagar at 9:50 a.m. At what time does it reach Anantnag?
+> A bus notice says the vehicle reaches Anantnag at 11:20 a.m. after leaving Srinagar at 9:50 a.m. At what time does it reach
 
-**9:50 a.m.**
+**Anantnag?**
 
-A. 11:20 a.m.  
-B. 11:20 p.m.  
-C. 10:20 a.m.  
-D. B
+A. 9:50 a.m.  
+B. 11:20 a.m.  
+C. 11:20 p.m.  
+D. 10:20 a.m.
 
 ### RC-FSI-L4-004
 
-> A table lists Room 14—Physics, Room 16—Chemistry, and Room 18—Biology. In which room is the Chemistry session held?
+> A table lists Room 14—Physics, Room 16—Chemistry, and Room 18—Biology. In which room is the Chemistry session
 
-**Room 14**
+**held?**
 
-A. Room 18  
-B. Room 16  
-C. Room 6  
-D. C
+A. Room 14  
+B. Room 18  
+C. Room 16  
+D. Room 6
 
 ### RC-FSI-L4-005
 
-> The notice says visitors may enter through Gate A or Gate B. Gate C is reserved for deliveries. Which gate is not available to visitors?
+> The notice says visitors may enter through Gate A or Gate B. Gate C is reserved for deliveries. Which gate is not available to
 
-**Gate A**
+**visitors?**
 
-A. Gate B  
-B. Gate C  
-C. Both A and B  
-D. C
+A. Gate A  
+B. Gate B  
+C. Gate C  
+D. Both A and B
 
 ## Level 5 – Examination Level
 
 ### RC-FSI-L5-001
 
-> Read the notice: 'The district library will remain open from 9 a.m. to 5 p.m. Monday to Saturday. The reference section closes at 4:30 p.m. on all working days. The library is closed on Sunday and public holidays.' At what time does the reference section close?
+> Read the notice: 'The district library will remain open from 9 a.m. to 5 p.m. Monday to Saturday. The reference section closes at 4:30 p.m. on all working days. The library is closed on Sunday and public holidays.' At what time does the reference section
 
-**5 p.m.**
+**close?**
 
-A. 4:30 p.m.  
-B. 9 a.m.  
-C. 4 p.m.  
-D. B
+A. 5 p.m.  
+B. 4:30 p.m.  
+C. 9 a.m.  
+D. 4 p.m.
 
 ### RC-FSI-L5-002
 
-> A transport chart lists: Route 21—Old Town, 6:40 a.m., Stand 2; Route 24—New Market, 7:05 a.m., Stand 4; Route 28—Lake Road, 7:25 a.m., Stand 1. Which stand serves the 7:05 a.m. service to New Market?
+> A transport chart lists: Route 21—Old Town, 6:40 a.m., Stand 2; Route 24—New Market, 7:05 a.m., Stand 4; Route 28—Lake Road, 7:25 a.m., Stand 1. Which stand serves the 7:05 a.m. service to New
 
-**Stand 1**
+**Market?**
 
-A. Stand 2  
-B. Stand 4  
-C. Stand 5  
-D. C
+A. Stand 1  
+B. Stand 2  
+C. Stand 4  
+D. Stand 5
 
 ### RC-FSI-L5-003
 
-> A registration notice says: 'Applicants must upload a photograph and proof of age by 3 May. The printed form, together with the original identity document, must reach Office 2 by 8 May. Late forms will not be considered.' By which date must the printed form reach Office 2?
+> A registration notice says: 'Applicants must upload a photograph and proof of age by 3 May. The printed form, together with the original identity document, must reach Office 2 by 8 May. Late forms will not be considered.' By which date must the printed form reach Office
 
-**3 May**
+**2?**
 
-A. 8 May  
-B. 2 May  
-C. 8 June  
-D. B
+A. 3 May  
+B. 8 May  
+C. 2 May  
+D. 8 June
 
 ### RC-FSI-L5-004
 
-> The station announcement says Train 12436 arrives on Platform 3 at 6:55 p.m. Train 12438 departs from Platform 5 at 7:10 p.m. Which platform is used for the arrival of Train 12436?
+> The station announcement says Train 12436 arrives on Platform 3 at 6:55 p.m. Train 12438 departs from Platform 5 at 7:10 p.m. Which platform is used for the arrival of Train
 
-**Platform 5**
+**12436?**
 
-A. Platform 3  
-B. Platform 6  
-C. Platform 4  
-D. B
+A. Platform 5  
+B. Platform 3  
+C. Platform 6  
+D. Platform 4
 
 ### RC-FSI-L5-005
 
-> A sports notice states: 'The under-14 event begins at 10 a.m. on Court 1. The under-17 event begins at 11:30 a.m. on Court 2. Spectators must use the east entrance; players must report at the west entrance.' Which entrance must players use?
+> A sports notice states: 'The under-14 event begins at 10 a.m. on Court 1. The under-17 event begins at 11:30 a.m. on Court 2. Spectators must use the east entrance; players must report at the west entrance.' Which entrance must players
 
-**East entrance**
+**use?**
 
-A. West entrance  
-B. Court 2 entrance  
-C. Main office entrance  
-D. B
+A. East entrance  
+B. West entrance  
+C. Court 2 entrance  
+D. Main office entrance
 
 ---
 
-**Source alignment:** Chapter 89 – Finding Specific Information. The set assesses direct retrieval of names, dates, times, places, amounts and numbers; question-word targeting; timetable and table reading; sequence; similar-detail discrimination; and negative wording.
+**Source alignment:** Chapter 89 – Finding Specific Information. The set covers exact-detail retrieval, scanning, question keywords, similar facts, tables and timetables, sequence, and negative wording.
