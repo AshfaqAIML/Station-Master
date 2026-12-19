@@ -5,7 +5,7 @@
 **Stage:** Stage 4 – Practice and Question Banks  
 **Book:** Book 9 – Complete Topic-Wise Question Bank  
 **Prepared:** 19 December 2026  
-**Status:** 48 sets / 1,200 original questions published across five active collections.
+**Status:** 49 sets / 1,225 original questions published across five active collections.
 
 ## Purpose and source hierarchy
 Consult this document before drafting each new subject collection or set. The latest applicable RRB notification and corrigenda control official examination rules. Subject-wise syllabus crosswalks control topic mapping. Course lessons and separate answer keys control teaching scope and terminology. Label generated questions as original practice. Actual PYQ labels require verification of the paper, year, examination and source. Do not invent chapter-wise mark allocations, frequency guarantees or official PYQ claims.
@@ -17,7 +17,7 @@ Consult this document before drafting each new subject collection or set. The la
 | Advanced Mathematics | Subject 06 – Advanced Mathematics and Applications | 10 sets / 250 questions |
 | Basic Science | Subject 07 – Basic Science | 13 sets / 325 questions |
 | Data Analysis and Interpretation | Subject 08 – Data Analysis and Interpretation | 13 sets / 325 questions |
-| Logical Reasoning | Subject 09 – Logical Reasoning | 4 sets / 100 questions |
+| Logical Reasoning | Subject 09 – Logical Reasoning | 5 sets / 125 questions |
 | Reading Comprehension | Subject 10 – English Reading Comprehension | Planned |
 | Mental Reasoning | Subject 11 – Mental Reasoning | Planned |
 
@@ -45,16 +45,17 @@ Each collection contains a README, comprehensive course_outline_document.md, que
 - Advanced Mathematics: 10 sets – 250 questions.
 - Basic Science: 13 sets – 325 questions.
 - Data Analysis and Interpretation: 13 sets – 325 questions.
-- Logical Reasoning: Lessons 001–004 (Chapters 77–80), four topic sets and four separate answer keys – 100 questions.
+- Logical Reasoning: Lessons 001–005 (Chapters 77–81), five topic sets and five separate answer keys – 125 questions.
 
-**Book 9 total: 48 sets / 1,200 original questions.**
+**Book 9 total: 49 sets / 1,225 original questions.**
 
 ## Logical Reasoning – published sequence
 - Introduction to Logic – Set 001: Chapter 77.
 - Binary Logic – Set 001: Chapter 78.
 - Syllogism – Set 001: Chapter 79.
-- Clocks – Set 001: Chapter 80. Coverage: hand speeds and positions, smaller angles, overlap, right angles, opposite hands, elapsed time and standard mirror time. The complete lesson and separate source answer key were inspected before planning and drafting.
+- Clocks – Set 001: Chapter 80.
+- Calendars – Set 001: Chapter 81. Coverage: month lengths, Gregorian leap years, odd days, weekday movement, reference-date calculations, elapsed days, weekday frequencies and the 400-year cycle. The complete lesson and separate source answer key were inspected before planning and drafting.
 
-**Latest Book 9 publication:** Clocks – Set 001 (Subject 09, Lesson 004 – Chapter 80), 25 original MCQs and a separate explained answer key.
+**Latest Book 9 publication:** Calendars – Set 001 (Subject 09, Lesson 005 – Chapter 81), 25 original MCQs and a separate explained answer key.
 
-**Next task:** Calendars – Set 001 (Subject 09, Lesson 005 – Chapter 81). Inspect its complete source lesson and separate answer key first.
+**Next task:** Assumptions – Set 001 (Subject 09, Lesson 006 – Chapter 82). Inspect its complete source lesson and separate answer key first.
