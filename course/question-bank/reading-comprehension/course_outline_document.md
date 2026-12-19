@@ -7,7 +7,7 @@
 **Collection:** Subject 10 – English Reading Comprehension  
 **Source sequence:** Chapters 86–93 (Lessons 001–008)  
 **Prepared:** 19 December 2026  
-**Status:** Collection architecture prepared; no Reading Comprehension question sets published yet.
+**Status:** Three topic sets published – 75 original questions with separate explained answer keys.
 
 ## Purpose and source hierarchy
 
@@ -198,6 +198,67 @@ Do not turn this set into a specialist test of supporting-idea classification, s
 - `answer-keys/main-idea-set-001-answer-key.md`
 - `course_outline_document.md` (this planning record appended to the collection outline)
 - Collection README, central Question Bank README and Book 9 master outline.
+
+# Set Planning Document – Supporting Ideas – Set 001
+
+**Book:** 9 – Complete Topic-Wise Question Bank  
+**Collection:** Reading Comprehension (Subject 10)  
+**Source:** Lesson 003 – Chapter 88, Supporting Ideas, and its separate answer key  
+**Prepared:** 19 December 2026  
+**Status:** Source-aligned plan for Set 001.
+
+## Source inspection
+
+The complete Chapter 88 lesson (including its worked examples, two practice sets and chapter-end test) and separate answer key were inspected. The Subject 10 README, collection outline and index, previous Main Idea learner set and answer key, central Question Bank README and Book 9 master outline were also checked. The lesson controls the question scope; the master outline controls the 25-item format.
+
+## Learning outcomes
+
+- Recognise supporting ideas as information that explains, proves or clarifies a main point.
+- Identify reasons, examples, facts or figures, explanations, descriptions, comparisons and sequence details.
+- Distinguish a supporting detail from the main idea and from unrelated information.
+- Match a detail to the exact wording of a question.
+- Prefer direct and specific evidence over guesses or merely topical statements.
+- Distinguish a directly stated detail from a simple inference.
+- Reject options that may be true but do not answer the question.
+
+## Set blueprint
+
+| Level | Questions | Intended demand |
+|---|---:|---|
+| Very Easy | 5 | Identify one obvious supporting sentence in a short paragraph. |
+| Easy | 5 | Match a reason, method, example or description to the precise question. |
+| Moderate | 5 | Interpret evidence function, process explanation and relevant details among nearby facts. |
+| Difficult | 5 | Distinguish closely related evidence from other true but irrelevant details. |
+| Examination Level | 5 | Integrate multiple sentences and select the strongest direct support for a specific claim. |
+
+## Coverage and item design
+
+The 25 original stimuli use everyday and public-service contexts: school libraries, gardens, footpaths, reading clubs, instructions, station help desks, rainwater collection, museums, team planning, timetables, public transport, composting, maps, quiet rooms, soil protection, health sessions, cycle routes, paper reduction, public announcements, bridge inspections, garden accessibility, computer training, waste reduction, clinic instructions and reading habits.
+
+Question forms include identifying a reason, an example, a method, a symbol meaning, a process explanation, a direct fact, a specific action and the strongest evidence for a stated claim. Distractors include details from the same passage that address a different point, background information, and unrelated facts.
+
+## Boundaries
+
+Do not turn the set into a broad main-idea test, a specialist scanning test, or a full inference unit. A simple inference may be recognised only where it supports the taught distinction between direct evidence and conclusion; the focus remains finding relevant supporting details. Do not require outside knowledge. No fictional passage is represented as official railway policy or an actual RRB question.
+
+## Validation plan
+
+- 25 unique IDs: RC-SI-L1-001 through RC-SI-L5-005.
+- Five items at each level; four options A–D per item.
+- Exactly one option directly answers the precise question.
+- Confirm that distractors are not also valid answers, even if they are true or related to the passage.
+- Check the learner set against the Chapter 88 learning objectives, examples and assessment.
+- Match all 25 answer-key IDs, letters and explanations to the learner set.
+- Keep the learner file free of answers and explanations.
+- Check for raw LaTeX and unsupported PYQ claims.
+- Re-fetch every changed file after commit and repeat structural checks.
+
+## Publication files
+
+- \`questions/supporting-ideas-set-001.md\`
+- \`answer-keys/supporting-ideas-set-001-answer-key.md\`
+- This planning record appended to the collection outline.
+- Updated collection README, central Question Bank README and Book 9 master outline.
 
 ## Current Book 9 checkpoint
 
