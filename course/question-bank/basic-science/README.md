@@ -1,6 +1,6 @@
 # Basic Science Question Bank
 
-**Status:** In progress · Eight topic sets published (200 original questions)
+**Status:** In progress · Nine topic sets published (225 original questions)
 
 This collection follows Subject 07 – Basic Science in lesson order. Each topic set contains 25 original single-answer questions across five difficulty levels, with a separate explained answer key.
 
@@ -16,7 +16,7 @@ This collection follows Subject 07 – Basic Science in lesson order. Each topic
 | 006 | Friction | Subject 07, Lesson 006 – Chapter 57 | Set 001 published; 25 questions and separate explained key |
 | 007 | Work and Power | Subject 07, Lesson 007 – Chapter 58 | Set 001 published; 25 questions and separate explained key |
 | 008 | Energy | Subject 07, Lesson 008 – Chapter 59 | Set 001 published; 25 questions and separate explained key |
-| 009 | Kinetic Energy | Subject 07, Lesson 009 – Chapter 60 | Planned |
+| 009 | Kinetic Energy | Subject 07, Lesson 009 – Chapter 60 | Set 001 published; 25 questions and separate explained key |
 | 010 | Heat and Temperature | Subject 07, Lesson 010 – Chapter 61 | Planned |
 | 011 | Basic Electricity | Subject 07, Lesson 011 – Chapter 62 | Planned |
 | 012 | Levers and Simple Machines | Subject 07, Lesson 012 – Chapter 63 | Planned |
@@ -93,11 +93,20 @@ Coverage includes the scientific meaning of work, positive/negative/zero work, f
 
 Coverage includes energy and its SI unit, common energy forms, gravitational and elastic potential energy, energy stores and transfer, transformations, falling objects and pendulums, conservation of energy, renewable and non-renewable sources, hydroelectric/solar/wind conversions, useful and wasted energy, efficiency, and kilowatt-hour conversions.
 
+## Kinetic Energy – Set 001
+
+- [Open learner question set – 25 MCQs](./questions/kinetic-energy-set-001.md)
+- [Open separate explained answer key](./answer-keys/kinetic-energy-set-001-answer-key.md)
+- [Open source lesson – Chapter 60](../../subjects/07-basic-science/lessons/009-kinetic-energy.md)
+- [Open source lesson answer key](../../subjects/07-basic-science/answer-keys/009-kinetic-energy-answer-key.md)
+
+Coverage includes kinetic energy and its formula, effects of mass and speed, speed conversion, calculating mass and speed, change in kinetic energy, work–energy theorem, positive and negative work, braking and stopping distance.
+
 ## Quality policy
 
 - Five questions at each difficulty level: Very Easy, Easy, Moderate, Difficult and Examination Level.
 - Four options per MCQ and exactly one correct answer.
-- Unique IDs use the `BS-MEAS` prefix for Units and Measurements, `BS-MWD` for Mass, Weight and Density, `BS-MOT` for Motion, and `BS-SV` for Speed and Velocity, and `BS-RV` for Relative Velocity, and `BS-FR` for Friction, and `BS-WP` for Work and Power.
+- Unique IDs use the `BS-MEAS` prefix for Units and Measurements, `BS-MWD` for Mass, Weight and Density, `BS-MOT` for Motion, and `BS-SV` for Speed and Velocity, and `BS-RV` for Relative Velocity, and `BS-FR` for Friction, and `BS-WP` for Work and Power, and `BS-KE` for Kinetic Energy.
 - Keep learner questions and explained answer keys separate.
 - Verify every numerical calculation, unit, answer letter and source link.
 - Label generated questions as original practice, never as actual PYQs without a verified paper.
@@ -106,4 +115,4 @@ Coverage includes energy and its SI unit, common energy forms, gravitational and
 
 ## Next task
 
-**Work and Power – Set 001** (Subject 07, Lesson 007 – Chapter 58). Read its complete source lesson and separate answer key before drafting.
+**Heat and Temperature – Set 001** (Subject 07, Lesson 010 – Chapter 61). Read its complete source lesson and separate answer key before drafting.

@@ -5,7 +5,7 @@
 **Stage:** Stage 4 – Practice and Question Banks  
 **Book:** Book 9 – Complete Topic-Wise Question Bank  
 **Prepared:** 18 December 2026  
-**Status:** Master planning reference; Mathematics and Numerical Ability is complete with eight verified sets (200 questions), Advanced Mathematics is complete with ten published sets (250 questions), and Basic Science has eight published sets: Units and Measurements, Mass, Weight and Density, Motion, Speed and Velocity, Relative Velocity, Friction, Work and Power, and Energy (200 questions). Book 9 total: 650 original questions across twenty-six sets.
+**Status:** Master planning reference; Mathematics and Numerical Ability is complete with eight verified sets (200 questions), Advanced Mathematics is complete with ten published sets (250 questions), and Basic Science has nine published sets: Units and Measurements, Mass, Weight and Density, Motion, Speed and Velocity, Relative Velocity, Friction, Work and Power, Energy, and Kinetic Energy (225 questions). Book 9 total: 675 original questions across twenty-seven sets.
 
 ---
 
@@ -182,9 +182,9 @@ The following Set 001 learner files and separate answer keys are published:
 | Mass, Weight and Density | [Set 001](./basic-science/questions/mass-weight-and-density-set-001.md) | [Answer key](./basic-science/answer-keys/mass-weight-and-density-set-001-answer-key.md) | Published; content checks passed; rendered visual review pending |
 | Motion | [Set 001](./basic-science/questions/motion-set-001.md) | [Answer key](./basic-science/answer-keys/motion-set-001-answer-key.md) | Published; content checks passed; rendered visual review pending |
 
-Each set contains 25 original questions across five difficulty levels. The twenty-six published sets contain 650 questions in total. These are original practice questions, not actual previous-year questions.
+Each set contains 25 original questions across five difficulty levels. The twenty-seven published sets contain 675 questions in total. These are original practice questions, not actual previous-year questions.
 
-**Next Book 9 task:** Basic Science – Energy, Set 001 (Subject 07, Lesson 008 – Chapter 59). Read the source lesson and separate answer key before drafting.
+**Next Book 9 task:** Basic Science – Kinetic Energy, Set 001 (Subject 07, Lesson 009 – Chapter 60). Read the source lesson and separate answer key before drafting.
 
 ## Repository layout
 
@@ -250,4 +250,4 @@ All mathematical expressions in learner-facing question sets and answer keys mus
 
 **Initial planning decision:** Begin the new Question Bank stage with the Mathematics and Numerical Ability collection, Number System Set 001. Keep each learner question set and its detailed answer key separate.
 
-**Current continuation point:** Units and Measurements, Mass, Weight and Density, Motion, Speed and Velocity, Relative Velocity, Friction, and Work and Power – Set 001 are published; content checks passed and rendered visual review remains pending. Mathematics and Numerical Ability is complete (8 sets, 200 questions); Advanced Mathematics is complete (10 sets, 250 questions); Basic Science has seven published sets (175 questions). Total Book 9 publication: 25 sets, 625 original questions. Continue with Kinetic Energy – Set 001 (Subject 07, Lesson 009).
+**Current continuation point:** Units and Measurements, Mass, Weight and Density, Motion, Speed and Velocity, Relative Velocity, Friction, and Work and Power – Set 001 are published; content checks passed and rendered visual review remains pending. Mathematics and Numerical Ability is complete (8 sets, 200 questions); Advanced Mathematics is complete (10 sets, 250 questions); Basic Science has nine published sets (225 questions). Total Book 9 publication: 27 sets, 675 original questions. Continue with Heat and Temperature – Set 001 (Subject 07, Lesson 010).
