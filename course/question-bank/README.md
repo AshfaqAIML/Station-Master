@@ -14,7 +14,7 @@ This is the central entry point for Book 9 – Complete Topic-Wise Question Bank
 | [Basic Science](./basic-science/README.md) | Complete – thirteen topic sets (325 questions) |
 | [Data Analysis and Interpretation](./data-analysis-and-interpretation/README.md) | In progress – thirteen topic sets (325 questions) |
 | [Logical Reasoning](./logical-reasoning/README.md) | Complete lesson coverage – nine topic sets (225 questions) |
-| [Reading Comprehension](./reading-comprehension/README.md) | 3 sets published – 75 questions |
+| [Reading Comprehension](./reading-comprehension/README.md) | 4 sets published – 100 questions |
 | Mental Reasoning | Planned |
 
 ## Difficulty levels
@@ -34,6 +34,6 @@ This is the central entry point for Book 9 – Complete Topic-Wise Question Bank
 ## Publication checks
 Check wording, options, unique correct answers, calculations, answer-key explanations, syllabus mapping and file links. Keep answer keys separate. The question bank does not guarantee future RRB paper distribution or content; use the latest official notification and corrigenda for recruitment rules.
 
-**Current Book 9 count:** 56 published sets and 1,400 original questions: Mathematics and Numerical Ability (8/200), Advanced Mathematics (10/250), Basic Science (13/325), Data Analysis and Interpretation (13/325), and Logical Reasoning (9/225), and Reading Comprehension (3/75).
+**Current Book 9 count:** 57 published sets and 1,425 original questions: Mathematics and Numerical Ability (8/200), Advanced Mathematics (10/250), Basic Science (13/325), Data Analysis and Interpretation (13/325), and Logical Reasoning (9/225), and Reading Comprehension (4/100).
 
-**Next:** Reading Comprehension – Finding Specific Information, Set 001 (Subject 10, Lesson 004 – Chapter 89).
+**Next:** Reading Comprehension – Application Questions, Set 001 (Subject 10, Lesson 005 – Chapter 90).

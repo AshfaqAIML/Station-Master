@@ -265,3 +265,57 @@ Do not turn the set into a broad main-idea test, a specialist scanning test, or 
 Before this collection, Book 9 had 53 sets and 1,325 original questions across Mathematics and Numerical Ability, Advanced Mathematics, Basic Science, Data Analysis and Interpretation, and Logical Reasoning. The Reading Comprehension collection is now planned but contributes zero published sets and zero questions until its first set is committed and verified.
 
 **Next task:** Draft and publish Understanding Passages – Set 001 only after rechecking the full Chapter 86 lesson and its answer key.
+
+
+# Set Planning Document – Finding Specific Information – Set 001
+
+**Book:** 9 – Complete Topic-Wise Question Bank  
+**Collection:** Reading Comprehension (Subject 10)  
+**Source:** Lesson 004 – Chapter 89, Finding Specific Information, and its separate answer key  
+**Prepared:** 19 December 2026  
+**Status:** Planning and source-alignment record for Set 001.
+
+## Source inspection
+
+The complete Chapter 89 lesson and its separate answer key were fetched and inspected before drafting. The Subject 10 lesson sequence, collection outline and README, preceding Supporting Ideas learner set and answer key, central Question Bank README and Book 9 master outline were also reviewed. Chapter 89 governs tested scope; the Book 9 outline governs the 25-question structure and five-level progression.
+
+## Learning outcomes
+
+- Locate a requested name, date, time, place, number, amount, duration or fact.
+- Use question words to predict the required answer type.
+- Scan for keywords and recognise equivalent wording.
+- Read the surrounding sentence to confirm that a keyword match answers the actual question.
+- Distinguish similar times, dates, numbers, destinations, services and locations.
+- Retrieve information from notices, timetables, lists and tables using the correct row and heading.
+- Interpret sequence and negative wording such as NOT or EXCEPT accurately.
+
+## Blueprint and boundaries
+
+| Level | Questions | Intended demand |
+|---|---:|---|
+| Very Easy | 5 | One direct fact in a short notice or statement. |
+| Easy | 5 | Direct retrieval with a simple competing detail or synonym. |
+| Moderate | 5 | Match the correct row, sequence, time or excluded method. |
+| Difficult | 5 | Discriminate between closely related services, dates, places and conditions. |
+| Examination Level | 5 | Retrieve exact information from denser notices and compact schedules while checking multiple conditions. |
+
+The set stays within Chapter 89. It does not test the later specialist content of application questions, logical structure, writer's purpose or inference as independent skills. All stimuli are original and self-contained; no outside facts or official railway policy are required.
+
+## Item design and validation
+
+The 25 items use original public-service and everyday contexts: community notices, reading clubs, clinics, transport routes, library catalogues, shift registers, station counters, application schedules, school rooms and sports notices. The questions cover dates, numbers, time periods, locations, table rows, sequence, negative wording and separate deadlines. Distractors are drawn from nearby but non-responsive details or plausible digit/time substitutions.
+
+- IDs: RC-FSI-L1-001 through RC-FSI-L5-005.
+- Five questions at each difficulty level; four options A–D.
+- Exactly one defensible correct answer per item.
+- Every answer must be checked against the stimulus and the question's precise target.
+- Keep explanations out of the learner file and match all IDs and answer letters.
+- No raw LaTeX and no unsupported PYQ claims.
+- Re-fetch all changed files after publication and verify the committed content.
+
+## Publication files
+
+- `questions/finding-specific-information-set-001.md`
+- `answer-keys/finding-specific-information-set-001-answer-key.md`
+- This planning record appended to the collection outline.
+- Updated collection README, central Question Bank README and Book 9 master outline.

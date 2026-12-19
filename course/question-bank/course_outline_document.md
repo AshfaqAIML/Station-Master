@@ -5,7 +5,7 @@
 **Stage:** Stage 4 – Practice and Question Banks  
 **Book:** Book 9 – Complete Topic-Wise Question Bank  
 **Prepared:** 19 December 2026  
-**Status:** 56 sets / 1,400 original questions published across six active collections.
+**Status:** 57 sets / 1,425 original questions published across six active collections.
 
 ## Purpose and source hierarchy
 Consult this document before drafting each new subject collection or set. The latest applicable RRB notification and corrigenda control official examination rules. Subject-wise syllabus crosswalks control topic mapping. Course lessons and separate answer keys control teaching scope and terminology. Label generated questions as original practice. Actual PYQ labels require verification of the paper, year, examination and source. Do not invent chapter-wise mark allocations, frequency guarantees or official PYQ claims.
@@ -18,7 +18,7 @@ Consult this document before drafting each new subject collection or set. The la
 | Basic Science | Subject 07 – Basic Science | 13 sets / 325 questions |
 | Data Analysis and Interpretation | Subject 08 – Data Analysis and Interpretation | 13 sets / 325 questions |
 | Logical Reasoning | Subject 09 – Logical Reasoning | 9 sets / 225 questions |
-| Reading Comprehension | Subject 10 – English Reading Comprehension | 3 sets / 75 questions |
+| Reading Comprehension | Subject 10 – English Reading Comprehension | 4 sets / 100 questions |
 | Mental Reasoning | Subject 11 – Mental Reasoning | Planned |
 
 Subject 12 CBAT preparation remains separate. Generic MCQs do not replace official aptitude-test practice.
@@ -44,6 +44,7 @@ Each collection contains a README, comprehensive course_outline_document.md, que
 - Understanding Passages – Set 001: Chapter 86 (25 questions).
 - Main Idea – Set 001: Chapter 87 (25 questions). Coverage includes topic versus central message, stated and implied main ideas, supporting details, main-idea position, suitable titles, concise summaries, and overly broad, narrow or unrelated options.
 - Supporting Ideas – Set 001: Chapter 88 (25 questions). Coverage includes reasons, examples, facts, explanations, descriptions, relevant evidence and rejection of true but unrelated details.
+- Finding Specific Information – Set 001: Chapter 89 (25 questions). Coverage includes scanning for exact details, question-word targeting, keywords and equivalent wording, dates, times, numbers, locations, notices, timetables, table lookup, sequence and negative questions.
 
 ## Current publication checkpoint
 - Mathematics and Numerical Ability: 8 sets – 200 questions.
@@ -52,7 +53,7 @@ Each collection contains a README, comprehensive course_outline_document.md, que
 - Data Analysis and Interpretation: 13 sets – 325 questions.
 - Logical Reasoning: Lessons 001–009 (Chapters 77–85), nine topic sets and nine separate answer keys – 225 questions. Lesson 009 – Logical Puzzles completes the currently listed Subject 09 lesson sequence.
 
-**Book 9 total: 56 sets / 1,400 original questions.**
+**Book 9 total: 57 sets / 1,425 original questions.**
 
 ## Logical Reasoning – published sequence
 - Introduction to Logic – Set 001: Chapter 77.
@@ -67,4 +68,4 @@ Each collection contains a README, comprehensive course_outline_document.md, que
 
 **Latest Book 9 publication:** Logical Puzzles – Set 001 (Subject 09, Lesson 009 – Chapter 85), 25 original MCQs and a separate explained answer key.
 
-**Current active collection:** Reading Comprehension (Subject 10). Understanding Passages – Set 001 (Chapter 86), Main Idea – Set 001 (Chapter 87) and Supporting Ideas – Set 001 (Chapter 88) are published. Next: Finding Specific Information – Set 001 (Chapter 89).
+**Current active collection:** Reading Comprehension (Subject 10). Understanding Passages – Set 001 (Chapter 86), Main Idea – Set 001 (Chapter 87) and Supporting Ideas – Set 001 (Chapter 88) and Finding Specific Information – Set 001 (Chapter 89) are published. Next: Application Questions – Set 001 (Chapter 90).
