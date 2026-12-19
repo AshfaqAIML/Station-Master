@@ -1,6 +1,6 @@
 # Data Analysis and Interpretation Question Bank
 
-**Status:** Four topic sets published – 100 original questions.
+**Status:** Five topic sets published – 125 original questions.
 
 This collection follows Subject 08 – Data Analysis and Interpretation in lesson order. Each set is grounded in its corresponding source lesson and separate answer key. Learner questions and explained answer keys are kept separate.
 
@@ -12,7 +12,7 @@ This collection follows Subject 08 – Data Analysis and Interpretation in lesso
 | 002 | Reading Text-Based Data | 65 | Set 001 published |
 | 003 | Understanding Tables | 66 | Set 001 published |
 | 004 | Bar Graphs | 67 | Set 001 published |
-| 005 | Line Graphs | 68 | Planned |
+| 005 | Line Graphs | 68 | Set 001 published |
 | 006 | Pie Charts | 69 | Planned |
 | 007 | Scatter Plots | 70 | Planned |
 | 008 | Statistical Curves and Distributions | 71 | Planned |
@@ -34,23 +34,25 @@ This collection follows Subject 08 – Data Analysis and Interpretation in lesso
 - [Source lesson – Chapter 65](../../subjects/08-data-analysis-interpretation/lessons/002-reading-text-based-data.md)
 - [Source lesson answer key](../../subjects/08-data-analysis-interpretation/answer-keys/002-reading-text-based-data-answer-key.md)
 
-Coverage: skimming and scanning, explicit facts, chronology, comparisons, totals, averages, percentages, percentage change, elapsed time, conditions, exceptions, attribution, supported inference and insufficient information.
-
 ## Understanding Tables – Set 001
 - [Learner question set – 25 MCQs](./questions/understanding-tables-set-001.md)
 - [Separate explained answer key](./answer-keys/understanding-tables-set-001-answer-key.md)
 - [Source lesson – Chapter 66](../../subjects/08-data-analysis-interpretation/lessons/003-understanding-tables.md)
 - [Source lesson answer key](../../subjects/08-data-analysis-interpretation/answer-keys/003-understanding-tables-answer-key.md)
 
-Coverage: table anatomy, row/column lookup, units, grouped headings, totals, averages, ratios, percentages, missing values, timetables and ranking.
-
 ## Bar Graphs – Set 001
 - [Learner question set – 25 MCQs](./questions/bar-graphs-set-001.md)
 - [Separate explained answer key](./answer-keys/bar-graphs-set-001-answer-key.md)
 - [Source lesson – Chapter 67](../../subjects/08-data-analysis-interpretation/lessons/004-bar-graphs.md)
 - [Source lesson answer key](../../subjects/08-data-analysis-interpretation/answer-keys/004-bar-graphs-answer-key.md)
+- **Coverage:** titles, axes, scales, vertical and horizontal bars, single/grouped/stacked graphs, legends, totals, averages, percentages, percentage changes, baselines and misleading graph design.
 
-Coverage: titles, axes, scales, vertical and horizontal bars, single/grouped/stacked graphs, legends, totals, averages, percentages, percentage changes, baselines, truncated axes and misleading graph design.
+## Line Graphs – Set 001
+- [Learner question set – 25 MCQs](./questions/line-graphs-set-001.md)
+- [Separate explained answer key](./answer-keys/line-graphs-set-001-answer-key.md)
+- [Source lesson – Chapter 68](../../subjects/08-data-analysis-interpretation/lessons/005-line-graphs.md)
+- [Source lesson answer key](../../subjects/08-data-analysis-interpretation/answer-keys/005-line-graphs-answer-key.md)
+- **Coverage:** axes, scales, plotted points, trends, range, averages, changes, rate of change, multiple lines, intersections, interpolation, extrapolation and missing observations.
 
 ## Quality policy
 - Five questions at each of five difficulty levels.
@@ -59,4 +61,4 @@ Coverage: titles, axes, scales, vertical and horizontal bars, single/grouped/sta
 - Keep later graph topics in their own source-aligned sets.
 - Label generated questions as original practice, not actual PYQs.
 
-**Next topic:** Line Graphs – Set 001 (Subject 08, Lesson 005 – Chapter 68). Consult its full source lesson and separate answer key before drafting.
+**Next topic:** Pie Charts – Set 001 (Subject 08, Lesson 006 – Chapter 69). Consult its full source lesson and separate answer key before drafting.

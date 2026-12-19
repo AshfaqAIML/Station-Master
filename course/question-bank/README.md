@@ -12,7 +12,7 @@ This is the central entry point for Book 9 – Complete Topic-Wise Question Bank
 | [Mathematics and Numerical Ability](./mathematics-and-numerical-ability/README.md) | Complete – eight topic sets (200 questions) |
 | [Advanced Mathematics](./advanced-mathematics/README.md) | Complete – ten topic sets (250 questions) |
 | [Basic Science](./basic-science/README.md) | Complete – twelve topic sets (300 questions) |
-| [Data Analysis and Interpretation](./data-analysis-and-interpretation/README.md) | In progress – four topic sets (100 questions) |
+| [Data Analysis and Interpretation](./data-analysis-and-interpretation/README.md) | In progress – five topic sets (125 questions) |
 | Logical Reasoning | Planned |
 | Reading Comprehension | Planned |
 | Mental Reasoning | Planned |
@@ -34,6 +34,6 @@ This is the central entry point for Book 9 – Complete Topic-Wise Question Bank
 ## Publication checks
 Check wording, options, unique correct answers, calculations, answer-key explanations, syllabus mapping and file links. Keep answer keys separate. The question bank does not guarantee future RRB paper distribution or content; use the latest official notification and corrigenda for recruitment rules.
 
-**Current Book 9 count:** 34 published sets and 850 original questions: Mathematics and Numerical Ability (8/200), Advanced Mathematics (10/250), Basic Science (12/300), and Data Analysis and Interpretation (4/100).
+**Current Book 9 count:** 35 published sets and 875 original questions: Mathematics and Numerical Ability (8/200), Advanced Mathematics (10/250), Basic Science (12/300), and Data Analysis and Interpretation (5/125).
 
-**Next task:** Data Analysis and Interpretation – Line Graphs, Set 001 (Subject 08, Lesson 005 – Chapter 68). Inspect its full lesson and separate answer key first.
+**Next task:** Data Analysis and Interpretation – Pie Charts, Set 001 (Subject 08, Lesson 006 – Chapter 69). Inspect its full lesson and separate answer key first.

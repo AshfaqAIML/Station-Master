@@ -5,7 +5,7 @@
 **Stage:** Stage 4 – Practice and Question Banks  
 **Book:** Book 9 – Complete Topic-Wise Question Bank  
 **Prepared:** 18 December 2026  
-**Status:** Master planning reference; Mathematics and Numerical Ability is complete with eight verified sets (200 questions), Advanced Mathematics is complete with ten published sets (250 questions), and Basic Science has twelve published sets, including Levers and Simple Machines (300 questions). Book 9 total: 725 original questions across twenty-nine sets.
+**Status:** Master planning reference; Mathematics and Numerical Ability is complete with eight verified sets (200 questions), Advanced Mathematics is complete with ten published sets (250 questions), and Basic Science has twelve published sets, including Levers and Simple Machines (300 questions). Book 9 total: 875 original questions across thirty-five sets.
 
 ---
 
@@ -290,3 +290,13 @@ All mathematical expressions in learner-facing question sets and answer keys mus
 - Scope: axes, scales, horizontal/vertical bars, single/grouped/stacked graphs, legends, totals, averages, percentages, baselines and misleading design.
 - Set specification: 25 original single-answer MCQs, five at each of five difficulty levels, four options each.
 - **Next task:** Line Graphs – Set 001 (Subject 08, Lesson 005 – Chapter 68). Read the full source lesson and separate answer key before drafting.
+
+
+### Data Analysis and Interpretation – Line Graphs Set 001
+
+- Source lesson: `course/subjects/08-data-analysis-interpretation/lessons/005-line-graphs.md` and its separate answer key.
+- Learner set: `course/question-bank/data-analysis-and-interpretation/questions/line-graphs-set-001.md`.
+- Explained answer key: `course/question-bank/data-analysis-and-interpretation/answer-keys/line-graphs-set-001-answer-key.md`.
+- Scope: axes, scales, plotted points, trends, range, averages, changes, rate of change, multiple lines, intersections, interpolation, extrapolation and missing observations.
+- Set specification: 25 original single-answer MCQs, five at each difficulty level, with four options each.
+- **Next task:** Pie Charts – Set 001 (Subject 08, Lesson 006 – Chapter 69). Inspect the full lesson and separate answer key before drafting.
