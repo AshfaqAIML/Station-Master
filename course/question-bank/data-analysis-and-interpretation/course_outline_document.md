@@ -1,60 +1,76 @@
-# Course Outline Document – Pie Charts
+# Course Outline Document – Scatter Plots
 
 **Book:** 9 – Complete Topic-Wise Question Bank  
 **Collection:** Data Analysis and Interpretation  
-**Source:** Subject 08, Lesson 006 – Chapter 69, Pie Charts  
+**Source:** Subject 08, Lesson 007 – Chapter 70, Scatter Plots  
 **Set:** Set 001 – 25 original MCQs
 
 ## Authoritative source material inspected
-- `course/subjects/08-data-analysis-interpretation/lessons/006-pie-charts.md` – complete Chapter 69, including all 20 worked examples, both practice sets, the 15-question chapter-end test, common mistakes and summary.
-- `course/subjects/08-data-analysis-interpretation/answer-keys/006-pie-charts-answer-key.md` – Practice Set A, Practice Set B, chapter-end test answers and verification notes.
-- `course/subjects/08-data-analysis-interpretation/README.md` – lesson sequence and syllabus positioning.
-- `course/question-bank/data-analysis-and-interpretation/README.md` and existing question-bank outline/README files.
-- `docs/COURSE-ARCHITECTURE.md`, `docs/PROJECT-STANDARDS.md` and `docs/OFFICIAL-SYLLABUS-ANALYSIS.md`.
+- `course/subjects/08-data-analysis-interpretation/lessons/007-scatter-plots.md` – complete Chapter 70, including definitions, all 20 worked examples, common mistakes, Practice Sets A and B, the 15-question chapter-end test and summary.
+- `course/subjects/08-data-analysis-interpretation/answer-keys/007-scatter-plots-answer-key.md` – Practice Set A, Practice Set B, chapter-end test answers and verification notes.
+- `course/subjects/08-data-analysis-interpretation/README.md` – Subject 08 lesson sequence and syllabus positioning.
+- `course/question-bank/data-analysis-and-interpretation/README.md`, the collection outline and central Book 9 planning reference.
+- Existing Set 001 learner and answer-key files, including Pie Charts, for the established question-bank format.
 
 ## Scope and learning outcomes
-A pie chart represents parts of one complete total. The circle is 360° and 100%; each sector's angle is proportional to its category's share. The set tests:
-- Recognising the whole, sector and central angle.
-- Converting sector angles to percentages and percentages to angles.
-- Finding actual category values from an angle and stated total, or from a percentage and total.
-- Calculating missing angles, percentages and category values.
-- Comparing sectors by value and ratio within one chart.
-- Comparing equal percentage shares across different totals.
-- Finding differences and combined shares/counts.
-- Understanding rounding and displayed percentages that may not sum exactly to 100%.
-- Checking that sector angles total 360°, percentages total 100%, and values total the dataset.
-- Distinguishing category composition from unsuitable time-series or negative-value data.
+A scatter plot displays paired numerical observations as points to examine a possible relationship between two variables. The set tests:
+- Identifying paired numerical data and interpreting ordered pairs (x, y).
+- Reading the horizontal x-axis and vertical y-axis, including units and variable meaning.
+- Recognising positive, negative and little/no clear association.
+- Distinguishing direction from strength; strength depends on spread around the pattern, not steepness.
+- Identifying clusters and outliers, and choosing a sensible first response to an unusual point.
+- Calculating the range of x- and y-values and the mean coordinate.
+- Making interpolation estimates within the observed range and extrapolation estimates beyond it under an explicitly stated straight-line assumption.
+- Interpreting a paired dataset without overstating what it proves.
+- Distinguishing association/correlation from causation and recognising possible third-variable explanations.
 
-## Formula and unit discipline
-- Percentage share = sector angle ÷ 360 × 100.
-- Sector angle = percentage ÷ 100 × 360°.
-- Category value = sector angle ÷ 360 × complete total.
-- Sector angle = category value ÷ complete total × 360°.
-- For sectors in the same chart, value ratios equal angle ratios.
-- One percentage point corresponds to 3.6°.
-Every item states the complete total where a count is requested. Angle, percentage and actual count are not interchangeable. Different totals can yield different counts for equal sector angles.
+## Boundaries and exclusions
+- No exact correlation coefficient is required; the source lesson says not to claim one unless sufficient information is supplied and the calculation is requested.
+- No causal conclusion may be drawn from a scatter plot alone.
+- Do not assume every observation follows a perfectly straight pattern.
+- Do not equate a steep pattern with a strong association.
+- Do not remove an outlier automatically; check its record and context.
+- Interpolation and extrapolation questions state the straight-line assumption. Extrapolation must be treated as less reliable because the pattern may change outside the observed range.
+- Questions are self-contained; no unseen graph image is required.
 
 ## Set design
-- 25 original MCQs, five per difficulty level.
+- 25 original single-answer MCQs, five at each of five difficulty levels.
 - Four options (A–D) and exactly one defensible answer per question.
-- IDs DI-PIE-L1-001 through DI-PIE-L5-005.
-- Data are self-contained; no unseen chart image is required.
-- Rounding is explicitly described as approximate where needed.
-- Questions are original practice, not official RRB questions or verified previous-year questions.
+- IDs DI-SCAT-L1-001 through DI-SCAT-L5-005.
+- Level 1: plot vocabulary, coordinates, axes and basic association.
+- Level 2: ordered-pair interpretation, direction, range, outlier and strength.
+- Level 3: range, interpolation, strength comparison, trend interpretation and clusters.
+- Level 4: mean coordinate, extrapolation, causal caution, paired ranges and outlier handling.
+- Level 5: multi-observation interpretation, interpolation, paired ranges, third-variable reasoning and classifying estimates.
+- Questions use fictional/self-contained data and are labelled original practice, not official RRB questions or verified previous-year questions.
+
+## Formula and interpretation discipline
+- Range = maximum observed value − minimum observed value.
+- Mean x = sum of x-values ÷ number of paired observations.
+- Mean y = sum of y-values ÷ number of paired observations.
+- Mean coordinate = (mean x, mean y); it is not necessarily an observed point.
+- For a straight-line assumption, interpolation estimates within the observed x-range; extrapolation estimates beyond it.
+- In two-point linear estimates, calculate the change in y per unit change in x and apply it only under the stated assumption.
+- Positive association: variables tend to increase together.
+- Negative association: one tends to increase as the other decreases.
+- Strength: judge how closely points follow the pattern.
+- Association does not establish cause and effect.
 
 ## Validation checklist
-1. Recalculate every angle-to-percentage and percentage-to-angle conversion.
-2. Recalculate every category value using the stated total.
-3. Check missing-sector sums and ratio simplification.
-4. Confirm comparisons across surveys use each survey's own total.
-5. Verify percentage-point versus percentage-change language.
-6. Confirm rounding does not create an artificial contradiction.
-7. Match all 25 answer-key letters to the learner options.
-8. Use readable symbols and ordinary arithmetic; do not expose raw LaTeX commands.
+1. Confirm all 25 IDs are unique and grouped five per level.
+2. Confirm each question has four options and one defensible answer.
+3. Recalculate all ranges, means and linear estimates.
+4. Check coordinate order and axis labels.
+5. Confirm interpolation/extrapolation classifications use the stated observed range.
+6. Check that strength is not confused with steepness.
+7. Check that outlier handling does not assume automatic deletion.
+8. Ensure causal interpretations are cautious and identify plausible third variables where relevant.
+9. Match every answer-key letter and explanation to the learner options.
+10. Use readable arithmetic and avoid raw LaTeX commands.
 
 ## Publication paths
-- Learner set: `questions/pie-charts-set-001.md`
-- Explained answer key: `answer-keys/pie-charts-set-001-answer-key.md`
+- Learner set: `questions/scatter-plots-set-001.md`
+- Explained answer key: `answer-keys/scatter-plots-set-001-answer-key.md`
 
 ## Next topic
-Scatter Plots – Set 001 (Subject 08, Lesson 007 – Chapter 70). Inspect the full lesson and its separate answer key before drafting.
+Statistical Curves and Distributions – Set 001 (Subject 08, Lesson 008 – Chapter 71). Inspect its full lesson and separate answer key before drafting.

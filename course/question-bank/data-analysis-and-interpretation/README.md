@@ -1,6 +1,6 @@
 # Data Analysis and Interpretation Question Bank
 
-**Status:** Six topic sets published – 150 original questions.
+**Status:** Seven topic sets published – 175 original questions.
 
 This collection follows Subject 08 – Data Analysis and Interpretation in lesson order. Each set is grounded in its corresponding source lesson and separate answer key. Learner questions and explained answer keys are kept separate.
 
@@ -14,7 +14,7 @@ This collection follows Subject 08 – Data Analysis and Interpretation in lesso
 | 004 | Bar Graphs | 67 | Set 001 published |
 | 005 | Line Graphs | 68 | Set 001 published |
 | 006 | Pie Charts | 69 | Set 001 published |
-| 007 | Scatter Plots | 70 | Planned |
+| 007 | Scatter Plots | 70 | Set 001 published |
 | 008 | Statistical Curves and Distributions | 71 | Planned |
 | 009 | Venn Diagrams | 72 | Planned |
 | 010 | Data Sufficiency | 73 | Planned |
@@ -61,6 +61,14 @@ This collection follows Subject 08 – Data Analysis and Interpretation in lesso
 - [Source lesson answer key](../../subjects/08-data-analysis-interpretation/answer-keys/006-pie-charts-answer-key.md)
 - **Coverage:** sectors, central angles, angle/percentage/value conversions, missing sectors, ratios, category comparisons, different totals, rounding and chart consistency.
 
+## Scatter Plots – Set 001
+- [Learner question set – 25 MCQs](./questions/scatter-plots-set-001.md)
+- [Separate explained answer key](./answer-keys/scatter-plots-set-001-answer-key.md)
+- [Source lesson – Chapter 70](../../subjects/08-data-analysis-interpretation/lessons/007-scatter-plots.md)
+- [Source lesson answer key](../../subjects/08-data-analysis-interpretation/answer-keys/007-scatter-plots-answer-key.md)
+- [Set planning document](./course_outline_document.md)
+- **Coverage:** paired numerical data, ordered pairs, axes, positive/negative/unclear association, strength versus steepness, clusters, outliers, ranges, mean coordinates, interpolation, extrapolation and correlation versus causation.
+
 ## Quality policy
 - Five questions at each of five difficulty levels.
 - Four options per MCQ and exactly one correct answer.
@@ -68,4 +76,4 @@ This collection follows Subject 08 – Data Analysis and Interpretation in lesso
 - Keep later graph topics in their own source-aligned sets.
 - Label generated questions as original practice, not actual PYQs.
 
-**Next topic:** Scatter Plots – Set 001 (Subject 08, Lesson 007 – Chapter 70). Consult its full source lesson and separate answer key before drafting.
+**Next topic:** Statistical Curves and Distributions – Set 001 (Subject 08, Lesson 008 – Chapter 71). Consult its full source lesson and separate answer key before drafting.

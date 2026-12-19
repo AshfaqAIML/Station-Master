@@ -4,309 +4,63 @@
 **Programme:** RRB Station Master – Complete Study Course  
 **Stage:** Stage 4 – Practice and Question Banks  
 **Book:** Book 9 – Complete Topic-Wise Question Bank  
-**Prepared:** 18 December 2026  
-**Status:** Master planning reference; Mathematics and Numerical Ability is complete with eight verified sets (200 questions), Advanced Mathematics is complete with ten published sets (250 questions), and Basic Science has twelve published sets, including Levers and Simple Machines (300 questions). Book 9 total: 900 original questions across thirty-six sets.
+**Prepared:** 19 December 2026  
+**Status:** Master planning reference; Mathematics and Numerical Ability is complete with eight verified sets (200 questions), Advanced Mathematics is complete with ten published sets (250 questions), Basic Science has twelve published sets (300 questions), and Data Analysis and Interpretation has seven published sets (175 questions). Book 9 total: 925 original questions across thirty-seven sets.
 
----
-
-## Purpose of this document
-
+## Purpose and source hierarchy
 This document consolidates the official-source boundaries, syllabus map, course architecture, question-writing rules, difficulty progression, repository layout, answer-key requirements and quality gates for Book 9. Consult it before drafting a new subject collection or question set.
 
-This is a planning document. It is not an official RRB paper, official question bank, or claim that generated questions appeared in any previous examination.
+1. Latest applicable RRB Station Master CEN, official corrigenda and RRB instructions control examination-specific syllabus and rules.
+2. The repository's subject-wise syllabus crosswalks and applicable notification control the mapping of topics in this practice bank.
+3. Existing course lessons and their separate answer keys provide the teaching scope and terminology for practice.
+4. Original questions must be labelled original practice or examination-style practice.
+5. A question may be labelled an actual previous-year question only when its actual paper, year, examination and source are verified.
 
-## Source hierarchy and accuracy policy
+The course's official-reference and syllabus-boundary notes remain in the prior planning framework. Do not assign chapter-wise mark allocations, claim question-frequency guarantees or describe original practice as official PYQs. Recheck official notifications and corrigenda before changing exam-rule content.
 
-Apply the following hierarchy:
+## Book 9 purpose and collection map
+Give learners graduated original practice to apply taught concepts, progress from recall to multi-step work, identify weak topics and review explanations. Learner sets and answer keys remain separate.
 
-1. Latest applicable RRB Station Master CEN, official corrigenda, and official RRB instructions control examination-specific syllabus and rules.
-2. The repository's subject-wise syllabus crosswalks and the current applicable notification control the mapping of topics in this practice bank.
-3. Existing course lessons and their answer keys provide the teaching scope and terminology for practice.
-4. Original questions created for this repository are labelled **original practice question** or **examination-style question**.
-5. A question may be labelled **actual previous-year question** only when its actual paper, year, examination and source are verified. Never infer a PYQ from a familiar pattern, coaching site or memory.
+| Collection | Source subject | Current publication |
+|---|---|---:|
+| Mathematics and Numerical Ability | Subject 05 – Arithmetic and Numerical Ability | 8 sets / 200 questions |
+| Advanced Mathematics | Subject 06 – Advanced Mathematics and Applications | 10 sets / 250 questions |
+| Basic Science | Subject 07 – Basic Science | 12 sets / 300 questions |
+| Data Analysis and Interpretation | Subject 08 – Data Analysis and Interpretation | 7 sets / 175 questions |
+| Logical Reasoning | Subject 09 – Logical Reasoning | Planned |
+| Reading Comprehension | Subject 10 – English Reading Comprehension | Planned |
+| Mental Reasoning | Subject 11 – Mental Reasoning | Planned |
 
-The Ministry of Railways / Press Information Bureau announcement published on 27 October 2026 confirms that CEN 08/2026 is the dedicated Station Master recruitment notification and directs candidates to the official RRB detailed notification. The notification's Para 15.1 is the course's key CBT syllabus reference. The listed syllabus areas are illustrative, not exhaustive. Do not assign a fixed chapter-wise mark allocation unless the official notice explicitly does so.
-
-Official reference:
-- PIB announcement: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2329071&lang=1&reg=1
-- Detailed CEN link published by PIB: https://rrb.indianrailways.gov.in/-/image/1793016771817CEN_08_2026_StationMaster.pdf/examsDocuments
-- Unified RRB portal: https://rrb.indianrailways.gov.in/
-
-The live official PDF URL was not accessible through the web reader during the planning pass. Therefore, the question bank will follow the repository's documented CEN 08/2026 crosswalk and will not make claims about chapter-wise question weightage, actual paper frequency, or future question guarantees. Recheck the official notification and corrigenda before publishing any update that changes an exam rule.
-
-## Book 9 purpose and scope
-
-Give learners graduated original practice so they can:
-- apply concepts already taught in the course;
-- move from direct recall to multi-step questions;
-- identify weak topics and recurring mistakes;
-- review complete explanations after attempting a set;
-- practise a topic without confusing it with an official previous-year paper.
-
-Book 9 contains separate collections for these seven repository categories. The two Mathematics collections are separate to match the existing Question Bank README, while together they form the broader Mathematics area in the master course architecture.
-
-| Collection | Course coverage | Main question forms |
-|---|---|---|
-| Mathematics and Numerical Ability | Subject 05 – Arithmetic and Numerical Ability | Number properties, arithmetic, ratios, averages, percentages, profit/loss, speed/distance, work and numerical applications |
-| Advanced Mathematics | Subject 06 – Advanced Mathematics and Applications | Algebra, equations, progressions, geometry, trigonometry, mensuration, probability and statistics |
-| Basic Science | Subject 07 – Basic Science | Concepts, units, measurements, motion, forces, energy, heat, electricity and simple machines |
-| Data Analysis and Interpretation | Subject 08 – Data Analysis and Interpretation | Text, tables, charts, graphs, scatter plots, pie charts, distributions, Venn diagrams, sufficiency and data arrangement |
-| Logical Reasoning | Subject 09 – Logical Reasoning | Binary logic, syllogisms, clocks, calendars, assumptions, relations, family trees and puzzles |
-| Reading Comprehension | Subject 10 – English Reading Comprehension | Original passages and evidence-based questions on main idea, supporting ideas, details, application, structure, style and inference |
-| Mental Reasoning | Subject 11 – Mental Reasoning | Analogy, series completion, coding/decoding, ranking and arrangements |
-
-CBAT preparation (Subject 12) is separate. Generic question-bank MCQs do not replace official aptitude-test practice and must not be represented as official CBAT screens.
+Subject 12 CBAT preparation remains separate. Generic MCQs do not replace official aptitude-test practice and must not be represented as official CBAT screens.
 
 ## Difficulty progression
-
-Every major topic should have practice across five levels:
-
 | Level | Name | Design requirement |
 |---:|---|---|
 | 1 | Very Easy | One basic concept, direct wording, small values or short reasoning |
 | 2 | Easy | Direct application of one taught rule or method |
-| 3 | Moderate | Several steps, careful selection of a method, or a modest twist |
-| 4 | Difficult | Combined ideas, less familiar values, distractors based on common errors |
-| 5 | Examination Level | Multi-step application and careful reading at a reasonable exam-style difficulty; not an actual paper unless sourced |
+| 3 | Moderate | Several steps, careful method selection or a modest twist |
+| 4 | Difficult | Combined ideas, less familiar values and distractors based on common errors |
+| 5 | Examination Level | Multi-step application and careful reading at reasonable exam-style difficulty; not an actual paper unless sourced |
 
-For the first topic set, prepare five questions per level (25 questions total). Use this as an initial standard set size; further sets can add variety and volume without duplicating the same reasoning pattern.
+Initial topic sets contain 25 original single-answer MCQs, five per level, unless the topic requires a more suitable non-MCQ format. Each MCQ has a unique ID, four plausible options A–D, exactly one defensible answer and a separate explanation.
 
-## Question format and metadata
-
-Each single-answer MCQ should contain:
-- a unique question ID;
-- the syllabus topic and course source;
-- difficulty level;
-- a clearly worded stem;
-- four plausible options (A–D);
-- exactly one defensible correct answer;
-- an explanation in the separate answer key;
-- a note on a common misconception when it helps.
-
-Where a topic requires a non-MCQ form (for example, a reading passage or a multi-source data set), use the format best suited to the skill while still providing a defined response and a checked answer key.
-
-Use question IDs consistently:
-- MNA-NS-L1-001: Mathematics & Numerical Ability, Number System, Level 1, question 001.
-- AM-ALG-L1-001: Advanced Mathematics, Algebra, Level 1, question 001.
-- AM-LEQ-L1-001: Advanced Mathematics, Linear Equations, Level 1, question 001.
-- AM-AP-L1-001: Advanced Mathematics, Arithmetic Progression, Level 1, question 001.
-- AM-GEO-L1-001: Advanced Mathematics, Basic Geometry, Level 1, question 001.
-- BS-MEAS-L1-001: Basic Science, Measurement, Level 1, question 001.
-- DI-TABLE-L1-001: Data Interpretation, Tables, Level 1, question 001.
-- LR-BIN-L1-001: Logical Reasoning, Binary Logic, Level 1, question 001.
-- RC-MAIN-L1-001: Reading Comprehension, Main Idea, Level 1, question 001.
-- MR-ANALOGY-L1-001: Mental Reasoning, Analogy, Level 1, question 001.
-
-## Answer-key policy
-
-Keep answers in separate files so learners can attempt questions first. Each answer explanation should:
-- show the correct method or reasoning;
-- explain intermediate steps for calculations;
-- make units and assumptions explicit;
-- identify why an attractive distractor is wrong when useful;
-- avoid unsupported external facts;
-- distinguish exact mathematical results from rounded values.
-
-Run a second check independently:
-- recalculate all numerical answers;
-- test all MCQ options against the question;
-- confirm only one option is correct;
-- check that the answer key ID, option letter and explanation match the question set;
-- confirm no question depends on a fact not taught or sourced.
-
-## First collection and exact starting topic
-
-### Collection 1 – Mathematics and Numerical Ability
-
-**Source subject:** [Subject 05 – Mathematics: Arithmetic and Numerical Ability](../subjects/05-mathematics-arithmetic/README.md)
-
-The subject's eight drafted lessons are:
-1. Number System
-2. LCM and HCF
-3. Ratio and Proportion
-4. Average
-5. Percentage
-6. Profit, Loss and Discount
-7. Time, Speed and Distance
-8. Power and Work
-
-The first set is:
-
-**Topic:** Number System  
-**Source lesson:** Subject 05, Lesson 001 – Chapter 34, Number System  
-**Scope:** natural numbers, whole numbers, integers, rational and irrational numbers, even and odd numbers, prime and composite numbers, factors, multiples, divisibility tests and division remainders.  
-**Prerequisites:** Foundation Mathematics topics on number reading, positive/negative numbers, basic calculations and BODMAS.  
-**Set size:** 25 original single-answer MCQs (five at each of the five levels).  
-**Set label:** Original topic practice / examination-style practice; not actual PYQs.
-
-Do not over-expand this first Number System set into a second LCM/HCF lesson. Basic factor, multiple, divisibility and remainder concepts may appear because they belong to the source Number System lesson, but standalone LCM/HCF problems should be reserved for the next topic collection entry.
-
-### Subsequent Mathematics topic sequence
-
-Continue in the subject's lesson order:
-- LCM and HCF
-- Ratio and Proportion
-- Average
-- Percentage
-- Profit, Loss and Discount
-- Time, Speed and Distance
-- Power and Work
-
-Then move to Advanced Mathematics in Subject 06's lesson order.
-
-### Current publication checkpoint – Mathematics and Numerical Ability
-
-The following Set 001 learner files and separate answer keys are published:
-
-| Topic | Learner question set | Separate explained answer key | Status |
-|---|---|---|---|
-| Number System | [Set 001](./mathematics-and-numerical-ability/questions/number-system-set-001.md) | [Answer key](./mathematics-and-numerical-ability/answer-keys/number-system-set-001-answer-key.md) | Verified |
-| LCM and HCF | [Set 001](./mathematics-and-numerical-ability/questions/lcm-and-hcf-set-001.md) | [Answer key](./mathematics-and-numerical-ability/answer-keys/lcm-and-hcf-set-001-answer-key.md) | Verified |
-| Ratio and Proportion | [Set 001](./mathematics-and-numerical-ability/questions/ratio-and-proportion-set-001.md) | [Answer key](./mathematics-and-numerical-ability/answer-keys/ratio-and-proportion-set-001-answer-key.md) | Verified |
-| Average | [Set 001](./mathematics-and-numerical-ability/questions/average-set-001.md) | [Answer key](./mathematics-and-numerical-ability/answer-keys/average-set-001-answer-key.md) | Verified |
-| Percentage | [Set 001](./mathematics-and-numerical-ability/questions/percentage-set-001.md) | [Answer key](./mathematics-and-numerical-ability/answer-keys/percentage-set-001-answer-key.md) | Verified |
-| Profit, Loss and Discount | [Set 001](./mathematics-and-numerical-ability/questions/profit-loss-and-discount-set-001.md) | [Answer key](./mathematics-and-numerical-ability/answer-keys/profit-loss-and-discount-set-001-answer-key.md) | Verified |
-| Time, Speed and Distance | [Set 001](./mathematics-and-numerical-ability/questions/time-speed-and-distance-set-001.md) | [Answer key](./mathematics-and-numerical-ability/answer-keys/time-speed-and-distance-set-001-answer-key.md) | Verified |
-| Power and Work | [Set 001](./mathematics-and-numerical-ability/questions/power-and-work-set-001.md) | [Answer key](./mathematics-and-numerical-ability/answer-keys/power-and-work-set-001-answer-key.md) | Verified |
-| Introduction to Algebra | [Set 001](./advanced-mathematics/questions/introduction-to-algebra-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/introduction-to-algebra-set-001-answer-key.md) | Verified |
-| Algebraic Operations | [Set 001](./advanced-mathematics/questions/algebraic-operations-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/algebraic-operations-set-001-answer-key.md) | Verified |
-| Linear Equations | [Set 001](./advanced-mathematics/questions/linear-equations-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/linear-equations-set-001-answer-key.md) | Verified |
-| Arithmetic Progression | [Set 001](./advanced-mathematics/questions/arithmetic-progression-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/arithmetic-progression-set-001-answer-key.md) | Verified |
-| Basic Geometry | [Set 001](./advanced-mathematics/questions/basic-geometry-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/basic-geometry-set-001-answer-key.md) | Verified |
-| Triangles and Circles | [Set 001](./advanced-mathematics/questions/triangles-and-circles-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/triangles-and-circles-set-001-answer-key.md) | Verified |
-| Trigonometry | [Set 001](./advanced-mathematics/questions/trigonometry-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/trigonometry-set-001-answer-key.md) | Verified |
-| Mensuration | [Set 001](./advanced-mathematics/questions/mensuration-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/mensuration-set-001-answer-key.md) | Verified |
-| Probability | [Set 001](./advanced-mathematics/questions/probability-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/probability-set-001-answer-key.md) | Verified |
-| Statistics | [Set 001](./advanced-mathematics/questions/statistics-set-001.md) | [Answer key](./advanced-mathematics/answer-keys/statistics-set-001-answer-key.md) | Published; content checks passed; rendered visual review pending |
-| Units and Measurements | [Set 001](./basic-science/questions/units-and-measurements-set-001.md) | [Answer key](./basic-science/answer-keys/units-and-measurements-set-001-answer-key.md) | Published; content checks passed; rendered visual review pending |
-| Mass, Weight and Density | [Set 001](./basic-science/questions/mass-weight-and-density-set-001.md) | [Answer key](./basic-science/answer-keys/mass-weight-and-density-set-001-answer-key.md) | Published; content checks passed; rendered visual review pending |
-| Motion | [Set 001](./basic-science/questions/motion-set-001.md) | [Answer key](./basic-science/answer-keys/motion-set-001-answer-key.md) | Published; content checks passed; rendered visual review pending |
-
-Each set contains 25 original questions across five difficulty levels. The thirty published sets contain 750 questions in total. These are original practice questions, not actual previous-year questions.
-
-**Next Book 9 task:** Begin the next collection after Basic Science, following the collection sequence in this master outline. First inspect its authoritative subject lessons, answer keys and collection architecture.
+## Answer-key and validation policy
+Keep answer keys separate. Explanations show the method, intermediate calculations, units and assumptions, and clarify attractive distractors where useful. Independently recalculate every numerical result, check each option, verify unique correctness, match all IDs and letters, and ensure every item is supported by the source lesson or clearly stated data. Use readable arithmetic; do not leave raw LaTeX commands in learner-facing text.
 
 ## Repository layout
+Each collection contains a README, a comprehensive `course_outline_document.md`, a `questions/` directory and an `answer-keys/` directory. Each topic set has one learner file and one separate explained answer key. Update the collection README, central Question Bank README and this master outline after every publication.
 
-Use the central entry point:
-`course/question-bank/README.md`
+## Current publication checkpoint
+- Mathematics and Numerical Ability: eight Set 001 topic files and eight separate answer keys – 200 questions.
+- Advanced Mathematics: ten Set 001 topic files and ten separate answer keys – 250 questions.
+- Basic Science: twelve Set 001 topic files and twelve separate answer keys – 300 questions.
+- Data Analysis and Interpretation: Introduction to Data, Reading Text-Based Data, Understanding Tables, Bar Graphs, Line Graphs, Pie Charts and Scatter Plots – seven learner sets and seven separate answer keys – 175 questions.
 
-Recommended subject collection layout:
-`course/question-bank/mathematics-and-numerical-ability/README.md`  
-`course/question-bank/mathematics-and-numerical-ability/questions/number-system-set-001.md`  
-`course/question-bank/mathematics-and-numerical-ability/answer-keys/number-system-set-001-answer-key.md`
+**Book 9 total: 37 sets / 925 original questions.**
 
-Create comparable subject folders for the other planned collections. Retain the repository's existing names and avoid moving or replacing existing user files without checking them first.
+## Data Analysis and Interpretation – current sequence
+Subject 08 follows its 13 lesson sequence. Published: Lessons 001–007 (Chapters 64–70), each with Set 001 and a separate answer key. The latest is Scatter Plots – Set 001, grounded in Lesson 007 – Chapter 70 and its source answer key.
 
-## Teaching and formatting standards
+Scatter Plots scope includes paired numerical observations, ordered pairs, axes and units, positive/negative/unclear association, strength versus steepness, clusters, outliers, ranges, mean coordinates, interpolation, extrapolation and correlation versus causation. Do not introduce correlation coefficients not taught by the source. Estimates must state a straight-line assumption; extrapolation is less reliable. Never infer causation from association alone.
 
-- Use simple, direct English suitable for a beginner.
-- Use Indian context only when it genuinely clarifies the question.
-- Define technical terms when first needed.
-- Keep question stems short and unambiguous.
-- Show calculation steps in answer explanations.
-- Do not include the answer immediately below the learner-facing question.
-- Use Markdown tables only where they improve comparison; ensure they export cleanly.
-- Do not label a generated item as a previous-year question.
-- Do not invent a fixed chapter-wise CBT weightage.
-- Avoid ambiguous options, overlapping answer ranges, accidental multiple-correct choices, and clues caused by option wording.
-- Use sensible number sizes and avoid tedious arithmetic unless the arithmetic skill itself is being tested.
-
-## Mathematical notation and learner readability
-
-All mathematical expressions in learner-facing question sets and answer keys must render as mathematics rather than expose source markup. GitHub Markdown supports inline mathematics using one dollar sign on each side and display mathematics using two dollar signs on separate lines. Do not use square brackets alone as math delimiters (for example, a bracketed raw fraction command). Do not leave raw commands for fractions, roots, multiplication or division visible in learner-facing content, and do not put equations in code formatting. Where a simple symbol expression is clearer, use readable notation such as `12 ÷ 3 = 4`. Check the rendered GitHub page and generated PDF, not only the Markdown source. This rule applies to question stems, options, worked solutions, answer keys, revision notes and future sets.
-
-## Quality gate before a set is marked published
-
-- [ ] Set covers the planned topic without drifting into unrelated topics.
-- [ ] All five difficulty levels are represented.
-- [ ] Question count matches the set specification.
-- [ ] Every MCQ has four options and exactly one correct answer.
-- [ ] Each question has a unique ID.
-- [ ] Every calculation is independently checked.
-- [ ] Every answer key entry matches its source question and option.
-- [ ] Explanations are sufficient for independent learning.
-- [ ] Syllabus labels distinguish official listed topics from supplementary extensions.
-- [ ] No unsupported PYQ, weightage, prediction or official-status claim appears.
-- [ ] Set is linked from its collection README and central Question Bank README.
-- [ ] Files are read back from remote `main` after publishing.
-
-## Planning and source references consulted
-
-- `docs/MASTER-PROJECT-GUIDE.md` – Book 9 purpose, collection list, question-writing rules and authenticity requirements.
-- `docs/COURSE-ARCHITECTURE.md` – Seven learning stages, eleven-book sequence and Book 9 collection specification.
-- `docs/PROJECT-STANDARDS.md` – Simplicity, worked-method, difficulty and accuracy requirements.
-- `docs/OFFICIAL-SYLLABUS-ANALYSIS.md` – Subject-wise CEN 08/2026 topic crosswalk and supplementary-topic boundaries.
-- `course/question-bank/README.md` – Existing collection names and question labels.
-- `course/subjects/05-mathematics-arithmetic/README.md` – Lesson order and source topic scope.
-- `course/subjects/05-mathematics-arithmetic/lessons/001-number-system.md` – Detailed topic teaching content.
-- `course/subjects/05-mathematics-arithmetic/answer-keys/001-number-system-answer-key.md` – Existing source-answer coverage.
-- `course/subjects/05-mathematics-arithmetic/QUALITY-AUDIT.md` – Initial mathematical answer-key review and syllabus crosswalk.
-- `course/subjects/06-advanced-mathematics/lessons/004-arithmetic-progression.md` and `answer-keys/004-arithmetic-progression-answer-key.md` – authoritative Chapter 45 teaching scope and worked answers used for Arithmetic Progression Set 001.
-- `course/subjects/06-advanced-mathematics/lessons/005-basic-geometry.md` and `answer-keys/005-basic-geometry-answer-key.md` – authoritative Chapter 46 teaching scope and worked answers used for Basic Geometry Set 001.
-- `course/subjects/06-advanced-mathematics/lessons/006-triangles-and-circles.md` and `answer-keys/006-triangles-and-circles-answer-key.md` – authoritative Chapter 47 teaching scope and worked answers used for Triangles and Circles Set 001.
-- `course/subjects/06-advanced-mathematics/lessons/007-trigonometry.md` and `answer-keys/007-trigonometry-answer-key.md` – authoritative Chapter 48 teaching scope and worked answers used for Trigonometry Set 001.
-- PIB announcement dated 27 October 2026 and the official RRB CEN link published in it.
-
-**Initial planning decision:** Begin the new Question Bank stage with the Mathematics and Numerical Ability collection, Number System Set 001. Keep each learner question set and its detailed answer key separate.
-
-**Current continuation point:** Units and Measurements, Mass, Weight and Density, Motion, Speed and Velocity, Relative Velocity, Friction, and Work and Power – Set 001 are published; content checks passed and rendered visual review remains pending. Mathematics and Numerical Ability is complete (8 sets, 200 questions); Advanced Mathematics is complete (10 sets, 250 questions); Basic Science has twelve published sets (300 questions). Total Book 9 publication: 30 sets, 750 original questions. The current 12-lesson Basic Science question sequence is complete; proceed to the next collection as defined in the master outline.
-
-### Basic Science – Basic Electricity Set 001
-
-- Source lesson: course/subjects/07-basic-science/lessons/011-basic-electricity.md and its separate answer key.
-- Learner set: course/question-bank/basic-science/questions/basic-electricity-set-001.md.
-- Explained answer key: course/question-bank/basic-science/answer-keys/basic-electricity-set-001-answer-key.md.
-- Scope: charge, current, voltage, resistance, circuit components, measuring instruments, Ohm's law, series/parallel circuits, electrical power and energy, kWh and fuse safety.
-- Set specification: 25 original single-answer MCQs, five at each difficulty level, with four options per question.
-- **Next task:** Basic Science's 12-topic sequence is complete. Continue to the next Book 9 collection after checking its authoritative source sequence.
-
-
-### Basic Science – Levers and Simple Machines Set 001
-
-- Source lesson: course/subjects/07-basic-science/lessons/012-levers-and-simple-machines.md and its separate answer key.
-- Learner set: course/question-bank/basic-science/questions/levers-and-simple-machines-set-001.md.
-- Explained answer key: course/question-bank/basic-science/answer-keys/levers-and-simple-machines-set-001-answer-key.md.
-- Scope: lever parts and classes, moments, principle of moments, MA, VR, efficiency, work, pulleys, inclined planes, wheel and axle, wedges and screws.
-- Set specification: 25 original single-answer MCQs, five at each difficulty level, with four options per question.
-- **Next task:** Begin the next Book 9 collection in the master outline after confirming its authoritative source sequence.
-
-
-### Data Analysis and Interpretation – Understanding Tables Set 001
-
-- Source lesson: `course/subjects/08-data-analysis-interpretation/lessons/003-understanding-tables.md` and its separate answer key.
-- Learner set: `course/question-bank/data-analysis-and-interpretation/questions/understanding-tables-set-001.md`.
-- Explained answer key: `course/question-bank/data-analysis-and-interpretation/answer-keys/understanding-tables-set-001-answer-key.md`.
-- Scope: table anatomy, row/column lookup, units, grouped headings, totals, averages, ratios, percentages, missing values, timetables, rankings, ties and cross-checking.
-- Set specification: 25 original single-answer MCQs, five at each of five difficulty levels, with four options per question.
-- **Next task:** Bar Graphs – Set 001 (Subject 08, Lesson 004 – Chapter 67). Read the full source lesson and separate answer key before drafting.
-
-
-### Data Analysis and Interpretation – Bar Graphs Set 001
-
-- Source lesson: `course/subjects/08-data-analysis-interpretation/lessons/004-bar-graphs.md` and its separate answer key.
-- Learner set: `course/question-bank/data-analysis-and-interpretation/questions/bar-graphs-set-001.md`.
-- Explained answer key: `course/question-bank/data-analysis-and-interpretation/answer-keys/bar-graphs-set-001-answer-key.md`.
-- Scope: axes, scales, horizontal/vertical bars, single/grouped/stacked graphs, legends, totals, averages, percentages, baselines and misleading design.
-- Set specification: 25 original single-answer MCQs, five at each of five difficulty levels, four options each.
-- **Next task:** Line Graphs – Set 001 (Subject 08, Lesson 005 – Chapter 68). Read the full source lesson and separate answer key before drafting.
-
-
-### Data Analysis and Interpretation – Line Graphs Set 001
-
-- Source lesson: `course/subjects/08-data-analysis-interpretation/lessons/005-line-graphs.md` and its separate answer key.
-- Learner set: `course/question-bank/data-analysis-and-interpretation/questions/line-graphs-set-001.md`.
-- Explained answer key: `course/question-bank/data-analysis-and-interpretation/answer-keys/line-graphs-set-001-answer-key.md`.
-- Scope: axes, scales, plotted points, trends, range, averages, changes, rate of change, multiple lines, intersections, interpolation, extrapolation and missing observations.
-- Set specification: 25 original single-answer MCQs, five at each difficulty level, with four options each.
-- **Next task:** Pie Charts – Set 001 (Subject 08, Lesson 006 – Chapter 69). Inspect the full lesson and separate answer key before drafting.
-
-
-### Data Analysis and Interpretation – Pie Charts Set 001
-
-- Source lesson: `course/subjects/08-data-analysis-interpretation/lessons/006-pie-charts.md` and its separate answer key.
-- Learner set: `course/question-bank/data-analysis-and-interpretation/questions/pie-charts-set-001.md`.
-- Explained answer key: `course/question-bank/data-analysis-and-interpretation/answer-keys/pie-charts-set-001-answer-key.md`.
-- Scope: sectors, central angles, angle/percentage/value conversions, missing sectors, ratios, category comparisons, different totals, rounding and chart consistency.
-- Set specification: 25 original single-answer MCQs, five at each difficulty level, with four options each.
-- **Next task:** Scatter Plots – Set 001 (Subject 08, Lesson 007 – Chapter 70). Inspect the full lesson and separate answer key before drafting.
+**Next task:** Statistical Curves and Distributions – Set 001 (Subject 08, Lesson 008 – Chapter 71). Inspect the full lesson and its separate answer key, plus the subject README and current collection references, before drafting its planning document and learner/answer-key files.
