@@ -1051,7 +1051,7 @@ The original 14-prompt workflow has been used as the project-generation plan:
 ### 12.3 Immediate next actions
 
 1. Book 9 – Topic-Wise Question Bank is in progress. Mathematics and Numerical Ability is complete with eight verified sets (200 questions); Advanced Mathematics is complete with ten published sets (250 questions); Basic Science has three published topic sets (75 questions). Total: twenty-one sets and 525 original questions.
-2. Continue with **Basic Science – Motion, Set 001** (Subject 07, Lesson 003 – Chapter 54).
+2. Continue with **Basic Science – Speed and Velocity, Set 001** (Subject 07, Lesson 004 – Chapter 55).
 3. Read the source lesson and its separate answer key before writing the set. Follow the existing Book 9 outline and five-level question standard.
 4. Check all 25 question IDs, options, calculations, answer mappings, mathematical rendering and source links. Update the collection index, central Question Bank index, course home, progress file and this guide after publication.
 5. Keep the missing Chapter 110 PDF publication and outstanding page-by-page PDF visual reviews on the separate quality checklist.
@@ -1125,7 +1125,7 @@ Use these files alongside this README:
 
 ## Final instruction
 
-**Continue the course; do not restart the planning process.** The project setup, syllabus map, and 11-book architecture have already been drafted. The Book 9 Mathematics and Numerical Ability collection is complete (eight sets, 200 questions). Advanced Mathematics is complete with ten published sets (250 questions). Basic Science has two published sets: Units and Measurements and Mass, Weight and Density. Book 9 currently has twenty sets and 500 original questions. The next content deliverable is **Basic Science – Motion, Set 001** (Subject 07, Lesson 003 – Chapter 54). Keep explanations very simple, start from zero, show every step, use enough solved examples and exercises, and verify the answers before moving on.
+**Continue the course; do not restart the planning process.** The project setup, syllabus map, and 11-book architecture have already been drafted. The Book 9 Mathematics and Numerical Ability collection is complete (eight sets, 200 questions). Advanced Mathematics is complete with ten published sets (250 questions). Basic Science has three published sets: Units and Measurements, Mass, Weight and Density, and Motion. Book 9 currently has twenty-one sets and 525 original questions. The next content deliverable is **Basic Science – Speed and Velocity, Set 001** (Subject 07, Lesson 004 – Chapter 55). Keep explanations very simple, start from zero, show every step, use enough solved examples and exercises, and verify the answers before moving on.
 
 ## PDF publishing requirement
 
