@@ -5,7 +5,7 @@
 **Stage:** Stage 4 – Practice and Question Banks  
 **Book:** Book 9 – Complete Topic-Wise Question Bank  
 **Prepared:** 19 December 2026  
-**Status:** 46 sets / 1,150 original questions published across five active collections.
+**Status:** 47 sets / 1,175 original questions published across five active collections.
 
 ## Purpose and source hierarchy
 Consult this document before drafting each new subject collection or set. The latest applicable RRB notification and corrigenda control official examination rules. Subject-wise syllabus crosswalks control topic mapping. Course lessons and separate answer keys control teaching scope and terminology. Label generated questions as original practice. Actual PYQ labels require verification of the paper, year, examination and source.
@@ -19,7 +19,7 @@ Do not invent chapter-wise mark allocations, frequency guarantees or official PY
 | Advanced Mathematics | Subject 06 – Advanced Mathematics and Applications | 10 sets / 250 questions |
 | Basic Science | Subject 07 – Basic Science | 13 sets / 325 questions |
 | Data Analysis and Interpretation | Subject 08 – Data Analysis and Interpretation | 13 sets / 325 questions |
-| Logical Reasoning | Subject 09 – Logical Reasoning | 2 sets / 50 questions |
+| Logical Reasoning | Subject 09 – Logical Reasoning | 3 sets / 75 questions |
 | Reading Comprehension | Subject 10 – English Reading Comprehension | Planned |
 | Mental Reasoning | Subject 11 – Mental Reasoning | Planned |
 
@@ -47,9 +47,9 @@ Each collection contains a README, comprehensive course_outline_document.md, que
 - Advanced Mathematics: 10 sets – 250 questions.
 - Basic Science: 13 sets – 325 questions.
 - Data Analysis and Interpretation: Lessons 001–013 (Chapters 64–76), thirteen topic sets and thirteen separate answer keys – 325 questions.
-- Logical Reasoning: 2 sets – 50 questions (Chapters 77–78).
+- Logical Reasoning: 3 sets – 75 questions (Chapters 77–79).
 
-**Book 9 total: 46 sets / 1,150 original questions.**
+**Book 9 total: 47 sets / 1,175 original questions.**
 
 ## Data Analysis and Interpretation – published sequence
 Lessons 001–013, Chapters 64–76, each have Set 001 and a separate answer key. Topics: Introduction to Data; Reading Text-Based Data; Understanding Tables; Bar Graphs; Line Graphs; Pie Charts; Scatter Plots; Statistical Curves and Distributions; Venn Diagrams; Data Sufficiency; Data Arrangement; Multi-Source Data Analysis; Drawing Conclusions.
@@ -58,8 +58,9 @@ Lessons 001–013, Chapters 64–76, each have Set 001 and a separate answer key
 
 ## Logical Reasoning – published sequence
 - **Introduction to Logic – Set 001:** Subject 09, Lesson 001 – Chapter 77. Covers statements, premises, conclusions, argument validity and soundness, deduction, induction and unsupported inferences.
-- **Binary Logic – Set 001:** Subject 09, Lesson 002 – Chapter 78. Covers binary truth values, NOT, AND, inclusive OR, XOR, conditional and biconditional statements, “only if”, truth tables, compound expressions and De Morgan’s laws. The complete source lesson and separate source answer key were inspected before the set outline and questions were prepared.
+- **Binary Logic – Set 001:** Subject 09, Lesson 002 – Chapter 78. Covers binary truth values, NOT, AND, inclusive OR, XOR, conditional and biconditional statements, “only if”, truth tables, compound expressions and De Morgan’s laws.
+- **Syllogism – Set 001:** Subject 09, Lesson 003 – Chapter 79. Covers premises and conclusions, classes and middle terms, A/E/I/O forms, Venn diagrams, shading and X marks, definite versus possible conclusions, valid conversions, modern existence assumptions and multi-premise reasoning. The complete source lesson and separate source answer key were inspected before planning and drafting.
 
-**Latest Book 9 publication:** Binary Logic – Set 001 (Subject 09, Lesson 002 – Chapter 78), 25 original MCQs with a separate explained answer key.
+**Latest Book 9 publication:** Syllogism – Set 001 (Subject 09, Lesson 003 – Chapter 79), 25 original MCQs with a separate explained answer key.
 
-**Next task:** Syllogism – Set 001 (Subject 09, Lesson 003 – Chapter 79). Inspect its complete source lesson and separate answer key first.
+**Next task:** Clocks – Set 001 (Subject 09, Lesson 004 – Chapter 80). Inspect its complete source lesson and separate answer key first.
