@@ -157,7 +157,7 @@ A report gives passenger totals for one hour at Station X and for a full day at 
 
 A. Assume both periods are equal  
 B. Compare only the larger number  
-C. account for the different time periods and use comparable measures  
+C. Account for the different time periods and use comparable measures  
 D. Replace the smaller value with zero
 
 ### DI-DATA-L4-004
@@ -205,7 +205,7 @@ D. The same increase will occur during every holiday
 ### DI-DATA-L5-004
 A dataset contains 8 records and 3 variables. One variable is missing in two records. **How many cells contain recorded values, assuming all other cells are filled?**
 
-A. 18  
+A. 22  
 B. 16  
 C. 14  
 D. 10

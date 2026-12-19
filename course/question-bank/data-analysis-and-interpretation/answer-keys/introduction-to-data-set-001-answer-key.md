@@ -51,12 +51,8 @@
 | DI-DATA-L5-001 | **B** | Sample percentage = (60 ÷ 1,200) × 100 = **5%**. However, selecting every service from the morning shift may make the sample unrepresentative of all shifts. |
 | DI-DATA-L5-002 | **B** | Recorded delays = 12 + 18 + 15 = **45**. Positive recorded delays = 18 + 15 = **33**. The 12 zero values are recorded, not missing. |
 | DI-DATA-L5-003 | **C** | The report establishes that both measures increased during the period. It does not prove that one increase caused the other. |
-| DI-DATA-L5-004 | **C** | Total possible cells = 8 × 3 = 24. Two cells are missing, so recorded cells = 24 − 2 = **22**. **Correction check:** none of the listed options is 22; the item is invalid as written and must not be scored. |
+| DI-DATA-L5-004 | **A** | Total possible cells = 8 × 3 = 24. Two cells are missing, so recorded cells = 24 − 2 = **22**. |
 | DI-DATA-L5-005 | **B** | Convert seconds to minutes (or minutes to seconds) before comparing. Also check the different groups, periods and definitions; a larger sample alone does not guarantee a fair comparison. |
-
-## Correction note
-
-Question **DI-DATA-L5-004** has no correct option. The correct value is 22 recorded cells. Replace option **A** with **22** in the learner set; the correct answer is then **A**. This correction is reflected in the published learner file before the set is treated as verified.
 
 ## Final answer list
 
@@ -73,7 +69,7 @@ Question **DI-DATA-L5-004** has no correct option. The correct value is 22 recor
 | DI-DATA-L4-002 | A | DI-DATA-L4-003 | C |
 | DI-DATA-L4-004 | C | DI-DATA-L4-005 | B |
 | DI-DATA-L5-001 | B | DI-DATA-L5-002 | B |
-| DI-DATA-L5-003 | C | DI-DATA-L5-004 | A (after correction) |
+| DI-DATA-L5-003 | C | DI-DATA-L5-004 | A |
 | DI-DATA-L5-005 | B | | |
 
 **End of answer key.**
