@@ -11,7 +11,7 @@ Read each passage carefully. Answer only from the information stated or reasonab
 
 ## Level 1 – Very Easy
 
-RC-UP-L1-001
+### RC-UP-L1-001
 Read the passage.
 
 > The community library opens at 9 a.m. from Monday to Saturday. It has newspapers, storybooks and reference books. Members may borrow two books at a time.
@@ -23,7 +23,7 @@ B. The history of a town
 C. The process of writing a newspaper  
 D. The duties of a school teacher
 
-RC-UP-L1-002
+### RC-UP-L1-002
 Read the passage.
 
 > A health awareness camp was held in Noorabad on 14 August. It began at 10 a.m. and ended at 2 p.m. Forty-eight residents attended.
@@ -35,7 +35,7 @@ B. 48
 C. 40  
 D. 2
 
-RC-UP-L1-003
+### RC-UP-L1-003
 Read the passage.
 
 > The school bus reached the main gate at 8:15 a.m. The driver parked it near the marked area. The students then entered the school building.
@@ -47,7 +47,7 @@ B. Outside the town
 C. Behind the library  
 D. At the railway station
 
-RC-UP-L1-004
+### RC-UP-L1-004
 Read the passage.
 
 > First, the gardener removed dry leaves. Next, she loosened the soil. Then she planted the seeds. Finally, she watered the bed.
@@ -59,7 +59,7 @@ B. She removed the dry leaves.
 C. She loosened the soil.  
 D. She collected the harvest.
 
-RC-UP-L1-005
+### RC-UP-L1-005
 A student wants to understand the general subject of a long passage before answering questions. Which reading method should the student use?
 
 A. Scanning for one number  
@@ -69,7 +69,7 @@ D. Skimming for the general meaning
 
 ## Level 2 – Easy
 
-RC-UP-L2-001
+### RC-UP-L2-001
 Read the passage.
 
 > The district training centre offers computer classes in the morning and evening. Morning classes begin at 9 a.m., while evening classes begin at 4 p.m. Registration takes place at the reception desk. Applicants must bring one photograph and proof of identity.
@@ -81,7 +81,7 @@ B. In the computer laboratory
 C. In the evening classroom  
 D. At the district hospital
 
-RC-UP-L2-002
+### RC-UP-L2-002
 Read the passage.
 
 > On Tuesday, the repair team inspected the water pump. On Wednesday, it replaced a damaged valve. After testing the pump on Thursday, the team restored the water supply on Friday.
@@ -93,7 +93,7 @@ B. The pump was tested.
 C. The water supply was restored immediately.  
 D. The team began work on Tuesday.
 
-RC-UP-L2-003
+### RC-UP-L2-003
 Read the passage.
 
 > Sana borrowed a dictionary from the reading room. She returned it before leaving the building.
@@ -105,7 +105,7 @@ B. The dictionary
 C. The building  
 D. Sana
 
-RC-UP-L2-004
+### RC-UP-L2-004
 Read the passage.
 
 > The old footbridge was fragile. Its wooden boards had become weak, so heavy carts were not allowed to cross it.
@@ -117,7 +117,7 @@ B. Very crowded
 C. Difficult to locate
 D. Easily damaged  
 
-RC-UP-L2-005
+### RC-UP-L2-005
 Read the passage.
 
 > The road remained closed because a fallen tree blocked the narrow entrance to the village. Workers arrived with a saw and cleared the tree. The road was reopened later that afternoon.
@@ -131,7 +131,7 @@ D. The village had no traffic signs.
 
 ## Level 3 – Moderate
 
-RC-UP-L3-001
+### RC-UP-L3-001
 Read the passage.
 
 > The town council planted 120 trees along the eastern road in April. The council also placed guards around young plants to protect them from animals. The project coordinator said, “This is the most useful community project we have organised this year.”
@@ -143,7 +143,7 @@ B. The trees were planted in April.
 C. The work took place along the eastern road.  
 D. Guards were placed around young plants.  
 
-RC-UP-L3-002
+### RC-UP-L3-002
 Read the passage.
 
 > The morning bus follows a direct road and reaches the town in 35 minutes. The afternoon bus stops at two additional villages and takes 50 minutes. Both services operate from Monday to Friday.
@@ -155,7 +155,7 @@ B. Both take 35 minutes.
 C. Both stop at two additional villages.  
 D. Both follow the same route.
 
-RC-UP-L3-003
+### RC-UP-L3-003
 Read the passage.
 
 > The district office introduced an online appointment system in June. Residents can select a date before visiting the office. A short guide explains how to complete the form, and a help desk assists people who have difficulty using the website.
@@ -167,7 +167,7 @@ B. To explain the support available to users
 C. To announce the office's closing time  
 D. To compare two different towns
 
-RC-UP-L3-004
+### RC-UP-L3-004
 Read the passage.
 
 > When the examination hall opened, candidates found numbered desks and a notice showing their seat assignments. Several candidates checked the notice before entering. Each candidate then sat at the desk carrying the matching number.
@@ -179,7 +179,7 @@ B. It explained how to apply for another examination.
 C. It helped candidates find their assigned seats.  
 D. It showed the names of all examination centres.
 
-RC-UP-L3-005
+### RC-UP-L3-005
 Read the passage.
 
 > A workshop was organised at the youth centre on Saturday. Twenty-six participants attended. The centre provided notebooks and drinking water. A local instructor led the session.
@@ -193,7 +193,7 @@ D. The place where the workshop was held
 
 ## Level 4 – Difficult
 
-RC-UP-L4-001
+### RC-UP-L4-001
 Read the passage.
 
 > The village committee began repairing the public well on 5 May. On the first day, workers removed the damaged cover. The next morning, a technician inspected the inner lining and reported two cracks. Workers repaired those cracks before fitting a new cover. The well was reopened after the water was tested.
@@ -205,7 +205,7 @@ B. The cracks were repaired.
 C. The water was tested.  
 D. The committee began the work.
 
-RC-UP-L4-002
+### RC-UP-L4-002
 Read the passage.
 
 > A mobile book van visits three villages every week. It reaches Hillview on Monday, Greenfield on Wednesday and Lakeside on Friday. Readers may borrow up to three books and must return them on the van's next visit to their village. The service began in January, but the passage does not give the exact date.
@@ -217,7 +217,7 @@ B. Readers may borrow three books at most.
 C. The service began in January.  
 D. The van began operating on 1 January.
 
-RC-UP-L4-003
+### RC-UP-L4-003
 Read the passage.
 
 > The school garden produced fewer vegetables this month. The report says that the rainfall was below the usual level. It also notes that some plants were affected by insects. The report does not compare the amount of damage caused by the two conditions.
@@ -229,7 +229,7 @@ B. Insects destroyed every plant in the garden.
 C. Both low rainfall and insect damage may have contributed to the reduced harvest.  
 D. The garden produced no vegetables this month.
 
-RC-UP-L4-004
+### RC-UP-L4-004
 Read the passage.
 
 > The records office received 75 applications on Monday and 68 on Tuesday. On Wednesday, it received 82. Staff checked each application for missing documents. Applications with complete documents were moved to the next stage.
@@ -241,7 +241,7 @@ B. 235
 C. 245
 D. 225  
 
-RC-UP-L4-005
+### RC-UP-L4-005
 Read the passage.
 
 > The first version of the public notice was difficult to understand because it used several technical terms. The revised notice replaced those terms with common words and added a short example. Readers said the revised version was clearer, although a few still asked for help with the final instruction.
@@ -255,7 +255,7 @@ D. It removed the final instruction.
 
 ## Level 5 – Examination Level
 
-RC-UP-L5-001
+### RC-UP-L5-001
 Read the passage.
 
 > The district learning centre opened a digital room in September. During the first week, staff installed computers and checked the internet connection. The room began receiving learners the following Monday. A staff member explains the basic rules at the entrance, while a volunteer helps visitors who have difficulty logging in. The centre records the number of daily visitors to plan future sessions.
@@ -267,7 +267,7 @@ B. Every visitor receives individual computer training.
 C. The centre has already decided to double the number of computers.
 D. The room began receiving learners after the preparation work.  
 
-RC-UP-L5-002
+### RC-UP-L5-002
 Read the passage.
 
 > A local team organised a cleanliness drive in three neighbourhoods. On Friday, volunteers collected waste from the market area. On Saturday morning, they sorted recyclable material at the community ground. After the sorting work, the recyclable items were sent to a collection facility. The remaining waste was taken away by the municipal vehicle later that day.
@@ -279,7 +279,7 @@ B. The remaining waste was taken away.
 C. The drive was announced to the neighbourhoods.
 D. Recyclable items were sent to a collection facility.  
 
-RC-UP-L5-003
+### RC-UP-L5-003
 Read the passage.
 
 > At 7:40 a.m., Imran entered the station carrying a small bag. He looked at the electronic display, checked the time on his phone and walked towards the platform shown for his service. The passage gives no destination and does not say whether the service was on time.
@@ -291,7 +291,7 @@ B. Imran was probably preparing to board a train.
 C. Imran's train was delayed.  
 D. Imran was going to work at the station.
 
-RC-UP-L5-004
+### RC-UP-L5-004
 Read the passage.
 
 > The town operates two public reading rooms. The Central Room opens at 8 a.m. and closes at 6 p.m. It has newspapers, reference books and a computer desk. The Riverside Room opens at 10 a.m. and closes at 5 p.m. It has newspapers and storybooks, but no computer desk. Both rooms are closed on Sunday. Visitors may read inside either room without registration, but borrowing books requires membership.
@@ -303,7 +303,7 @@ B. The Riverside Room opens earlier than the Central Room.
 C. Both rooms offer newspapers, and both require membership for borrowing.  
 D. The Central Room closes earlier than the Riverside Room.
 
-RC-UP-L5-005
+### RC-UP-L5-005
 Read the passage.
 
 > A training centre held a two-day first-aid programme. On the first day, participants learned how to recognise an emergency and contact the appropriate service. On the second day, they practised basic responses under an instructor's supervision. The centre issued attendance certificates to participants who completed both days. The organiser said the programme was “an excellent beginning,” but added that further practice would be useful.

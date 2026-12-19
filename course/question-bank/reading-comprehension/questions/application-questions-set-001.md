@@ -9,7 +9,7 @@ These are original practice questions, not official RRB questions or verified pr
 
 ## Level 1 – Very Easy
 
-RC-AQ-L1-001
+### RC-AQ-L1-001
 > Library rule: Each member may borrow up to three books at one time. A member who already has three books must return one before borrowing another.
 
 Aman has three books and wants to borrow a fourth. What must he do first?
@@ -19,7 +19,7 @@ B. Ask another member to borrow it
 C. Return one of his borrowed books  
 D. Keep all three and take the fourth
 
-RC-AQ-L1-002
+### RC-AQ-L1-002
 > Laboratory rule: Students may enter the laboratory only when a teacher is present.
 
 Sara reaches the laboratory before the teacher arrives. What should she do?
@@ -29,7 +29,7 @@ B. Wait until the teacher is present
 C. Enter because the room is open  
 D. Ask another student to supervise
 
-RC-AQ-L1-003
+### RC-AQ-L1-003
 > A reading-room booking lasts 40 minutes. Users must leave when their booking period ends.
 
 Bilal's booking begins at 2:20 p.m. At what time should he leave?
@@ -39,7 +39,7 @@ B. 3:10 p.m.
 C. 3:20 p.m.
 D. 3:00 p.m.  
 
-RC-AQ-L1-004
+### RC-AQ-L1-004
 > A garden notice says plants labelled “shade” should be kept away from direct midday sunlight.
 
 A gardener receives a plant with a “shade” label. Where should it be placed?
@@ -49,7 +49,7 @@ B. In the strongest midday sunlight
 C. On a hot paved surface  
 D. In a place with no light at any time
 
-RC-AQ-L1-005
+### RC-AQ-L1-005
 > Club rule: Every visitor must write their name in the visitor register before leaving the building.
 
 Nida forgot to sign the register when she arrived and is now ready to leave. What should she do?
@@ -61,7 +61,7 @@ D. Write her name in the register before leaving
 
 ## Level 2 – Easy
 
-RC-AQ-L2-001
+### RC-AQ-L2-001
 > A practice pass is valid from Monday to Saturday. It is not valid on Sundays.
 
 A person wants to use the pass on Sunday. What follows from the rule?
@@ -71,7 +71,7 @@ B. The pass is valid only in the morning
 C. The pass is not valid on Sunday  
 D. The person may use it if the pass is unused
 
-RC-AQ-L2-002
+### RC-AQ-L2-002
 > A parcel counter accepts parcels weighing no more than 5 kilograms.
 
 A parcel weighs 5.4 kilograms. What must happen for it to meet the stated weight limit?
@@ -81,7 +81,7 @@ B. Add another 0.4 kilograms
 C. Remove exactly 1 kilogram  
 D. No change is needed
 
-RC-AQ-L2-003
+### RC-AQ-L2-003
 > A training centre allows learners to begin Unit 2 only after completing Unit 1.
 
 Farah has completed half of Unit 1. May she begin Unit 2 under this rule?
@@ -91,7 +91,7 @@ B. Yes, if another learner agrees
 C. No, she must repeat Unit 1 twice
 D. No, she must complete Unit 1 first  
 
-RC-AQ-L2-004
+### RC-AQ-L2-004
 > A shared computer may be used for up to 30 minutes when another person is waiting.
 
 Rafi has used the computer for 18 minutes, and another person is now waiting. What is the maximum total time Rafi may use it under the rule?
@@ -101,7 +101,7 @@ B. 18 minutes
 C. 40 minutes  
 D. 48 minutes
 
-RC-AQ-L2-005
+### RC-AQ-L2-005
 > A form is accepted only when both the completed form and the fee receipt are submitted.
 
 Mina submits the completed form but forgets the fee receipt. What is the result under this rule?
@@ -113,7 +113,7 @@ D. The form must be submitted twice
 
 ## Level 3 – Moderate
 
-RC-AQ-L3-001
+### RC-AQ-L3-001
 > A delivery instruction says frozen items must be placed in a freezer within 25 minutes of arrival. A package arrives at 11:35 a.m.
 
 By what time must the package be placed in the freezer?
@@ -123,7 +123,7 @@ B. 12:00 noon
 C. 12:10 p.m.  
 D. 12:25 p.m.
 
-RC-AQ-L3-002
+### RC-AQ-L3-002
 > A route notice says that when the riverside path is flooded, walkers must use the upper paved path instead.
 
 A walker reaches the route and sees that the riverside path is flooded. Which route should the walker choose under the notice?
@@ -133,7 +133,7 @@ B. Any unmarked shortcut
 C. The riverside path after walking through the water
 D. The upper paved path  
 
-RC-AQ-L3-003
+### RC-AQ-L3-003
 > A computer-room instruction says urgent documents must be marked “URGENT” and handed directly to the supervisor. Both steps are required.
 
 An employee has an urgent document but has only written “URGENT” on it. What should the employee do next?
@@ -143,7 +143,7 @@ B. Hand it directly to the supervisor
 C. Remove the “URGENT” label  
 D. Keep it until the next month
 
-RC-AQ-L3-004
+### RC-AQ-L3-004
 > A library allows a book to be renewed once, but renewal is not permitted if another reader has requested that book.
 
 Zoya has borrowed a book and wants to renew it. The library system shows that another reader has requested it. What applies?
@@ -153,7 +153,7 @@ B. She may renew it after changing the book cover
 C. She may renew it for an unlimited period
 D. She cannot renew it under the stated exception  
 
-RC-AQ-L3-005
+### RC-AQ-L3-005
 > A workshop requires participants to bring both a notebook and a calculator. A participant who brings only one item cannot take part in the exercise.
 
 Javed arrives with a notebook but no calculator. What must he do to meet the requirement?
@@ -165,7 +165,7 @@ D. Ask another participant to complete the exercise
 
 ## Level 4 – Difficult
 
-RC-AQ-L4-001
+### RC-AQ-L4-001
 > A practice examination rule awards one mark for each correct answer and deducts no marks for a wrong answer. An unanswered question receives zero. A candidate has three unanswered questions and enough time remains to attempt them.
 
 Which action best follows the scoring rule?
@@ -175,7 +175,7 @@ B. Stop writing immediately
 C. Attempt the three questions  
 D. Change three already-correct answers
 
-RC-AQ-L4-002
+### RC-AQ-L4-002
 > A hall permits visitors to carry umbrellas inside only when they are folded and placed in the umbrella stand. Open umbrellas must not be taken into the seating area.
 
 A visitor arrives with a wet, open umbrella. What should the visitor do before entering the seating area?
@@ -185,7 +185,7 @@ B. Leave it open near the doorway
 C. Hand it to another visitor to carry
 D. Fold it and place it in the umbrella stand  
 
-RC-AQ-L4-003
+### RC-AQ-L4-003
 > A study programme says learners may move to the next module after scoring at least 8 out of 10. A learner scores 8 in the first test but 6 in a later test. The programme states that the latest test result determines progression.
 
 May the learner move to the next module on the basis of the latest result?
@@ -195,7 +195,7 @@ B. Yes, because the average is not stated
 C. No, the latest score is below 8  
 D. No, because all test scores must be 10
 
-RC-AQ-L4-004
+### RC-AQ-L4-004
 > A community bus stops at the health centre on weekdays. On public holidays, it uses the alternate stop at the town library instead.
 
 A public holiday falls on a Wednesday. A passenger wants to board near the health centre. What should the passenger do according to the notice?
@@ -205,7 +205,7 @@ B. Use the alternate stop at the town library
 C. Assume both stops will be served  
 D. Board at any location along the route
 
-RC-AQ-L4-005
+### RC-AQ-L4-005
 > An application is considered complete only when the form, proof of identity and proof of address have all been received. The office may begin checking a complete application after all three items arrive.
 
 An applicant has submitted the form and proof of identity, but the proof of address has not arrived. What follows?
@@ -217,7 +217,7 @@ D. Proof of identity is no longer required
 
 ## Level 5 – Examination Level
 
-RC-AQ-L5-001
+### RC-AQ-L5-001
 > A community learning centre has the following rules:  
 > - A learner may borrow a maximum of two devices at one time.  
 > - A device must be returned before another can be borrowed if the learner already has two.  
@@ -231,7 +231,7 @@ B. Wait until 5 p.m. and borrow it after closing
 C. Borrow the third device because he arrived before 5 p.m.  
 D. Return a device next week and borrow two more today
 
-RC-AQ-L5-002
+### RC-AQ-L5-002
 > A field-trip instruction says:  
 > - Every participant must submit a signed consent form.  
 > - Participants under 16 must also be accompanied by a parent or guardian.  
@@ -245,7 +245,7 @@ B. The parent’s presence is enough
 C. The participant may join because they are under 16  
 D. The consent form is needed only after the trip
 
-RC-AQ-L5-003
+### RC-AQ-L5-003
 > A shared study room may be booked for a maximum of 90 minutes per group each day. A group may extend its booking by 15 minutes only if no other group is waiting. If another group is waiting, the original booking must end at the scheduled time.
 
 A group has booked the room from 1:00 p.m. to 2:30 p.m. Another group is waiting at 2:25 p.m. Can the first group use the 15-minute extension?
@@ -255,7 +255,7 @@ B. Yes, if it has not used the room before
 C. No, because another group is waiting  
 D. No, because the original booking was less than 90 minutes
 
-RC-AQ-L5-004
+### RC-AQ-L5-004
 > A document centre uses these submission rules:  
 > - Routine applications may be submitted by email.  
 > - Applications requiring original certificates must be delivered in person.  
@@ -269,7 +269,7 @@ B. Email the application without attachments
 C. Send only the original certificates by post  
 D. Email a blank form and bring the certificates later
 
-RC-AQ-L5-005
+### RC-AQ-L5-005
 > A nature trail notice gives three instructions:  
 > - When the lower path is dry, visitors may use either the lower or upper path.  
 > - When the lower path is muddy, visitors must use the upper path.  
