@@ -12,7 +12,7 @@ This is the central entry point for Book 9 – Complete Topic-Wise Question Bank
 |---|---|
 | [Mathematics and Numerical Ability](./mathematics-and-numerical-ability/README.md) | Complete – eight topic sets verified (200 questions total) |
 | [Advanced Mathematics](./advanced-mathematics/README.md) | Complete – ten topic sets verified (250 questions total) |
-| [Basic Science](./basic-science/README.md) | In progress – one topic set published (25 questions) |
+| [Basic Science](./basic-science/README.md) | In progress – two topic sets published (50 questions) |
 | Data Analysis and Interpretation | Planned |
 | Logical Reasoning | Planned |
 | Reading Comprehension | Planned |
