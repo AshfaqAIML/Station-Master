@@ -188,7 +188,7 @@ C. A is C's grandfather.
 D. A's relationship to C cannot be determined.
 
 ### LR-BR-L5-002
-M is the mother of N. N is the father of P. P is the sister of Q. How is M related to Q?
+M is the mother of N. N is the father of both P and Q. P is the sister of Q. How is M related to Q?
 
 A. Maternal grandmother  
 B. Paternal grandmother  

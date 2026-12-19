@@ -98,11 +98,9 @@ E is F's spouse, and D is E's mother. Therefore D is the mother of F's spouse: F
 A is one parent-child link above B, and B is one parent-child link above C. A is two generations above C and is therefore C's grandparent. A's gender is not stated.
 
 ## LR-BR-L4-004
-**Correct option: A — Paternal grandfather**
+**Correct option: B — Maternal grandfather**
 
-A is B's father. B is C's mother. Thus B is C's mother and A is the father of C's mother: C's maternal grandfather.
-
-**Correction to option label:** The relationship described by the chain is **maternal grandfather**, not paternal grandfather. Therefore the correct option is **B — Maternal grandfather**.
+A is B's father, and B is C's mother. A is therefore the father of C's mother: C's maternal grandfather.
 
 ## LR-BR-L4-005
 **Correct option: B — Paternal aunt**
@@ -117,9 +115,7 @@ A is B's father, and B is C's brother. The sibling link does not establish that 
 ## LR-BR-L5-002
 **Correct option: B — Paternal grandmother**
 
-N is P's father, and M is N's mother. P is Q's sibling, but the question does not state P and Q's shared parent. However, the conventional sibling relation alone does not prove N is Q's father. Therefore the relationship is not determinable.
-
-**Correction to option label:** None of the listed family-side labels is guaranteed. The question must be revised to state that N is the father of both P and Q if a paternal-grandmother answer is intended.
+N is explicitly Q's father, and M is N's mother. M is therefore the mother of Q's father: Q's paternal grandmother.
 
 ## LR-BR-L5-003
 **Correct option: B — Great-aunt**
@@ -144,7 +140,7 @@ T is U's mother. R is S's father, but S and T are only stated to be siblings; th
 | Level 2 – Easy | L2-001 to L2-005 | B, C, A, B, C |
 | Level 3 – Moderate | L3-001 to L3-005 | B, B, B, A, B |
 | Level 4 – Difficult | L4-001 to L4-005 | B, B, B, B, B |
-| Level 5 – Examination Level | L5-001 to L5-005 | D, D, B, B, C |
+| Level 5 – Examination Level | L5-001 to L5-005 | D, B, B, B, C |
 
 ## Validation notes
 
