@@ -92,26 +92,26 @@ The clues give only A before C and the adjacent pair B–D. Valid arrangements i
 A and F occupy the ends. C immediately follows A, so positions 1 and 2 are A and C. E immediately precedes F, so E is position 5. B must be before D, so B and D occupy positions 3 and 4 in that order.
 
 ## LR-LP-L5-002
-**Correct option: C — Thursday**  
-A is Wednesday. B is immediately before A, so B is Tuesday. D is Friday. E must be after A but before D, so E is Thursday. C is the remaining day, Monday. Correct option is A — Monday. The learner item has one answer; the key's final answer is A.
+**Correct option: A — Monday**  
+A is Wednesday and B is Tuesday. D is Friday. E must be after A but before D, so E is Thursday. C is assigned the remaining day, Monday.
 
 ## LR-LP-L5-003
-**Correct option: A — P**  
-T is on Floor 1 and S on Floor 5. R is immediately above Q. P is above Q. The chain Q–R–P is consecutive because R is immediately above Q and P is immediately above R. T occupies Floor 1 and S Floor 5, so Q, R and P occupy Floors 2, 3 and 4 respectively. R is on Floor 3.
+**Correct option: C — R**  
+T is on Floor 1 and S on Floor 5. R is immediately above Q and P is immediately above R, so Q–R–P is a consecutive chain. It occupies Floors 2, 3 and 4 respectively. R lives on Floor 3.
 
 ## LR-LP-L5-004
 **Correct option: C — A, C and D**  
-C is compulsory. A and B cannot be together. D requires A. Option C includes A, C and D, satisfying all rules. Option A violates the A/B exclusion; option B lacks D's prerequisite issue? It contains B,C,E and no D, and E is not with B (but it is with B!), so invalid; option D includes D without A and is invalid.
+C is compulsory. A and B cannot be selected together, so option A is invalid. E cannot be selected with B, so option B is invalid. D requires A, so option D is invalid. Option C includes C and A, and D is permitted because A is selected.
 
 ## LR-LP-L5-005
 **Correct option: C — There are more than two valid arrangements**  
-The adjacent pair B–D must stay together in that order. A must be before C. Valid arrangements include A–C–B–D, A–B–D–C, B–D–A–C and B–A–C–D. There are at least four, so the answer is more than two.
+Treat the adjacent pair B–D as one block. The three orders that place A before C are A–C–B–D, A–B–D–C and B–D–A–C. There are exactly three valid arrangements, which is more than two.
 
 ## Answer summary
 
 | Level | Question IDs | Answer sequence |
 |---|---|---|
-| Level 1 – Very Easy | L1-001 to L1-005 | B, B, C, C, C |
+| Level 1 – Very Easy | L1-001 to L1-005 | B, D, C, C, C |
 | Level 2 – Easy | L2-001 to L2-005 | C, C, C, B, B |
 | Level 3 – Moderate | L3-001 to L3-005 | C, C, C, C, D |
 | Level 4 – Difficult | L4-001 to L4-005 | A, C, A, C, D |
