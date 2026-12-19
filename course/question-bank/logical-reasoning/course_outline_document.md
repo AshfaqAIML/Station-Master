@@ -1,86 +1,72 @@
-# Course Outline Document – Syllogism
+# Course Outline Document – Clocks
 
 **Book:** 9 – Complete Topic-Wise Question Bank  
 **Collection:** Subject 09 – Logical Reasoning  
-**Source:** Lesson 003 – Chapter 79, Syllogism  
-**Set:** Set 001 – 25 original MCQs
+**Source:** Lesson 004 – Chapter 80, Clocks  
+**Set:** Set 001 – 25 original single-answer MCQs
 
 ## Source inspection and authority
 
-The complete Chapter 79 lesson and its separate answer key were inspected, along with the existing Logical Reasoning collection README, previous learner set and answer key, collection architecture, central Question Bank README and Book 9 master outline. Chapter 79 is the authority for scope, definitions, examples and the modern existence convention used by this course.
-
-The source covers syllogism structure; premises and conclusions; classes; subject, predicate and middle term; categorical forms A/E/I/O; Venn diagrams; inclusion, separation, overlap and some-not regions; shading and X marks; definite versus possible conclusions; invalid reversals; existential import; a step-by-step method; worked examples; common mistakes; and practice tests.
-
-The source's modern convention is explicit: “All A are B” does not itself establish that A exists. Do not introduce traditional existential assumptions unless a question explicitly states a different convention.
+The complete source lesson `course/subjects/09-logical-reasoning/lessons/004-clocks.md` and its separate answer key `course/subjects/09-logical-reasoning/answer-keys/004-clocks-answer-key.md` were inspected, along with the Subject 09 README, the Logical Reasoning question-bank README and architecture, the preceding Syllogism learner set and answer key, the central Question Bank README and Book 9 master outline. The lesson and its answer key govern the terminology, scope, conventions and worked methods used here.
 
 ## Purpose
 
-Assess whether learners can interpret categorical statements, follow class relationships through two premises, identify what definitely follows, reject invalid conversions and avoid assuming existence or merging different particular members.
+Assess learners' ability to calculate hand positions and angles, identify special hand relationships, and solve standard elapsed-time and mirror-image questions without relying on memorised results alone.
 
 ## Authoritative topic scope
 
-1. A basic syllogism uses two premises to test a conclusion.
-2. A class is a group sharing a feature; letters are neutral class labels.
-3. Subject and predicate identify the two classes in a statement; the middle term appears in both premises and connects the remaining terms.
-4. A-form: All A are B – every A is within B; no existence is implied.
-5. E-form: No A are B – A and B have no members in common; the relation is symmetric.
-6. I-form: Some A are B – at least one member belongs to both; the shared relationship is symmetric.
-7. O-form: Some A are not B – at least one A lies outside B; do not reverse it automatically.
-8. Venn diagrams represent class inclusion, overlap, separation and outside regions.
-9. Shading means a region is empty; X means at least one member exists there. A boundary X preserves uncertainty where the exact region is not determined.
-10. Follow the same member through premises; do not merge separate “some” witnesses.
-11. A conclusion definitely follows only if it is true in every arrangement satisfying the premises.
-12. A possible relationship is not necessarily definite.
-13. “All A are B” does not establish that A exists. An explicit existence premise can support a particular conclusion.
-14. Reject invalid reversals, especially All A are B → All B are A, and Some A are not B → Some B are not A.
-15. Use only given premises; do not use outside knowledge or assumptions.
+1. A clock face is 360° with 30° between adjacent numbers.
+2. The minute hand moves 6° per minute; the hour hand moves 0.5° per minute.
+3. At H:M, minute position is 6M degrees and hour position is 30H + 0.5M degrees; use H=0 for 12.
+4. Direct difference is |30H − 5.5M|. The smaller angle is the lesser of that difference and 360° minus it.
+5. Overlap is 0°; successive overlaps are 720/11 minutes apart, with 11 in 12 hours and 22 in 24 hours.
+6. Right-angle questions use 90°; opposite-hand questions use 180°. Solve the equation and retain minute values between 0 and 60.
+7. Elapsed time is counted forward, explicitly handling hour and day boundaries.
+8. Standard vertical-mirror time is 11:60 minus the actual time, with borrowing where required.
+9. Keep exact fractional minutes until the final result; use approximate seconds only when requested.
 
 ## Difficulty blueprint
 
 | Level | Questions | Intended demand |
 |---|---:|---|
-| 1 – Very Easy | 5 | Identify syllogism components and interpret basic all/no/some forms. |
-| 2 – Easy | 5 | Apply direct inclusion, separation and valid conversions. |
-| 3 – Moderate | 5 | Chain two premises and test conclusions involving a particular member. |
-| 4 – Difficult | 5 | Reject invalid conclusions, handle existence and distinguish possible from definite. |
-| 5 – Examination Level | 5 | Combine categorical forms, track the same witness, and evaluate multi-conclusion reasoning. |
+| 1 – Very Easy | 5 | Recognise clock divisions, hand speeds and direct angle facts. |
+| 2 – Easy | 5 | Calculate straightforward angles and a standard mirror time. |
+| 3 – Moderate | 5 | Handle smaller-angle conversion, overlap intervals and elapsed time. |
+| 4 – Difficult | 5 | Solve right-angle/opposite-hand equations and verify interval validity. |
+| 5 – Examination Level | 5 | Combine fractional-minute calculations, mirror time and day-boundary reasoning. |
 
 ## Item architecture
 
-- IDs: LR-SY-L1-001 through LR-SY-L5-005.
-- 25 original single-answer MCQs; exactly five questions at each level.
-- Four options A–D and exactly one defensible answer.
-- Each question must state all premises and clearly identify what is being tested.
-- Use neutral class labels and avoid relying on real-world facts.
-- Explicitly use the modern existence convention taught in Chapter 79.
-- Avoid ambiguity between “definitely follows” and “may be possible”.
-- Keep statements within Chapter 79; do not introduce advanced syllogistic moods or unprovided rules.
+- IDs: LR-CL-L1-001 through LR-CL-L5-005.
+- 25 original MCQs; exactly five questions per level.
+- Four options A–D; exactly one correct answer.
+- Use the source's standard 12-hour analogue clock and vertical-mirror convention.
+- Distinguish smaller angle from direct/reflex difference.
+- State the hour interval or boundary where needed; keep fractional minute answers exact.
+- Do not describe original practice as official RRB questions or verified PYQs.
 
 ## Answer-key requirements
 
-Keep the explained answer key in a separate file. Each explanation must identify the decisive relationship, preserve the identity of any “some” member, and explain why competing options do not follow where useful. For existence questions, state whether the premises establish a member. For possibility questions, distinguish compatibility from certainty.
+Keep explanations in a separate file. Show decisive hand positions or equation, preserve exact fractions, check interval validity, and explain mirror/elapsed-time conventions. Recalculate every numerical answer independently.
 
 ## Validation checklist
 
 1. Confirm 25 unique IDs and five questions per level.
-2. Confirm four options A–D per item and one correct answer.
-3. Match every answer-key ID and letter to the learner set.
-4. Recheck all A/E/I/O conversions.
-5. Check every chain of inclusions and exclusions.
-6. Verify that no existential conclusion is drawn from universal statements alone.
-7. Verify that particular conclusions preserve the same witness across premises.
-8. Check that two separate “some” statements are not incorrectly combined.
-9. Check possible versus definite conclusions.
-10. Check every Venn-region or X/shading interpretation used.
-11. Avoid outside factual assumptions and ambiguous wording.
-12. Use readable text and no raw LaTeX commands.
-13. Label all questions as original practice, not official RRB questions or verified PYQs.
+2. Confirm four options A–D per question and one correct answer.
+3. Match every question ID and correct option to the answer key.
+4. Recalculate hand positions and smaller-angle conversion.
+5. Verify overlap interval and 24-hour count.
+6. Solve right-angle and opposite-hand equations; check 0≤M<60.
+7. Check elapsed-time boundaries and mirror-time subtraction.
+8. Avoid rounding exact fractions prematurely.
+9. Use readable arithmetic, not raw LaTeX commands.
+10. Label every item as original practice, not an official paper or verified PYQ.
 
 ## Publication files
 
-- Learner set: `questions/syllogism-set-001.md`
-- Explained answer key: `answer-keys/syllogism-set-001-answer-key.md`
+- Learner set: `questions/clocks-set-001.md`
+- Explained answer key: `answer-keys/clocks-set-001-answer-key.md`
 
 ## Next topic
 
-Lesson 004 – Clocks (Chapter 80) is next in the Subject 09 sequence. Inspect its complete source lesson and separate answer key before planning and drafting its question set.
+Lesson 005 – Calendars (Chapter 81) is next. Inspect its complete lesson and separate answer key before planning and drafting Calendar Set 001.
