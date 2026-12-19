@@ -1,6 +1,6 @@
 # Logical Reasoning Question Bank
 
-**Status:** Six topic sets published – 150 original questions.
+**Status:** Seven topic sets published – 175 original questions.
 
 This collection follows Subject 09 – Logical Reasoning in lesson order. Learner questions and explained answer keys are kept separate.
 
@@ -14,7 +14,7 @@ This collection follows Subject 09 – Logical Reasoning in lesson order. Learne
 | 004 | Clocks | 80 | Set 001 published |
 | 005 | Calendars | 81 | Set 001 published |
 | 006 | Assumptions | 82 | Set 001 published |
-| 007 | Blood Relations | 83 | Planned |
+| 007 | Blood Relations | 83 | Set 001 published |
 | 008 | Family Trees | 84 | Planned |
 | 009 | Logical Puzzles | 85 | Planned |
 
@@ -54,6 +54,14 @@ This collection follows Subject 09 – Logical Reasoning in lesson order. Learne
 - [Source lesson answer key](../../subjects/09-logical-reasoning/answer-keys/006-assumptions-answer-key.md)
 - **Coverage:** unstated ideas, statement purpose, facts versus assumptions and conclusions, denial test, advice and policy assumptions, feasibility, cause-and-effect links, option scope and paired assumptions.
 
+## Blood Relations – Set 001
+- [Learner question set – 25 MCQs](./questions/blood-relations-set-001.md)
+- [Separate explained answer key](./answer-keys/blood-relations-set-001-answer-key.md)
+- [Comprehensive set outline](./course_outline_document.md)
+- [Source lesson – Chapter 83](../../subjects/09-logical-reasoning/lessons/007-blood-relations.md)
+- [Source lesson answer key](../../subjects/09-logical-reasoning/answer-keys/007-blood-relations-answer-key.md)
+- **Coverage:** relationship direction, gender-neutral links, generations, maternal and paternal relatives, marriage and in-laws, coded relations, half-sibling ambiguity and unsupported assumptions.
+
 ## Quality policy
 - Five questions at each of five difficulty levels.
 - Four options A–D and exactly one correct answer.
@@ -62,4 +70,4 @@ This collection follows Subject 09 – Logical Reasoning in lesson order. Learne
 - Keep learner questions and explained answers separate.
 - Label generated questions as original practice, not actual PYQs.
 
-**Next:** Blood Relations – Set 001 (Subject 09, Lesson 007 – Chapter 83). Inspect the complete source lesson and separate answer key before planning and drafting.
+**Next:** Family Trees – Set 001 (Subject 09, Lesson 008 – Chapter 84). Inspect the complete source lesson and separate answer key before planning and drafting.
