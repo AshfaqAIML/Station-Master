@@ -48,7 +48,7 @@ The first Book 9 collection is Mathematics and Numerical Ability. All eight topi
 
 All eight sets have been checked for 25 unique IDs each, five questions at each difficulty level, four options per question, 25 matching explanations, reciprocal file links and numerical correctness. The Power and Work set covers mechanical work, force and displacement, angled forces, power, lifting, kinetic energy, electrical energy and efficiency. The Average set covers calculating averages and totals, missing values, adding/removing/replacing values, combined group averages, equally spaced numbers and practical applications. All eight sets are original practice, not actual previous-year papers.
 
-**Published Advanced Mathematics sets:** Introduction to Algebra – Set 001, Algebraic Operations – Set 001, Linear Equations – Set 001, Arithmetic Progression – Set 001, Basic Geometry – Set 001, Triangles and Circles – Set 001, Trigonometry – Set 001 and Mensuration – Set 001 and Probability – Set 001 and Statistics – Set 001 (Subject 06, Lessons 001–010), 250 original questions and separate explained answer keys. Book 9 total: nineteen sets and 475 original questions. Basic Science – Units and Measurements, Set 001 (Subject 07, Lesson 001) is published with a separate explained answer key; source-level checks passed and rendered visual review remains pending. **Exact next content task:** Basic Science – Mass, Weight and Density, Set 001 (Subject 07, Lesson 002 – Chapter 53). Keep the Chapter 110 PDF publication check and earlier page-by-page PDF reviews as separate pending quality tasks.
+**Published Advanced Mathematics sets:** Introduction to Algebra – Set 001, Algebraic Operations – Set 001, Linear Equations – Set 001, Arithmetic Progression – Set 001, Basic Geometry – Set 001, Triangles and Circles – Set 001, Trigonometry – Set 001 and Mensuration – Set 001 and Probability – Set 001 and Statistics – Set 001 (Subject 06, Lessons 001–010), 250 original questions and separate explained answer keys. Book 9 total: twenty sets and 500 original questions. Basic Science – Units and Measurements and Mass, Weight and Density Set 001 (Subject 07, Lessons 001–002) are published with separate explained answer keys; source-level checks passed and rendered visual review remains pending. **Exact next content task:** Basic Science – Motion, Set 001 (Subject 07, Lesson 003 – Chapter 54). Keep the Chapter 110 PDF publication check and earlier page-by-page PDF reviews as separate pending quality tasks.
 
 ### 0.3 Required restart procedure
 
@@ -1050,8 +1050,8 @@ The original 14-prompt workflow has been used as the project-generation plan:
 
 ### 12.3 Immediate next actions
 
-1. Book 9 – Topic-Wise Question Bank is in progress. Mathematics and Numerical Ability is complete with eight verified sets (200 questions); Advanced Mathematics is complete with ten published sets (Introduction to Algebra, Algebraic Operations, Linear Equations, Arithmetic Progression, Basic Geometry, Triangles and Circles, Trigonometry, Mensuration, Probability and Statistics; 250 questions). Total: eighteen sets and 450 original questions.
-2. Continue with **Basic Science – Units and Measurements, Set 001** (Subject 07, Lesson 001).
+1. Book 9 – Topic-Wise Question Bank is in progress. Mathematics and Numerical Ability is complete with eight verified sets (200 questions); Advanced Mathematics is complete with ten published sets (250 questions); Basic Science has two published topic sets (50 questions). Total: twenty sets and 500 original questions.
+2. Continue with **Basic Science – Motion, Set 001** (Subject 07, Lesson 003 – Chapter 54).
 3. Read the source lesson and its separate answer key before writing the set. Follow the existing Book 9 outline and five-level question standard.
 4. Check all 25 question IDs, options, calculations, answer mappings, mathematical rendering and source links. Update the collection index, central Question Bank index, course home, progress file and this guide after publication.
 5. Keep the missing Chapter 110 PDF publication and outstanding page-by-page PDF visual reviews on the separate quality checklist.
@@ -1125,7 +1125,7 @@ Use these files alongside this README:
 
 ## Final instruction
 
-**Continue the course; do not restart the planning process.** The project setup, syllabus map, and 11-book architecture have already been drafted. The Book 9 Mathematics and Numerical Ability collection is complete (eight sets, 200 questions). Advanced Mathematics is complete with ten published sets (250 questions). The next content deliverable is **Basic Science – Units and Measurements, Set 001** (Subject 07, Lesson 001). Book 9 currently has eighteen sets and 450 original questions. Keep explanations very simple, start from zero, show every step, use enough solved examples and exercises, and verify the answers before moving on.
+**Continue the course; do not restart the planning process.** The project setup, syllabus map, and 11-book architecture have already been drafted. The Book 9 Mathematics and Numerical Ability collection is complete (eight sets, 200 questions). Advanced Mathematics is complete with ten published sets (250 questions). Basic Science has two published sets: Units and Measurements and Mass, Weight and Density. Book 9 currently has twenty sets and 500 original questions. The next content deliverable is **Basic Science – Motion, Set 001** (Subject 07, Lesson 003 – Chapter 54). Keep explanations very simple, start from zero, show every step, use enough solved examples and exercises, and verify the answers before moving on.
 
 ## PDF publishing requirement
 
