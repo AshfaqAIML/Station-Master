@@ -7,7 +7,7 @@
 **Collection:** Subject 10 – English Reading Comprehension  
 **Source sequence:** Chapters 86–93 (Lessons 001–008)  
 **Prepared:** 19 December 2026  
-**Status:** Three topic sets published – 75 original questions with separate explained answer keys.
+**Status:** Eight topic sets published – 200 original questions with separate explained answer keys; collection-wide structural and source-alignment audit completed 19 December 2026.
 
 ## Purpose and source hierarchy
 
@@ -564,3 +564,10 @@ The set remains within Chapter 93. It may use ordinary knowledge only to connect
 - `answer-keys/drawing-conclusions-and-inference-set-001-answer-key.md`
 - This planning record appended to the collection outline.
 - Updated collection README, central Question Bank README and Book 9 master outline.
+
+
+## Collection-wide audit checkpoint – 19 December 2026
+
+The collection-wide audit is recorded in [QUALITY_AUDIT.md](./QUALITY_AUDIT.md). It confirms eight published lesson-aligned sets, 200 learner questions, 200 matching explained answer entries, five questions at each difficulty level per set, four options per question and unique question IDs. Four sets had concentrated correct-option positions; their option order and corresponding key labels and answer summaries were rebalanced without changing the question content or correct-answer meaning.
+
+The repository's eight source lesson Markdown files and eight separate source lesson answer keys are present. The eight source PDFs are listed in the Subject 10 index, but page-by-page visual review remains pending and has not been represented as complete.

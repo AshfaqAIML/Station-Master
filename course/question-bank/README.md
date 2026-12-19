@@ -36,4 +36,4 @@ Check wording, options, unique correct answers, calculations, answer-key explana
 
 **Current Book 9 count:** 61 published sets and 1,525 original questions: Mathematics and Numerical Ability (8/200), Advanced Mathematics (10/250), Basic Science (13/325), Data Analysis and Interpretation (13/325), and Logical Reasoning (9/225), and Reading Comprehension (8/200).
 
-**Reading Comprehension milestone:** All eight listed topics have Set 001 question banks and separate explained answer keys. The next step is a collection-wide audit and quality review.
+**Reading Comprehension milestone:** All eight listed topics have Set 001 question banks and separate explained answer keys. The collection-wide structural and source-alignment audit is complete; see the [audit report](./reading-comprehension/QUALITY_AUDIT.md). Page-by-page visual review of the source PDFs remains pending.
