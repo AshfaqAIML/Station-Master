@@ -13,7 +13,7 @@ These are original practice questions, not official RRB questions or verified PY
 
 ## LR-LP-L1-002
 **Correct option: D — 3 and 4**  
-A five-position row has position 3 as its single central place. The question asks for the two middle positions, however: for an odd number of positions there is only one middle position. The options are therefore defective. Correction: the question should ask for the two positions adjacent to the centre, or use an even number of people. The learner item is revised below in the published file to use six people and middle positions 3 and 4.
+A six-position row has two central positions: 3 and 4.
 
 ## LR-LP-L1-003
 **Correct option: C — X – Y – Z**  
@@ -97,7 +97,7 @@ A is Wednesday. B is immediately before A, so B is Tuesday. D is Friday. E must 
 
 ## LR-LP-L5-003
 **Correct option: A — P**  
-T is on Floor 1 and S on Floor 5. R is immediately above Q. P is above Q. The remaining floors 2, 3 and 4 must be occupied by Q, R and P, with R immediately above Q and P above Q. Two valid orders are Q–R–P and Q–P–R across Floors 2–4, but P must be above Q in either case. Floor 3 could be R or P. The clues do not determine a unique person on Floor 3. The item must be revised to make the answer unique before publication.
+T is on Floor 1 and S on Floor 5. R is immediately above Q. P is above Q. The chain Q–R–P is consecutive because R is immediately above Q and P is immediately above R. T occupies Floor 1 and S Floor 5, so Q, R and P occupy Floors 2, 3 and 4 respectively. R is on Floor 3.
 
 ## LR-LP-L5-004
 **Correct option: C — A, C and D**  
@@ -115,7 +115,7 @@ The adjacent pair B–D must stay together in that order. A must be before C. Va
 | Level 2 – Easy | L2-001 to L2-005 | C, C, C, B, B |
 | Level 3 – Moderate | L3-001 to L3-005 | C, C, C, C, D |
 | Level 4 – Difficult | L4-001 to L4-005 | A, C, A, C, D |
-| Level 5 – Examination Level | L5-001 to L5-005 | A, A, [revise], C, C |
+| Level 5 – Examination Level | L5-001 to L5-005 | A, A, C, C, C |
 
 ## Validation notes
 - The initial draft exposed defects in L1-002, L4-002, L5-002 and L5-003. These items must be corrected in both the learner file and this key before publication.

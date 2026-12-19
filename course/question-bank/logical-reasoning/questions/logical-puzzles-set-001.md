@@ -19,7 +19,7 @@ C. R and Q occupy consecutive places, with R first
 D. Q and R are at opposite ends
 
 ### LR-LP-L1-002
-Five people stand in a row. A is at position 1 and E is at position 5. Which positions are the two middle positions?
+Six people stand in a row. A is at position 1 and F is at position 6. Which positions are the two middle positions?
 A. 1 and 2  
 B. 2 and 3  
 C. 2 and 4  
@@ -174,7 +174,7 @@ C. Thursday
 D. Friday
 
 ### LR-LP-L5-003
-Five people P, Q, R, S and T live on Floors 1 to 5, one per floor. P lives above Q. R lives immediately above Q. S lives on Floor 5. T lives on Floor 1. Which person lives on Floor 3?
+Five people P, Q, R, S and T live on Floors 1 to 5, one per floor. P lives immediately above R. R lives immediately above Q. S lives on Floor 5. T lives on Floor 1. Which person lives on Floor 3?
 A. P  
 B. Q  
 C. R  
