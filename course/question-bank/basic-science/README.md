@@ -1,6 +1,6 @@
 # Basic Science Question Bank
 
-**Status:** In progress · One topic set published (25 original questions)
+**Status:** In progress · Two topic sets published (50 original questions)
 
 This collection follows Subject 07 – Basic Science in lesson order. Each topic set contains 25 original single-answer questions across five difficulty levels, with a separate explained answer key.
 
@@ -9,7 +9,7 @@ This collection follows Subject 07 – Basic Science in lesson order. Each topic
 | No. | Topic | Source lesson | Set status |
 |---:|---|---|---|
 | 001 | Units and Measurements | Subject 07, Lesson 001 – Chapter 52 | Set 001 published; 25 questions and separate explained key |
-| 002 | Mass, Weight and Density | Subject 07, Lesson 002 – Chapter 53 | Planned |
+| 002 | Mass, Weight and Density | Subject 07, Lesson 002 – Chapter 53 | Set 001 published; 25 questions and separate explained key |
 | 003 | Motion | Subject 07, Lesson 003 – Chapter 54 | Planned |
 | 004 | Speed and Velocity | Subject 07, Lesson 004 – Chapter 55 | Planned |
 | 005 | Relative Velocity | Subject 07, Lesson 005 – Chapter 56 | Planned |
@@ -29,6 +29,15 @@ This collection follows Subject 07 – Basic Science in lesson order. Each topic
 - [Open source lesson answer key](../../subjects/07-basic-science/answer-keys/001-units-and-measurements-answer-key.md)
 
 Coverage includes SI base and derived units, unit conversions, area and volume, temperature, prefixes, scientific notation, measuring instruments, least count, accuracy, precision, measurement errors, zero correction, significant figures and measurement applications.
+
+## Mass, Weight and Density – Set 001
+
+- [Open learner question set – 25 MCQs](./questions/mass-weight-and-density-set-001.md)
+- [Open separate explained answer key](./answer-keys/mass-weight-and-density-set-001-answer-key.md)
+- [Open source lesson – Chapter 53](../../subjects/07-basic-science/lessons/002-mass-weight-and-density.md)
+- [Open source lesson answer key](../../subjects/07-basic-science/answer-keys/002-mass-weight-and-density-answer-key.md)
+
+Coverage includes mass and inertia, weight and gravity, Earth/Moon comparisons, balances and spring balances, density formulae and units, mass/volume calculations, regular and irregular volume, relative density, floating, sinking, upthrust and Archimedes' principle.
 
 ## Quality policy
 
