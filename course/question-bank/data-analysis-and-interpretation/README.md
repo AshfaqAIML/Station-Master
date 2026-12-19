@@ -1,6 +1,6 @@
 # Data Analysis and Interpretation Question Bank
 
-**Status:** Twelve topic sets published – 300 original questions.
+**Status:** Thirteen topic sets published – 325 original questions.
 
 This collection follows Subject 08 – Data Analysis and Interpretation in lesson order. Each set is grounded in its corresponding source lesson and separate answer key. Learner questions and explained answer keys are kept separate.
 
@@ -20,7 +20,7 @@ This collection follows Subject 08 – Data Analysis and Interpretation in lesso
 | 010 | Data Sufficiency | 73 | Set 001 published |
 | 011 | Data Arrangement | 74 | Set 001 published |
 | 012 | Multi-Source Data Analysis | 75 | Set 001 published |
-| 013 | Drawing Conclusions | 76 | Planned |
+| 013 | Drawing Conclusions | 76 | Set 001 published |
 
 ## Multi-Source Data Analysis – Set 001
 - [Learner question set – 25 MCQs](./questions/multi-source-data-analysis-set-001.md)
@@ -56,4 +56,12 @@ The learner files and separate answer keys for Lessons 001–008 are available i
 - Check calculations and answer-key alignment.
 - Label generated questions as original practice, not actual PYQs.
 
-**Next topic:** Drawing Conclusions – Set 001 (Subject 08, Lesson 013 – Chapter 76).
+## Drawing Conclusions – Set 001
+- [Learner question set – 25 MCQs](./questions/drawing-conclusions-set-001.md)
+- [Separate explained answer key](./answer-keys/drawing-conclusions-set-001-answer-key.md)
+- [Source lesson – Chapter 76](../../subjects/08-data-analysis-interpretation/lessons/013-drawing-conclusions.md)
+- [Source lesson answer key](../../subjects/08-data-analysis-interpretation/answer-keys/013-drawing-conclusions-answer-key.md)
+- [Set planning document](./course_outline_document.md)
+- **Coverage:** facts, inferences and assumptions; evidence strength; scope; fair comparisons; counts, rates and averages; percentage points; trends; sampling; association versus causation; and missing information.
+
+**Next:** Confirm the authoritative Subject 08 sequence; the current lesson index ends at Lesson 013.

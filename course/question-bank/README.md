@@ -11,7 +11,7 @@ This is the central entry point for Book 9 – Complete Topic-Wise Question Bank
 |---|---|
 | [Mathematics and Numerical Ability](./mathematics-and-numerical-ability/README.md) | Complete – eight topic sets (200 questions) |
 | [Advanced Mathematics](./advanced-mathematics/README.md) | Complete – ten topic sets (250 questions) |
-| [Basic Science](./basic-science/README.md) | Complete – twelve topic sets (300 questions) |
+| [Basic Science](./basic-science/README.md) | Complete – thirteen topic sets (325 questions) |
 | [Data Analysis and Interpretation](./data-analysis-and-interpretation/README.md) | In progress – twelve topic sets (300 questions) |
 | Logical Reasoning | Planned |
 | Reading Comprehension | Planned |
@@ -34,6 +34,6 @@ This is the central entry point for Book 9 – Complete Topic-Wise Question Bank
 ## Publication checks
 Check wording, options, unique correct answers, calculations, answer-key explanations, syllabus mapping and file links. Keep answer keys separate. The question bank does not guarantee future RRB paper distribution or content; use the latest official notification and corrigenda for recruitment rules.
 
-**Current Book 9 count:** 42 published sets and 1,050 original questions: Mathematics and Numerical Ability (8/200), Advanced Mathematics (10/250), Basic Science (12/300), and Data Analysis and Interpretation (12/300).
+**Current Book 9 count:** 43 published sets and 1,075 original questions: Mathematics and Numerical Ability (8/200), Advanced Mathematics (10/250), Basic Science (12/300), and Data Analysis and Interpretation (13/325).
 
-**Next task:** Data Analysis and Interpretation – Drawing Conclusions, Set 001 (Subject 08, Lesson 013 – Chapter 76). Inspect its complete source lesson and separate answer key first.
+**Next task:** Confirm the authoritative Subject 08 sequence; its current lesson index ends at Lesson 013.

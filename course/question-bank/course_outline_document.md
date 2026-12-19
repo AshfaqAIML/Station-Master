@@ -5,7 +5,7 @@
 **Stage:** Stage 4 – Practice and Question Banks  
 **Book:** Book 9 – Complete Topic-Wise Question Bank  
 **Prepared:** 19 December 2026  
-**Status:** Mathematics and Numerical Ability: 8 sets (200); Advanced Mathematics: 10 (250); Basic Science: 12 (300); Data Analysis and Interpretation: 12 (300). Total: 42 sets / 1,050 original questions.
+**Status:** Mathematics and Numerical Ability: 8 sets (200); Advanced Mathematics: 10 (250); Basic Science: 12 (300); Data Analysis and Interpretation: 12 (300). Total: 43 sets / 1,075 original questions.
 
 ## Purpose and source hierarchy
 Consult this document before drafting each new subject collection or set. The latest applicable RRB notification and corrigenda control official examination rules. Subject-wise syllabus crosswalks control topic mapping. Course lessons and separate answer keys control teaching scope and terminology. Label generated questions as original practice. Actual PYQ labels require verification of the paper, year, examination and source.
@@ -48,12 +48,14 @@ Each collection contains a README, comprehensive `course_outline_document.md`, `
 - Basic Science: 12 sets – 300 questions.
 - Data Analysis and Interpretation: Lessons 001–012 (Chapters 64–75), twelve topic sets and twelve separate answer keys – 300 questions.
 
-**Book 9 total: 42 sets / 1,050 original questions.**
+**Book 9 total: 43 sets / 1,075 original questions.**
 
 ## Data Analysis and Interpretation – published sequence
-Lessons 001–012, Chapters 64–75, each have Set 001 and a separate answer key. Topics: Introduction to Data; Reading Text-Based Data; Understanding Tables; Bar Graphs; Line Graphs; Pie Charts; Scatter Plots; Statistical Curves and Distributions; Venn Diagrams; Data Sufficiency; Data Arrangement; Multi-Source Data Analysis.
+Lessons 001–013, Chapters 64–76, each have Set 001 and a separate answer key. Topics: Introduction to Data; Reading Text-Based Data; Understanding Tables; Bar Graphs; Line Graphs; Pie Charts; Scatter Plots; Statistical Curves and Distributions; Venn Diagrams; Data Sufficiency; Data Arrangement; Multi-Source Data Analysis; Drawing Conclusions.
 
 ### Latest: Multi-Source Data Analysis – Set 001
 Grounded in Subject 08, Lesson 012 – Chapter 75 and its separate answer key. The set tests source selection, cross-source arithmetic, totals, averages, percentage change, denominator choice, multiple breakdowns of one total, attendance and pass rates, consistency checks, and recognising unsupported conclusions. The Station X data counts entries, not unique individuals; the counter, weekly and arrival-method tables are parallel classifications of the same 15,000 June entries.
 
-**Next task:** Drawing Conclusions – Set 001 (Subject 08, Lesson 013 – Chapter 76). Inspect its complete source lesson and separate answer key before preparing the next set outline and questions.
+**Latest publication:** Drawing Conclusions – Set 001 (Subject 08, Lesson 013 – Chapter 76). The set assesses facts, inferences, assumptions, evidence strength, scope, fair comparisons, rates, averages, trends, sample representativeness, causation and missing information. The source lesson and separate answer key were inspected before planning and drafting.
+
+**Next task:** Confirm the authoritative Subject 08 sequence; the current lesson index ends at Lesson 013.

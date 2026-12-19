@@ -1,72 +1,72 @@
-# Course Outline Document – Multi-Source Data Analysis
+# Course Outline Document – Drawing Conclusions
 
 **Book:** 9 – Complete Topic-Wise Question Bank  
 **Collection:** Subject 08 – Data Analysis and Interpretation  
-**Source:** Lesson 012 – Chapter 75, Multi-Source Data Analysis  
-**Set:** Set 001 – 25 original MCQs
+**Source:** Lesson 013 – Chapter 76, Drawing Conclusions  
+**Set:** Set 001 – 25 original MCQs  
+**Source files inspected:** Chapter 76 lesson and its separate explained answer key; Subject 08 README; collection README and prior outline; central Question Bank README and master outline; preceding learner set and key for house style.
 
-## Source material inspected
-Complete Chapter 75 lesson and separate answer key, Subject 08 README, current collection README and outline, central Question Bank README, Book 9 master outline, and preceding learner set and answer key for house style.
+## Purpose
+Assess the learner’s ability to select the strongest conclusion supported by supplied evidence without adding assumptions. Questions progress from direct fact recognition to integrated rate comparisons, sampling limitations, definition checks and causal restraint.
 
-## Learning outcomes and assessed scope
-- Select the appropriate source: passage, table, bar chart, line graph, pie chart or timetable.
-- Combine a narrative condition with exact table values.
-- Calculate totals, differences, averages, percentages and percentage changes.
-- Convert pie-chart shares into counts using the correct whole.
-- Distinguish a count of entries from a count of unique people.
-- Recognise repeated presentations of one total and avoid double-counting.
-- Reconcile category, weekly and percentage breakdowns with a shared total.
-- Compare attendance rates and pass rates using the correct denominator.
-- Interpret weekly trend values and distinguish absolute from percentage change.
-- Identify unsupported conclusions and information that cannot be determined.
+## Authoritative scope from Chapter 76
+1. Meaning of drawing a conclusion: a statement reached after examining information and supported by supplied facts.
+2. Distinction among fact, inference, assumption and conclusion.
+3. Strength of evidence: directly shown, strongly supported, possible but unproved, unsupported and contradicted.
+4. Scope: group, place, subject and time period; caution with absolute words such as all, every, always, never and only.
+5. Fair comparison: same measure, unit, period, group and definition.
+6. Difference, percentage change and percentage-point change.
+7. Trend interpretation across multiple observations; a past trend does not guarantee a future value.
+8. Totals, averages and rates; correct denominator; counts and rates may tell different stories.
+9. Sample representativeness, selection method, respondent group, neutral questions, date and location.
+10. Association does not by itself establish causation.
+11. Different definitions and reporting periods can explain differing totals.
+12. Missing information must not be filled with guesses; choose cannot be determined where appropriate.
 
-## Authoritative source data
+## Source-aligned instructional rules
+- Use only evidence stated in each item.
+- Keep claims within the named sample, station, group and reporting period.
+- Distinguish the number of events/entries from the number of unique people.
+- Compare rates with their denominators, not raw counts alone.
+- Use percentage points for subtraction between two rates; use relative percentage change only when asked.
+- Do not infer individual performance from group averages.
+- Do not infer a cause from a before/after sequence or two co-moving measures.
+- Treat sample representativeness as unknown when the method and coverage are not described.
 
-### Station X – June 2026
-- Monthly entries: April 10,000; May 12,000; June 15,000.
-- Passage: June is 25% above May; the report counts entries, not unique individuals; 40% of June entries occur in two daily peak windows; maintenance affected one day but no daily loss figure is supplied.
-- Counter breakdown: A 6,000; B 5,000; C 4,000; total 15,000.
-- Weekly breakdown: Week 1 3,000; Week 2 3,400; Week 3 3,600; Week 4 5,000; total 15,000.
-- Arrival method: bus 40%; taxi 30%; walking 20%; other 10%; total 100%.
-- These are separate classifications of the same June entries, not separate totals to add together.
+## Difficulty blueprint
+| Level | Questions | Intended demand |
+|---|---:|---|
+| 1 – Very Easy | 5 | Recognise a direct fact, scope, average change and meaning of “some”. |
+| 2 – Easy | 5 | Compare simple rates, percentage points, sample limitation and missing split. |
+| 3 – Moderate | 5 | Interpret a fluctuating trend, pass rates, differing definitions, association and survey result. |
+| 4 – Difficult | 5 | Compare rates across unequal totals, identify individual-level overreach, sampling generalisation, percentage change and constrained unknown split. |
+| 5 – Examination Level | 5 | Integrate counts and rates; compare attendees’ pass rates; distinguish entries from unique people; evaluate causal claims and sample representativeness. |
 
-### Training programme
-- Registered 240; attended 200; passed 160.
-- Batch A: registered 120, attended 110, passed 88; absent 10; 55% of all passes.
-- Batch B: registered 120, attended 90, passed 72; absent 30; 45% of all passes.
-- Weekly mock-test averages: 48, 54, 60, 66 (out of 100).
+## Item architecture
+- IDs: DI-DC-L1-001 through DI-DC-L5-005.
+- 25 original single-answer MCQs, five per level.
+- Four options A–D; one defensible correct option.
+- Short, self-contained scenarios and tables where necessary.
+- Distractors represent common errors: overgeneralisation, wrong denominator, count/rate confusion, causal assumption, extrapolation, and treating averages as individual results.
 
-## Coverage and difficulty progression
-25 original single-answer MCQs; five per level:
-- Level 1: direct extraction, basic source identification, simple sum and percentage.
-- Level 2: combine passage and table, derive a share/count, identify correct denominator, average.
-- Level 3: combine multiple tables and chart shares, calculate changes and compare rates.
-- Level 4: cross-source consistency, shared-total interpretation, data sufficiency and careful denominator choice.
-- Level 5: integrated multi-source reasoning, percentage changes, justified conclusions, non-identifiability and mixed-source traps.
-
-## Item and answer conventions
-- IDs: DI-MS-L1-001 through DI-MS-L5-005.
-- Four options A–D, exactly one correct option.
-- State the reporting period, group, unit and denominator whenever needed.
-- Treat all Station X monthly/counter/weekly/arrival figures as entries, not unique people.
-- Never add parallel breakdowns of the same 15,000 June entries.
-- Keep calculations exact until final rounding; label approximations.
-- Do not infer individual overlap between different classifications from equal numerical values.
-- Questions are original practice, not official RRB questions or verified PYQs.
+## Answer-key requirements
+Provide a separate explanation for every item. Show calculations and denominators, distinguish percentage points from relative percentage change, and state why the strongest competing conclusion exceeds the evidence. Keep answer letters aligned with learner options.
 
 ## Validation checklist
-1. 25 unique IDs and five items at each difficulty level.
-2. Recalculate every total, difference, average, rate and percentage independently.
-3. Check every denominator and reporting period.
-4. Confirm that no repeated view of the same total is double-counted.
-5. Ensure unsupported facts remain explicitly undetermined.
-6. Confirm four options and one defensible answer per item.
-7. Match every answer letter to the learner file and provide a clear explanation.
-8. Use readable arithmetic, not raw LaTeX commands.
+1. Confirm 25 unique IDs and five questions at each level.
+2. Confirm exactly four options per question and one defensible answer.
+3. Recalculate all counts, rates and percentage changes independently.
+4. Check that sample claims do not exceed the sample.
+5. Check measure, unit, group, period and definition in comparisons.
+6. Ensure averages do not imply individual outcomes.
+7. Ensure association or temporal sequence is not used as proof of cause.
+8. Ensure unknown splits and unique-person totals remain unknown.
+9. Match every key letter and explanation to the learner set.
+10. Use readable arithmetic; no raw LaTeX commands.
 
-## Publication paths
-- Learner set: `questions/multi-source-data-analysis-set-001.md`
-- Explained key: `answer-keys/multi-source-data-analysis-set-001-answer-key.md`
+## Publication files
+- Learner set: `questions/drawing-conclusions-set-001.md`
+- Explained answer key: `answer-keys/drawing-conclusions-set-001-answer-key.md`
 
 ## Next topic
-Drawing Conclusions – Set 001 (Subject 08, Lesson 013 – Chapter 76).
+Lesson 014 is not listed in the current Subject 08 lesson index. Confirm the authoritative subject sequence before creating a subsequent topic set.
