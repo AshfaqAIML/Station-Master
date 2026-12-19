@@ -1,76 +1,81 @@
-# Course Outline Document – Scatter Plots
+# Course Outline Document – Statistical Curves and Distributions
 
 **Book:** 9 – Complete Topic-Wise Question Bank  
 **Collection:** Data Analysis and Interpretation  
-**Source:** Subject 08, Lesson 007 – Chapter 70, Scatter Plots  
+**Source:** Subject 08, Lesson 008 – Chapter 71  
 **Set:** Set 001 – 25 original MCQs
 
 ## Authoritative source material inspected
-- `course/subjects/08-data-analysis-interpretation/lessons/007-scatter-plots.md` – complete Chapter 70, including definitions, all 20 worked examples, common mistakes, Practice Sets A and B, the 15-question chapter-end test and summary.
-- `course/subjects/08-data-analysis-interpretation/answer-keys/007-scatter-plots-answer-key.md` – Practice Set A, Practice Set B, chapter-end test answers and verification notes.
-- `course/subjects/08-data-analysis-interpretation/README.md` – Subject 08 lesson sequence and syllabus positioning.
-- `course/question-bank/data-analysis-and-interpretation/README.md`, the collection outline and central Book 9 planning reference.
-- Existing Set 001 learner and answer-key files, including Pie Charts, for the established question-bank format.
+- `course/subjects/08-data-analysis-interpretation/lessons/008-statistical-curves-and-distributions.md` – complete Chapter 71, including all definitions, 20 worked examples, common mistakes, Practice Sets A and B, the 15-question chapter-end test and chapter summary.
+- `course/subjects/08-data-analysis-interpretation/answer-keys/008-statistical-curves-and-distributions-answer-key.md` – full explanations for both practice sets, all 15 chapter-test answers and numerical verification notes.
+- `course/subjects/08-data-analysis-interpretation/README.md` – Subject 08 sequence and topic scope.
+- Current Data Analysis and Interpretation question-bank README, collection outline, central Question Bank README and Book 9 master outline.
+- Existing topic-set conventions, including separate learner and explained answer-key files.
 
 ## Scope and learning outcomes
-A scatter plot displays paired numerical observations as points to examine a possible relationship between two variables. The set tests:
-- Identifying paired numerical data and interpreting ordered pairs (x, y).
-- Reading the horizontal x-axis and vertical y-axis, including units and variable meaning.
-- Recognising positive, negative and little/no clear association.
-- Distinguishing direction from strength; strength depends on spread around the pattern, not steepness.
-- Identifying clusters and outliers, and choosing a sensible first response to an unusual point.
-- Calculating the range of x- and y-values and the mean coordinate.
-- Making interpolation estimates within the observed range and extrapolation estimates beyond it under an explicitly stated straight-line assumption.
-- Interpreting a paired dataset without overstating what it proves.
-- Distinguishing association/correlation from causation and recognising possible third-variable explanations.
+A statistical distribution describes how observations are spread across values or groups. This set tests:
+- Frequency counts and frequency distributions.
+- Class intervals, class width and class midpoint.
+- Relative frequency and percentage frequency.
+- Cumulative frequency as a running total.
+- Modal class identification.
+- Histograms and the distinction between histograms and categorical bar graphs.
+- Frequency polygons using class midpoints and frequencies.
+- Frequency density for unequal class widths.
+- Symmetric, positively skewed, negatively skewed, uniform and bimodal shapes.
+- Approximate grouped mean using class midpoints.
+- Missing class frequency and recovering an individual class frequency from cumulative totals.
+- Careful comparison of distribution shape, spread and concentration.
 
-## Boundaries and exclusions
-- No exact correlation coefficient is required; the source lesson says not to claim one unless sufficient information is supplied and the calculation is requested.
-- No causal conclusion may be drawn from a scatter plot alone.
-- Do not assume every observation follows a perfectly straight pattern.
-- Do not equate a steep pattern with a strong association.
-- Do not remove an outlier automatically; check its record and context.
-- Interpolation and extrapolation questions state the straight-line assumption. Extrapolation must be treated as less reliable because the pattern may change outside the observed range.
-- Questions are self-contained; no unseen graph image is required.
+## Boundaries and interpretation safeguards
+- A grouped-data mean calculated with class midpoints is an estimate, not necessarily the exact raw-data mean.
+- Do not infer the exact raw-data minimum or maximum from class coverage alone.
+- For unequal histogram class widths, use frequency density as rectangle height; area represents frequency.
+- A taller histogram rectangle does not automatically imply a larger total frequency when widths differ.
+- A longer right tail indicates positive skew; a longer left tail indicates negative skew.
+- The ordering mean > median > mode for positive skew, and the reverse for negative skew, is a typical single-peaked pattern, not a universal law.
+- A central peak alone does not prove that data is normally distributed.
+- Two peaks may suggest mixed groups, but the graph alone does not identify the groups or their causes.
+- Questions are self-contained; no external image or unprovided graph is required.
 
 ## Set design
-- 25 original single-answer MCQs, five at each of five difficulty levels.
-- Four options (A–D) and exactly one defensible answer per question.
-- IDs DI-SCAT-L1-001 through DI-SCAT-L5-005.
-- Level 1: plot vocabulary, coordinates, axes and basic association.
-- Level 2: ordered-pair interpretation, direction, range, outlier and strength.
-- Level 3: range, interpolation, strength comparison, trend interpretation and clusters.
-- Level 4: mean coordinate, extrapolation, causal caution, paired ranges and outlier handling.
-- Level 5: multi-observation interpretation, interpolation, paired ranges, third-variable reasoning and classifying estimates.
-- Questions use fictional/self-contained data and are labelled original practice, not official RRB questions or verified previous-year questions.
+- 25 original single-answer MCQs, five per difficulty level.
+- Four options A–D, exactly one defensible answer per question.
+- IDs DI-DIST-L1-001 through DI-DIST-L5-005.
+- Level 1: frequency, width, midpoint, histogram and right skew.
+- Level 2: total and percentage frequency, cumulative frequency, modal class and left skew.
+- Level 3: frequency density, frequency-polygon coordinates, missing frequency, class frequency from cumulative totals and bimodality.
+- Level 4: grouped mean, density comparison, symmetry, midpoint/relative frequency and unequal-width histogram interpretation.
+- Level 5: cumulative frequency, midpoint-based grouped mean, unequal-width histogram comparison, skew interpretation and the need for class-width information.
+- Questions are original practice, not official RRB questions or verified previous-year questions.
 
-## Formula and interpretation discipline
-- Range = maximum observed value − minimum observed value.
-- Mean x = sum of x-values ÷ number of paired observations.
-- Mean y = sum of y-values ÷ number of paired observations.
-- Mean coordinate = (mean x, mean y); it is not necessarily an observed point.
-- For a straight-line assumption, interpolation estimates within the observed x-range; extrapolation estimates beyond it.
-- In two-point linear estimates, calculate the change in y per unit change in x and apply it only under the stated assumption.
-- Positive association: variables tend to increase together.
-- Negative association: one tends to increase as the other decreases.
-- Strength: judge how closely points follow the pattern.
-- Association does not establish cause and effect.
+## Formula and calculation discipline
+- Total frequency = sum of all class frequencies.
+- Class width = upper boundary − lower boundary.
+- Class midpoint = (lower boundary + upper boundary) ÷ 2.
+- Relative frequency = class frequency ÷ total frequency.
+- Percentage frequency = relative frequency × 100.
+- Cumulative frequency = running sum of class frequencies.
+- Frequency density = class frequency ÷ class width.
+- Approximate grouped mean = sum of (class midpoint × class frequency) ÷ total frequency.
+- Frequency polygon points = (class midpoint, class frequency).
 
 ## Validation checklist
-1. Confirm all 25 IDs are unique and grouped five per level.
-2. Confirm each question has four options and one defensible answer.
-3. Recalculate all ranges, means and linear estimates.
-4. Check coordinate order and axis labels.
-5. Confirm interpolation/extrapolation classifications use the stated observed range.
-6. Check that strength is not confused with steepness.
-7. Check that outlier handling does not assume automatic deletion.
-8. Ensure causal interpretations are cautious and identify plausible third variables where relevant.
-9. Match every answer-key letter and explanation to the learner options.
-10. Use readable arithmetic and avoid raw LaTeX commands.
+1. Confirm 25 unique question IDs, five at each difficulty level.
+2. Confirm four options per question and one defensible answer.
+3. Recalculate all totals, percentages, cumulative frequencies, widths and midpoints.
+4. Recalculate all frequency densities and grouped means.
+5. Ensure frequency polygon coordinates use midpoints, not class limits.
+6. Ensure histogram interpretation accounts for unequal widths.
+7. Check modal class against the highest frequency.
+8. Check skew direction by tail direction and qualify typical mean/median/mode ordering.
+9. Avoid unsupported claims of normality or causal explanations for multiple peaks.
+10. Match all answer-key letters and explanations to the learner options.
+11. Use readable arithmetic without raw LaTeX commands.
 
 ## Publication paths
-- Learner set: `questions/scatter-plots-set-001.md`
-- Explained answer key: `answer-keys/scatter-plots-set-001-answer-key.md`
+- Learner set: `questions/statistical-curves-and-distributions-set-001.md`
+- Explained answer key: `answer-keys/statistical-curves-and-distributions-set-001-answer-key.md`
 
 ## Next topic
-Statistical Curves and Distributions – Set 001 (Subject 08, Lesson 008 – Chapter 71). Inspect its full lesson and separate answer key before drafting.
+Venn Diagrams – Set 001 (Subject 08, Lesson 009 – Chapter 72). Inspect its full source lesson and separate answer key before drafting the next set.

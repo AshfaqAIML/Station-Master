@@ -1,6 +1,6 @@
 # Data Analysis and Interpretation Question Bank
 
-**Status:** Seven topic sets published – 175 original questions.
+**Status:** Eight topic sets published – 200 original questions.
 
 This collection follows Subject 08 – Data Analysis and Interpretation in lesson order. Each set is grounded in its corresponding source lesson and separate answer key. Learner questions and explained answer keys are kept separate.
 
@@ -15,7 +15,7 @@ This collection follows Subject 08 – Data Analysis and Interpretation in lesso
 | 005 | Line Graphs | 68 | Set 001 published |
 | 006 | Pie Charts | 69 | Set 001 published |
 | 007 | Scatter Plots | 70 | Set 001 published |
-| 008 | Statistical Curves and Distributions | 71 | Planned |
+| 008 | Statistical Curves and Distributions | 71 | Set 001 published |
 | 009 | Venn Diagrams | 72 | Planned |
 | 010 | Data Sufficiency | 73 | Planned |
 | 011 | Data Arrangement | 74 | Planned |
@@ -66,8 +66,15 @@ This collection follows Subject 08 – Data Analysis and Interpretation in lesso
 - [Separate explained answer key](./answer-keys/scatter-plots-set-001-answer-key.md)
 - [Source lesson – Chapter 70](../../subjects/08-data-analysis-interpretation/lessons/007-scatter-plots.md)
 - [Source lesson answer key](../../subjects/08-data-analysis-interpretation/answer-keys/007-scatter-plots-answer-key.md)
-- [Set planning document](./course_outline_document.md)
 - **Coverage:** paired numerical data, ordered pairs, axes, positive/negative/unclear association, strength versus steepness, clusters, outliers, ranges, mean coordinates, interpolation, extrapolation and correlation versus causation.
+
+## Statistical Curves and Distributions – Set 001
+- [Learner question set – 25 MCQs](./questions/statistical-curves-and-distributions-set-001.md)
+- [Separate explained answer key](./answer-keys/statistical-curves-and-distributions-set-001-answer-key.md)
+- [Source lesson – Chapter 71](../../subjects/08-data-analysis-interpretation/lessons/008-statistical-curves-and-distributions.md)
+- [Source lesson answer key](../../subjects/08-data-analysis-interpretation/answer-keys/008-statistical-curves-and-distributions-answer-key.md)
+- [Set planning document](./course_outline_document.md)
+- **Coverage:** frequency tables, intervals, width and midpoint, relative and cumulative frequency, modal class, histograms, frequency polygons, frequency density, distribution shapes, grouped mean estimates and careful comparisons.
 
 ## Quality policy
 - Five questions at each of five difficulty levels.
@@ -76,4 +83,4 @@ This collection follows Subject 08 – Data Analysis and Interpretation in lesso
 - Keep later graph topics in their own source-aligned sets.
 - Label generated questions as original practice, not actual PYQs.
 
-**Next topic:** Statistical Curves and Distributions – Set 001 (Subject 08, Lesson 008 – Chapter 71). Consult its full source lesson and separate answer key before drafting.
+**Next topic:** Venn Diagrams – Set 001 (Subject 08, Lesson 009 – Chapter 72). Inspect its complete source lesson and separate answer key before drafting.
