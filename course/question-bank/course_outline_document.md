@@ -184,7 +184,7 @@ The following Set 001 learner files and separate answer keys are published:
 
 Each set contains 25 original questions across five difficulty levels. The thirty published sets contain 750 questions in total. These are original practice questions, not actual previous-year questions.
 
-**Next Book 9 task:** Basic Science – Kinetic Energy, Set 001 (Subject 07, Lesson 009 – Chapter 60). Read the source lesson and separate answer key before drafting.
+**Next Book 9 task:** Begin the next collection after Basic Science, following the collection sequence in this master outline. First inspect its authoritative subject lessons, answer keys and collection architecture.
 
 ## Repository layout
 
@@ -259,7 +259,7 @@ All mathematical expressions in learner-facing question sets and answer keys mus
 - Explained answer key: course/question-bank/basic-science/answer-keys/basic-electricity-set-001-answer-key.md.
 - Scope: charge, current, voltage, resistance, circuit components, measuring instruments, Ohm's law, series/parallel circuits, electrical power and energy, kWh and fuse safety.
 - Set specification: 25 original single-answer MCQs, five at each difficulty level, with four options per question.
-- **Next task:** Levers and Simple Machines – Set 001 (Subject 07, Lesson 012 – Chapter 63).
+- **Next task:** Basic Science's 12-topic sequence is complete. Continue to the next Book 9 collection after checking its authoritative source sequence.
 
 
 ### Basic Science – Levers and Simple Machines Set 001

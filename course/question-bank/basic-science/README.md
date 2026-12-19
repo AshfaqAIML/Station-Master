@@ -124,7 +124,7 @@ Coverage includes heat and temperature, temperature scales and conversions, ther
 
 ## Next task
 
-**Levers and Simple Machines – Set 001** (Subject 07, Lesson 012 – Chapter 63). Read its complete source lesson and separate answer key before drafting.
+The Basic Science 12-topic sequence is complete. Continue with the next Book 9 collection in the master outline.
 
 
 ## Basic Electricity – Set 001
@@ -136,7 +136,7 @@ Coverage includes heat and temperature, temperature scales and conversions, ther
 
 Coverage includes electric charge and current, voltage, resistance, circuit components, ammeter and voltmeter connections, Ohm's law, series and parallel circuits, electrical power and energy, kilowatt-hour calculations and fuse safety.
 
-**Next topic:** Levers and Simple Machines – Set 001 (Subject 07, Lesson 012 – Chapter 63).
+**Next topic:** Basic Science's current 12-lesson sequence is complete; proceed to the next Book 9 collection.
 
 
 ## Levers and Simple Machines – Set 001
