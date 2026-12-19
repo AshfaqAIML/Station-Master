@@ -74,7 +74,7 @@
 ## Immediate next task
 Chapter 110 – Speed, Accuracy and Performance Review is drafted with 20 worked examples, two 10-question practice sets, a 15-question chapter-end test, a separate explained answer key and 12 original SVG diagrams. Its expected paired PDF remains absent from the remote main branch and needs a separate publication check. Page-by-page visual review of Chapters 99–110 and earlier PDF groups remains pending.
 
-Mass, Weight and Density – Set 001 is now published with 25 original MCQs and a separate explained answer key. Units and Measurements – Set 001 is also published. Both Basic Science sets passed source-level content and answer-mapping checks; rendered visual review remains pending. Book 9 now has twenty sets and 500 original questions: eight Mathematics and Numerical Ability sets, ten Advanced Mathematics sets and two Basic Science sets. The next Book 9 task is **Basic Science – Motion, Set 001** (Subject 07, Lesson 003 – Chapter 54).
+Motion – Set 001 is now published with 25 original MCQs and a separate explained answer key. Units and Measurements and Mass, Weight and Density Set 001 are also published. All three Basic Science sets passed source-level content and answer-mapping checks; rendered visual review remains pending. Book 9 now has twenty-one sets and 525 original questions: eight Mathematics and Numerical Ability sets, ten Advanced Mathematics sets and three Basic Science sets. The next Book 9 task is **Basic Science – Speed and Velocity, Set 001** (Subject 07, Lesson 004 – Chapter 55).
 
 
 ## Book 9 – Question Bank progress
@@ -93,7 +93,7 @@ Mass, Weight and Density – Set 001 is now published with 25 original MCQs and 
 - [x] Power and Work – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; formulas, units, numerical results, answer mappings and source links checked.
 - [x] Mathematics and Numerical Ability question-bank collection complete: eight topic sets, 200 original questions and eight separate explained answer keys.
 - [x] Advanced Mathematics collection complete: ten topic sets, 250 original questions and ten separate explained answer keys, including Statistics – Set 001 (Subject 06, Lesson 010 – Chapter 51).
-- [x] Basic Science – Units and Measurements and Mass, Weight and Density Set 001 published: two sets, 50 original questions and two separate explained answer keys; rendered visual review remains pending.
+- [x] Basic Science – Units and Measurements, Mass, Weight and Density, and Motion Set 001 published: three sets, 75 original questions and three separate explained answer keys; rendered visual review remains pending.
 - [ ] Basic Science's remaining ten topics and the Data Analysis and Interpretation, Logical Reasoning, Reading Comprehension and Mental Reasoning collections remain to be built.
 
 - [x] Introduction to Algebra – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; IDs, option mapping, substitutions, expressions, answer explanations and source links checked.
@@ -109,9 +109,10 @@ Mass, Weight and Density – Set 001 is now published with 25 original MCQs and 
 - [x] Advanced Mathematics question-bank collection complete: ten sets, 250 original questions and ten separate explained answer keys.
 - [x] Units and Measurements – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; SI units, metric conversions, instruments, least count, errors, zero correction, significant figures and measurement applications checked. Rendered visual review remains pending.
 - [x] Mass, Weight and Density – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; mass/weight, gravity, instruments, density, unit conversions, volume, relative density, floating and upthrust checked. Rendered visual review remains pending.
-- [x] Book 9 publication total: twenty sets and 500 original questions (eight Mathematics and Numerical Ability sets, ten Advanced Mathematics sets and two Basic Science sets).
+- [x] Motion – Set 001 published with 25 original MCQs across five difficulty levels and a separate explained answer key; reference points, distance/displacement, scalar/vector quantities, motion types, uniformity, acceleration and graph interpretation checked. Rendered visual review remains pending.
+- [x] Book 9 publication total: twenty-one sets and 525 original questions (eight Mathematics and Numerical Ability sets, ten Advanced Mathematics sets and three Basic Science sets).
 
-**Next Book 9 task:** Basic Science – Motion, Set 001 (Subject 07, Lesson 003 – Chapter 54).
+**Next Book 9 task:** Basic Science – Speed and Velocity, Set 001 (Subject 07, Lesson 004 – Chapter 55).
 
 ## Completion labels
 - **Planned:** The page exists as a lesson outline; full teaching content is not written.
