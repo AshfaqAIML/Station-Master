@@ -12,7 +12,7 @@ This is the central entry point for Book 9 – Complete Topic-Wise Question Bank
 |---|---|
 | [Mathematics and Numerical Ability](./mathematics-and-numerical-ability/README.md) | Complete – eight topic sets verified (200 questions total) |
 | [Advanced Mathematics](./advanced-mathematics/README.md) | Complete – ten topic sets verified (250 questions total) |
-| [Basic Science](./basic-science/README.md) | In progress – seven topic sets published (175 questions) |
+| [Basic Science](./basic-science/README.md) | In progress – eight topic sets published (200 questions) |
 | Data Analysis and Interpretation | Planned |
 | Logical Reasoning | Planned |
 | Reading Comprehension | Planned |
@@ -42,4 +42,4 @@ Do not publish a set as verified without checking question wording, options, uni
 
 The question bank is supplementary preparation material. It does not guarantee the distribution or content of a future RRB paper. Use the latest official RRB notification and corrigenda for syllabus and recruitment rules.
 
-The Mathematics and Numerical Ability collection is complete with eight verified sets (200 questions). Advanced Mathematics is complete with ten published sets: Introduction to Algebra, Algebraic Operations, Linear Equations, Arithmetic Progression, Basic Geometry, Triangles and Circles, Trigonometry, Mensuration, Probability and Statistics (250 original questions, each with a separate explained answer key). The combined Book 9 total is now 625 original questions across twenty-five sets. Basic Science has seven published sets: Units and Measurements, Mass, Weight and Density, Motion, Speed and Velocity, Relative Velocity, Friction, and Work and Power – all Set 001 (175 original questions). The next task is Energy – Set 001 (Subject 07, Lesson 008).
+The Mathematics and Numerical Ability collection is complete with eight verified sets (200 questions). Advanced Mathematics is complete with ten published sets: Introduction to Algebra, Algebraic Operations, Linear Equations, Arithmetic Progression, Basic Geometry, Triangles and Circles, Trigonometry, Mensuration, Probability and Statistics (250 original questions, each with a separate explained answer key). The combined Book 9 total is now 650 original questions across twenty-six sets. Basic Science has seven published sets: Units and Measurements, Mass, Weight and Density, Motion, Speed and Velocity, Relative Velocity, Friction, Work and Power, and Energy – all Set 001 (200 original questions). The next task is Kinetic Energy – Set 001 (Subject 07, Lesson 009).

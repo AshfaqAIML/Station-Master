@@ -1,6 +1,6 @@
 # Basic Science Question Bank
 
-**Status:** In progress · Seven topic sets published (175 original questions)
+**Status:** In progress · Eight topic sets published (200 original questions)
 
 This collection follows Subject 07 – Basic Science in lesson order. Each topic set contains 25 original single-answer questions across five difficulty levels, with a separate explained answer key.
 
@@ -15,7 +15,7 @@ This collection follows Subject 07 – Basic Science in lesson order. Each topic
 | 005 | Relative Velocity | Subject 07, Lesson 005 – Chapter 56 | Set 001 published; 25 questions and separate explained key |
 | 006 | Friction | Subject 07, Lesson 006 – Chapter 57 | Set 001 published; 25 questions and separate explained key |
 | 007 | Work and Power | Subject 07, Lesson 007 – Chapter 58 | Set 001 published; 25 questions and separate explained key |
-| 008 | Energy | Subject 07, Lesson 008 – Chapter 59 | Planned |
+| 008 | Energy | Subject 07, Lesson 008 – Chapter 59 | Set 001 published; 25 questions and separate explained key |
 | 009 | Kinetic Energy | Subject 07, Lesson 009 – Chapter 60 | Planned |
 | 010 | Heat and Temperature | Subject 07, Lesson 010 – Chapter 61 | Planned |
 | 011 | Basic Electricity | Subject 07, Lesson 011 – Chapter 62 | Planned |
@@ -83,6 +83,15 @@ Coverage includes friction direction and types, limiting and sliding friction, n
 - [Open source lesson answer key](../../subjects/07-basic-science/answer-keys/007-work-and-power-answer-key.md)
 
 Coverage includes the scientific meaning of work, positive/negative/zero work, force and displacement, work at an angle, work against gravity, power, work–time calculations, power of moving vehicles, watts, kilowatts, horsepower and force–displacement graphs.
+
+## Energy – Set 001
+
+- [Open learner question set – 25 MCQs](./questions/energy-set-001.md)
+- [Open separate explained answer key](./answer-keys/energy-set-001-answer-key.md)
+- [Open source lesson – Chapter 59](../../subjects/07-basic-science/lessons/008-energy.md)
+- [Open source lesson answer key](../../subjects/07-basic-science/answer-keys/008-energy-answer-key.md)
+
+Coverage includes energy and its SI unit, common energy forms, gravitational and elastic potential energy, energy stores and transfer, transformations, falling objects and pendulums, conservation of energy, renewable and non-renewable sources, hydroelectric/solar/wind conversions, useful and wasted energy, efficiency, and kilowatt-hour conversions.
 
 ## Quality policy
 
