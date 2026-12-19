@@ -1,6 +1,6 @@
 # Reading Comprehension Question Bank
 
-**Status:** Four topic sets published – 100 original questions with separate explained answer keys.
+**Status:** Five topic sets published – 125 original questions with separate explained answer keys.
 
 This collection follows Subject 10 – English Reading Comprehension in lesson order. Each topic set will contain 25 original single-answer MCQs across five difficulty levels, with a separate explained answer key. Questions must be grounded in the corresponding lesson and its separate answer key.
 
@@ -12,7 +12,7 @@ This collection follows Subject 10 – English Reading Comprehension in lesson o
 | 002 | Main Idea | 87 | Set 001 published |
 | 003 | Supporting Ideas | 88 | Set 001 published |
 | 004 | Finding Specific Information | 89 | Set 001 published |
-| 005 | Application Questions | 90 | Planned |
+| 005 | Application Questions | 90 | Set 001 published |
 | 006 | Logical Structure | 91 | Planned |
 | 007 | Writer's Style and Purpose | 92 | Planned |
 | 008 | Drawing Conclusions and Inference | 93 | Planned |
@@ -48,6 +48,11 @@ This collection follows Subject 10 – English Reading Comprehension in lesson o
 - [Finding Specific Information – Set 001](./questions/finding-specific-information-set-001.md) – 25 original MCQs.
 - [Finding Specific Information – Set 001 answer key](./answer-keys/finding-specific-information-set-001-answer-key.md) – separate explanations.
 
+## Published set
+
+- [Application Questions – Set 001](./questions/application-questions-set-001.md) – 25 original MCQs.
+- [Application Questions – Set 001 answer key](./answer-keys/application-questions-set-001-answer-key.md) – separate explanations.
+
 ## Next task
 
-Application Questions – Set 001 (Subject 10, Lesson 005 – Chapter 90). Inspect its complete source lesson and separate answer key before drafting.
+Logical Structure – Set 001 (Subject 10, Lesson 006 – Chapter 91). Inspect its complete source lesson and separate answer key before drafting.

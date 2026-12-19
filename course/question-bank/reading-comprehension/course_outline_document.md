@@ -319,3 +319,62 @@ The 25 items use original public-service and everyday contexts: community notice
 - `answer-keys/finding-specific-information-set-001-answer-key.md`
 - This planning record appended to the collection outline.
 - Updated collection README, central Question Bank README and Book 9 master outline.
+
+
+# Set Planning Document – Application Questions – Set 001
+
+**Book:** 9 – Complete Topic-Wise Question Bank  
+**Collection:** Reading Comprehension (Subject 10)  
+**Source:** Lesson 005 – Chapter 90, Application Questions, and its separate answer key  
+**Prepared:** 19 December 2026  
+**Status:** Source-aligned plan for Set 001.
+
+## Source inspection and authority
+
+The complete Chapter 90 lesson and its separate answer key were fetched from the repository before drafting. The lesson's worked examples, Practice Sets A and B, and chapter-end test were reviewed. The Subject 10 README and lesson sequence, collection README and outline, preceding Finding Specific Information learner set and answer key, central Question Bank README and Book 9 master outline were also checked. Chapter 90 governs scope and method; the master outline governs format and difficulty progression.
+
+## Learning outcomes
+
+- Distinguish a direct-detail question from an application question.
+- Identify the rule, instruction or principle that governs a new situation.
+- Match the situation to the applicable condition before deciding.
+- Apply maximums, minimums, quantities and time limits accurately.
+- Check whether multiple requirements must all be met.
+- Recognise exceptions and negative rules, including only, unless, not and except.
+- Select only the action supported by the passage; do not add outside knowledge or invented conditions.
+- Explain how the passage rule produces the answer in the described case.
+
+## Set blueprint
+
+| Level | Questions | Intended demand |
+|---|---:|---|
+| Very Easy | 5 | Apply one short, direct rule to a clearly matching situation. |
+| Easy | 5 | Apply a simple condition, age/time/quantity limit or prohibition. |
+| Moderate | 5 | Apply two related details, a calculation, sequence or multiple requirement. |
+| Difficult | 5 | Handle exceptions, changed conditions, thresholds and competing but inapplicable rules. |
+| Examination Level | 5 | Apply denser instructions with multiple conditions and distinguish what is required from what is merely assumed. |
+
+## Item design and boundaries
+
+Use original, self-contained rules and situations in ordinary contexts: library borrowing, laboratory access, booking duration, application completeness, event entry, shared equipment, route diversions, waste sorting, visitor registration, weather-related route instructions, training progression, document submission and public facilities. Each item must present the rule and a new situation; merely asking the learner to repeat a stated time or location would test specific-information retrieval rather than application.
+
+The set covers conditions, limits, multiple requirements, exceptions, negative rules and passage-only reasoning. It does not become a separate test of logical structure, writer's purpose or inference. Examples involving safety, travel, health or public services are fictional reading exercises and must not be presented as real-world advice or official policy. Where a stimulus contains a numerical limit, ensure the arithmetic and boundary case are explicit.
+
+## Answer-key and validation plan
+
+- IDs: RC-AQ-L1-001 through RC-AQ-L5-005.
+- Exactly 25 questions, five per level, with four options A–D.
+- Each item has one new situation governed by the supplied passage rule.
+- Check maximum/minimum boundaries, time calculations, age bands, conjunctions, exceptions and negative wording.
+- Ensure no option adds an unstated requirement or uses outside knowledge.
+- Keep learner questions and explanations separate; match every ID, answer letter and explanation.
+- Verify each explanation names the rule condition that controls the situation.
+- No raw LaTeX and no unsupported previous-year-question claims.
+- Re-fetch all changed files after publication and repeat structural and content checks.
+
+## Publication files
+
+- `questions/application-questions-set-001.md`
+- `answer-keys/application-questions-set-001-answer-key.md`
+- This planning record appended to the collection outline.
+- Updated collection README, central Question Bank README and Book 9 master outline.
