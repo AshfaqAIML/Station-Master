@@ -71,7 +71,7 @@ D. P has twice Q's energy
 Convert 72 km/h into m/s.
 A. 10 m/s
 B. 15 m/s
-C. 15.81 m/s
+C. 20 m/s
 D. 25 m/s
 
 ### BS-KE-L2-005

@@ -17,7 +17,7 @@ This collection follows Subject 07 – Basic Science in lesson order. Each topic
 | 007 | Work and Power | Subject 07, Lesson 007 – Chapter 58 | Set 001 published; 25 questions and separate explained key |
 | 008 | Energy | Subject 07, Lesson 008 – Chapter 59 | Set 001 published; 25 questions and separate explained key |
 | 009 | Kinetic Energy | Subject 07, Lesson 009 – Chapter 60 | Set 001 published; 25 questions and separate explained key |
-| 010 | Heat and Temperature | Subject 07, Lesson 010 – Chapter 61 | Planned |
+| 010 | Heat and Temperature | Subject 07, Lesson 010 – Chapter 61 | Set 001 published; 25 questions and separate explained key |
 | 011 | Basic Electricity | Subject 07, Lesson 011 – Chapter 62 | Planned |
 | 012 | Levers and Simple Machines | Subject 07, Lesson 012 – Chapter 63 | Planned |
 
@@ -102,11 +102,20 @@ Coverage includes energy and its SI unit, common energy forms, gravitational and
 
 Coverage includes kinetic energy and its formula, effects of mass and speed, speed conversion, calculating mass and speed, change in kinetic energy, work–energy theorem, positive and negative work, braking and stopping distance.
 
+## Heat and Temperature – Set 001
+
+- [Learner question set – 25 MCQs](./questions/heat-and-temperature-set-001.md)
+- [Separate explained answer key](./answer-keys/heat-and-temperature-set-001-answer-key.md)
+- [Source lesson – Chapter 61](../../subjects/07-basic-science/lessons/010-heat-and-temperature.md)
+- [Source lesson answer key](../../subjects/07-basic-science/answer-keys/010-heat-and-temperature-answer-key.md)
+
+Coverage includes heat and temperature, temperature scales and conversions, thermal expansion, anomalous expansion of water, changes of state, specific heat capacity, latent heat, heat transfer, thermal conductors and insulators, and heater energy calculations.
+
 ## Quality policy
 
 - Five questions at each difficulty level: Very Easy, Easy, Moderate, Difficult and Examination Level.
 - Four options per MCQ and exactly one correct answer.
-- Unique IDs use the `BS-MEAS` prefix for Units and Measurements, `BS-MWD` for Mass, Weight and Density, `BS-MOT` for Motion, and `BS-SV` for Speed and Velocity, and `BS-RV` for Relative Velocity, and `BS-FR` for Friction, and `BS-WP` for Work and Power, and `BS-KE` for Kinetic Energy.
+- Unique IDs use the `BS-MEAS` prefix for Units and Measurements, `BS-MWD` for Mass, Weight and Density, `BS-MOT` for Motion, and `BS-SV` for Speed and Velocity, and `BS-RV` for Relative Velocity, and `BS-FR` for Friction, and `BS-WP` for Work and Power, and `BS-KE` for Kinetic Energy, and `BS-HT` for Heat and Temperature.
 - Keep learner questions and explained answer keys separate.
 - Verify every numerical calculation, unit, answer letter and source link.
 - Label generated questions as original practice, never as actual PYQs without a verified paper.
