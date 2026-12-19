@@ -5,7 +5,7 @@
 **Stage:** Stage 4 – Practice and Question Banks  
 **Book:** Book 9 – Complete Topic-Wise Question Bank  
 **Prepared:** 19 December 2026  
-**Status:** Mathematics and Numerical Ability: 8 sets (200); Advanced Mathematics: 10 (250); Basic Science: 13 (325); Data Analysis and Interpretation: 13 (325). Total: 45 sets / 1,125 original questions.
+**Status:** 46 sets / 1,150 original questions published across five active collections.
 
 ## Purpose and source hierarchy
 Consult this document before drafting each new subject collection or set. The latest applicable RRB notification and corrigenda control official examination rules. Subject-wise syllabus crosswalks control topic mapping. Course lessons and separate answer keys control teaching scope and terminology. Label generated questions as original practice. Actual PYQ labels require verification of the paper, year, examination and source.
@@ -19,7 +19,7 @@ Do not invent chapter-wise mark allocations, frequency guarantees or official PY
 | Advanced Mathematics | Subject 06 – Advanced Mathematics and Applications | 10 sets / 250 questions |
 | Basic Science | Subject 07 – Basic Science | 13 sets / 325 questions |
 | Data Analysis and Interpretation | Subject 08 – Data Analysis and Interpretation | 13 sets / 325 questions |
-| Logical Reasoning | Subject 09 – Logical Reasoning | 1 set / 25 questions |
+| Logical Reasoning | Subject 09 – Logical Reasoning | 2 sets / 50 questions |
 | Reading Comprehension | Subject 10 – English Reading Comprehension | Planned |
 | Mental Reasoning | Subject 11 – Mental Reasoning | Planned |
 
@@ -40,24 +40,26 @@ Initial topic sets contain 25 original single-answer MCQs, five per level. Each 
 Keep answer keys separate. Explanations show methods, intermediate calculations, units and assumptions. Independently recalculate results, check every option, verify unique correctness, match IDs and letters, and ensure items are supported by the source lesson or explicit data. Use readable arithmetic; do not leave raw LaTeX commands in learner-facing content.
 
 ## Repository layout
-Each collection contains a README, comprehensive `course_outline_document.md`, `questions/` and `answer-keys/`. Each set has one learner file and one separate explained answer key. Update collection README, central Question Bank README and this master outline after every publication.
+Each collection contains a README, comprehensive course_outline_document.md, questions/ and answer-keys/. Each set has one learner file and one separate explained answer key. Update collection README, central Question Bank README and this master outline after every publication.
 
 ## Current publication checkpoint
 - Mathematics and Numerical Ability: 8 sets – 200 questions.
 - Advanced Mathematics: 10 sets – 250 questions.
-- Basic Science: 12 sets – 300 questions.
+- Basic Science: 13 sets – 325 questions.
 - Data Analysis and Interpretation: Lessons 001–013 (Chapters 64–76), thirteen topic sets and thirteen separate answer keys – 325 questions.
+- Logical Reasoning: 2 sets – 50 questions (Chapters 77–78).
 
-**Book 9 total: 45 sets / 1,125 original questions.**
+**Book 9 total: 46 sets / 1,150 original questions.**
 
 ## Data Analysis and Interpretation – published sequence
 Lessons 001–013, Chapters 64–76, each have Set 001 and a separate answer key. Topics: Introduction to Data; Reading Text-Based Data; Understanding Tables; Bar Graphs; Line Graphs; Pie Charts; Scatter Plots; Statistical Curves and Distributions; Venn Diagrams; Data Sufficiency; Data Arrangement; Multi-Source Data Analysis; Drawing Conclusions.
 
-### Latest: Multi-Source Data Analysis – Set 001
-Grounded in Subject 08, Lesson 012 – Chapter 75 and its separate answer key. The set tests source selection, cross-source arithmetic, totals, averages, percentage change, denominator choice, multiple breakdowns of one total, attendance and pass rates, consistency checks, and recognising unsupported conclusions. The Station X data counts entries, not unique individuals; the counter, weekly and arrival-method tables are parallel classifications of the same 15,000 June entries.
-
 **Latest Subject 08 publication:** Drawing Conclusions – Set 001 (Subject 08, Lesson 013 – Chapter 76). Subject 08 contains 13 drafted lessons; no Lesson 014 is planned.
 
-**Latest Book 9 publication:** Introduction to Logic – Set 001 (Subject 09, Lesson 001 – Chapter 77). The source lesson and separate answer key were inspected before planning and drafting. The set tests statements, premises, conclusions, argument validity and soundness, deduction, induction and unsupported inferences.
+## Logical Reasoning – published sequence
+- **Introduction to Logic – Set 001:** Subject 09, Lesson 001 – Chapter 77. Covers statements, premises, conclusions, argument validity and soundness, deduction, induction and unsupported inferences.
+- **Binary Logic – Set 001:** Subject 09, Lesson 002 – Chapter 78. Covers binary truth values, NOT, AND, inclusive OR, XOR, conditional and biconditional statements, “only if”, truth tables, compound expressions and De Morgan’s laws. The complete source lesson and separate source answer key were inspected before the set outline and questions were prepared.
 
-**Next task:** Binary Logic – Set 001 (Subject 09, Lesson 002 – Chapter 78). Inspect its complete lesson and separate answer key first.
+**Latest Book 9 publication:** Binary Logic – Set 001 (Subject 09, Lesson 002 – Chapter 78), 25 original MCQs with a separate explained answer key.
+
+**Next task:** Syllogism – Set 001 (Subject 09, Lesson 003 – Chapter 79). Inspect its complete source lesson and separate answer key first.
