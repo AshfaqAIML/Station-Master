@@ -10,7 +10,7 @@ This collection follows Subject 07 – Basic Science in lesson order. Each topic
 |---:|---|---|---|
 | 001 | Units and Measurements | Subject 07, Lesson 001 – Chapter 52 | Set 001 published; 25 questions and separate explained key |
 | 002 | Mass, Weight and Density | Subject 07, Lesson 002 – Chapter 53 | Set 001 published; 25 questions and separate explained key |
-| 003 | Motion | Subject 07, Lesson 003 – Chapter 54 | Planned |
+| 003 | Motion | Subject 07, Lesson 003 – Chapter 54 | Set 001 published; 25 questions and separate explained key |
 | 004 | Speed and Velocity | Subject 07, Lesson 004 – Chapter 55 | Planned |
 | 005 | Relative Velocity | Subject 07, Lesson 005 – Chapter 56 | Planned |
 | 006 | Friction | Subject 07, Lesson 006 – Chapter 57 | Planned |
@@ -39,11 +39,20 @@ Coverage includes SI base and derived units, unit conversions, area and volume, 
 
 Coverage includes mass and inertia, weight and gravity, Earth/Moon comparisons, balances and spring balances, density formulae and units, mass/volume calculations, regular and irregular volume, relative density, floating, sinking, upthrust and Archimedes' principle.
 
+## Motion – Set 001
+
+- [Open learner question set – 25 MCQs](./questions/motion-set-001.md)
+- [Open separate explained answer key](./answer-keys/motion-set-001-answer-key.md)
+- [Open source lesson – Chapter 54](../../subjects/07-basic-science/lessons/003-motion.md)
+- [Open source lesson answer key](../../subjects/07-basic-science/answer-keys/003-motion-answer-key.md)
+
+Coverage includes reference points, rest and motion, distance and displacement, scalar and vector quantities, types of motion, uniform and non-uniform motion, acceleration and simple motion graphs. Detailed speed and velocity calculations remain in the next lesson.
+
 ## Quality policy
 
 - Five questions at each difficulty level: Very Easy, Easy, Moderate, Difficult and Examination Level.
 - Four options per MCQ and exactly one correct answer.
-- Unique IDs use the `BS-MEAS` prefix for Units and Measurements and the `BS-MWD` prefix for Mass, Weight and Density.
+- Unique IDs use the `BS-MEAS` prefix for Units and Measurements, `BS-MWD` for Mass, Weight and Density, and `BS-MOT` for Motion.
 - Keep learner questions and explained answer keys separate.
 - Verify every numerical calculation, unit, answer letter and source link.
 - Label generated questions as original practice, never as actual PYQs without a verified paper.
@@ -52,4 +61,4 @@ Coverage includes mass and inertia, weight and gravity, Earth/Moon comparisons, 
 
 ## Next task
 
-**Motion – Set 001** (Subject 07, Lesson 003 – Chapter 54). Read its complete source lesson and separate answer key before drafting.
+**Speed and Velocity – Set 001** (Subject 07, Lesson 004 – Chapter 55). Read its complete source lesson and separate answer key before drafting.
