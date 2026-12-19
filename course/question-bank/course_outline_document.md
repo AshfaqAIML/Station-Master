@@ -270,3 +270,13 @@ All mathematical expressions in learner-facing question sets and answer keys mus
 - Scope: lever parts and classes, moments, principle of moments, MA, VR, efficiency, work, pulleys, inclined planes, wheel and axle, wedges and screws.
 - Set specification: 25 original single-answer MCQs, five at each difficulty level, with four options per question.
 - **Next task:** Begin the next Book 9 collection in the master outline after confirming its authoritative source sequence.
+
+
+### Data Analysis and Interpretation – Understanding Tables Set 001
+
+- Source lesson: `course/subjects/08-data-analysis-interpretation/lessons/003-understanding-tables.md` and its separate answer key.
+- Learner set: `course/question-bank/data-analysis-and-interpretation/questions/understanding-tables-set-001.md`.
+- Explained answer key: `course/question-bank/data-analysis-and-interpretation/answer-keys/understanding-tables-set-001-answer-key.md`.
+- Scope: table anatomy, row/column lookup, units, grouped headings, totals, averages, ratios, percentages, missing values, timetables, rankings, ties and cross-checking.
+- Set specification: 25 original single-answer MCQs, five at each of five difficulty levels, with four options per question.
+- **Next task:** Bar Graphs – Set 001 (Subject 08, Lesson 004 – Chapter 67). Read the full source lesson and separate answer key before drafting.

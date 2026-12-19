@@ -13,7 +13,7 @@ This is the central entry point for Book 9 – Complete Topic-Wise Question Bank
 | [Mathematics and Numerical Ability](./mathematics-and-numerical-ability/README.md) | Complete – eight topic sets verified (200 questions total) |
 | [Advanced Mathematics](./advanced-mathematics/README.md) | Complete – ten topic sets verified (250 questions total) |
 | [Basic Science](./basic-science/README.md) | Complete – twelve topic sets published (300 questions total) |
-| [Data Analysis and Interpretation](./data-analysis-and-interpretation/README.md) | In progress – two topic sets published (50 questions) |
+| [Data Analysis and Interpretation](./data-analysis-and-interpretation/README.md) | In progress – three topic sets published (75 questions) |
 | Logical Reasoning | Planned |
 | Reading Comprehension | Planned |
 | Mental Reasoning | Planned |
@@ -42,6 +42,6 @@ Do not publish a set as verified without checking question wording, options, uni
 
 The question bank is supplementary preparation material. It does not guarantee the distribution or content of a future RRB paper. Use the latest official RRB notification and corrigenda for syllabus and recruitment rules.
 
-**Current Book 9 count:** 32 published sets and 800 original questions: Mathematics and Numerical Ability (8 sets, 200 questions), Advanced Mathematics (10 sets, 250 questions), Basic Science (12 sets, 300 questions), and Data Analysis and Interpretation (2 sets, 50 questions). All questions are original practice, not actual previous-year questions.
+**Current Book 9 count:** 33 published sets and 825 original questions: Mathematics and Numerical Ability (8 sets, 200 questions), Advanced Mathematics (10 sets, 250 questions), Basic Science (12 sets, 300 questions), and Data Analysis and Interpretation (3 sets, 75 questions). All questions are original practice, not actual previous-year questions.
 
-**Next task:** Data Analysis and Interpretation – Understanding Tables, Set 001 (Subject 08, Lesson 003 – Chapter 66). Consult its full source lesson and separate answer key before drafting.
+**Next task:** Data Analysis and Interpretation – Bar Graphs, Set 001 (Subject 08, Lesson 004 – Chapter 67). Consult its full source lesson and separate answer key before drafting.
