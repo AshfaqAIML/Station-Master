@@ -1,6 +1,6 @@
 # Reading Comprehension Question Bank
 
-**Status:** Seven topic sets published – 175 original questions with separate explained answer keys.
+**Status:** Eight topic sets published – 200 original questions with separate explained answer keys.
 
 This collection follows Subject 10 – English Reading Comprehension in lesson order. Each topic set will contain 25 original single-answer MCQs across five difficulty levels, with a separate explained answer key. Questions must be grounded in the corresponding lesson and its separate answer key.
 
@@ -15,7 +15,7 @@ This collection follows Subject 10 – English Reading Comprehension in lesson o
 | 005 | Application Questions | 90 | Set 001 published |
 | 006 | Logical Structure | 91 | Set 001 published |
 | 007 | Writer's Style and Purpose | 92 | Set 001 published |
-| 008 | Drawing Conclusions and Inference | 93 | Planned |
+| 008 | Drawing Conclusions and Inference | 93 | Set 001 published |
 
 ## Collection planning
 
@@ -63,6 +63,11 @@ This collection follows Subject 10 – English Reading Comprehension in lesson o
 - [Writer's Style and Purpose – Set 001](./questions/writers-style-and-purpose-set-001.md) – 25 original MCQs.
 - [Writer's Style and Purpose – Set 001 answer key](./answer-keys/writers-style-and-purpose-set-001-answer-key.md) – separate explanations.
 
-## Next task
+## Published set
 
-Drawing Conclusions and Inference – Set 001 (Subject 10, Lesson 008 – Chapter 93). Inspect its complete source lesson and separate answer key before drafting.
+- [Drawing Conclusions and Inference – Set 001](./questions/drawing-conclusions-and-inference-set-001.md) – 25 original MCQs.
+- [Drawing Conclusions and Inference – Set 001 answer key](./answer-keys/drawing-conclusions-and-inference-set-001-answer-key.md) – separate explanations.
+
+## Collection milestone
+
+All eight listed Reading Comprehension topics now have Set 001 question banks and separate explained answer keys. The source course's page-by-page visual review remains a separate pending quality task.

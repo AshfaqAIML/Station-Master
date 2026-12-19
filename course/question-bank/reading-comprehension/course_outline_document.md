@@ -500,3 +500,67 @@ Tone and purpose questions must include enough contextual evidence to make the i
 - `answer-keys/writers-style-and-purpose-set-001-answer-key.md`
 - This planning record appended to the collection outline.
 - Updated collection README, central Question Bank README and Book 9 master outline.
+
+ 
+# Set Planning Document – Drawing Conclusions and Inference – Set 001
+
+**Book:** 9 – Complete Topic-Wise Question Bank  
+**Collection:** Reading Comprehension (Subject 10)  
+**Source:** Lesson 008 – Chapter 93, Drawing Conclusions and Inference, and its separate answer key  
+**Prepared:** 19 December 2026  
+**Status:** Source-aligned plan for Set 001.
+
+## Source inspection and authority
+
+The complete Chapter 93 lesson and its separate answer key were fetched from the repository before drafting. The review covered the distinction among stated fact, inference, conclusion, prediction and unsupported guess; the evidence bridge; six-step inference method; clues for place, feeling, character, cause, prediction, word meaning and reference; strong versus weak evidence; all 20 worked examples; Practice Sets A and B; and the 15-question chapter-end test. The Subject 10 README, Reading Comprehension collection README and outline, preceding Writer's Style and Purpose learner set and answer key, central Question Bank README and Book 9 master outline were also checked. Chapter 93 controls the terminology and scope; Book 9 controls the 25-question format and five-level progression.
+
+## Learning outcomes
+
+- Distinguish information stated directly from an inference worked out using clues.
+- Draw conclusions by combining relevant details without adding unsupported information.
+- Make cautious predictions based on present clues.
+- Infer a likely place, situation, feeling, character quality, cause or reason from behaviour and context.
+- Use surrounding words and explanations to infer an unfamiliar word's meaning.
+- Resolve pronoun/reference words from nearby context, while recognising when a passage is ambiguous.
+- Calculate a simple numerical conclusion from stated quantities.
+- Reject options that are possible in real life but are not supported by the passage.
+- Use cautious wording (may, might, probably) when evidence supports a possibility rather than certainty.
+
+## Set blueprint
+
+| Level | Questions | Intended demand |
+|---|---:|---|
+| Very Easy | 5 | Identify a direct clue and one simple supported inference; distinguish an unsupported personal detail. |
+| Easy | 5 | Combine two clear clues to infer weather, place, feeling, purpose or context meaning. |
+| Moderate | 5 | Draw a conclusion from more than one detail, calculate a simple result, or interpret a possible cause without overstating certainty. |
+| Difficult | 5 | Separate a supported inference from a plausible guess; handle ambiguous alternatives, pronoun reference, patterns and cautious claims. |
+| Examination Level | 5 | Integrate several clues, distinguish stated fact/inference/prediction, evaluate strength of evidence and reject overconfident conclusions. |
+
+## Item design and boundaries
+
+Use original short passages and self-contained situations across ordinary contexts: travel, community facilities, classrooms, weather, service notices, shared work spaces, study and public life. Vary targets across setting, feeling, action, cause, prediction, contextual vocabulary, pronoun reference, numerical inference, trend/pattern and evidence strength.
+
+Every question must give enough clues for one defensible answer. Distinguish direct facts from what is only suggested. Avoid claims that one action proves a person's entire character. Where another explanation remains possible, phrase the answer as may, might or probably and ensure the correct option is appropriately cautious. Do not infer exact locations, motives, occupations, destinations or future events not present in the text. Numerical questions must state the full relevant total and permit a simple unambiguous calculation. Pronoun questions must have a clear antecedent. Avoid converting correlations or repeated patterns into proof of a single cause.
+
+The set remains within Chapter 93. It may use ordinary knowledge only to connect clues, not to import specialised facts. It is not a second test of main idea, logical structure, writer's purpose or application rules.
+
+## Answer-key and validation plan
+
+- IDs: RC-DCI-L1-001 through RC-DCI-L5-005.
+- Exactly 25 questions, five at each difficulty level, four options A–D.
+- One defensible correct answer per item; match the answer letter and full option wording to the learner file.
+- For every inference, identify the clue(s) and explain the reasoning bridge.
+- Check facts, inference, conclusion, prediction and unsupported guesses are not conflated.
+- Use cautious wording for possible causes, feelings, predictions and character traits.
+- Confirm distractors are unsupported or contradicted, not merely less detailed versions of another valid answer.
+- Check arithmetic, pronoun antecedents, time references and context clues.
+- Keep learner questions and separate explained answer key distinct.
+- No raw LaTeX and no unsupported previous-year-question claims.
+- Re-fetch all changed files after publication and repeat structural and content checks.
+
+## Publication files
+
+- `questions/drawing-conclusions-and-inference-set-001.md`
+- `answer-keys/drawing-conclusions-and-inference-set-001-answer-key.md`
+- This planning record appended to the collection outline.
+- Updated collection README, central Question Bank README and Book 9 master outline.
