@@ -118,7 +118,7 @@ Treat the adjacent pair B–D as one block. The three orders that place A before
 | Level 5 – Examination Level | L5-001 to L5-005 | A, A, C, C, C |
 
 ## Validation notes
-- The initial draft exposed defects in L1-002, L4-002, L5-002 and L5-003. These items must be corrected in both the learner file and this key before publication.
+- Rechecked the six-position middle-place question and the floor constraints in L4-002 and L5-003 against the final learner wording.\n- Confirmed that the remaining-day clue in L5-002 places C on Monday.\n- Verified that L5-005 has exactly three valid arrangements.
 - Recheck all answer letters against the final learner set.
 - Verify every arrangement satisfies every clue and that uniqueness claims are justified.
 - Keep learner questions and answer explanations separate.
