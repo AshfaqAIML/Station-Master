@@ -72,8 +72,8 @@ S finishes before P, P before Q, and Q before R. The complete order is S, P, Q, 
 A is first, C immediately follows A, and E is last. B must be before D, so B and D fill positions 3 and 4 in that order.
 
 ## LR-LP-L4-002
-**Correct option: A — P**  
-S is on Floor 1 and Q immediately above S on Floor 2. P is above Q, so P is on Floor 3 or 4. R cannot be on Floor 4. Therefore R must occupy Floor 3 and P Floor 4. Correction: the correct option is C — R. The learner set's answer options are not otherwise changed.
+**Correct option: C — R**  
+S is on Floor 1 and Q immediately above S, so Q is on Floor 2. P must be above Q. R cannot be on Floor 4. Therefore R is on Floor 3 and P is on Floor 4.
 
 ## LR-LP-L4-003
 **Correct option: A — English**  
