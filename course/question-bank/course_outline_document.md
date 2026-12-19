@@ -5,7 +5,7 @@
 **Stage:** Stage 4 – Practice and Question Banks  
 **Book:** Book 9 – Complete Topic-Wise Question Bank  
 **Prepared:** 18 December 2026  
-**Status:** Master planning reference; Mathematics and Numerical Ability is complete with eight verified sets (200 questions), Advanced Mathematics is complete with ten published sets (250 questions), and Basic Science has three published sets, Units and Measurements, Mass, Weight and Density, and Motion (75 questions). Book 9 total: 525 original questions across twenty-one sets.
+**Status:** Master planning reference; Mathematics and Numerical Ability is complete with eight verified sets (200 questions), Advanced Mathematics is complete with ten published sets (250 questions), and Basic Science has five published sets, Units and Measurements, Mass, Weight and Density, Motion, Speed and Velocity, and Relative Velocity (125 questions). Book 9 total: 575 original questions across twenty-three sets.
 
 ---
 
@@ -182,9 +182,9 @@ The following Set 001 learner files and separate answer keys are published:
 | Mass, Weight and Density | [Set 001](./basic-science/questions/mass-weight-and-density-set-001.md) | [Answer key](./basic-science/answer-keys/mass-weight-and-density-set-001-answer-key.md) | Published; content checks passed; rendered visual review pending |
 | Motion | [Set 001](./basic-science/questions/motion-set-001.md) | [Answer key](./basic-science/answer-keys/motion-set-001-answer-key.md) | Published; content checks passed; rendered visual review pending |
 
-Each set contains 25 original questions across five difficulty levels. The twenty-one published sets contain 525 questions in total. These are original practice questions, not actual previous-year questions.
+Each set contains 25 original questions across five difficulty levels. The twenty-three published sets contain 575 questions in total. These are original practice questions, not actual previous-year questions.
 
-**Next Book 9 task:** Basic Science – Speed and Velocity, Set 001 (Subject 07, Lesson 004 – Chapter 55). Read the source lesson and separate answer key before drafting.
+**Next Book 9 task:** Basic Science – Relative Velocity, Set 001 (Subject 07, Lesson 005 – Chapter 56). Read the source lesson and separate answer key before drafting.
 
 ## Repository layout
 
@@ -250,4 +250,4 @@ All mathematical expressions in learner-facing question sets and answer keys mus
 
 **Initial planning decision:** Begin the new Question Bank stage with the Mathematics and Numerical Ability collection, Number System Set 001. Keep each learner question set and its detailed answer key separate.
 
-**Current continuation point:** Units and Measurements, Mass, Weight and Density, and Motion – Set 001 are published; content checks passed and rendered visual review remains pending. Mathematics and Numerical Ability is complete (8 sets, 200 questions); Advanced Mathematics is complete (10 sets, 250 questions); Basic Science has three published sets (75 questions). Total Book 9 publication: 21 sets, 525 original questions. Continue with Speed and Velocity – Set 001 (Subject 07, Lesson 004).
+**Current continuation point:** Units and Measurements, Mass, Weight and Density, and Motion – Set 001 are published; content checks passed and rendered visual review remains pending. Mathematics and Numerical Ability is complete (8 sets, 200 questions); Advanced Mathematics is complete (10 sets, 250 questions); Basic Science has five published sets (125 questions). Total Book 9 publication: 23 sets, 575 original questions. Continue with Friction – Set 001 (Subject 07, Lesson 006).
