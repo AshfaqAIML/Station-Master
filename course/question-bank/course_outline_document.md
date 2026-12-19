@@ -5,7 +5,7 @@
 **Stage:** Stage 4 – Practice and Question Banks  
 **Book:** Book 9 – Complete Topic-Wise Question Bank  
 **Prepared:** 18 December 2026  
-**Status:** Master planning reference; Mathematics and Numerical Ability is complete with eight verified sets (200 questions), Advanced Mathematics is complete with ten published sets (250 questions), and Basic Science has twelve published sets, including Levers and Simple Machines (300 questions). Book 9 total: 875 original questions across thirty-five sets.
+**Status:** Master planning reference; Mathematics and Numerical Ability is complete with eight verified sets (200 questions), Advanced Mathematics is complete with ten published sets (250 questions), and Basic Science has twelve published sets, including Levers and Simple Machines (300 questions). Book 9 total: 900 original questions across thirty-six sets.
 
 ---
 
@@ -300,3 +300,13 @@ All mathematical expressions in learner-facing question sets and answer keys mus
 - Scope: axes, scales, plotted points, trends, range, averages, changes, rate of change, multiple lines, intersections, interpolation, extrapolation and missing observations.
 - Set specification: 25 original single-answer MCQs, five at each difficulty level, with four options each.
 - **Next task:** Pie Charts – Set 001 (Subject 08, Lesson 006 – Chapter 69). Inspect the full lesson and separate answer key before drafting.
+
+
+### Data Analysis and Interpretation – Pie Charts Set 001
+
+- Source lesson: `course/subjects/08-data-analysis-interpretation/lessons/006-pie-charts.md` and its separate answer key.
+- Learner set: `course/question-bank/data-analysis-and-interpretation/questions/pie-charts-set-001.md`.
+- Explained answer key: `course/question-bank/data-analysis-and-interpretation/answer-keys/pie-charts-set-001-answer-key.md`.
+- Scope: sectors, central angles, angle/percentage/value conversions, missing sectors, ratios, category comparisons, different totals, rounding and chart consistency.
+- Set specification: 25 original single-answer MCQs, five at each difficulty level, with four options each.
+- **Next task:** Scatter Plots – Set 001 (Subject 08, Lesson 007 – Chapter 70). Inspect the full lesson and separate answer key before drafting.

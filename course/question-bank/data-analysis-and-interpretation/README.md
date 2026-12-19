@@ -1,6 +1,6 @@
 # Data Analysis and Interpretation Question Bank
 
-**Status:** Five topic sets published – 125 original questions.
+**Status:** Six topic sets published – 150 original questions.
 
 This collection follows Subject 08 – Data Analysis and Interpretation in lesson order. Each set is grounded in its corresponding source lesson and separate answer key. Learner questions and explained answer keys are kept separate.
 
@@ -13,7 +13,7 @@ This collection follows Subject 08 – Data Analysis and Interpretation in lesso
 | 003 | Understanding Tables | 66 | Set 001 published |
 | 004 | Bar Graphs | 67 | Set 001 published |
 | 005 | Line Graphs | 68 | Set 001 published |
-| 006 | Pie Charts | 69 | Planned |
+| 006 | Pie Charts | 69 | Set 001 published |
 | 007 | Scatter Plots | 70 | Planned |
 | 008 | Statistical Curves and Distributions | 71 | Planned |
 | 009 | Venn Diagrams | 72 | Planned |
@@ -54,6 +54,13 @@ This collection follows Subject 08 – Data Analysis and Interpretation in lesso
 - [Source lesson answer key](../../subjects/08-data-analysis-interpretation/answer-keys/005-line-graphs-answer-key.md)
 - **Coverage:** axes, scales, plotted points, trends, range, averages, changes, rate of change, multiple lines, intersections, interpolation, extrapolation and missing observations.
 
+## Pie Charts – Set 001
+- [Learner question set – 25 MCQs](./questions/pie-charts-set-001.md)
+- [Separate explained answer key](./answer-keys/pie-charts-set-001-answer-key.md)
+- [Source lesson – Chapter 69](../../subjects/08-data-analysis-interpretation/lessons/006-pie-charts.md)
+- [Source lesson answer key](../../subjects/08-data-analysis-interpretation/answer-keys/006-pie-charts-answer-key.md)
+- **Coverage:** sectors, central angles, angle/percentage/value conversions, missing sectors, ratios, category comparisons, different totals, rounding and chart consistency.
+
 ## Quality policy
 - Five questions at each of five difficulty levels.
 - Four options per MCQ and exactly one correct answer.
@@ -61,4 +68,4 @@ This collection follows Subject 08 – Data Analysis and Interpretation in lesso
 - Keep later graph topics in their own source-aligned sets.
 - Label generated questions as original practice, not actual PYQs.
 
-**Next topic:** Pie Charts – Set 001 (Subject 08, Lesson 006 – Chapter 69). Consult its full source lesson and separate answer key before drafting.
+**Next topic:** Scatter Plots – Set 001 (Subject 08, Lesson 007 – Chapter 70). Consult its full source lesson and separate answer key before drafting.
