@@ -24,8 +24,8 @@ This collection follows Subject 08 – Data Analysis and Interpretation in lesso
 
 ## Introduction to Data – Set 001
 
-- [Learner question set](../data-analysis-and-interpretation/questions/introduction-to-data-set-001.md)
-- [Explained answer key](../data-analysis-and-interpretation/answer-keys/introduction-to-data-set-001-answer-key.md)
+- [Learner question set](./questions/introduction-to-data-set-001.md)
+- [Explained answer key](./answer-keys/introduction-to-data-set-001-answer-key.md)
 - [Source lesson](../../subjects/08-data-analysis-interpretation/lessons/001-introduction-to-data.md)
 - [Source answer key](../../subjects/08-data-analysis-interpretation/answer-keys/001-introduction-to-data-answer-key.md)
 
