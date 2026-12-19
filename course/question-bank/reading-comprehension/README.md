@@ -8,7 +8,7 @@ This collection follows Subject 10 – English Reading Comprehension in lesson o
 
 | Lesson | Topic | Source chapter | Set status |
 |---|---|---:|---|
-| 001 | Understanding Passages | 86 | Set 001 next |
+| 001 | Understanding Passages | 86 | Set 001 published |
 | 002 | Main Idea | 87 | Planned |
 | 003 | Supporting Ideas | 88 | Planned |
 | 004 | Finding Specific Information | 89 | Planned |
@@ -34,6 +34,11 @@ This collection follows Subject 10 – English Reading Comprehension in lesson o
 - Label all items as original practice, not actual previous-year questions unless a paper, year, examination and source are verified.
 - Use readable notation and ordinary prose; do not expose raw LaTeX commands.
 
+## Published set
+
+- [Understanding Passages – Set 001](./questions/understanding-passages-set-001.md) – 25 original MCQs.
+- [Separate explained answer key](./answer-keys/understanding-passages-set-001-answer-key.md).
+
 ## Next task
 
-Understanding Passages – Set 001 (Subject 10, Lesson 001 – Chapter 86). Inspect the full source lesson and answer key before drafting.
+Main Idea – Set 001 (Subject 10, Lesson 002 – Chapter 87). Inspect its complete source lesson and separate answer key before drafting.

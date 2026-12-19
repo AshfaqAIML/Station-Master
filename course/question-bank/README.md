@@ -14,7 +14,7 @@ This is the central entry point for Book 9 – Complete Topic-Wise Question Bank
 | [Basic Science](./basic-science/README.md) | Complete – thirteen topic sets (325 questions) |
 | [Data Analysis and Interpretation](./data-analysis-and-interpretation/README.md) | In progress – thirteen topic sets (325 questions) |
 | [Logical Reasoning](./logical-reasoning/README.md) | Complete lesson coverage – nine topic sets (225 questions) |
-| [Reading Comprehension](./reading-comprehension/README.md) | Collection outline created – Set 001 next |
+| [Reading Comprehension](./reading-comprehension/README.md) | 1 set published – 25 questions |
 | Mental Reasoning | Planned |
 
 ## Difficulty levels
@@ -36,4 +36,4 @@ Check wording, options, unique correct answers, calculations, answer-key explana
 
 **Current Book 9 count:** 53 published sets and 1,325 original questions: Mathematics and Numerical Ability (8/200), Advanced Mathematics (10/250), Basic Science (13/325), Data Analysis and Interpretation (13/325), and Logical Reasoning (9/225).
 
-**Next:** Reading Comprehension – Understanding Passages, Set 001 (Subject 10, Lesson 001 – Chapter 86).
+**Next:** Reading Comprehension – Main Idea, Set 001 (Subject 10, Lesson 002 – Chapter 87).
