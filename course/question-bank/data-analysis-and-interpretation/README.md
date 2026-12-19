@@ -1,15 +1,15 @@
 # Data Analysis and Interpretation Question Bank
 
-**Status:** First topic set published – Introduction to Data, Set 001 (25 original questions).
+**Status:** Two topic sets published – 50 original questions.
 
-This collection follows Subject 08 – Data Analysis and Interpretation in lesson order. Each topic set is grounded in its corresponding source lesson and answer key. Learner questions and explained answer keys are kept separate.
+This collection follows Subject 08 – Data Analysis and Interpretation in lesson order. Each set is grounded in its corresponding source lesson and separate answer key. Learner questions and explained answer keys are kept separate.
 
 ## Topic sequence
 
 | Lesson | Topic | Source chapter | Set status |
-|---:|---|---:|---|
+|---|---|---:|---|
 | 001 | Introduction to Data | 64 | Set 001 published |
-| 002 | Reading Text-Based Data | 65 | Planned |
+| 002 | Reading Text-Based Data | 65 | Set 001 published |
 | 003 | Understanding Tables | 66 | Planned |
 | 004 | Bar Graphs | 67 | Planned |
 | 005 | Line Graphs | 68 | Planned |
@@ -24,21 +24,28 @@ This collection follows Subject 08 – Data Analysis and Interpretation in lesso
 
 ## Introduction to Data – Set 001
 
-- [Learner question set – 25 MCQs](./questions/introduction-to-data-set-001.md)
-- [Separate explained answer key](./answer-keys/introduction-to-data-set-001-answer-key.md)
-- [Source lesson – Chapter 64](../../subjects/08-data-analysis-interpretation/lessons/001-introduction-to-data.md)
-- [Source lesson answer key](../../subjects/08-data-analysis-interpretation/answer-keys/001-introduction-to-data-answer-key.md)
+- [Learner question set](../data-analysis-and-interpretation/questions/introduction-to-data-set-001.md)
+- [Explained answer key](../data-analysis-and-interpretation/answer-keys/introduction-to-data-set-001-answer-key.md)
+- [Source lesson](../../subjects/08-data-analysis-interpretation/lessons/001-introduction-to-data.md)
+- [Source answer key](../../subjects/08-data-analysis-interpretation/answer-keys/001-introduction-to-data-answer-key.md)
 
-Coverage: data and information; datasets, observations, records, variables, fields and values; categorical/numerical and discrete/continuous data; population and sample; primary and secondary data; raw and organised data; frequency; data quality; missing values, zero and duplicates; context, units and periods; analysis process; evidence, inference and causation.
+## Reading Text-Based Data – Set 001
+
+- [Learner question set – 25 MCQs](./questions/reading-text-based-data-set-001.md)
+- [Separate explained answer key](./answer-keys/reading-text-based-data-set-001-answer-key.md)
+- [Source lesson – Chapter 65](../../subjects/08-data-analysis-interpretation/lessons/002-reading-text-based-data.md)
+- [Source lesson answer key](../../subjects/08-data-analysis-interpretation/answer-keys/002-reading-text-based-data-answer-key.md)
+
+Coverage: skimming and scanning, main idea and explicit facts, chronology, comparisons, totals, averages, percentages, percentage change, elapsed time, conditions, exceptions, negative statements, attribution, planned versus actual values, supported inference, multi-step passage calculations and insufficient information.
 
 ## Quality policy
 
 - Five questions at each of five difficulty levels.
 - Four options per MCQ and exactly one correct answer.
 - Keep question IDs unique and align every answer explanation with its question.
-- Check numerical calculations independently.
-- Do not drift into detailed graph or table techniques before their source lessons.
+- Check all calculations independently.
+- Keep later table and graph techniques in their own source-aligned sets.
 - Label all generated questions as original practice, not actual PYQs.
 - Use readable mathematical notation and simple English.
 
-**Next topic:** Reading Text-Based Data – Set 001 (Subject 08, Lesson 002 – Chapter 65).
+**Next topic:** Understanding Tables – Set 001 (Subject 08, Lesson 003 – Chapter 66). Consult the full source lesson and separate answer key before drafting.
