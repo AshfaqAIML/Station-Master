@@ -71,8 +71,8 @@ D. P has twice Q's energy
 Convert 72 km/h into m/s.
 A. 10 m/s
 B. 15 m/s
-C. 20 m/s
-D. 15.81 m/s
+C. 15.81 m/s
+D. 25 m/s
 
 ### BS-KE-L2-005
 An object's speed is doubled while its mass stays fixed. Its kinetic energy becomes:

@@ -190,9 +190,9 @@ Speeds are 15 and 25 m/s. ΔKE = ½ × 1,200 × (625 − 225) = 240,000 J.
 W = Fs cos 180° = −4,000 × 25 = −100,000 J.
 
 **Answer: B.**
-| BS-KE-L5-005 | C | 20 m/s |
+| BS-KE-L5-005 | C | 15.81 m/s (approximately) |
 
-### BS-KE-L5-005 – Option C: 20 m/s
+### BS-KE-L5-005 – Option C: 15.81 m/s (approximately)
 
 Initial KE = 100,000 J; final KE = 250,000 J. v = √(2 × 250,000/2,000) = √250 ≈ 15.81 m/s. The correct option should be 15.81 m/s.
 
