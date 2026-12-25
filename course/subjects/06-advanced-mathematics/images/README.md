@@ -58,6 +58,7 @@ This folder contains original SVG diagrams used in the lesson pages. SVG files r
 - [Standard trigonometric values](./trig-standard-values.svg)
 - [Complementary angles](./trig-complementary-angles.svg)
 - [Angle of elevation](./trig-angle-of-elevation.svg)
+- [Ratios in a 3-4-5 triangle](./trig-345-example.svg)
 
 ## Mensuration – Lesson 008
 - [Perimeter, area, surface area and volume](./mensuration-measurement-types.svg)

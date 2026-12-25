@@ -43,9 +43,9 @@ The motion described by an observer depends on the observer's own motion. The ob
 
 For two objects A and B:
 
-[
+\[
 \text{Velocity of A relative to B}=v_A-v_B
-]
+\]
 
 In simple words:
 
@@ -61,9 +61,9 @@ For straight-line motion, we usually choose one direction as positive. For examp
 
 Car A moves east at 20 m/s. Car B moves east at 12 m/s.
 
-[
+\[
 v_{A/B}=20-12=+8\text{ m/s}
-]
+\]
 
 Car A moves at **8 m/s east relative to car B**.
 
@@ -75,17 +75,17 @@ If car B moves faster, the answer becomes negative, which tells us that A appear
 
 When two objects move along the same straight line in the **same direction**, their relative speed is the difference between their speeds.
 
-[
+\[
 \text{Relative speed}=\text{Faster speed}-\text{Slower speed}
-]
+\]
 
 ### Example
 
 A train travels at 80 km/h. A bus ahead of it travels at 50 km/h in the same direction.
 
-[
+\[
 80-50=30\text{ km/h}
-]
+\]
 
 The train gains on the bus at **30 km/h**.
 
@@ -99,17 +99,17 @@ If both objects have the same speed and travel in the same direction, their rela
 
 When two objects move towards each other on the same straight line, their relative speed is the **sum** of their speeds.
 
-[
+\[
 \text{Relative speed}=\text{Speed of A}+\text{Speed of B}
-]
+\]
 
 ### Example
 
 Two trains approach each other. One travels at 60 km/h and the other at 40 km/h.
 
-[
+\[
 60+40=100\text{ km/h}
-]
+\]
 
 The distance between them decreases at **100 km/h**.
 
@@ -123,15 +123,15 @@ A person walking inside a train has one velocity relative to the train and anoth
 
 When the person walks **in the same direction** as the train:
 
-[
+\[
 v_{\text{person, ground}}=v_{\text{train}}+v_{\text{person, train}}
-]
+\]
 
 When the person walks **opposite to the train's direction**:
 
-[
+\[
 v_{\text{person, ground}}=v_{\text{train}}-v_{\text{person, train}}
-]
+\]
 
 ### Example
 
@@ -139,15 +139,15 @@ A train moves east at 60 km/h. A passenger walks east inside it at 5 km/h.
 
 Passenger's speed relative to the ground:
 
-[
+\[
 60+5=65\text{ km/h east}
-]
+\]
 
 If the passenger walks west at 5 km/h instead:
 
-[
+\[
 60-5=55\text{ km/h east}
-]
+\]
 
 The train is still moving east faster than the passenger walks backwards, so the passenger still moves east relative to the ground.
 
@@ -159,9 +159,9 @@ When a train passes a pole, signal post or a person standing still, the train mu
 
 For a stationary object:
 
-[
+\[
 \text{Time to pass} = \frac{\text{Length of train}}{\text{Speed of train}}
-]
+\]
 
 The speed must be in metres per second when the length is in metres and the answer is required in seconds.
 
@@ -171,15 +171,15 @@ A train is 150 m long and moves at 54 km/h.
 
 First convert speed:
 
-[
+\[
 54\times\frac{5}{18}=15\text{ m/s}
-]
+\]
 
 Then calculate time:
 
-[
+\[
 \text{Time}=\frac{150}{15}=10\text{ seconds}
-]
+\]
 
 The train takes **10 seconds** to pass the pole completely.
 
@@ -198,21 +198,21 @@ A 120 m train moves at 54 km/h. A person walks at 6 km/h in the same direction.
 
 Relative speed:
 
-[
+\[
 54-6=48\text{ km/h}
-]
+\]
 
 Convert to m/s:
 
-[
+\[
 48\times\frac{5}{18}=\frac{40}{3}\text{ m/s}
-]
+\]
 
 Time:
 
-[
+\[
 \frac{120}{40/3}=9\text{ seconds}
-]
+\]
 
 The train takes **9 seconds** to pass the person completely.
 
@@ -220,18 +220,18 @@ The train takes **9 seconds** to pass the person completely.
 
 When two trains pass each other completely, the distance covered relative to the other train is the **sum of both train lengths**.
 
-[
+\[
 \text{Distance to clear}=L_1+L_2
-]
+\]
 
 Use relative speed:
 
 - Same direction: subtract their speeds.
 - Opposite directions: add their speeds.
 
-[
+\[
 \text{Time}=\frac{L_1+L_2}{\text{Relative speed}}
-]
+\]
 
 ![Two trains crossing and clearing each other](../images/trains-crossing-relative-motion.svg)
 
@@ -241,27 +241,27 @@ Train A is 100 m long and travels at 36 km/h. Train B is 150 m long and travels 
 
 Combined length:
 
-[
+\[
 100+150=250\text{ m}
-]
+\]
 
 Relative speed:
 
-[
+\[
 36+54=90\text{ km/h}
-]
+\]
 
 Convert:
 
-[
+\[
 90\times\frac{5}{18}=25\text{ m/s}
-]
+\]
 
 Time:
 
-[
+\[
 250\div25=10\text{ seconds}
-]
+\]
 
 They take **10 seconds** to cross each other completely.
 
@@ -281,9 +281,9 @@ Time = 300 ÷ 5 = **60 seconds**.
 
 If a faster object follows a slower object in the same direction, the faster object catches up because the gap becomes smaller.
 
-[
+\[
 \text{Time to catch up}=\frac{\text{Initial gap}}{\text{Relative speed}}
-]
+\]
 
 ### Example
 
@@ -306,13 +306,13 @@ A river current can help a boat or oppose it.
 
 For straight-line motion:
 
-[
+\[
 \text{Downstream speed}=\text{Boat speed in still water}+\text{Current speed}
-]
+\]
 
-[
+\[
 \text{Upstream speed}=\text{Boat speed in still water}-\text{Current speed}
-]
+\]
 
 ### Example
 
@@ -351,9 +351,9 @@ For example, A moves east at 6 m/s while B moves north at 8 m/s. The velocity of
 
 The magnitude is found using the Pythagorean rule:
 
-[
+\[
 v_{A/B}=\sqrt{6^2+8^2}=\sqrt{100}=10\text{ m/s}
-]
+\]
 
 The relative velocity is **10 m/s**, directed south of east. The exact direction is about 53° south of east.
 
@@ -462,7 +462,7 @@ Relative speed = 108 + 72 = **180 km/h**.
 
 A train moves at 54 km/h. A person stands still on the platform.
 
-Relative speed = 54 km/h = (54\times5/18=) **15 m/s**.
+Relative speed = 54 km/h = \(54\times5/18=\) **15 m/s**.
 
 ### Example 10 – Train passing a pole
 
@@ -592,7 +592,7 @@ Choose the correct answer.
    - A. (v_A+v_B) in every case
    - B. (v_B-v_A)
    - C. (v_A-v_B)
-   - D. (v_A\times v_B)
+   - D. \(v_A\times v_B\)
 
 3. Two vehicles moving in the same direction at 70 km/h and 40 km/h have relative speed:
    - A. 110 km/h
