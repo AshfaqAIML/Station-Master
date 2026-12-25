@@ -15,9 +15,9 @@ Use this file after attempting the questions in the lesson. The explanations sho
 
 A fair coin has two equally likely outcomes: H and T. Only one outcome is heads.
 
-[
+\[
 P(H)=\frac12
-]
+\]
 
 **Answer: 1/2**
 
@@ -25,9 +25,9 @@ P(H)=\frac12
 
 The sample space is {1, 2, 3, 4, 5, 6}. Numbers less than 3 are {1, 2}.
 
-[
+\[
 P(E)=\frac26=\frac13
-]
+\]
 
 **Answer: 1/3**
 
@@ -35,9 +35,9 @@ P(E)=\frac26=\frac13
 
 A fair coin has two equally likely outcomes and one is tails.
 
-[
+\[
 P(T)=\frac12
-]
+\]
 
 **Answer: 1/2**
 
@@ -45,9 +45,9 @@ P(T)=\frac12
 
 The sample space is {HH, HT, TH, TT}. Exactly one head appears in HT and TH.
 
-[
+\[
 P(\text{exactly one head})=\frac24=\frac12
-]
+\]
 
 **Answer: 1/2**
 
@@ -55,9 +55,9 @@ P(\text{exactly one head})=\frac24=\frac12
 
 The multiples of 3 in the sample space are 3 and 6.
 
-[
+\[
 P(E)=\frac26=\frac13
-]
+\]
 
 **Answer: 1/3**
 
@@ -65,9 +65,9 @@ P(E)=\frac26=\frac13
 
 There are 4 red and 6 white balls, so the total is 10.
 
-[
+\[
 P(\text{red})=\frac4{10}=\frac25
-]
+\]
 
 **Answer: 2/5**
 
@@ -75,9 +75,9 @@ P(\text{red})=\frac4{10}=\frac25
 
 Use the complement rule.
 
-[
+\[
 P(\text{not }A)=1-P(A)=1-0.72=0.28
-]
+\]
 
 **Answer: 0.28**
 
@@ -85,9 +85,9 @@ P(\text{not }A)=1-P(A)=1-0.72=0.28
 
 The event occurred 40 times in 200 trials.
 
-[
+\[
 P(E)=\frac{40}{200}=\frac15=0.2
-]
+\]
 
 **Answer: 1/5 or 0.2**
 
@@ -95,9 +95,9 @@ P(E)=\frac{40}{200}=\frac15=0.2
 
 A = {1, 2, 3}; B = {3, 4, 5}. Their union is {1, 2, 3, 4, 5}, which has five outcomes. The shared outcome 3 is counted only once.
 
-[
+\[
 P(A\text{ or }B)=\frac56
-]
+\]
 
 **Answer: 5/6**
 
@@ -105,9 +105,9 @@ P(A\text{ or }B)=\frac56
 
 A certain event always happens.
 
-[
+\[
 P(E)=1
-]
+\]
 
 **Answer: 1**
 
@@ -119,9 +119,9 @@ P(E)=1
 
 Each die has a 1/6 chance of showing 6. The rolls are independent.
 
-[
+\[
 P(6\text{ and }6)=\frac16\times\frac16=\frac1{36}
-]
+\]
 
 **Answer: 1/36**
 
@@ -129,9 +129,9 @@ P(6\text{ and }6)=\frac16\times\frac16=\frac1{36}
 
 The sample space is {HH, HT, TH, TT}. Only TT has two tails.
 
-[
+\[
 P(TT)=\frac14
-]
+\]
 
 **Answer: 1/4**
 
@@ -139,9 +139,9 @@ P(TT)=\frac14
 
 The prime numbers in {1, 2, 3, 4, 5, 6} are 2, 3 and 5. Remember that 1 is not a prime number.
 
-[
+\[
 P(\text{prime})=\frac36=\frac12
-]
+\]
 
 **Answer: 1/2**
 
@@ -149,9 +149,9 @@ P(\text{prime})=\frac36=\frac12
 
 Total balls = 5 + 3 = 8. Yellow balls = 3.
 
-[
+\[
 P(\text{yellow})=\frac38
-]
+\]
 
 **Answer: 3/8**
 
@@ -159,10 +159,10 @@ P(\text{yellow})=\frac38
 
 A standard pack has 52 cards, of which 26 are red. Because the first card is replaced, the chance of red remains 26/52 for the second selection.
 
-[
+\[
 P(\text{red and red})=\frac{26}{52}\times\frac{26}{52}
 =\frac12\times\frac12=\frac14
-]
+\]
 
 **Answer: 1/4**
 
@@ -170,21 +170,21 @@ P(\text{red and red})=\frac{26}{52}\times\frac{26}{52}
 
 The coin and die results are independent.
 
-[
-P(H)=\frac12,quad P(\text{even})=\frac36=\frac12
-]
+\[
+P(H)=\frac12,\1 P(\text{even})=\frac36=\frac12
+\]
 
-[
+\[
 P(H\text{ and even})=\frac12\times\frac12=\frac14
-]
+\]
 
 **Answer: 1/4**
 
 ## 7. Complement of 3/8
 
-[
+\[
 P(\text{not }A)=1-\frac38=\frac88-\frac38=\frac58
-]
+\]
 
 **Answer: 5/8**
 
@@ -192,9 +192,9 @@ P(\text{not }A)=1-\frac38=\frac88-\frac38=\frac58
 
 The event occurs 27 times in 90 trials.
 
-[
+\[
 P(E)=\frac{27}{90}=\frac3{10}=0.3
-]
+\]
 
 **Answer: 3/10 or 0.3**
 
@@ -202,9 +202,9 @@ P(E)=\frac{27}{90}=\frac3{10}=0.3
 
 The favourable ordered pairs are (3, 6), (4, 5), (5, 4) and (6, 3). There are 4 favourable outcomes out of 36.
 
-[
+\[
 P(\text{total }9)=\frac4{36}=\frac19
-]
+\]
 
 **Answer: 1/9**
 
@@ -212,10 +212,10 @@ P(\text{total }9)=\frac4{36}=\frac19
 
 Use the complement. The only result with no heads is TT.
 
-[
+\[
 P(\text{at least one head})=1-P(TT)
 =1-\frac14=\frac34
-]
+\]
 
 **Answer: 3/4**
 
@@ -265,11 +265,11 @@ P(\text{at least one head})=1-P(TT)
 
 | Rule | Formula |
 |---|---|
-| Equally likely outcomes | (P(E)=\frac{n(E)}{n(S)}) |
+| Equally likely outcomes | \(P(E)=\frac{n(E)}{n(S)}\) |
 | Complement | (P(E')=1-P(E)) |
-| Mutually exclusive events | (P(A\text{ or }B)=P(A)+P(B)) |
-| General addition rule | (P(A\text{ or }B)=P(A)+P(B)-P(A\text{ and }B)) |
-| Independent events | (P(A\text{ and }B)=P(A)\times P(B)) |
+| Mutually exclusive events | \(P(A\text{ or }B)=P(A)+P(B)\) |
+| General addition rule | \(P(A\text{ or }B)=P(A)+P(B)-P(A\text{ and }B)\) |
+| Independent events | \(P(A\text{ and }B)=P(A)\times P(B)\) |
 | Experimental probability | Event frequency ÷ total trials |
 
 **Calculation review:** The practice-set fractions and the 15 multiple-choice answers have been checked against their stated sample spaces and event definitions.

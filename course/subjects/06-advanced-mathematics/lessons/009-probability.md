@@ -69,15 +69,15 @@ The **sample space** is the set of all possible outcomes of a random experiment.
 
 For one coin toss:
 
-[
+\[
 S={H,T}
-]
+\]
 
 For one roll of a standard die:
 
-[
+\[
 S={1,2,3,4,5,6}
-]
+\]
 
 The number of outcomes in a sample space is written as n(S).
 
@@ -91,15 +91,15 @@ An **event** is an outcome or a group of outcomes that we are interested in.
 
 Suppose a die is rolled. The event of getting an even number is:
 
-[
+\[
 A={2,4,6}
-]
+\]
 
 The event of getting a number greater than 4 is:
 
-[
+\[
 B={5,6}
-]
+\]
 
 An event is made up of outcomes from the sample space. The number of outcomes that satisfy the event is called the number of favourable outcomes.
 
@@ -125,9 +125,9 @@ The simple formula in the next section is used when the possible outcomes are eq
 
 When all outcomes are equally likely:
 
-[
+\[
 P(E)=\frac{\text{Number of favourable outcomes}}{\text{Total number of outcomes}}
-]
+\]
 
 Here, P(E) means the probability of event E.
 
@@ -142,21 +142,21 @@ A fair die is rolled. Find the probability of getting an even number.
 
 Sample space:
 
-[
+\[
 S={1,2,3,4,5,6}
-]
+\]
 
 Even numbers:
 
-[
+\[
 E={2,4,6}
-]
+\]
 
 Favourable outcomes = 3. Total outcomes = 6.
 
-[
+\[
 P(E)=\frac{3}{6}=\frac{1}{2}
-]
+\]
 
 Therefore, the probability is **1/2**.
 
@@ -164,9 +164,9 @@ Therefore, the probability is **1/2**.
 
 For any event E:
 
-[
-0leq P(E)leq1
-]
+\[
+0\leq P(E)\leq 1
+\]
 
 A probability cannot be negative and cannot be greater than 1.
 
@@ -178,9 +178,9 @@ An **impossible event** cannot happen.
 
 Its probability is:
 
-[
+\[
 P(E)=0
-]
+\]
 
 Example: getting 8 when rolling a standard six-sided die.
 
@@ -190,9 +190,9 @@ A **certain event** must happen.
 
 Its probability is:
 
-[
+\[
 P(E)=1
-]
+\]
 
 Example: getting a number from 1 to 6 when rolling a standard six-sided die.
 
@@ -206,9 +206,9 @@ For example, the probability of getting a 4 on a fair die is 1/6.
 
 A standard die has six faces:
 
-[
+\[
 S={1,2,3,4,5,6}
-]
+\]
 
 Each face has probability 1/6.
 
@@ -225,9 +225,9 @@ Examples:
 
 When two fair coins are tossed together, list all possible ordered outcomes:
 
-[
+\[
 S={HH,HT,TH,TT}
-]
+\]
 
 There are four equally likely outcomes.
 
@@ -242,23 +242,23 @@ There are four equally likely outcomes.
 
 When two standard dice are rolled, each die has six possible results. If we record the first and second die separately, there are:
 
-[
+\[
 6\times6=36
-]
+\]
 
 equally likely ordered outcomes.
 
 For a total of 7, the favourable pairs are:
 
-[
+\[
 (1,6),(2,5),(3,4),(4,3),(5,2),(6,1)
-]
+\]
 
 There are 6 favourable outcomes.
 
-[
+\[
 P(\text{total of 7})=\frac{6}{36}=\frac{1}{6}
-]
+\]
 
 Do not count only the possible totals 2, 3, 4, ..., 12 as if they were equally likely. Different totals can be formed in different numbers of ways.
 
@@ -268,13 +268,13 @@ Suppose a bag contains 3 red balls and 2 blue balls. One ball is selected at ran
 
 Total balls = 3 + 2 = 5.
 
-[
+\[
 P(\text{red})=\frac{3}{5}
-]
+\]
 
-[
+\[
 P(\text{blue})=\frac{2}{5}
-]
+\]
 
 The selected ball is only one of the five balls, so each ball is treated as equally likely to be selected.
 
@@ -297,15 +297,15 @@ The two possibilities together cover every outcome:
 
 Their probabilities add up to 1.
 
-[
+\[
 P(E)+P(\text{not }E)=1
-]
+\]
 
 Therefore:
 
-[
+\[
 P(\text{not }E)=1-P(E)
-]
+\]
 
 The event “not E” is often written as E′ or Eᶜ.
 
@@ -315,10 +315,10 @@ The event “not E” is often written as E′ or Eᶜ.
 
 The probability of getting a 6 on a fair die is 1/6. Find the probability of not getting a 6.
 
-[
+\[
 P(\text{not 6})=1-\frac{1}{6}
 =\frac{5}{6}
-]
+\]
 
 This method is especially useful when finding the probability of an event not happening is easier than counting all the outcomes where it does not happen.
 
@@ -328,20 +328,20 @@ The phrase **at least one** means one or more.
 
 For example, when two coins are tossed, “at least one head” includes:
 
-[
+\[
 HH, HT, TH
-]
+\]
 
 It is often easier to use the complement:
 
-[
+\[
 P(\text{at least one head})
 =1-P(\text{no heads})
-]
+\]
 
-[
+\[
 =1-P(TT)=1-\frac14=\frac34
-]
+\]
 
 Likewise, “none” means that the event does not happen at all.
 
@@ -369,17 +369,17 @@ The same die result cannot be both even and odd. Therefore, A and B are mutually
 
 For mutually exclusive events:
 
-[
+\[
 P(A\text{ or }B)=P(A)+P(B)
-]
+\]
 
 ### Example
 
 Find the probability of getting 1 or 6 on a fair die.
 
-[
+\[
 P(1\text{ or }6)=\frac16+\frac16=\frac26=\frac13
-]
+\]
 
 ![Mutually exclusive events](../images/probability-mutually-exclusive-events.svg)
 
@@ -396,16 +396,16 @@ Both events can happen together when the result is 2. Their overlap must not be 
 
 The general addition rule is:
 
-[
+\[
 P(A\text{ or }B)=P(A)+P(B)-P(A\text{ and }B)
-]
+\]
 
 In this example:
 
-[
+\[
 P(A\text{ or }B)=\frac36+\frac36-\frac16
 =\frac56
-]
+\]
 
 For mutually exclusive events, the overlap is zero, so the shorter addition rule applies.
 
@@ -422,28 +422,28 @@ The coin result does not change the die result.
 
 For two independent events:
 
-[
+\[
 P(A\text{ and }B)=P(A)\times P(B)
-]
+\]
 
 ### Example
 
 Find the probability of getting heads on a fair coin and an even number on a fair die.
 
-[
+\[
 P(\text{heads})=\frac12
-]
+\]
 
-[
+\[
 P(\text{even})=\frac36=\frac12
-]
+\]
 
 Since the events are independent:
 
-[
+\[
 P(\text{heads and even})=\frac12\times\frac12
 =\frac14
-]
+\]
 
 ![Tree diagram for two independent trials](../images/probability-tree-diagram.svg)
 
@@ -461,17 +461,17 @@ A bag contains 3 red and 2 blue balls. Two balls are selected.
 
 With replacement:
 
-[
+\[
 P(\text{red then red})=\frac35\times\frac35
 =\frac{9}{25}
-]
+\]
 
 Without replacement:
 
-[
+\[
 P(\text{red then red})=\frac35\times\frac24
 =\frac{6}{20}=\frac{3}{10}
-]
+\]
 
 The events in the second example are dependent because the first selection changes what remains in the bag.
 
@@ -485,9 +485,9 @@ The events in the second example are dependent because the first selection chang
 
 For a fair coin:
 
-[
+\[
 P(H)=\frac12
-]
+\]
 
 This is the expected probability before performing the tosses.
 
@@ -495,19 +495,19 @@ This is the expected probability before performing the tosses.
 
 **Experimental probability** is calculated from what actually happened during an experiment.
 
-[
+\[
 \text{Experimental probability}
-=\frac{\text{Number of times the event occurred}}
+=\frac{\text{Number of \1 the event occurred}}
 {\text{Total number of trials}}
-]
+\]
 
 ### Example
 
 A coin is tossed 50 times and heads appears 28 times.
 
-[
+\[
 P(\text{heads, experimental})=\frac{28}{50}=0.56
-]
+\]
 
 The theoretical probability is 0.5, while the experimental probability in this set of trials is 0.56.
 
@@ -533,9 +533,9 @@ For two independent coin tosses, each toss has two branches: H with probability 
 
 The probability of HT is:
 
-[
+\[
 \frac12\times\frac12=\frac14
-]
+\]
 
 The four complete paths are HH, HT, TH and TT. Each has probability 1/4.
 
@@ -553,17 +553,17 @@ A fair coin is tossed. Find the probability of tails.
 
 Favourable outcomes = 1; total outcomes = 2.
 
-[
+\[
 P(T)=\frac12
-]
+\]
 
 ### Example 2 – A single die
 
 Find the probability of getting 5.
 
-[
+\[
 P(5)=\frac16
-]
+\]
 
 ### Example 3 – An odd number
 
@@ -571,9 +571,9 @@ Find the probability of getting an odd number on a fair die.
 
 Odd outcomes = {1, 3, 5}.
 
-[
+\[
 P(\text{odd})=\frac36=\frac12
-]
+\]
 
 ### Example 4 – A number greater than 3
 
@@ -581,9 +581,9 @@ Find the probability of getting a number greater than 3.
 
 Favourable outcomes = {4, 5, 6}.
 
-[
+\[
 P(>3)=\frac36=\frac12
-]
+\]
 
 ### Example 5 – A number less than 1
 
@@ -591,9 +591,9 @@ A standard die is rolled. Find the probability of getting a number less than 1.
 
 No outcome satisfies the event.
 
-[
+\[
 P(E)=0
-]
+\]
 
 It is an impossible event.
 
@@ -603,9 +603,9 @@ Find the probability of getting a number from 1 to 6 on a standard die.
 
 All six outcomes satisfy the event.
 
-[
+\[
 P(E)=\frac66=1
-]
+\]
 
 It is a certain event.
 
@@ -615,9 +615,9 @@ Two fair coins are tossed. Find the probability of getting two heads.
 
 Sample space = {HH, HT, TH, TT}.
 
-[
+\[
 P(HH)=\frac14
-]
+\]
 
 ### Example 8 – Exactly one head
 
@@ -625,9 +625,9 @@ Two fair coins are tossed. Find the probability of exactly one head.
 
 Favourable outcomes = {HT, TH}.
 
-[
+\[
 P(\text{exactly one head})=\frac24=\frac12
-]
+\]
 
 ### Example 9 – At least one head
 
@@ -635,9 +635,9 @@ Two fair coins are tossed. Find the probability of at least one head.
 
 Use the complement of getting no heads:
 
-[
+\[
 P(\text{at least one H})=1-\frac14=\frac34
-]
+\]
 
 ### Example 10 – A multiple of 3
 
@@ -645,9 +645,9 @@ A fair die is rolled. Find the probability of a multiple of 3.
 
 Favourable outcomes = {3, 6}.
 
-[
+\[
 P(E)=\frac26=\frac13
-]
+\]
 
 ### Example 11 – A number from 1 to 10
 
@@ -655,9 +655,9 @@ One integer is selected at random from 1 to 10. Find the probability that it is 
 
 Favourable outcomes = {3, 6, 9}.
 
-[
+\[
 P(E)=\frac3{10}
-]
+\]
 
 ### Example 12 – Coloured balls
 
@@ -665,18 +665,18 @@ A bag contains 4 red, 3 blue and 3 green balls. Find the probability of selectin
 
 Total balls = 4 + 3 + 3 = 10.
 
-[
+\[
 P(\text{blue})=\frac3{10}
-]
+\]
 
 ### Example 13 – Not selecting a red ball
 
 Using the same bag, find the probability of not selecting a red ball.
 
-[
+\[
 P(\text{not red})=1-\frac4{10}
 =\frac6{10}=\frac35
-]
+\]
 
 ### Example 14 – Mutually exclusive events
 
@@ -684,9 +684,9 @@ A die is rolled. Find the probability of getting 2 or 5.
 
 These events cannot happen together in one roll.
 
-[
+\[
 P(2\text{ or }5)=\frac16+\frac16=\frac13
-]
+\]
 
 ### Example 15 – Overlapping events
 
@@ -694,18 +694,18 @@ A die is rolled. Find the probability of getting an odd number or a number great
 
 Odd = {1, 3, 5}. Greater than 4 = {5, 6}. The overlap is {5}.
 
-[
+\[
 P(A\text{ or }B)=\frac36+\frac26-\frac16
 =\frac46=\frac23
-]
+\]
 
 ### Example 16 – Independent trials
 
 A coin is tossed and a die is rolled. Find the probability of tails and a 3.
 
-[
+\[
 P(T\text{ and }3)=\frac12\times\frac16=\frac1{12}
-]
+\]
 
 ### Example 17 – Two dice total 7
 
@@ -713,9 +713,9 @@ Two fair dice are rolled. Find the probability that their total is 7.
 
 There are 36 ordered outcomes and 6 favourable pairs.
 
-[
+\[
 P(\text{total }7)=\frac6{36}=\frac16
-]
+\]
 
 ### Example 18 – Two dice total 12
 
@@ -723,17 +723,17 @@ Two fair dice are rolled. Find the probability that their total is 12.
 
 Only (6, 6) gives a total of 12.
 
-[
+\[
 P(\text{total }12)=\frac1{36}
-]
+\]
 
 ### Example 19 – Experimental probability
 
 A machine produces 200 items. Twelve are found to be defective. Find the experimental probability that an item from this production group is defective.
 
-[
+\[
 P(\text{defective})=\frac{12}{200}=\frac3{50}=0.06
-]
+\]
 
 ### Example 20 – Two selections without replacement
 
@@ -741,10 +741,10 @@ A bag contains 5 green and 3 yellow balls. Two balls are selected one after anot
 
 First green = 5/8. After one green is taken, 4 green remain out of 7 balls.
 
-[
+\[
 P(\text{both green})=\frac58\times\frac47
 =\frac{20}{56}=\frac5{14}
-]
+\]
 
 ---
 
@@ -754,14 +754,14 @@ P(\text{both green})=\frac58\times\frac47
 
 | Topic | Formula |
 |---|---|
-| Classical probability | (P(E)=\frac{n(E)}{n(S)}) |
-| Probability range | (0\leq P(E)\leq1) |
+| Classical probability | \(P(E)=\frac{n(E)}{n(S)}\) |
+| Probability range | \(0\leq P(E)\leq1\) |
 | Impossible event | (P(E)=0) |
 | Certain event | (P(E)=1) |
 | Complement | (P(E')=1-P(E)) |
-| Mutually exclusive events | (P(A\text{ or }B)=P(A)+P(B)) |
-| General addition rule | (P(A\text{ or }B)=P(A)+P(B)-P(A\text{ and }B)) |
-| Independent events | (P(A\text{ and }B)=P(A)\times P(B)) |
+| Mutually exclusive events | \(P(A\text{ or }B)=P(A)+P(B)\) |
+| General addition rule | \(P(A\text{ or }B)=P(A)+P(B)-P(A\text{ and }B)\) |
+| Independent events | \(P(A\text{ and }B)=P(A)\times P(B)\) |
 | Experimental probability | Event frequency ÷ total trials |
 
 ## 23. Common mistakes to avoid

@@ -1,36 +1,24 @@
 # RRB Station Master – Complete Study Course
 
-> **Start here.** This folder is the main learner-facing course. Follow the numbered subjects and open each subject's lesson list. Begin at Subject 01, Lesson 001.
+> **Start here.** This is the main learner-facing course. Follow the numbered subjects and open each subject's lesson list. Begin at Subject 01, Lesson 001.
 
 ## How the course is organised
-The course contains a course home, a subject index, numbered subject folders, lessons, answer keys, a question bank, mock examinations and revision resources.
 
-**Navigation:** Course home → Subjects → Subject README → Lesson 001 → Lesson 002 → continue in order.
+The course contains a course home, a subject index, twelve numbered subject folders, lessons with separate answer keys, a topic-wise question bank, assessment resources and revision resources.
 
-## Course at a glance
-- **12 subjects**
-- **110 numbered lesson/chapter pages** in the current course plan
-- **13 Foundation Mathematics lessons drafted, each with an illustrated PDF**
-- **9 Foundation Science lessons drafted, each with an illustrated PDF**
-- **328-page combined Foundation Mathematics reader PDF published**
-- **244-page combined Foundation Science reader PDF published**
-- **142-page combined Foundation English reader PDF published**
-- **Foundation Reasoning Lessons 001–005 drafted, each with separate answer keys and illustrated PDFs**
-- **Mathematics – Arithmetic and Numerical Ability Lessons 001–008 drafted with separate answer keys and illustrated PDFs**
-- **Advanced Mathematics and Applications Lessons 001–010 drafted with illustrated PDFs; complete reader is 230 pages**
-- **Basic Science Lessons 001–012 drafted with separate answer keys and individual illustrated PDFs**
-- **Data Analysis and Interpretation Lessons 001–013 drafted with separate answer keys, original diagrams and illustrated PDFs**
-- **Logical Reasoning Lessons 001–009 drafted with separate explained answer keys and original diagrams. Page-by-page visual review remains pending**
-- **English Reading Comprehension Lessons 001–008 drafted with separate explained answer keys, original diagrams and individual 15-page illustrated PDFs**
-- **Mental Reasoning Lessons 001–005 drafted with separate explained answer keys, original diagrams and individual 15-page illustrated PDFs**
-- **CBAT Preparation Lessons 001–012 drafted with separate explained answer keys and original diagrams; Chapter 110 illustrated PDF publication and verification pending**
-- **1 lesson page remains planned across the course**
-- Illustrated Markdown chapters with locally stored diagrams and a matching PDF for each full chapter
-- **Book 9 Question Bank in progress:** Mathematics and Numerical Ability – eight Set 001 topic sets, Advanced Mathematics – ten Set 001 topic sets, and Basic Science – Units and Measurements, Mass, Weight and Density, and Motion Set 001 are published (525 original questions across twenty-one sets, with twenty-one separate explained answer keys). Mathematical notation in new question-bank content follows the rendered-equation readability standard. Advanced Mathematics is complete; Basic Science has three published topics. The next topic is Speed and Velocity. See [Question Bank](./question-bank/README.md).
+**Navigation:** Course home → Subjects → Subject page → Lesson 001 → Lesson 002 → continue in order.
 
-The lesson count follows the actual course plan. Chapter Markdown files are the main reader version; diagrams are embedded using local image files so they display on GitHub. Subjects do not all need the same number of lessons; chapters are not added only to reach a round number.
+<ul class="sm-stat-strip">
+  <li><span class="n">12</span><span class="l">Subjects</span></li>
+  <li><span class="n">110</span><span class="l">Numbered lesson pages</span></li>
+  <li><span class="n">110</span><span class="l">Separate answer keys</span></li>
+  <li><span class="n">60</span><span class="l">Question-bank sets</span></li>
+</ul>
+
+Every lesson page contains full teaching content and is published with a matching illustrated PDF beside its Markdown file. Subjects do not all need the same number of lessons; chapters are not added only to reach a round number.
 
 ## Subjects and learning order
+
 | No. | Subject | Lessons | Type |
 |---:|---|---:|---|
 | 01 | [Foundation Mathematics](./subjects/01-foundation-mathematics/README.md) | 13 | Foundation |
@@ -46,36 +34,45 @@ The lesson count follows the actual course plan. Chapter Markdown files are the 
 | 11 | [Mental Reasoning](./subjects/11-mental-reasoning/README.md) | 5 | Core CBT Subject |
 | 12 | [Computer Based Aptitude Test (CBAT) Preparation](./subjects/12-cbat-preparation/README.md) | 12 | Separate Aptitude Stage |
 
-Open the [complete subject index](./subjects/README.md) to browse every subject.
+Open the [complete subject index](./subjects/README.md) to browse every subject with its description and status.
 
 ## Recommended study route
-1. Complete the four foundation subjects (Mathematics, Science, English and Reasoning).
-2. Study Mathematics and Advanced Mathematics.
-3. Study Basic Science.
-4. Study Data Analysis and Interpretation.
-5. Study Logical Reasoning, Reading Comprehension and Mental Reasoning.
-6. Prepare for CBAT alongside later CBT preparation, using official RRB/RDSO instructions.
-7. Practise with the question bank and mock examinations.
-8. Use revision resources for final preparation.
+
+<ol class="sm-route-list">
+  <li>Complete the four foundation subjects (Mathematics, Science, English and Reasoning).</li>
+  <li>Study Mathematics and Advanced Mathematics.</li>
+  <li>Study Basic Science.</li>
+  <li>Study Data Analysis and Interpretation.</li>
+  <li>Study Logical Reasoning, Reading Comprehension and Mental Reasoning.</li>
+  <li>Prepare for CBAT alongside later CBT preparation, using official RRB/RDSO instructions.</li>
+  <li>Practise with the question bank and mock examinations.</li>
+  <li>Use revision resources for final preparation.</li>
+</ol>
+
+## Practice and revision
+
+| Resource | What it provides |
+|---|---|
+| [Question bank](./question-bank/README.md) | Topic-wise sets at five difficulty levels, each with a separate explained answer key |
+| [Mock examinations and tests](./mock-exams/README.md) | Assessment plan and the resources available today |
+| [Revision resources](./revision/README.md) | Final revision and consolidation material |
 
 ## Lesson-status labels
+
 - **Drafted:** A lesson has meaningful instructional content but may still need review.
 - **Planned:** The file is a structured outline; full teaching content has not yet been written.
 - **Reviewed / Verified:** Use these labels only after relevant educational, calculation, answer-key, source and visual checks are complete.
 
 Do not confuse the existence of a lesson file with completion of its teaching content.
 
-## Practice and revision
-- [Question bank](./question-bank/README.md)
-- [Mock examinations and tests](./mock-exams/README.md)
-- [Revision resources](./revision/README.md)
+## For readers
+
+Start with Subject 01 and follow its lesson list. Each lesson is a Markdown chapter with diagrams embedded where they improve understanding, a separate answer key, and an illustrated PDF for printing or offline reading. The teaching language is simple English, with definitions, everyday examples, worked solutions and practice.
 
 ## Project documentation
+
 - [Master project guide and continuation instructions](../docs/MASTER-PROJECT-GUIDE.md)
 - [Teaching and writing standards](../docs/PROJECT-STANDARDS.md)
 - [Official syllabus analysis](../docs/OFFICIAL-SYLLABUS-ANALYSIS.md)
 - [Course architecture](../docs/COURSE-ARCHITECTURE.md)
 - [Live course progress](../progress/COURSE-STATUS.md)
-
-## For readers
-Start with Subject 01 and follow its lesson list. Each lesson is a Markdown chapter with diagrams embedded where they improve understanding. When a subject is complete, its chapters will also be assembled into one continuous reader edition. The teaching language is simple English, with definitions, everyday examples, worked solutions and practice.

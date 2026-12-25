@@ -140,7 +140,7 @@ A chapter is not complete merely because its text has been drafted. It must incl
 
 - Add a visual when it makes a concept easier to understand, such as number lines, labelled diagrams, worked-method illustrations, charts or scientific drawings.
 - Store images inside the same subject's local `images/` folder. Prefer editable, crisp SVG diagrams for mathematical and technical illustrations; use PNG or JPEG for genuine photographs where appropriate.
-- Embed images directly in the Markdown with a relative path and meaningful alternative text, for example: `![A labelled number line showing the movement from 4 to 7.](../images/addition-number-line.svg)`.
+- Embed images directly in the Markdown with a relative path and meaningful alternative text, for example: `![A labelled number line showing the movement from 4 to 7.](../course/subjects/01-foundation-mathematics/images/addition-number-line.svg)`.
 - Add a short caption when it helps the learner understand what the image demonstrates.
 - Do not rely on externally hosted image URLs. The lesson and its images should remain available together in the repository.
 - Keep diagrams accurate, readable on a mobile screen, uncluttered and consistent in style. Never use a decorative image that distracts from the lesson.

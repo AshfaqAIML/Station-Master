@@ -133,14 +133,14 @@ This pressing force is called the **normal reaction** or **normal force**. It ac
 
 On a level floor, when no other vertical force acts, the normal reaction is equal to the object's weight:
 
-[
+\[
 N=mg
-]
+\]
 
 Here:
 - (N) = normal reaction, measured in newtons (N);
 - (m) = mass, measured in kilograms (kg);
-- (g) = acceleration due to gravity, approximately (9.8\text{ m/s}^2), or often taken as (10\text{ m/s}^2) in simple questions.
+- (g) = acceleration due to gravity, approximately \(9.8\text{ m/s}^2\), or often taken as \(10\text{ m/s}^2\) in simple questions.
 
 This equality is for a simple level-surface situation. On a slope or when other vertical forces act, normal reaction may not equal weight.
 
@@ -158,18 +158,18 @@ It is represented by the Greek letter (mu), pronounced “myoo”.
 
 For limiting static friction:
 
-[
+\[
 F_{s,\max}=\mu_s N
-]
+\]
 
 For the simple sliding-friction model:
 
-[
+\[
 F_k=\mu_k N
-]
+\]
 
 Where:
-- (F_{s,\max}) = maximum static friction or limiting friction;
+- \(F_{s,\max}\) = maximum static friction or limiting friction;
 - (F_k) = sliding or kinetic friction;
 - (mu_s) = coefficient of static friction;
 - (mu_k) = coefficient of kinetic friction;
@@ -181,9 +181,9 @@ The coefficient of friction has **no unit**. It is a ratio of two forces.
 
 A block has a normal reaction of 100 N. The coefficient of sliding friction is 0.2.
 
-[
+\[
 F_k=0.2\times100=20\text{ N}
-]
+\]
 
 The sliding friction is **20 N**.
 
@@ -390,17 +390,17 @@ Read this graph carefully:
 
 ### Important formulas
 
-[
+\[
 F_{s,\max}=\mu_sN
-]
+\]
 
-[
+\[
 F_k=\mu_kN
-]
+\]
 
-[
+\[
 N=mg\quad\text{(simple level-surface case)}
-]
+\]
 
 - Friction is measured in newtons (N).
 - Normal reaction is measured in newtons (N).
@@ -412,25 +412,25 @@ N=mg\quad\text{(simple level-surface case)}
 
 A block has a normal reaction of 50 N. Its coefficient of sliding friction is 0.2.
 
-[
+\[
 F_k=\mu_kN=0.2\times50=\boxed{10\text{ N}}
-]
+\]
 
 ### Example 2 – Friction with a larger normal reaction
 
 A box is pressed against a level surface with a normal reaction of 80 N. The coefficient of sliding friction is 0.25.
 
-[
+\[
 F_k=0.25\times80=\boxed{20\text{ N}}
-]
+\]
 
 ### Example 3 – Find limiting friction
 
 A block has a normal reaction of 50 N and coefficient of static friction 0.4.
 
-[
+\[
 F_{s,\max}=0.4\times50=\boxed{20\text{ N}}
-]
+\]
 
 ### Example 4 – Actual static friction
 
@@ -450,29 +450,29 @@ Sliding friction = 0.3 × 50 = **15 N**.
 
 ### Example 6 – Calculate normal reaction from mass
 
-A 5 kg box rests on a level floor. Take (g=10\text{ m/s}^2).
+A 5 kg box rests on a level floor. Take \(g=10\text{ m/s}^2\).
 
-[
+\[
 N=mg=5\times10=50\text{ N}
-]
+\]
 
 If (mu_k=0.2), sliding friction is:
 
-[
+\[
 F_k=0.2\times50=\boxed{10\text{ N}}
-]
+\]
 
 ### Example 7 – Find the coefficient of friction
 
 A sliding block experiences friction of 12 N. Its normal reaction is 60 N.
 
-[
+\[
 \mu_k=\frac{F_k}{N}=\frac{12}{60}=\boxed{0.2}
-]
+\]
 
 ### Example 8 – Friction on a 8 kg box
 
-A box of mass 8 kg rests on a level surface. Take (g=10\text{ m/s}^2). The coefficient of sliding friction is 0.15.
+A box of mass 8 kg rests on a level surface. Take \(g=10\text{ m/s}^2\). The coefficient of sliding friction is 0.15.
 
 Normal reaction = 8 × 10 = 80 N.
 
@@ -517,23 +517,23 @@ A 3 kg box is pushed with 18 N. Its maximum static friction is 15 N. Once moving
 
 Net force = 18 − 12 = 6 N.
 
-[
+\[
 a=\frac{F_{\text{net}}}{m}=\frac{6}{3}=\boxed{2\text{ m/s}^2}
-]
+\]
 
 ### Example 15 – Braking force and deceleration
 
 A 1,200 kg vehicle experiences a braking force of 600 N. Ignore other horizontal forces.
 
-[
+\[
 a=\frac{F}{m}=\frac{600}{1200}=0.5\text{ m/s}^2
-]
+\]
 
 The acceleration is opposite to the vehicle's motion. The rate at which its speed decreases is **0.5 m/s²**.
 
 ### Example 16 – Find normal reaction from weight
 
-A 10 kg box rests on a level floor. Take (g=10\text{ m/s}^2).
+A 10 kg box rests on a level floor. Take \(g=10\text{ m/s}^2\).
 
 Normal reaction = 10 × 10 = **100 N**.
 
@@ -543,9 +543,9 @@ If the coefficient of sliding friction is 0.25, friction = 0.25 × 100 = **25 N*
 
 A surface exerts 18 N of sliding friction on a block. The normal reaction is 90 N.
 
-[
+\[
 \mu_k=\frac{18}{90}=\boxed{0.2}
-]
+\]
 
 ### Example 18 – Which surface needs more force?
 
@@ -573,7 +573,7 @@ This reduces resistance and wear in suitable machines.
 1. A block has a normal reaction of 40 N and coefficient of sliding friction 0.25. Find its sliding friction.
 2. A surface has a coefficient of static friction 0.5 and normal reaction 60 N. Find the limiting friction.
 3. A box has maximum static friction 24 N. A push of 18 N is applied and the box remains still. Find actual static friction.
-4. A 6 kg box rests on a level floor. Take (g=10\text{ m/s}^2) and (mu_k=0.2). Find sliding friction.
+4. A 6 kg box rests on a level floor. Take \(g=10\text{ m/s}^2\) and (mu_k=0.2). Find sliding friction.
 5. A block experiences 15 N sliding friction and 75 N normal reaction. Find the coefficient of friction.
 6. A box has normal reaction 80 N, maximum static friction 20 N and coefficient of sliding friction 0.25. A push of 35 N is applied. Does it slide? Find sliding friction after it starts moving.
 7. A block has normal reaction 100 N and coefficient of sliding friction 0.3. Find the frictional force.
@@ -583,11 +583,11 @@ This reduces resistance and wear in suitable machines.
 
 ## 19. Practice set B – Apply the ideas
 
-1. A 10 kg box is on a level floor. Take (g=10\text{ m/s}^2) and (mu_k=0.15). Find sliding friction.
+1. A 10 kg box is on a level floor. Take \(g=10\text{ m/s}^2\) and (mu_k=0.15). Find sliding friction.
 2. A surface has (mu_s=0.4) and normal reaction 120 N. Find maximum static friction.
 3. A box has maximum static friction 36 N. A 30 N push is applied and it remains at rest. Find actual static friction.
-4. A 10 kg box is pushed with 50 N. Maximum static friction is 36 N and sliding-friction coefficient is 0.25. Find its acceleration after it starts sliding. Take (g=10\text{ m/s}^2).
-5. A 20 kg box rests on a level surface. Take (g=10\text{ m/s}^2) and (mu_k=0.3). Find sliding friction.
+4. A 10 kg box is pushed with 50 N. Maximum static friction is 36 N and sliding-friction coefficient is 0.25. Find its acceleration after it starts sliding. Take \(g=10\text{ m/s}^2\).
+5. A 20 kg box rests on a level surface. Take \(g=10\text{ m/s}^2\) and (mu_k=0.3). Find sliding friction.
 6. A block has sliding friction 18 N and normal reaction 90 N. Find its coefficient of friction.
 7. A vehicle of mass 1,600 kg experiences a braking force of 800 N. Find the magnitude of its deceleration, ignoring other horizontal forces.
 8. A block has normal reaction 80 N, (mu_s=0.5) and (mu_k=0.3). Find maximum static friction and sliding friction.
@@ -634,7 +634,7 @@ Choose the correct answer.
    - C. no unit
    - D. unit kilogram
 
-7. If (mu_k=0.2) and (N=100\text{ N}), sliding friction is:
+7. If (mu_k=0.2) and \(N=100\text{ N}\), sliding friction is:
    - A. 5 N
    - B. 20 N
    - C. 50 N
@@ -646,7 +646,7 @@ Choose the correct answer.
    - C. 30 N
    - D. 42 N
 
-9. In a simple level-surface case with mass 5 kg and (g=10\text{ m/s}^2), normal reaction is:
+9. In a simple level-surface case with mass 5 kg and \(g=10\text{ m/s}^2\), normal reaction is:
    - A. 2 N
    - B. 5 N
    - C. 10 N

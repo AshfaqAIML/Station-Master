@@ -169,9 +169,9 @@ Natural numbers, whole numbers and integers do not describe every possible numbe
 
 A **rational number** is any number that can be written as a fraction:
 
-[
+\[
 \frac{p}{q}
-]
+\]
 
 Here:
 - p is an integer.
@@ -180,11 +180,11 @@ Here:
 
 Examples:
 
-- (\frac{1}{2})
-- (\frac{3}{4})
-- (\frac{-5}{2})
-- 7, because (7=\frac{7}{1})
-- 0, because (0=\frac{0}{1})
+- \(\frac{1}{2}\)
+- \(\frac{3}{4}\)
+- \(\frac{-5}{2}\)
+- 7, because \(7=\frac{7}{1}\)
+- 0, because \(0=\frac{0}{1}\)
 
 So all integers are also rational numbers.
 
@@ -196,10 +196,10 @@ A rational number has a decimal form that either:
 
 Examples:
 
-- (\frac{1}{2}=0.5) – the decimal ends.
-- (\frac{3}{4}=0.75) – the decimal ends.
-- (\frac{1}{3}=0.3333... ) – the digit 3 repeats.
-- (\frac{2}{11}=0.181818... ) – the group 18 repeats.
+- \(\frac{1}{2}=0.5\) – the decimal ends.
+- \(\frac{3}{4}=0.75\) – the decimal ends.
+- \(\frac{1}{3}=0.3333... \) – the digit 3 repeats.
+- \(\frac{2}{11}=0.181818... \) – the group 18 repeats.
 
 ### Irrational numbers
 
@@ -208,9 +208,9 @@ An **irrational number** cannot be written as a fraction of two integers with a 
 Its decimal form goes on forever without repeating a fixed group of digits.
 
 Common examples:
-- (\sqrt{2}) (square root of 2).
-- (\sqrt{3}) (square root of 3).
-- (\pi) (pi).
+- \(\sqrt{2}\) (square root of 2).
+- \(\sqrt{3}\) (square root of 3).
+- \(\pi\) (pi).
 
 You do not need to memorise long decimal values here. The important point is to recognise that these numbers cannot be written as an exact fraction of two integers.
 
@@ -226,7 +226,7 @@ A real number can be placed at a point on the number line.
 
 **Question:** Is 8 a rational number?
 
-**Step 1:** Write 8 as a fraction: (8=\frac{8}{1}).
+**Step 1:** Write 8 as a fraction: \(8=\frac{8}{1}\).
 
 **Step 2:** Both 8 and 1 are integers, and the denominator is not zero.
 
@@ -234,13 +234,13 @@ A real number can be placed at a point on the number line.
 
 ### Solved Example 6 – Identify a rational fraction
 
-**Question:** Is (\frac{-4}{7}) rational?
+**Question:** Is \(\frac{-4}{7}\) rational?
 
 **Step 1:** The numerator is -4, an integer.
 
 **Step 2:** The denominator is 7, an integer and not zero.
 
-**Answer:** Yes, (\frac{-4}{7}) is rational.
+**Answer:** Yes, \(\frac{-4}{7}\) is rational.
 
 ### Solved Example 7 – Identify a repeating decimal
 
@@ -248,37 +248,37 @@ A real number can be placed at a point on the number line.
 
 The digit 6 repeats. A repeating decimal can be written as a fraction. In this case:
 
-[
+\[
 0.6666...=\frac{2}{3}
-]
+\]
 
 **Answer:** It is rational.
 
 ### Solved Example 8 – Identify an irrational number
 
-**Question:** Which of these is irrational: 0.5, (\frac{7}{9}), 4 or (\sqrt{2})?
+**Question:** Which of these is irrational: 0.5, \(\frac{7}{9}\), 4 or \(\sqrt{2}\)?
 
 The first three can be written as fractions:
-- (0.5=\frac{1}{2})
-- (\frac{7}{9}) is already a fraction.
-- (4=\frac{4}{1})
+- \(0.5=\frac{1}{2}\)
+- \(\frac{7}{9}\) is already a fraction.
+- \(4=\frac{4}{1}\)
 
 The square root of 2 cannot be written as an exact fraction of two integers.
 
-**Answer:** (\sqrt{2}) is irrational.
+**Answer:** \(\sqrt{2}\) is irrational.
 
 ### Exercise 2 – Rational or irrational?
 
 Write **Rational** or **Irrational** for each:
 
 1. 12
-2. (\frac{5}{8})
+2. \(\frac{5}{8}\)
 3. 0.25
 4. 0.7777...
-5. (\sqrt{5})
-6. (\pi)
+5. \(\sqrt{5}\)
+6. \(\pi\)
 7. -9
-8. (\sqrt{16})
+8. \(\sqrt{16}\)
 
 ---
 
@@ -306,7 +306,7 @@ Examples:
 
 The last digit of an odd whole number is 1, 3, 5, 7 or 9.
 
-Zero is even because (0 \div 2 = 0) with no remainder.
+Zero is even because \(0 \div 2 = 0\) with no remainder.
 
 ### Prime numbers
 
@@ -406,12 +406,12 @@ For example, the factors of 12 are:
 **1, 2, 3, 4, 6, 12**
 
 Why?
-- (12 \div 1 = 12)
-- (12 \div 2 = 6)
-- (12 \div 3 = 4)
-- (12 \div 4 = 3)
-- (12 \div 6 = 2)
-- (12 \div 12 = 1)
+- \(12 \div 1 = 12\)
+- \(12 \div 2 = 6\)
+- \(12 \div 3 = 4\)
+- \(12 \div 4 = 3\)
+- \(12 \div 6 = 2\)
+- \(12 \div 12 = 1\)
 
 All these divisions have no remainder.
 
@@ -424,10 +424,10 @@ Multiples of 4 are:
 **4, 8, 12, 16, 20, 24, 28, 32, ...**
 
 We get them by:
-- (4 \times 1=4)
-- (4 \times 2=8)
-- (4 \times 3=12)
-- (4 \times 4=16)
+- \(4 \times 1=4\)
+- \(4 \times 2=8\)
+- \(4 \times 3=12\)
+- \(4 \times 4=16\)
 
 ### Factors and multiples: the difference
 
@@ -444,10 +444,10 @@ We get them by:
 A **factor pair** is a pair of numbers that multiply to give the required number.
 
 For 24:
-- (1 \times 24=24)
-- (2 \times 12=24)
-- (3 \times 8=24)
-- (4 \times 6=24)
+- \(1 \times 24=24\)
+- \(2 \times 12=24\)
+- \(3 \times 8=24\)
+- \(4 \times 6=24\)
 
 Therefore, the factor pairs of 24 are:
 
@@ -461,12 +461,12 @@ The factors are:
 
 Check which positive whole numbers divide 18 without a remainder.
 
-- (18 \div 1=18)
-- (18 \div 2=9)
-- (18 \div 3=6)
-- (18 \div 6=3)
-- (18 \div 9=2)
-- (18 \div 18=1)
+- \(18 \div 1=18\)
+- \(18 \div 2=9\)
+- \(18 \div 3=6\)
+- \(18 \div 6=3\)
+- \(18 \div 9=2\)
+- \(18 \div 18=1\)
 
 **Answer:** 1, 2, 3, 6, 9 and 18.
 
@@ -474,11 +474,11 @@ Check which positive whole numbers divide 18 without a remainder.
 
 Multiply 7 by 1, 2, 3, 4 and 5:
 
-- (7 \times 1=7)
-- (7 \times 2=14)
-- (7 \times 3=21)
-- (7 \times 4=28)
-- (7 \times 5=35)
+- \(7 \times 1=7\)
+- \(7 \times 2=14\)
+- \(7 \times 3=21\)
+- \(7 \times 4=28\)
+- \(7 \times 5=35\)
 
 **Answer:** 7, 14, 21, 28 and 35.
 
@@ -486,7 +486,7 @@ Multiply 7 by 1, 2, 3, 4 and 5:
 
 Divide 45 by 5:
 
-(45 \div 5=9)
+\(45 \div 5=9\)
 
 There is no remainder.
 
@@ -561,7 +561,7 @@ A number is divisible by 8 if the number made by its last three digits is divisi
 
 Example: 5,128
 
-The last three digits are 128. Since (128 \div 8=16), the full number is divisible by 8.
+The last three digits are 128. Since \(128 \div 8=16\), the full number is divisible by 8.
 
 ### Rule for divisibility by 9
 
@@ -633,7 +633,7 @@ For 4, check the last two digits: 16. It is divisible by 4.
 
 For 8, check the last three digits: 416.
 
-(416 \div 8=52)
+\(416 \div 8=52\)
 
 **Answer:** 2,416 is divisible by both 4 and 8.
 
@@ -669,9 +669,9 @@ Sometimes a number cannot be divided equally. The amount left over is called the
 
 In a division question:
 
-[
+\[
 \text{Dividend} \div \text{Divisor}=\text{Quotient with a remainder}
-]
+\]
 
 - **Dividend:** The number being divided.
 - **Divisor:** The number by which we divide.
@@ -682,7 +682,7 @@ In a division question:
 
 6 goes into 29 four complete times:
 
-(6 \times 4=24)
+\(6 \times 4=24\)
 
 Subtract:
 
@@ -690,9 +690,9 @@ Subtract:
 
 So:
 
-[
+\[
 29=6\times4+5
-]
+\]
 
 - Dividend = 29
 - Divisor = 6
@@ -715,7 +715,7 @@ If the remainder is equal to or greater than the divisor, you can make at least 
 
 **Question:** What is the remainder when 47 is divided by 5?
 
-(5\times9=45)
+\(5\times9=45\)
 
 (47-45=2)
 
@@ -725,7 +725,7 @@ If the remainder is equal to or greater than the divisor, you can make at least 
 
 **Question:** Write 38 divided by 7 using dividend, divisor, quotient and remainder.
 
-(7\times5=35)
+\(7\times5=35\)
 
 (38-35=3)
 
@@ -737,9 +737,9 @@ If the remainder is equal to or greater than the divisor, you can make at least 
 
 And:
 
-[
+\[
 38=7\times5+3
-]
+\]
 
 ### Solved Example 21 – Find a missing number
 
@@ -747,13 +747,13 @@ And:
 
 Use:
 
-[
+\[
 \text{Number}=\text{Divisor}\times\text{Quotient}+\text{Remainder}
-]
+\]
 
 Put in the given values:
 
-(4\times6+1=24+1=25)
+\(4\times6+1=24+1=25\)
 
 **Answer:** 25.
 
@@ -772,7 +772,7 @@ The possible remainders are 0 through 7. A remainder must be smaller than the di
 3. Find the remainder when 75 is divided by 8.
 4. A number divided by 5 gives quotient 9 and remainder 2. Find the number.
 5. A number is divided by 7. Can the remainder be 7? Explain.
-6. Write the dividend, divisor, quotient and remainder for (53\div10).
+6. Write the dividend, divisor, quotient and remainder for \(53\div10\).
 7. What is the remainder when an even number is divided by 2?
 8. What is the remainder when an odd whole number is divided by 2?
 
