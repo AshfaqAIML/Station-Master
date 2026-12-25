@@ -4,91 +4,26 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>RRB Station Master – Complete Study Course</title>
-  <meta name="description" content="A complete beginner-to-exam-ready study course for the Indian Railways RRB Station Master examination: 12 subjects, 110 illustrated lessons, question banks, mock exams and revision resources.">
+  <meta name="description" content="A complete beginner-to-exam-ready study course for the Indian Railways RRB Station Master examination: 12 subjects, 110 illustrated lessons, question banks with explained answer keys, and revision resources.">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f141c" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+
+  <!-- Base structure (docsify default theme) + design system overrides -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/themes/vue.css">
-  <style>
-    :root {
-      --sm-accent: #1a4f8b;
-      --sm-accent-dark: #0f3460;
-    }
-
-    /* Sidebar polish */
-    .sidebar {
-      border-right: 1px solid #e6ebf2;
-    }
-    .sidebar .app-name-link {
-      color: var(--sm-accent-dark);
-      font-weight: 700;
-    }
-    .sidebar ul li a {
-      color: #364149;
-    }
-    .sidebar ul li a:hover {
-      color: var(--sm-accent);
-    }
-    .sidebar ul li.active > a {
-      color: var(--sm-accent);
-      font-weight: 600;
-      border-right-color: var(--sm-accent);
-    }
-
-    /* Cover hero */
-    section.cover {
-      background: linear-gradient(155deg, #0c2a4d 0%, #14477e 55%, #1d61a6 100%);
-    }
-    section.cover h1 {
-      color: #ffffff;
-      margin-bottom: 1.2rem;
-    }
-    section.cover h1 small {
-      display: block;
-      font-size: 0.55em;
-      font-weight: 500;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: #bcd8f2;
-      margin-top: 0.7rem;
-    }
-    section.cover blockquote {
-      color: #dcebf9;
-      border-left-color: rgba(255, 255, 255, 0.45);
-    }
-    section.cover ul {
-      color: #cfe2f5;
-      text-align: left;
-    }
-    section.cover .cover-main > p:last-child a {
-      border-color: rgba(255, 255, 255, 0.65);
-      color: #ffffff;
-    }
-    section.cover .cover-main > p:last-child a:hover {
-      background-color: rgba(255, 255, 255, 0.14);
-      border-color: #ffffff;
-      color: #ffffff;
-    }
-
-    /* Mermaid diagrams */
-    .mermaid {
-      text-align: center;
-      margin: 1.2em 0;
-    }
-
-    /* Content width */
-    .markdown-section {
-      max-width: 860px;
-    }
-  </style>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/inter@5.1.0/index.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <link rel="stylesheet" href="assets/css/station-master.css">
 </head>
 <body>
-  <div id="app">Loading the study course...</div>
+  <div id="app"></div>
 
   <script>
     window.$docsify = {
       name: 'RRB Station Master',
       nameLink: '/',
-      repo: 'AshfaqAIML/Station-Master',
-      homepage: 'README.md',
-      themeColor: '#1a4f8b',
+      homepage: 'home.md',
+      themeColor: '#16386b',
       relativePath: true,
       loadSidebar: true,
       alias: {
@@ -96,14 +31,13 @@
       },
       subMaxLevel: 2,
       auto2top: true,
-      coverpage: true,
       notFoundPage: true,
       externalLinkTarget: '_blank',
       externalLinkRel: 'noopener',
       search: {
         maxAge: 86400000,
         paths: 'auto',
-        placeholder: 'Search lessons, questions and subjects...',
+        placeholder: 'Search the course…',
         noData: 'No results found.',
         depth: 4,
         namespace: 'station-master-course'
@@ -112,24 +46,18 @@
         buttonText: 'Copy',
         errorText: 'Copy failed',
         successText: 'Copied'
-      },
-      mermaidConfig: {
-        querySelector: '.mermaid',
-        themes: false
       }
     };
   </script>
+
+  <!-- Station Master enhancement layer (loads before docsify) -->
+  <script src="assets/js/station-master.js"></script>
+  <!-- KaTeX for mathematics rendering (must be ready before docsify renders) -->
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 
   <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/docsify.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/plugins/zoom-image.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/docsify-copy-code@2/dist/docsify-copy-code.min.js"></script>
-
-  <script type="module">
-    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
-    mermaid.initialize({ startOnLoad: false, theme: 'neutral' });
-    window.mermaid = mermaid;
-  </script>
-  <script src="https://cdn.jsdelivr.net/npm/docsify-mermaid@2/dist/docsify-mermaid.js"></script>
 </body>
 </html>
