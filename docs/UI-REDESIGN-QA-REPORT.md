@@ -89,3 +89,9 @@ Issues found and fixed during visual QA:
 - Redesigned application: `index.html`, `assets/css/station-master.css`, `assets/js/station-master.js`, `_sidebar.md`, `home.md`, restructured course/subject/assessment pages.
 - Audit: `docs/UI-REDESIGN-AUDIT.md` (this report: `docs/UI-REDESIGN-QA-REPORT.md`).
 - Screenshots: `download/screenshots/before/` (7) and `download/screenshots/after/` (13).
+
+## 9. Deployment record (added after release)
+
+- **PR #1** (design system, app shell, dashboard) merged 25 December 2026; **PR #2** (`4bf680c` — enhancement layer, course page restructure, five math delimiter repairs) merged the same day, completing the transformation. No force operations at any point; full history preserved on `main`.
+- **Production verification on https://station-master-dun.vercel.app/#/** immediately after the merge: homepage dashboard renders with grouped sidebar, header and breadcrumbs; Advanced Mathematics Lesson 9 renders 63 formulas via KaTeX with 0 errors and 0 raw LaTeX, 28-item on-page TOC and prev/next pager; Number System Set 001 loads Practice Mode with all 25 questions, 100 options and the question palette; **zero console messages and zero page errors** on all three routes; hash routing unchanged.
+- The automated PDF workflow rebuilt and published the illustrated chapter PDFs after the merge (`9ba73a7`), including the five repaired mathematics sources.
