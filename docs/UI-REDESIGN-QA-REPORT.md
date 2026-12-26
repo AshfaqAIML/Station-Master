@@ -95,3 +95,26 @@ Issues found and fixed during visual QA:
 - **PR #1** (design system, app shell, dashboard) merged 25 December 2026; **PR #2** (`4bf680c` — enhancement layer, course page restructure, five math delimiter repairs) merged the same day, completing the transformation. No force operations at any point; full history preserved on `main`.
 - **Production verification on https://station-master-dun.vercel.app/#/** immediately after the merge: homepage dashboard renders with grouped sidebar, header and breadcrumbs; Advanced Mathematics Lesson 9 renders 63 formulas via KaTeX with 0 errors and 0 raw LaTeX, 28-item on-page TOC and prev/next pager; Number System Set 001 loads Practice Mode with all 25 questions, 100 options and the question palette; **zero console messages and zero page errors** on all three routes; hash routing unchanged.
 - The automated PDF workflow rebuilt and published the illustrated chapter PDFs after the merge (`9ba73a7`), including the five repaired mathematics sources.
+
+## 10. Visual Refresh v2 — "Railway Heritage / Editorial Warmth"
+
+The v1 direction (Academic Minimalism) was structurally sound but visually flat. A prompt series of ten self-contained improvement prompts (`docs/UI-UX-PROMPT-SERIES.md`) was written first, then implemented in one pass and QA-gated.
+
+**Scope of change.** `assets/css/station-master.css` (full token retune and component restyle), `home.md` (stats and primary CTAs moved inside the hero panel), `index.html` (Fraunces Variable display face added; theme colors and Docsify themeColor updated), `assets/img/favicon.svg` (navy gradient + saffron bookmark). The enhancement layer JS changed by exactly one line (see defect 1 below).
+
+**Design direction.** Warm paper surfaces (`#fbf9f4` family), railway navy primary (`#1d3c78`) with gradient depth, saffron-gold accent (`#e39a2d` fills / `#8a5b00` text), Fraunces serif display headings with Inter body, layered warm shadows, navy gradient hero panel with diagonal pattern and saffron glow, gold segment under section headings, and a warm-ink dark theme (`#12161f` family).
+
+**Verification results (local, pre-deploy).**
+
+1. *WCAG 2.2 AA contrast:* 36/36 token pairs pass ≥ 4.5:1 in both themes (scripted check covering body, muted and label text, links, buttons, hero panel, badges, callouts, palette buttons, and the dark set).
+2. *Homepage (1280px, light + dark):* hero panel renders with gradient, 18px radius, saffron kicker and primary CTA; serif display headline at 44px; 4 stat chips with serif numerals; 18 cards with serif number chips; progress bar navy→gold gradient; Fraunces + Inter both load (`document.fonts.check`).
+3. *Lesson pages:* Foundation Mathematics L001 and Advanced Mathematics L007 verified — serif h1, meta block, objectives callout (h2 saffron segment correctly suppressed inside callouts, shown on content h2s), Trigonometry renders 61 KaTeX formulas with 0 errors and 0 fallbacks, 6 figure plates with saffron "Figure" labels, 8 wrapped tables, breadcrumb, 28-item TOC rail and prev/next pager.
+4. *Practice Mode (Average Set 001, 25 questions):* toggle, option selection (navy border + wash + ring + filled key), mark-for-review, unanswered-confirm dialog, check answers, result panel (gradient head, score line at 15.5px, 4 stat cells), correct/wrong option colours, question palette state chips, retry, and localStorage session restore after reload — all pass.
+5. *Responsive:* 375px (no horizontal scroll, drawer opens/closes with backdrop, hero compact padding, 2×2 stat chips, full-width CTAs), 768px (two-up card grid), 1280px and 1600px (content cap) — all pass.
+6. *Accessibility:* keyboard focus rings 2px `#2f6fd0` verified on cards/buttons; `prefers-reduced-motion` kill-switch retained as the final rule.
+7. *Console:* zero messages and zero page errors on all tested routes in both themes.
+
+**Latent v1 defects found and fixed during this pass.**
+
+1. *Correct/wrong option colours never rendered in v1.* Question cards are injected into `.sm-q-level` holders that are **siblings** of `.sm-practice-root`, so v1's `.sm-practice-checked .sm-opt.is-correct` selectors (descendant-scoped) never matched any option. Fixed with additional general-sibling selectors (`.sm-practice-root.sm-practice-checked ~ .sm-q-level …`), including the dark-theme key-colour variants.
+2. *`sm-practice-checked` stayed on the root after retry.* `resetPractice()` cleared state but never re-synced the root class; harmless in v1 (no rule depended on it) but visible once defect 1 was fixed. Fixed by syncing the class in `resetPractice()` (the single JS line changed in this pass).
