@@ -100,8 +100,8 @@
     var parts = raw.split(/(```[\s\S]*?```|~~~[\s\S]*?~~~|`[^`\n]+`)/g);
     var out = [];
     for (var i = 0; i < parts.length; i++) {
-      if (i % 2 === 1) { out.push(parts); continue; }
-      var seg = parts
+      if (i % 2 === 1) { out.push(parts[i]); continue; }
+      var seg = parts[i]
         .replace(/\$\$([\s\S]+?)\$\$/g, stashMath(true))
         .replace(/\\\[([\s\S]+?)\\\]/g, stashMath(true))
         .replace(/\\\(([\s\S]+?)\\\)/g, stashMath(false));
@@ -360,7 +360,7 @@
     if (!section || $('.sm-meta', section)) return;
     var kids = Array.prototype.slice.call(section.children);
     for (var i = 1; i < Math.min(kids.length, 4); i++) {
-      var node = kids;
+      var node = kids[i];
       if (node.tagName !== 'P') { if (node.tagName === 'H2') break; continue; }
       var lines = splitLines(node);
       var ok = lines.filter(function (l) { return /^\s*<strong>[^<]{2,20}:<\/strong>/.test(l.html); }).length;
@@ -419,7 +419,7 @@
     if (!section) return;
     var kids = Array.prototype.slice.call(section.children);
     for (var i = 0; i < kids.length; i++) {
-      var h2 = kids;
+      var h2 = kids[i];
       if (h2.tagName !== 'H2') continue;
       var text = h2.textContent.trim();
       var match = null;
@@ -479,7 +479,7 @@
       var pos = window.scrollY + 140;
       var activeId = h2s.length ? h2s[0].id : null;
       for (var i = 0; i < h2s.length; i++) {
-        if (h2s.offsetTop <= pos) activeId = h2s.id;
+        if (h2s[i].offsetTop <= pos) activeId = h2s[i].id;
       }
       links.forEach(function (a) {
         a.classList.toggle('sm-toc-active', a.getAttribute('data-target') === activeId);
@@ -587,7 +587,7 @@
     var current = null;
     var level = '';
     for (var i = 0; i < kids.length; i++) {
-      var node = kids;
+      var node = kids[i];
       if (node.tagName === 'H2') {
         var t = node.textContent.trim();
         if (/^Level\s*\d/i.test(t)) level = t;
