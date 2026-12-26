@@ -118,3 +118,19 @@ The v1 direction (Academic Minimalism) was structurally sound but visually flat.
 
 1. *Correct/wrong option colours never rendered in v1.* Question cards are injected into `.sm-q-level` holders that are **siblings** of `.sm-practice-root`, so v1's `.sm-practice-checked .sm-opt.is-correct` selectors (descendant-scoped) never matched any option. Fixed with additional general-sibling selectors (`.sm-practice-root.sm-practice-checked ~ .sm-q-level …`), including the dark-theme key-colour variants.
 2. *`sm-practice-checked` stayed on the root after retry.* `resetPractice()` cleared state but never re-synced the root class; harmless in v1 (no rule depended on it) but visible once defect 1 was fixed. Fixed by syncing the class in `resetPractice()` (the single JS line changed in this pass).
+
+---
+
+## 11. Production verification — v2 refresh (26 December 2026)
+
+Verified against the production deployment `https://station-master-dun.vercel.app` serving `main` @ `8c8ecd7` (PR #5), deployed 26 December 2026 13:42 IST. Every check ran in a real headless browser against the live site, after the PR #5 array-index repair.
+
+| Route | Checks | Result |
+|---|---|---|
+| Homepage `#/` | Hero panel + kicker, 4 stat chips, 18 subject cards, Fraunces and Inter both loaded (`document.fonts.check`), 36 sidebar links | **Pass** — 0 console messages, 0 page errors |
+| Lesson — Foundation Mathematics L001 | H1, 3 callouts, 1 figure plate, breadcrumb, 11 TOC links, first-lesson pager correctly single-sided | **Pass** — console clean |
+| Lesson — Advanced Mathematics L007 (Trigonometry) | 61 KaTeX formulas rendered, 0 raw LaTeX visible | **Pass** — console clean |
+| Question set — Number System Set 001 | 25 questions / 100 options / practice bar present; toggle ON → palette renders 25 buttons, switch `aria-checked="true"`; one clean click on option 1 → exactly one `aria-pressed="true"` (no deselect regression) | **Pass** — console clean |
+| Session restore | Reload of the same set: practice mode stays on, selection restored, correct document title | **Pass** |
+
+No "Page not found" content on any verified route. The v2 refresh is confirmed live and healthy in production.
