@@ -2,7 +2,6 @@
   <p class="sm-kicker">RRB Station Master · Complete Study Course</p>
   <h1>A structured path from first principles to exam day</h1>
   <p class="sm-hero-sub">A textbook-style programme for the Indian Railways RRB Station Master examination. Twelve numbered subjects, 110 full illustrated lessons, topic-wise question banks with explained answer keys, and revision resources — all written in simple English for learners starting from zero.</p>
-</div>
 
 <ul class="sm-stat-strip">
   <li><span class="n">12</span><span class="l">Subjects</span></li>
@@ -11,10 +10,16 @@
   <li><span class="n">1,037</span><span class="l">Local diagrams</span></li>
 </ul>
 
-<div class="sm-quick-actions">
+<div class="sm-hero-actions">
 
 <a class="sm-btn sm-btn-primary" href="#/course/subjects/01-foundation-mathematics/lessons/001-understanding-numbers">Start learning — Subject 01, Lesson 001</a>
 <a class="sm-btn sm-btn-secondary" href="#/course/subjects/README">Browse all subjects</a>
+
+</div>
+</div>
+
+<div class="sm-quick-actions">
+
 <a class="sm-btn sm-btn-secondary" href="#/course/question-bank/README">Question bank</a>
 <a class="sm-btn sm-btn-secondary" href="#/course/revision/README">Revision resources</a>
 
