@@ -73,6 +73,10 @@
   --sm-header-h: 57px;
   --sm-content-w: 880px;
   --sm-prose: 74ch;
+  /* Reserved band for the fixed right-rail TOC (224px rail + 28px inset + 8px gutter).
+     Applied only at the widths where the rail is visible; keeps the centred
+     content column clear of the rail instead of sliding under it. */
+  --sm-rail-w: 260px;
   /* Motion */
   --sm-ease: cubic-bezier(0.2, 0.6, 0.25, 1);
   /* Focus */
@@ -640,6 +644,11 @@ body.close .content { left: 0; }
 .markdown-section tr:last-child td { border-bottom: 0; }
 .markdown-section tbody tr:hover td { background: color-mix(in srgb, var(--sm-bg-alt) 55%, transparent); }
 .markdown-section td em { color: var(--sm-text-2); }
+/* Docsify's theme zebra-stripes even rows with a fixed light grey (#f8f8f8):
+   invisible on the warm paper surface, but light-on-light and unreadable in
+   dark mode. Rows already carry divider borders and a hover tint, so the
+   stripe is dropped in both themes. */
+.markdown-section tr:nth-child(2n) { background-color: transparent; }
 
 /* -------------------------------------------- 07 Cards, badges, buttons */
 .sm-card-grid {
@@ -1652,6 +1661,10 @@ html[data-sm-theme='dark'] ::selection { background: #31456b; color: #fff; }
 }
 @media screen and (min-width: 1441px) {
   .sm-toc-mobile { display: none; }
+  /* Reserve the fixed rail's band (see --sm-rail-w). Without this, the centred
+     column reaches under the rail on viewports from 1441px to ~1706px wide
+     (880px column up to ~1666px; 920px column from 1600px up to ~1706px). */
+  .content { right: var(--sm-rail-w); }
 }
 @media screen and (max-width: 1080px) {
   .markdown-section { padding: var(--sm-sp-6) var(--sm-sp-5) 104px; }
