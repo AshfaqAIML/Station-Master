@@ -1,0 +1,5 @@
+test [i] array
+parts[i]
+var m[1]
+a[href]
+kids[i]
